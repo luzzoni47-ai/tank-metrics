@@ -16,6 +16,51 @@
    "overlap": 0.058,
    "a": "/compatibility-calculator",
    "b": "/love-calculator"
+  },
+  {
+   "overlap": 0.055,
+   "a": "/nps-calculator",
+   "b": "/sip-calculator"
+  },
+  {
+   "overlap": 0.054,
+   "a": "/cac-payback-period",
+   "b": "/franchise-store-roi"
+  },
+  {
+   "overlap": 0.052,
+   "a": "/return-on-ad-spend-roas",
+   "b": "/return-on-capital-employed"
+  },
+  {
+   "overlap": 0.052,
+   "a": "/return-on-ad-spend-roas",
+   "b": "/return-on-investment-roi"
+  },
+  {
+   "overlap": 0.051,
+   "a": "/age-calculator",
+   "b": "/rashi-moon-sign-calculator"
+  },
+  {
+   "overlap": 0.05,
+   "a": "/ebitda-multiple",
+   "b": "/revenue-multiple"
+  },
+  {
+   "overlap": 0.05,
+   "a": "/lucky-number-calculator",
+   "b": "/numerology-calculator"
+  },
+  {
+   "overlap": 0.05,
+   "a": "/return-on-capital-employed",
+   "b": "/return-on-investment-roi"
+  },
+  {
+   "overlap": 0.049,
+   "a": "/age-calculator",
+   "b": "/zodiac-sign-calculator"
   }
  ],
  "worst_pages": [
@@ -30,6 +75,42 @@
   {
    "page": "/rashi-moon-sign-calculator",
    "closest_overlap": 0.059
+  },
+  {
+   "page": "/zodiac-sign-calculator",
+   "closest_overlap": 0.059
+  },
+  {
+   "page": "/compatibility-calculator",
+   "closest_overlap": 0.058
+  },
+  {
+   "page": "/love-calculator",
+   "closest_overlap": 0.058
+  },
+  {
+   "page": "/nps-calculator",
+   "closest_overlap": 0.055
+  },
+  {
+   "page": "/sip-calculator",
+   "closest_overlap": 0.055
+  },
+  {
+   "page": "/cac-payback-period",
+   "closest_overlap": 0.054
+  },
+  {
+   "page": "/franchise-store-roi",
+   "closest_overlap": 0.054
+  },
+  {
+   "page": "/return-on-ad-spend-roas",
+   "closest_overlap": 0.052
+  },
+  {
+   "page": "/return-on-capital-employed",
+   "closest_overlap": 0.052
   }
  ],
  "median_overlap": 0.041
