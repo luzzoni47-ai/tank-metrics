@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Sat, 28 Nov 2026 05:35:57 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 01:34:35 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Finnable&#x27;s ₹405 Crore Round: Where Your EMI Actually Goes</title>
+    <link>https://tankmetrics.in/news/finnable-405-crore-round-where-your-emi-goes</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/finnable-405-crore-round-where-your-emi-goes</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+    <category>Small Business</category>
+    <description>Finnable raised ₹405 crore to lend to borrowers that banks often skip. The round shows where the interest really goes, and what your EMI is paying for.</description>
+  </item>
   <item>
     <title>Google Buys 1.43% of Rigi at a ₹670 Crore Value</title>
     <link>https://tankmetrics.in/news/google-10-crore-rigi-stake-670-crore-valuation</link>
@@ -238,14 +246,6 @@
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Hardware shop profit margin explained: a ₹500 sale worked through, the fixed costs it must cover, and the dead stock and contractor credit that cut it.</description>
-  </item>
-  <item>
-    <title>Inflation Hits 6.09%: What It Costs a Small Shop</title>
-    <link>https://tankmetrics.in/news/retail-inflation-october-2026-6-09-percent-small-shop-margins</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/retail-inflation-october-2026-6-09-percent-small-shop-margins</guid>
-    <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>India&#x27;s retail inflation hit 6.09% in October, past the RBI&#x27;s 6% limit, as food prices jumped 8.94%. Here is exactly what that does to a small shop&#x27;s margin.</description>
   </item>
 </channel>
 </rss>

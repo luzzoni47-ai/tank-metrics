@@ -2,6 +2,57 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "finnable-405-crore-round-where-your-emi-goes",
+   "title": "Finnable's ₹405 Crore Round: Where Your EMI Actually Goes",
+   "dek": "Finnable raised ₹405 crore to lend to borrowers that banks often skip. The round shows where the interest really goes, and what your EMI is paying for.",
+   "category": "Small Business",
+   "date": "2026-11-29",
+   "date_display": "November 29, 2026",
+   "source_name": "The Hindu BusinessLine",
+   "source_url": "https://www.thehindubusinessline.com/money-and-banking/bharat-value-fund-invests-150-crore-in-finnables-405-crore-series-c-round/article71746162.ece",
+   "cta": {
+    "text": "A lender's rate is only half the story. Enter the amount, the rate and the months, and see what the loan actually costs you.",
+    "href": "/loan-emi-calculator",
+    "label": "Open the Loan EMI Calculator"
+   },
+   "related": [
+    {
+     "slug": "msme-loan-eligibility",
+     "title": "MSME Loan Eligibility: What Banks Check"
+    },
+    {
+     "slug": "emi-calculator-2-lakh-loan",
+     "title": "EMI Calculator for 2 Lakh Loan"
+    }
+   ],
+   "body_en": [
+    "<p>On November 26, Bengaluru-based lender Finnable said it raised ₹405 crore in a Series C round. Bharat Value Fund put in ₹150 crore, Pratithi Investments and NK Squared joined as new investors, and existing backers TVS Capital and Claypond Capital added more. The company, founded in 2019 by Nitin Gupta and Amit Arora, gives personal loans, loans against property and consumer finance to borrowers who often cannot get a bank loan. Its loan book, or assets under management, crossed ₹4,600 crore in October 2026, up from ₹1,015 crore in March 2023. It made a profit after tax of ₹51 crore in the first half of FY27. In the whole of FY26 it made ₹46 crore.</p>",
+    "<h2>₹405 crore of equity is not the money it lends</h2>",
+    "<p>It is tempting to read the headline as ₹405 crore of loans. It is not. Equity is the cushion under the loans. RBI rules ask a non-bank lender to hold roughly ₹15 of its own capital for every ₹100 it lends; the other ₹85 comes from banks and bond buyers. At that ratio, ₹405 crore of fresh equity can carry about ₹2,700 crore of extra lending, because ₹405 crore is 15% of ₹2,700 crore. That is arithmetic, not a promise. Finnable may lend more slowly, and it may have to raise debt first.</p>",
+    "<h2>Where the interest on a ₹1 lakh loan goes</h2>",
+    "<p>Take a ₹1,00,000 loan at 12% for one year. If the interest is charged flat, the borrower pays about ₹12,000. Suppose the lender itself borrows that money at 9%; then ₹9,000 of the ₹12,000 goes straight to its own lenders. The remaining ₹3,000 has to cover salaries, technology, collections, bad loans and profit. That is why a lender can be large and still thin: ₹51 crore of profit on ₹4,600 crore of loans is about ₹1 for every ₹100 lent. A rise of one point in the cost of funds, from 9% to 10%, takes away a third of that ₹3,000 margin on the same loan.</p>",
+    "<h2>Why a shop owner should read the rate, not the headline</h2>",
+    "<p>Most non-bank customers pay more than 12%. Suppose your shop borrows ₹1,00,000 at 18% for 12 months on reducing balance. The interest works out to about ₹10,000. The same 18% charged flat costs about ₹18,000, because flat interest is calculated on the full amount for the whole year even as you repay. Add a 2% processing fee, ₹2,000, and the real cost rises again. Before signing, ask three questions: is the rate on reducing balance, what is the all-in annual cost including fees, and what is the penalty for paying early? A loan that looks like 18% can easily cost 20% or more.</p>",
+    "<h2>What this round means for small borrowers</h2>",
+    "<p>More capital in lending usually means more competition for borrowers like you. It does not mean cheaper money by itself. A lender's rate depends on what it pays for funds, what it loses to defaults, and what its own investors demand. What you can control is the size of the loan. Keep the EMI small against the cash the business actually throws off. If your shop keeps ₹50,000 a month after all expenses, an EMI of ₹10,000 is 20% of that surplus. An EMI of ₹25,000 is half, and one bad month becomes a missed payment.</p>",
+    "<h2>Watch the loan book, not the funding round</h2>",
+    "<p>The number that matters in the next two years is not ₹405 crore. It is whether Finnable's ₹4,600 crore book stays healthy as it grows. A lender that grows 50% a year will eventually meet borrowers who cannot repay, and when losses rise it slows down and tightens rules. For a shop owner, the lesson is simple: borrow when you can show sales, keep the repayment short, and run the numbers before you sign, not after.</p>"
+   ],
+   "body_hinglish": [
+    "<p>26 November ko Bengaluru ki lender Finnable ne kaha ki usne Series C round mein ₹405 crore raise kiye. Bharat Value Fund ne ₹150 crore lagaye, Pratithi Investments aur NK Squared naye investors ke roop mein aaye, aur purane backers TVS Capital aur Claypond Capital ne aur paisa lagaya. 2019 mein Nitin Gupta aur Amit Arora ne shuru ki yeh company personal loans, loans against property aur consumer finance deti hai un borrowers ko jo bank se loan aasani se nahi le paate. Iska loan book, yaani assets under management, October 2026 mein ₹4,600 crore ke paar chala gaya, jo March 2023 mein ₹1,015 crore tha. FY27 ki pehli chhah mahine mein profit after tax ₹51 crore raha. Poore FY26 mein yeh ₹46 crore tha.</p>",
+    "<h2>₹405 crore equity woh paisa nahi hai jo yeh udhaar deti hai</h2>",
+    "<p>Headline padh kar lagta hai ki ₹405 crore ka loan diya jaayega. Aisa nahi hai. Equity loans ke neeche ka cushion hota hai. RBI ke rules non-bank lender se kehte hain ki har ₹100 udhaar dene par apna lagbhag ₹15 capital rakhe; baaki ₹85 banks aur bond khareedne walon se aata hai. Is hisaab se ₹405 crore nayi equity lagbhag ₹2,700 crore ka extra lending sambhaal sakti hai, kyunki ₹405 crore, ₹2,700 crore ka 15% hai. Yeh sirf ganit hai, koi vaada nahi. Finnable dheere lend kar sakti hai, aur pehle debt raise karni pad sakti hai.</p>",
+    "<h2>₹1 lakh ke loan ka interest kahan jaata hai</h2>",
+    "<p>Maan lijiye ₹1,00,000 ka loan 12% par ek saal ke liye. Agar interest flat charge hota hai to borrower lagbhag ₹12,000 deta hai. Agar lender khud woh paisa 9% par udhaar leta hai, to ₹12,000 mein se ₹9,000 seedha uske apne lenders ko chala jaata hai. Bacha ₹3,000 salaries, technology, collection, bad loans aur profit ke liye. Isliye lender bada hone par bhi patla reh sakta hai: ₹4,600 crore ke loan par ₹51 crore profit matlab har ₹100 par lagbhag ₹1. Cost of funds ek point badhne se, 9% se 10%, usi loan par ₹3,000 margin ka ek tihai khatam ho jaata hai.</p>",
+    "<h2>Dukaan wale ko headline nahi, rate padhna chahiye</h2>",
+    "<p>Zyadatar non-bank customers 12% se zyada dete hain. Maan lijiye aapki dukaan ₹1,00,000 18% par 12 mahine ke liye reducing balance par udhaar leti hai. Interest lagbhag ₹10,000 banta hai. Wahi 18% flat charge hone par lagbhag ₹18,000 lagta hai, kyunki flat interest poori rakam par poore saal ka gina jaata hai, chahe aap paisa wapas karte rahein. 2% processing fee, ₹2,000, jodne par asli cost aur badh jaati hai. Sign karne se pehle teen sawaal poochhiye: rate reducing balance par hai ya nahi, fees milakar saal ki kul cost kya hai, aur jaldi payment karne par penalty kya hai? 18% dikhne wala loan aasani se 20% ya usse zyada pad sakta hai.</p>",
+    "<h2>Chhote borrowers ke liye is round ka matlab</h2>",
+    "<p>Lending mein zyada capital ka matlab aam taur par aap jaise borrowers ke liye zyada competition hota hai. Iska matlab apne aap sasta paisa nahi. Lender ka rate is par nirbhar karta hai ki usse funds kitne mein padte hain, defaults mein kitna jaata hai, aur uske investors kya maangte hain. Aapke haath mein loan ka size hai. EMI ko business ki asli monthly cash ke saamne chhota rakhiye. Agar sab kharch nikaal kar dukaan har mahine ₹50,000 bachati hai, to ₹10,000 ki EMI us surplus ka 20% hai. ₹25,000 ki EMI aadha hai, aur ek kharab mahina missed payment ban jaata hai.</p>",
+    "<h2>Funding round nahi, loan book dekhiye</h2>",
+    "<p>Agle do saal mein matter ₹405 crore nahi karta. Matter yeh karta hai ki badhte hue Finnable ka ₹4,600 crore ka book healthy rehta hai ya nahi. Jo lender saal mein 50% badhta hai, usse aage aise borrowers milte hain jo repay nahi kar paate, aur losses badhne par woh dheema hota hai aur rules tight karta hai. Dukaan wale ke liye sabak simple hai: jab sales dikha sakte ho tab udhaar lijiye, repayment chhota rakhiye, aur numbers sign karne se pehle dekhiye, baad mein nahi.</p>"
+   ]
+  },
+  {
    "slug": "google-10-crore-rigi-stake-670-crore-valuation",
    "title": "Google Buys 1.43% of Rigi at a ₹670 Crore Value",
    "dek": "Google put ₹10 crore into Bengaluru's Rigi for a 1.43% stake, pricing the startup near ₹670 crore. The maths behind a valuation, and what it means for owners.",

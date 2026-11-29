@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-28T03:32:59Z",
+ "generated": "2026-11-29T01:32:47Z",
  "seed_count": 149,
- "suggestion_count": 1049,
+ "suggestion_count": 1045,
  "keywords": [
   {
    "query": "fd calculator sbi",
@@ -1271,7 +1271,7 @@
    ]
   },
   {
-   "query": "love calculator name",
+   "query": "love calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1938,7 +1938,7 @@
    ]
   },
   {
-   "query": "gst calculator india",
+   "query": "gst calculator online",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1965,7 +1965,7 @@
    ]
   },
   {
-   "query": "inventory turnover ratio meaning",
+   "query": "inventory turnover ratio formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2001,7 +2001,7 @@
    ]
   },
   {
-   "query": "love calculator",
+   "query": "love calculator name",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2181,15 +2181,6 @@
    ]
   },
   {
-   "query": "reverse price calculator",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "mrp reverse calculator"
-   ]
-  },
-  {
    "query": "roas calculator online",
    "demand": 12,
    "covered": true,
@@ -2322,6 +2313,15 @@
    "score": 8.28,
    "from": [
     "working capital loan"
+   ]
+  },
+  {
+   "query": "age calculator by year",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "age calculator"
    ]
   },
   {
@@ -2586,7 +2586,7 @@
    ]
   },
   {
-   "query": "gst calculator online",
+   "query": "gst calculator india",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2622,7 +2622,7 @@
    ]
   },
   {
-   "query": "inventory turnover ratio in days",
+   "query": "inventory turnover ratio meaning",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2646,15 +2646,6 @@
    "score": 7.59,
    "from": [
     "loan emi calculator"
-   ]
-  },
-  {
-   "query": "love calculator name test",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "love calculator"
    ]
   },
   {
@@ -3119,15 +3110,6 @@
    ]
   },
   {
-   "query": "age calculator app",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "age calculator"
-   ]
-  },
-  {
    "query": "arr vs recurring revenue",
    "demand": 10,
    "covered": true,
@@ -3418,6 +3400,15 @@
    ]
   },
   {
+   "query": "inventory turnover ratio in days",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "inventory turnover ratio"
+   ]
+  },
+  {
    "query": "loan emi calculator monthly",
    "demand": 10,
    "covered": true,
@@ -3427,7 +3418,7 @@
    ]
   },
   {
-   "query": "love calculator by me",
+   "query": "love calculator name test",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3622,6 +3613,15 @@
    "score": 6.9,
    "from": [
     "market share calculator"
+   ]
+  },
+  {
+   "query": "sip calculator with step up",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "sip calculator"
    ]
   }
  ]
