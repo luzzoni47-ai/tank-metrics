@@ -424,17 +424,17 @@
    ]
   },
   "clientltv": {
-   "what": "Client lifetime value matlab ek client jaane se pehle kul kitna revenue deta hai, aur agency ke liye yahi number tay karta hai ki usse paane ke liye kitna kharch kar sakte ho. ₹40,000 mahina dene wala client jo 18 mahine rukta hai, woh ₹7.2 lakh ka hai - ₹40,000 ka nahi. Jo agencies har client ko ek mahine ki fee jitna maan kar price, hiring aur advertising karti hain, woh hamesha cash-starved rehti hain, kyunki woh rishte ko one-off samajh rahi hain jabki woh dedh saal ki annuity hai.\n\nYahan unit ek signed account hai, basket nahi. Ek retainer, ek relationship manager, ek onboarding, aur ek monthly fee jo account churn hone tak repeat hoti hai - isliye tool do cheezein maangta hai, Monthly Revenue aur Average Lifetime in months, aur jawab batata hai ki account ki value kitni hai agar woh tumhare current clients jitna chale. Agar tum product bechte ho jahan buyer baar baar order karta hai, toh basket wala version better fit hai; isko tab pakdo jab jeetne wali cheez ek contract ho, kyunki retainer ka kharch onboarding me pehle aata hai aur product order ka nahi.",
-   "formula": "LTV = Monthly Revenue × Average Lifetime in months. ₹40,000 mahina, 18 mahine = ₹7.2 lakh. Zyada sahi figure ke liye revenue ki jagah gross margin lo: 60% margin par wahi client ₹4.32 lakh ka actual profit hai. Asli ratio LTV aur client paane ki cost ke beech hai - healthy agency LTV ko CAC ka teen guna ya zyada rakhti hai.",
+   "what": "Client lifetime value matlab ek signed account churn hone se pehle kitni fee deta hai, aur service business ke liye yahi number tay karta hai ki agla client jeetne me kitna kharch kar sakte ho. ₹40,000 mahine ka retainer jo 18 mahine chalta hai woh ₹7.2 lakh ka account hai, ₹40,000 ka kaam nahi — aur jo agency har client ko ek mahine ki fee samajh kar price, hiring aur ads karti hai, woh dedh saal ki annuity ka budget ek one-off ke revenue se kharch kar rahi hoti hai. Isliye healthy agency monthly fee nahi, lifetime value aur acquisition cost ka ratio dekhti hai: teen guna par ₹3 lakh ka account ₹1 lakh me lena sasta hai, aur ₹40,000 ka account ₹1 lakh me lena wahi hai jisse studio busy hote hue bhi kangaal ho jaata hai.\n\nYahan unit account hai, basket nahi. Ek retainer, ek onboarding, ek relationship manager aur ek monthly fee jo client jaane tak repeat hoti hai — isliye tool do field maangta hai, Monthly Client Revenue aur Average Lifetime in months, aur dono ko multiply karta hai. Jawab ganit se zyada do faisle badalte hain: revenue daalte ho ya gross margin, aur lifetime pichhle barah mahine ke churn se nikaal rahe ho ya yaad wale clients se andaaza laga rahe ho. Revenue account ka size batata hai, margin batata hai uspar kitna kharch kar sakte ho. Agar paisa signed contract ki jagah anonymous buyers ke repeat orders se aata hai, toh basket wala Customer Lifetime Value sahi tool hai.",
+   "formula": "LTV = Monthly Client Revenue × Average Lifetime in months. ₹40,000 mahina, 18 mahine = ₹7.2 lakh fees. Spendable version ke liye revenue ki jagah gross margin lo: 60% margin par wahi account ₹4.32 lakh contribution deta hai. Acquisition cost ke saamne do ratio dekho — LTV : CAC, jahan teen guna ya zyada normal target hai, aur CAC payback, matlab client acquisition cost ÷ monthly fee, mahino me. Average lifetime = 1 ÷ annual churn rate, toh 25% churn par lagbhag chaar saal aur 50% par do saal.",
    "when": [
-    "Retainer price set kar rahe ho aur rishte ki asli value jaanna chahte ho.",
-    "Account manager discount maang raha hai aur poore rishte ki fee ka risk dekhna hai, mahine ki nahi.",
-    "Do client types compare kar rahe ho aur dekhna hai saal mein kaunsa zyada deta hai, mahine mein nahi."
+    "Retainer price set kar rahe ho aur ek mahine ki nahi, poore rishte ki fee dekhni hai.",
+    "Client discount maang raha hai aur lifetime fee ka risk kitna hai, yeh dekhna hai.",
+    "Salesperson account jeetne me kitna kharch kar sakta hai, ya do client types ko saal ke hisaab se compare kar rahe ho."
    ],
    "mistakes": [
-    "Revenue ko value kehna. Margin woh hai jo aap rakhte ho, aur zyada revenue wala client jiska delivery cost bhaari ho, sabse kam value wala nikal sakta hai.",
-    "Average lifetime guess karna, measure karna nahi. Zyadatar agencies ka anumaan kaafi zyada hota hai.",
-    "Churn ignore karna. Agar saal mein chauthai clients jaate hain, average lifetime chaar saal hai, hamesha nahi."
+    "Revenue daal kar usko profit kehna. Account ₹7.2 lakh fees ka hai, par usme se sirf margin wala hissa salary, rent aur nayi sales hiring chuka sakta hai.",
+    "Lifetime sabse khush clients se andaaza lagna, naapna nahi. 25% annual churn par lagbhag chaar saal aur 50% par do saal banta hai, aur average hamesha founder ke andaaze se kam hota hai.",
+    "Accounts ko sirf monthly fee se compare karna. ₹50,000 ka retainer jo chhah mahine me churn ho gaya woh ₹3 lakh hai; ₹20,000 ka retainer teen saal chala toh ₹7.2 lakh, matlab chhota invoice bada client hai."
    ]
   },
   "clientprofit": {
@@ -950,17 +950,17 @@
    ]
   },
   "ltv": {
-   "what": "Customer Lifetime Value batati hai ki ek customer poori rishtedaari me aapke liye kitne ka hai, sirf pehli sale ka nahi. Average order value, saal me kitni baar kharidta hai, kitne saal rukta hai, aur gross margin - inhe ek rupee figure me badal deti hai. Customer ₹1,000 ka saal me 4 baar, 3 saal, 50% margin pe - matlab ₹6,000 ka profit. LTV hi wo chhat hai jitna aap customer jeetne me kharch kar sakte ho; isse zyada diya toh har naya customer aapko garib karta hai.\n\nYe basket wala hisaab hai, repeat orders ke liye bana, contract ke liye nahi. Chaar field isko chalati hain: Average Order Value, Purchases per Year, Customer Lifespan aur Gross Margin. Basket chhota aur repeat rate zyada hone se ganit frequency pe turant hilta hai - saal me chaar order se paanch order karne par jawab chauthai badh jaata hai, jabki same order value wala one-off buyer sirf ek basket ka hai. Agar revenue monthly retainer me signed account se aata hai, toh account wala version use karo.",
-   "formula": "LTV = Average Order Value × Saal me Purchases × Customer Lifespan (saal) × Gross Margin %. Margin maayne rakhta hai: ₹12,000 kharch karne wala customer 10% margin pe sirf ₹1,200 ka hai, ₹12,000 ka nahi. ₹1,000 × 4 × 3 × 50% = ₹6,000. Margin hi revenue ko us profit me badalta hai jo acquisition chukata hai.",
+   "what": "Customer lifetime value batati hai ki ek buyer apne saare orders me kitna gross profit chhodta hai, aur yahi chhat hai jitna usko paane me kharch kar sakte ho. ₹1,000 ka basket saal me chaar baar, teen saal, 50% margin par ₹6,000 ka customer hai, ₹1,000 ka nahi — isliye ek direct-to-consumer brand pehla order jeetne me ₹800 kharch kar sakta hai jabki us order me sirf ₹500 margin hai, aur phir bhi fayde me rehta hai; par jo brand asli one-off buyer par ₹800 lagata hai woh kabhi wapas nahi paata. Yahi ganit ulta padho toh pata chalta hai ki paid acquisition growth engine hai ya leak.\n\nYahan unit basket hai, contract nahi: anonymous buyers, repeat orders, aur frequency jo asli kaam karti hai. Chaar field jawab chalati hain — Average Order Value, Purchases per Year, Customer Lifespan in years aur Gross Margin — aur aakhri do me hi andaaza aksar galat hota hai, kyunki dono future ke assumption hain, invoice se padhne wali cheez nahi. Dono ko aapas me match rakho, kyunki teen saal me saal ke chaar order matlab barah order, chaar nahi. Agar paisa signed account ke monthly retainer se aata hai, toh account wala Client Lifetime Value use karo.",
+   "formula": "LTV = Average Order Value × Purchases per Year × Customer Lifespan in years × Gross Margin %. ₹1,000 × 4 × 3 × 50% = ₹6,000 gross profit per customer. Margin optional nahi hai: wahi buyer 10% margin par ₹1,200 ka hai, aur usse zyada de kar laana har sale par nuksan hai. Kaam ki do cheezein hain LTV : CAC, jahan teen guna normal target hai, aur payback in orders — CAC ÷ (Average Order Value × Gross Margin %) batata hai kitne order me acquisition cost wapas aayegi.",
    "when": [
-    "Per buyer ad spend ka budget bana rahe ho aur uski hard limit chahiye.",
-    "Investor unit economics maangta hai aur LTV ko CAC ke saath dekhna hai.",
-    "High-margin niche aur high-volume business ke beech chunna hai."
+    "Paid campaign ke liye maximum cost per acquisition set kar rahe ho aur hard ceiling chahiye, rule of thumb nahi.",
+    "Investor unit economics maangta hai aur lifetime value ko acquisition cost aur payback ke saath dekhna hai.",
+    "High-margin niche aur high-volume business ke beech chunna hai aur dekhna hai kiska customer zyada valuable hai."
    ],
    "mistakes": [
-    "Revenue ko LTV maan lena - LTV gross margin pe banna chahiye, warna customer ki value zyada dikhti hai.",
-    "Ye maan lena ki customer saalon rukta hai kyunki kuch loyal hain; average lifespan aksar bahut kam hota hai.",
-    "Sirf pehli kharid ko lifetime value keh dena."
+    "Lifetime value revenue par banana, gross profit par nahi. ₹12,000 ke orders 10% margin par ₹1,200 ka customer hain, aur ₹12,000 ke figure par bana ad budget nuksan me customer kharidta hai.",
+    "Ye maan lena ki har buyer dobara order karega. Agar aadhe customers kabhi wapas nahi aate, average lifespan loyal customers ke teen saal se bahut kam hai, toh repeat aur one-off buyers ko alag rakho, mila kar average na karo.",
+    "Frequency aur lifespan ko alag-alag maan kar multiply karna. Saal ke chaar order teen saal tak matlab barah order; jo model frequency ginta hai par saal bhool jaata hai woh customer ko zyada dikhata hai, aur ulta kam."
    ]
   },
   "ltvcac": {

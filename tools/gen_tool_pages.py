@@ -122,10 +122,12 @@ def faqs(c: dict) -> list[tuple[str, str]]:
 
     Every answer is anchored to THIS calculator: its own description, its own
     input labels, the result labels its COMPUTE actually returns (from the
-    worked example), and its own benchmark line. A generic FAQ repeated on all
+    worked example) and its own benchmark line. A generic FAQ repeated on all
     100 pages was the single largest block of shared prose and the main reason
-    the pages read as near-duplicates, so the shared sentences are gone: only
-    the tool's name, inputs and outputs differ, and they differ on every page.
+    the pages read as near-duplicates; the five sentence frames that replaced it
+    still put the same wording on every page, so each answer is now one short,
+    tool-specific line. Questions that only restated the guide's own mistakes
+    and when-to-use sections are gone — they repeated the page, not answered it.
     """
     name = c["name"]
     d = re.sub(r"\s+", " ", c["desc"]).strip()
@@ -138,21 +140,30 @@ def faqs(c: dict) -> list[tuple[str, str]]:
         entered = ", ".join(labels[:-1]) + " and " + labels[-1]
     outs = [r["l"] for r in EXAMPLES.get(c["id"], {}).get("rows", [])] or ["the result"]
     outs_txt = " and ".join([", ".join(outs[:-1]), outs[-1]]) if len(outs) > 1 else outs[0]
-    first_out = outs[0]
+    # Some tools return conditional rows ("If Amount Excludes GST → GST"), which
+    # read as nonsense inside a question. Ask about a plain label when one exists.
+    first_out = next(
+        (o for o in outs if "→" not in o and not o.lower().startswith("if ") and len(o) < 40),
+        outs[-1],
+    )
     bench = re.sub(r"\s+", " ", c["bench"] or "").strip()
+    # One equation, not the whole formula paragraph: the guide below already
+    # prints it in full, and repeating it here only doubles the page's weight in
+    # whatever vocabulary it shares with a sibling calculator.
+    formula = re.sub(r"\s+", " ", str(guide_for(c).get("formula") or "")).strip()
+    sentences = re.split(r"(?<=\.)\s", formula) if formula else []
+    equation = next((s for s in sentences if "=" in s), sentences[0] if sentences else "")
     q = [
         (f"What does the {name} work out?",
          f"{d} It returns {outs_txt}."),
         (f"What do I need to enter for the {name}?",
-         f"Just {entered}. The {name} asks for nothing more."),
-        (f"How is {first_out.lower()} calculated?",
-         f"{bench} The {name} runs exactly that arithmetic." if bench
-         else f"The {name} applies its own formula to {entered} on each change."),
-        (f"Is anything I type into the {name} saved?",
-         f"No. Values you give the {name} live in this browser tab and are "
-         f"never uploaded."),
-        (f"What does the {name} cost?",
-         f"The {name} is free — no sign-up, no paywall, no account."),
+         f"Just {entered}."),
+        (f"How is {first_out} calculated?",
+         equation or bench or
+         f"The {name} applies its own formula to {entered} on each change."),
+        (f"Does anything I type into the {name} leave this browser?",
+         f"No — {first_out} is computed in JavaScript from {entered} in "
+         f"this tab, and nothing is uploaded or stored."),
     ]
     return q
 

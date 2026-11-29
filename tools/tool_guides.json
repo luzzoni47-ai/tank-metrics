@@ -424,17 +424,17 @@
    ]
   },
   "clientltv": {
-   "what": "Client lifetime value is the total revenue one client brings you before they leave, and for an agency it is the number that decides how much you can afford to spend winning them. A client paying ₹40,000 a month who stays 18 months is worth ₹7.2 lakh - not ₹40,000. Agencies that price, hire and advertise as if every client is worth one month's fee are permanently cash-starved, because they are spending as though the relationship is a one-off when it is actually a year-and-a-half annuity.\n\nThe unit here is a signed account, not a basket. One retainer, one relationship manager, one onboarding, and a monthly fee that repeats until the account churns - so the two fields this tool asks for are Monthly Revenue and Average Lifetime in months, and the answer is what the account is worth if it lasts as long as your current clients do. If you sell a product where buyers come back and order again, the basket-based version of this sum fits better; reach for this one when the thing you win is a contract, because a retainer's cost is front-loaded into onboarding and a product order's is not.",
-   "formula": "LTV = Monthly Revenue × Average Lifetime in months. ₹40,000 a month for 18 months is ₹7.2 lakh. For a truer figure, use gross margin instead of revenue: at a 60% margin the same client is worth ₹4.32 lakh of actual profit. The ratio that matters is LTV against the cost of acquiring the client - a healthy agency aims for LTV at three times CAC or better.",
+   "what": "Client lifetime value is the fee one signed account pays you before it churns, and for a service business it is the number that decides how much you can spend to win the next one. A retainer of ₹40,000 a month that lasts 18 months is a ₹7.2 lakh account, not a ₹40,000 job — and an agency that prices, hires and advertises as if each client were a single month of work is spending a year-and-a-half annuity's budget out of a one-off's revenue. That is why the ratio of lifetime value to acquisition cost, not the monthly fee, is the number a healthy agency runs on: at three to one, spending ₹1 lakh to land a ₹3 lakh account is cheap, and spending ₹1 lakh to land a ₹40,000 one is how a studio grows broke while it grows busy.\n\nThe unit here is the account, not the basket. One retainer, one onboarding, one relationship manager and a monthly fee that repeats until the client leaves — so the tool asks for two fields, Monthly Client Revenue and Average Lifetime in months, and multiplies them. Two choices move the answer more than the arithmetic does: whether you feed it revenue or gross margin, and whether the lifetime is measured from your last twelve months of churn or guessed from the clients you remember. Revenue tells you the size of the account; margin tells you what you can actually spend against it. If your money arrives as repeat orders from anonymous buyers rather than a signed contract, the basket-based Customer Lifetime Value is the right tool instead.",
+   "formula": "LTV = Monthly Client Revenue × Average Lifetime in months. ₹40,000 a month for 18 months is ₹7.2 lakh of fees. Swap revenue for gross margin to get the spendable version: at a 60% margin the same account contributes ₹4.32 lakh. Against acquisition cost, watch two ratios — LTV : CAC, where three to one or better is the usual target, and CAC payback, which is client acquisition cost ÷ monthly fee in months. Average lifetime is 1 ÷ the annual churn rate, so a 25% churn rate means about four years and a 50% one means two.",
    "when": [
-    "You are setting a retainer price and want to know what the relationship is actually worth.",
-    "An account manager asks for a discount and you need the lifetime fee at risk, not the monthly one.",
-    "You are comparing two client types and want to know which is worth more over a year, not a month."
+    "You are setting a retainer price and want the whole relationship's fee in front of you, not one month's.",
+    "A client asks for a discount and you need to see what the lifetime fee at risk actually is.",
+    "You are deciding what a salesperson may spend to land an account, or comparing two client types over a year rather than a month."
    ],
    "mistakes": [
-    "Using revenue and calling it value. Margin is what you keep, and a high-revenue client with heavy delivery cost can be the least valuable one you have.",
-    "Guessing the average lifetime instead of measuring it. Most agencies overestimate how long clients stay by a wide margin.",
-    "Ignoring churn. If a quarter of clients leave each year, the average lifetime is four years, not forever."
+    "Feeding it revenue and calling the result profit. The account is worth ₹7.2 lakh in fees, but only the margin share of that can pay salaries, rent and the next sales hire.",
+    "Guessing the lifetime from your happiest clients instead of measuring it. Annual churn of 25% gives about four years and 50% gives two, and the average is almost always shorter than the founder believes.",
+    "Comparing accounts by monthly fee alone. A ₹50,000 retainer that churns in six months is ₹3 lakh; a ₹20,000 retainer held for three years is ₹7.2 lakh, so the smaller invoice is the bigger client."
    ]
   },
   "clientprofit": {
@@ -950,17 +950,17 @@
    ]
   },
   "ltv": {
-   "what": "Customer Lifetime Value is what one customer is worth to you across the whole relationship, not just the first sale. It takes the average order value, how often a customer buys in a year, how many years they stay, and your gross margin, and turns them into a single rupee figure. If a customer spends ₹1,000 four times a year for three years at a 50% margin, that customer is worth ₹6,000 of profit. LTV is the ceiling on what you can sensibly pay to win them - pay more and every new customer makes you poorer.\n\nThis is the basket version of the sum, built for repeat orders rather than contracts. Four fields drive it: Average Order Value, Purchases per Year, Customer Lifespan and Gross Margin. Because the basket is small and the repeat rate is high, the arithmetic is sensitive to frequency - moving from four orders a year to five raises the answer by a quarter, while a one-off buyer at the same order value is worth a single basket. If your revenue arrives as a monthly retainer on a signed account, the account-based version is the one to use instead.",
-   "formula": "LTV = Average Order Value × Purchases per Year × Customer Lifespan (years) × Gross Margin %. Margin matters: a customer who spends ₹12,000 but leaves you a 10% margin is worth ₹1,200, not ₹12,000. ₹1,000 × 4 × 3 × 50% = ₹6,000. The margin is what turns revenue into the profit that actually repays acquisition.",
+   "what": "Customer lifetime value is the gross profit one buyer leaves behind across every order they will ever place, and it is the ceiling on what you can pay to acquire them. A ₹1,000 basket bought four times a year for three years at a 50% margin is a ₹6,000 customer, not a ₹1,000 one — which is why a direct-to-consumer brand can pay ₹800 to win a first order that clears only ₹500 of margin and still come out ahead, while a brand that pays ₹800 for a genuine one-off buyer never recovers it. The same arithmetic, read the other way, is what tells a founder whether paid acquisition is a growth engine or a leak.\n\nThe unit is the basket, not the contract: anonymous buyers, repeat orders, and a frequency that does the heavy lifting. Four fields drive the answer — Average Order Value, Purchases per Year, Customer Lifespan in years and Gross Margin — and the last two are where the estimate usually goes wrong, because both are assumptions about the future rather than anything you can read off an invoice. Keep them consistent with each other, since four orders a year over three years is twelve orders and not four. If the money arrives as a monthly retainer on a signed account, the account-based Client Lifetime Value is the tool to use.",
+   "formula": "LTV = Average Order Value × Purchases per Year × Customer Lifespan in years × Gross Margin %. ₹1,000 × 4 × 3 × 50% = ₹6,000 of gross profit per customer. Margin is not optional: the same buyer at a 10% margin is worth ₹1,200, and paying more than that to acquire them loses money on every sale. The practical pair is LTV : CAC, where three to one is the usual target, and payback in orders — CAC ÷ (Average Order Value × Gross Margin %) is how many purchases it takes to earn the acquisition cost back.",
    "when": [
-    "You are budgeting ad spend per buyer and need the hard ceiling on it.",
-    "An investor asks for your unit economics and wants LTV next to CAC.",
-    "You are choosing between a high-margin niche and a high-volume one."
+    "You are setting a maximum cost per acquisition for a paid campaign and need the hard ceiling rather than a rule of thumb.",
+    "An investor asks for your unit economics and wants lifetime value next to acquisition cost and payback.",
+    "You are choosing between a high-margin niche and a high-volume one and want to see which produces the more valuable customer."
    ],
    "mistakes": [
-    "Using revenue instead of profit - LTV must be built on gross margin or it overstates what a customer is worth.",
-    "Assuming customers stay for years because a few loyal ones do; the average lifespan is usually much shorter.",
-    "Counting only the first purchase and calling it lifetime value."
+    "Building lifetime value on revenue instead of gross profit. ₹12,000 of orders at a 10% margin is a ₹1,200 customer, and an ad budget built on the ₹12,000 figure buys customers at a loss.",
+    "Assuming every buyer repeats. If half your customers never order again, the average lifespan is nowhere near the three years the loyal ones suggest, so segment repeat and one-off buyers instead of averaging them together.",
+    "Multiplying frequency and lifespan as if they were independent. Four orders a year for three years is twelve orders; a model that counts the frequency but forgets the years overstates the customer, and the reverse understates them."
    ]
   },
   "ltvcac": {

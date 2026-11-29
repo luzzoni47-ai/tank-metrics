@@ -3,115 +3,34 @@
  "pages_with_a_near_duplicate": 0,
  "worst_pairs": [
   {
-   "overlap": 0.071,
-   "a": "/client-lifetime-value-ltv",
-   "b": "/customer-lifetime-value-ltv"
-  },
-  {
-   "overlap": 0.071,
+   "overlap": 0.065,
    "a": "/compound-interest",
    "b": "/simple-interest"
   },
   {
-   "overlap": 0.067,
-   "a": "/return-on-ad-spend-roas",
-   "b": "/return-on-capital-employed"
-  },
-  {
-   "overlap": 0.067,
-   "a": "/compatibility-calculator",
-   "b": "/love-calculator"
-  },
-  {
-   "overlap": 0.067,
-   "a": "/nps-calculator",
-   "b": "/sip-calculator"
-  },
-  {
-   "overlap": 0.067,
-   "a": "/return-on-ad-spend-roas",
-   "b": "/return-on-investment-roi"
-  },
-  {
-   "overlap": 0.065,
+   "overlap": 0.059,
    "a": "/rashi-moon-sign-calculator",
    "b": "/zodiac-sign-calculator"
   },
   {
-   "overlap": 0.062,
-   "a": "/return-on-capital-employed",
-   "b": "/return-on-investment-roi"
-  },
-  {
-   "overlap": 0.061,
-   "a": "/agency-profit-margin",
-   "b": "/markup-vs-margin"
-  },
-  {
-   "overlap": 0.061,
-   "a": "/rent-vs-buy-calculator",
-   "b": "/rental-yield-calculator"
-  },
-  {
-   "overlap": 0.06,
-   "a": "/client-acquisition-cost-cac",
-   "b": "/customer-acquisition-cost-cac"
-  },
-  {
-   "overlap": 0.06,
-   "a": "/cac-payback-period",
-   "b": "/franchise-store-roi"
+   "overlap": 0.058,
+   "a": "/compatibility-calculator",
+   "b": "/love-calculator"
   }
  ],
  "worst_pages": [
   {
-   "page": "/client-lifetime-value-ltv",
-   "closest_overlap": 0.071
-  },
-  {
-   "page": "/customer-lifetime-value-ltv",
-   "closest_overlap": 0.071
-  },
-  {
    "page": "/compound-interest",
-   "closest_overlap": 0.071
+   "closest_overlap": 0.065
   },
   {
    "page": "/simple-interest",
-   "closest_overlap": 0.071
-  },
-  {
-   "page": "/return-on-ad-spend-roas",
-   "closest_overlap": 0.067
-  },
-  {
-   "page": "/return-on-capital-employed",
-   "closest_overlap": 0.067
-  },
-  {
-   "page": "/compatibility-calculator",
-   "closest_overlap": 0.067
-  },
-  {
-   "page": "/love-calculator",
-   "closest_overlap": 0.067
-  },
-  {
-   "page": "/nps-calculator",
-   "closest_overlap": 0.067
-  },
-  {
-   "page": "/sip-calculator",
-   "closest_overlap": 0.067
-  },
-  {
-   "page": "/return-on-investment-roi",
-   "closest_overlap": 0.067
+   "closest_overlap": 0.065
   },
   {
    "page": "/rashi-moon-sign-calculator",
-   "closest_overlap": 0.065
+   "closest_overlap": 0.059
   }
  ],
- "median_overlap": 0.055
+ "median_overlap": 0.041
 }
