@@ -120,6 +120,7 @@ Every page below is a working calculator with a worked example, a formula and th
 - [Boutique Profit Margin: What You Really Keep](https://tankmetrics.in/boutique-profit-margin-explained)
 - [Break Even Calculator in Rupees (₹)](https://tankmetrics.in/break-even-calculator-rupees)
 - [How to Calculate Your Break-Even Point](https://tankmetrics.in/break-even-point-explained)
+- [Break-Even ROAS: What Your Ads Must Clear](https://tankmetrics.in/break-even-roas-explained)
 - [Burn Rate Calculator for Startups India (₹)](https://tankmetrics.in/burn-rate-calculator-india)
 - [Burn Rate and Runway Explained](https://tankmetrics.in/burn-rate-runway-guide)
 - [Customer Acquisition Cost (CAC) Calculator India](https://tankmetrics.in/cac-calculator-india)

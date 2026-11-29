@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Sun, 29 Nov 2026 01:34:35 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 03:35:33 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Finnable&#x27;s ₹405 Crore Round: Where Your EMI Actually Goes</title>
@@ -14,6 +14,14 @@
     <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Finnable raised ₹405 crore to lend to borrowers that banks often skip. The round shows where the interest really goes, and what your EMI is paying for.</description>
+  </item>
+  <item>
+    <title>Break-Even ROAS: What Your Ads Must Clear</title>
+    <link>https://tankmetrics.in/break-even-roas-explained</link>
+    <guid isPermaLink="true">https://tankmetrics.in/break-even-roas-explained</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>Break-even ROAS is the return your ads must earn before you keep one rupee. See the per-order maths, with RTO and COD in it, worked out in plain numbers.</description>
   </item>
   <item>
     <title>Google Buys 1.43% of Rigi at a ₹670 Crore Value</title>
@@ -238,14 +246,6 @@
     <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>A wine shop runs on a thin 20% margin. See a ₹600 bottle worked through, the monthly fixed costs, and the break-even bottles a shop must sell each month.</description>
-  </item>
-  <item>
-    <title>Hardware Shop Profit Margin: What You Keep</title>
-    <link>https://tankmetrics.in/hardware-shop-profit-margin</link>
-    <guid isPermaLink="true">https://tankmetrics.in/hardware-shop-profit-margin</guid>
-    <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Hardware shop profit margin explained: a ₹500 sale worked through, the fixed costs it must cover, and the dead stock and contractor credit that cut it.</description>
   </item>
 </channel>
 </rss>
