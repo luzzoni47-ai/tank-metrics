@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T03:32:47Z",
+ "generated": "2026-11-30T01:32:38Z",
  "seed_count": 149,
  "suggestion_count": 1049,
  "keywords": [
@@ -40,15 +40,6 @@
    ]
   },
   {
-   "query": "msme loan apply",
-   "demand": 11,
-   "covered": false,
-   "score": 20.24,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
    "query": "cagr calculator finology",
    "demand": 10,
    "covered": false,
@@ -82,6 +73,15 @@
    "score": 18.4,
    "from": [
     "franchise roi"
+   ]
+  },
+  {
+   "query": "msme loan apply",
+   "demand": 10,
+   "covered": false,
+   "score": 18.4,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -193,15 +193,6 @@
    ]
   },
   {
-   "query": "msme loan kya hota hai",
-   "demand": 9,
-   "covered": false,
-   "score": 16.56,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
    "query": "property valuation report",
    "demand": 9,
    "covered": false,
@@ -298,6 +289,15 @@
    "score": 14.72,
    "from": [
     "income tax calculator"
+   ]
+  },
+  {
+   "query": "msme loan kya hota hai",
+   "demand": 8,
+   "covered": false,
+   "score": 14.72,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -433,15 +433,6 @@
    "score": 12.88,
    "from": [
     "marketplace fees"
-   ]
-  },
-  {
-   "query": "msme loan apply online",
-   "demand": 7,
-   "covered": false,
-   "score": 12.88,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -613,7 +604,7 @@
    ]
   },
   {
-   "query": "msme loan for women",
+   "query": "msme loan apply online",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -862,6 +853,15 @@
    "score": 9.2,
    "from": [
     "marketplace fees"
+   ]
+  },
+  {
+   "query": "msme loan for women",
+   "demand": 5,
+   "covered": false,
+   "score": 9.2,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -1938,7 +1938,7 @@
    ]
   },
   {
-   "query": "gst calculator india",
+   "query": "gst calculator online",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1965,7 +1965,7 @@
    ]
   },
   {
-   "query": "inventory turnover ratio meaning",
+   "query": "inventory turnover ratio formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2307,6 +2307,15 @@
    ]
   },
   {
+   "query": "working capital formula",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "working capital"
+   ]
+  },
+  {
    "query": "working capital loan meaning",
    "demand": 12,
    "covered": true,
@@ -2316,12 +2325,12 @@
    ]
   },
   {
-   "query": "working capital meaning",
-   "demand": 12,
+   "query": "age calculator by year",
+   "demand": 11,
    "covered": true,
-   "score": 8.28,
+   "score": 7.59,
    "from": [
-    "working capital"
+    "age calculator"
    ]
   },
   {
@@ -2586,7 +2595,7 @@
    ]
   },
   {
-   "query": "gst calculator online",
+   "query": "gst calculator india",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2622,7 +2631,7 @@
    ]
   },
   {
-   "query": "inventory turnover ratio in days",
+   "query": "inventory turnover ratio meaning",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2646,6 +2655,15 @@
    "score": 7.59,
    "from": [
     "loan emi calculator"
+   ]
+  },
+  {
+   "query": "love calculator name test",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "love calculator"
    ]
   },
   {
@@ -2700,6 +2718,15 @@
    "score": 7.59,
    "from": [
     "savings goal planner"
+   ]
+  },
+  {
+   "query": "msme loan scheme",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -2901,7 +2928,7 @@
    ]
   },
   {
-   "query": "working capital formula",
+   "query": "working capital meaning",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -3098,15 +3125,6 @@
    "score": 7.02,
    "from": [
     "runway"
-   ]
-  },
-  {
-   "query": "age calculator app",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "age calculator"
    ]
   },
   {
@@ -3400,6 +3418,15 @@
    ]
   },
   {
+   "query": "inventory turnover ratio in days",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "inventory turnover ratio"
+   ]
+  },
+  {
    "query": "loan emi calculator monthly",
    "demand": 10,
    "covered": true,
@@ -3409,7 +3436,7 @@
    ]
   },
   {
-   "query": "love calculator name test",
+   "query": "love calculator by me",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3460,15 +3487,6 @@
    "score": 6.9,
    "from": [
     "moic and irr"
-   ]
-  },
-  {
-   "query": "msme loan eligibility",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -3604,24 +3622,6 @@
    "score": 6.9,
    "from": [
     "salary take home"
-   ]
-  },
-  {
-   "query": "share market calculator sip",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "market share calculator"
-   ]
-  },
-  {
-   "query": "sip calculator with step up",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "sip calculator"
    ]
   }
  ]

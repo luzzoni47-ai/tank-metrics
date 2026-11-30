@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Sun, 29 Nov 2026 05:42:42 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 01:34:28 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>GST Registration Can Be Cancelled Automatically From Dec 1</title>
+    <link>https://tankmetrics.in/news/gst-registration-cancellation-automatic-december-1-2026</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/gst-registration-cancellation-automatic-december-1-2026</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <category>Small Business</category>
+    <description>From 1 December 2026, a compliant taxpayer&#x27;s GST cancellation is processed by the portal itself, with no officer order and no monthly turnover limit at all.</description>
+  </item>
   <item>
     <title>Finnable&#x27;s ₹405 Crore Round: Where Your EMI Actually Goes</title>
     <link>https://tankmetrics.in/news/finnable-405-crore-round-where-your-emi-goes</link>
@@ -238,14 +246,6 @@
     <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
     <category>Tax Rules</category>
     <description>GST penalties settled on time may be treated as charges, not penalties, so a shop can deduct them from taxable profit. Here is the maths for a small business.</description>
-  </item>
-  <item>
-    <title>Wine Shop Profit Margin: What You Keep</title>
-    <link>https://tankmetrics.in/wine-shop-profit-margin</link>
-    <guid isPermaLink="true">https://tankmetrics.in/wine-shop-profit-margin</guid>
-    <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>A wine shop runs on a thin 20% margin. See a ₹600 bottle worked through, the monthly fixed costs, and the break-even bottles a shop must sell each month.</description>
   </item>
 </channel>
 </rss>

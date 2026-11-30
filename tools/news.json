@@ -2,6 +2,67 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "gst-registration-cancellation-automatic-december-1-2026",
+   "title": "GST Registration Can Be Cancelled Automatically From Dec 1",
+   "dek": "From 1 December 2026, a compliant taxpayer's GST cancellation is processed by the portal itself, with no officer order and no monthly turnover limit at all.",
+   "category": "Small Business",
+   "date": "2026-11-30",
+   "date_display": "November 30, 2026",
+   "source_name": "TaxGuru",
+   "source_url": "https://taxguru.in/goods-and-service-tax/automatic-gst-registration-cancellation-1-december-2026-revised-rule-20.html",
+   "cta": {
+    "text": "Working out the tax inside a price? See the sum the portal will check.",
+    "href": "/gst-calculator",
+    "label": "Open the GST Calculator"
+   },
+   "related": [
+    {
+     "slug": "gst-input-tax-credit-explained",
+     "title": "GST Input Tax Credit Explained"
+    },
+    {
+     "slug": "hsn-code-for-online-sellers",
+     "title": "HSN Code for Online Sellers"
+    }
+   ],
+   "body_en": [
+    "<p>From 1 December 2026, a shop owner who wants to close a GST registration can have it cancelled by the portal itself. No officer has to pass an order first. The change comes from Notification No. 08/2026-Central Tax, dated 25 November 2026, which rewrites sub-rules (5) and (6) of Rule 20 of the CGST Rules, 2017.</p>",
+    "<p>This is the second step of a reform that began on 1 November 2026. The first step allowed electronic cancellation, but only for taxpayers who stayed under a size test. The new notification removes that test entirely.</p>",
+    "<h2>What the portal now does on its own</h2>",
+    "<p>If your returns are filed on time and every rupee of tax, interest, late fee and penalty is paid, the cancellation is processed electronically. It takes effect from the date you asked for in the application. The intimation reaches you in FORM GST REG-38, again electronically. No hearing, and no waiting for an officer to sign.</p>",
+    "<p>If anything is unpaid or unfiled, the application still goes to the proper officer for examination. The fast route is not a right. It is a reward for a clean account.</p>",
+    "<h2>The two conditions that are being dropped</h2>",
+    "<p>Until 30 November, automatic cancellation also needed one of two extra conditions. Either the tax you declared on business-to-business supplies had to stay at or below Rs 2.5 lakh in every month since registration, or your final return in GSTR-10 had to be filed within three days of its due date. Both conditions are gone.</p>",
+    "<p>That mattered more than it sounds. Take a distributor billing Rs 20 lakh a month to other registered dealers. At 18% GST that is Rs 3.6 lakh of tax a month, well above the old Rs 2.5 lakh ceiling. The portal could not close his registration on its own, so he had to wait for an officer. From December he qualifies like everyone else.</p>",
+    "<h2>What you must still do before you apply</h2>",
+    "<p>None of the paperwork disappears. Rule 20(1) still asks for FORM GST REG-16 within 30 days of the event that ends the business, with the stock of inputs, semi-finished goods, finished goods and capital goods, the tax on that stock, and the payment made. The 30-day clock does not apply when a sole proprietor has died.</p>",
+    "<p>Rule 20(2) still says no application can be filed until every return due up to the filing date is furnished, including CMP-08 for composition dealers. If you filed GSTR-1 for a month, GSTR-3B for that month must be filed too. Section 45 still requires the final return in GSTR-10.</p>",
+    "<p>Then there is the stock. On cancellation you must reverse the input tax credit sitting on closing stock. Suppose you hold goods bought for Rs 10 lakh carrying Rs 1.8 lakh of credit at 18%, and half of them are still unsold. That Rs 5 lakh of stock carries Rs 90,000 of credit that has to be paid back in cash. It is the number most sellers forget when they plan the exit.</p>",
+    "<h2>What it means for you</h2>",
+    "<p>If you shut a shop, sell the business, or simply stop crossing the threshold, the exit is now faster. You do not need to chase an officer for a cancellation order. But the speed comes from clean books, so the work moves earlier: file every return, clear every late fee, reverse the credit on closing stock, and then apply.</p>",
+    "<p>One caution. The notification does not touch cancellation the department starts on its own, and it does not wipe out tax already due. Closing a registration does not close old liabilities.</p>",
+    "<p>Do the arithmetic before you file. A GST calculator shows what a price carries once tax is added or pulled out, which is the same sum you need when you value closing stock.</p>"
+   ],
+   "body_hinglish": [
+    "<p>1 December 2026 se, jo shop owner apni GST registration band karna chahta hai, uska cancellation portal khud kar sakta hai. Pehle kisi officer ka order zaroori tha. Ye badlav Notification No. 08/2026-Central Tax, 25 November 2026 se aaya hai, jo CGST Rules, 2017 ke Rule 20 ki sub-rules (5) aur (6) ko badalta hai.</p>",
+    "<p>Ye us reform ka doosra step hai jo 1 November 2026 se shuru hua tha. Pehle step mein electronic cancellation tha, lekin sirf un taxpayers ke liye jo ek size test ke andar the. Naya notification us test ko poora hata deta hai.</p>",
+    "<h2>Portal ab khud kya karta hai</h2>",
+    "<p>Agar aapke returns time par file hain aur tax, interest, late fee aur penalty ka har rupaya chuka hai, to cancellation electronically process hota hai. Ye us date se lagu hota hai jo aapne application mein maangi thi. Intimation FORM GST REG-38 mein electronically aati hai. Na hearing, na officer ke signature ka intezaar.</p>",
+    "<p>Agar kuch unpaid ya unfiled hai, to application pehle ki tarah proper officer ke paas examination ke liye jaati hai. Fast route koi haq nahi hai. Ye saaf account ka inaam hai.</p>",
+    "<h2>Jo do shartein hatt rahi hain</h2>",
+    "<p>30 November tak automatic cancellation ke liye do extra shartein mein se ek chahiye thi. Ya to business-to-business supplies par declare kiya gaya tax registration se lekar har mahine Rs 2.5 lakh se zyada na ho, ya aapka final return GSTR-10 apni due date ke teen din ke andar file ho. Dono shartein ab hatt gayi hain.</p>",
+    "<p>Ye jitna sunta hai usse zyada matter karta tha. Maan lijiye ek distributor doosre registered dealers ko mahine ka Rs 20 lakh ka bill karta hai. 18% GST par ye mahine ka Rs 3.6 lakh tax hai, jo purani Rs 2.5 lakh limit se kaafi upar hai. Portal uski registration khud band nahi kar sakta tha, isliye officer ka intezaar karna padta tha. December se wo bhi baaki sab ki tarah eligible hai.</p>",
+    "<h2>Apply karne se pehle aapko ab bhi kya karna hai</h2>",
+    "<p>Koi paperwork khatam nahi hota. Rule 20(1) ab bhi FORM GST REG-16 maangta hai, business band hone ki event ke 30 din ke andar, jisme inputs, semi-finished goods, finished goods aur capital goods ka stock, us stock par tax, aur kiya gaya payment ho. 30 din ki limit nahi lagti jab sole proprietor ki death ho gayi ho.</p>",
+    "<p>Rule 20(2) ab bhi kehta hai ki application tab tak nahi ho sakti jab tak filing date tak due har return furnish na ho, composition dealers ke liye CMP-08 samet. Agar aapne kisi mahine ka GSTR-1 file kiya hai, to us mahine ka GSTR-3B bhi file karna hoga. Section 45 ab bhi GSTR-10 mein final return maangta hai.</p>",
+    "<p>Phir stock ka sawaal hai. Cancellation par closing stock par pada input tax credit reverse karna padta hai. Maan lijiye aapke paas Rs 10 lakh ka maal hai jispar 18% par Rs 1.8 lakh credit hai, aur uska aadha abhi bika nahi hai. Us Rs 5 lakh stock par Rs 90,000 credit hai jo cash mein wapas karna padta hai. Yahi number zyadatar sellers exit plan karte waqt bhool jaate hain.</p>",
+    "<h2>Iska aapke liye kya matlab hai</h2>",
+    "<p>Agar aap dukaan band karte hain, business bechte hain, ya bas threshold ke neeche aa jaate hain, to exit ab tez hai. Cancellation order ke liye officer ke peeche bhaagna nahi padta. Lekin speed saaf books se aati hai, isliye kaam pehle aata hai: har return file karo, har late fee clear karo, closing stock ka credit reverse karo, phir apply karo.</p>",
+    "<p>Ek savdhani. Ye notification department ki apni taraf se shuru hone wale cancellation ko nahi chhoota, aur already due tax ko mitata nahi. Registration band karne se purani liabilities band nahi hoti.</p>",
+    "<p>File karne se pehle hisaab laga lo. GST calculator dikhata hai ki tax judne ya nikalne par price mein kya bachta hai, wahi hisaab closing stock value karne mein chahiye.</p>"
+   ]
+  },
+  {
    "slug": "finnable-405-crore-round-where-your-emi-goes",
    "title": "Finnable's ₹405 Crore Round: Where Your EMI Actually Goes",
    "dek": "Finnable raised ₹405 crore to lend to borrowers that banks often skip. The round shows where the interest really goes, and what your EMI is paying for.",
