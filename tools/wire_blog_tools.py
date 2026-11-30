@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-low-investment-business-ideas-india": [
+        ("/break-even-point", "Break-Even Point",
+         "put your own monthly fixed costs and contribution per sale in to see how many sales the month needs"),
+        ("/contribution-margin", "Contribution Margin",
+         "work out what one sale leaves behind after its direct costs"),
+    ],
     "blog-break-even-roas-explained": [
         ("/break-even-ad-spend", "Break-Even Ad Spend",
          "put your own order value and per-order costs in to get the ROAS your ads must clear"),

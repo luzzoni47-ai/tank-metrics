@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T01:32:38Z",
+ "generated": "2026-11-30T03:32:32Z",
  "seed_count": 149,
  "suggestion_count": 1049,
  "keywords": [
@@ -2325,15 +2325,6 @@
    ]
   },
   {
-   "query": "age calculator by year",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "age calculator"
-   ]
-  },
-  {
    "query": "ask numerology calculator",
    "demand": 11,
    "covered": true,
@@ -2655,15 +2646,6 @@
    "score": 7.59,
    "from": [
     "loan emi calculator"
-   ]
-  },
-  {
-   "query": "love calculator name test",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "love calculator"
    ]
   },
   {
@@ -3128,6 +3110,15 @@
    ]
   },
   {
+   "query": "age calculator app",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "age calculator"
+   ]
+  },
+  {
    "query": "arr vs recurring revenue",
    "demand": 10,
    "covered": true,
@@ -3436,7 +3427,7 @@
    ]
   },
   {
-   "query": "love calculator by me",
+   "query": "love calculator name test",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3622,6 +3613,15 @@
    "score": 6.9,
    "from": [
     "salary take home"
+   ]
+  },
+  {
+   "query": "share market calculator sip",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "market share calculator"
    ]
   }
  ]
