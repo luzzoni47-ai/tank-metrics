@@ -32,7 +32,7 @@ OVERRIDES: dict[str, dict[str, str]] = {
     # read as the same calculator.
     "emi": {"p": "800000", "r": "9", "m": "60"},
     "homeemi": {"loan": "3000000", "rate": "8", "years": "20"},
-    "compint": {"p": "100000", "r": "10", "t": "5", "n": "1"},
+    "compint": {"p": "50000", "r": "12", "t": "10", "n": "4"},
     "simpleint": {"p": "100000", "r": "10", "t": "5"},
     "sip": {"monthly": "10000", "rate": "12", "years": "10"},
     "ppf": {"annual": "100000", "rate": "7", "years": "15"},

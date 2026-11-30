@@ -31,32 +31,32 @@
         "v": "₹1,50,000.00"
       }
     ],
-    "intro": "A realistic Simple Interest example, filled in below.",
-    "outro": "Simple Interest settles it with With p the Amount (Principal), r the Interest Rate in per cent per year and t the Time in years, Interest Earned = p × r × t ÷ 100, and Total Amount = p + Interest Earned. Edit any input above.",
-    "hi_intro": "Ek realistic Simple Interest example, neeche bhara hua.",
-    "hi_outro": "Simple Interest ka formula: p = Amount (Principal), r = Interest Rate (per cent per year) aur t = Time (years) lete hue Interest Earned = p × r × t ÷ 100, aur Total Amount = p + Interest Earned. Koi bhi field badlo."
+    "intro": "One lakh rupees lent at a flat 10% a year for five years, with nothing reinvested.",
+    "outro": "Nothing compounds here: the ₹50,000 charge is 10% of the original ₹1,00,000, repeated for each of the five years. Edit any input above.",
+    "hi_intro": "Ek lakh rupaye flat 10% par paanch saal ke liye udhaar, kuch bhi reinvest nahi.",
+    "hi_outro": "Yahan kuch compound nahi hota: ₹50,000 ka charge original ₹1,00,000 ka 10% hai, har saal wahi dohraata hai. Koi bhi field badlo."
   },
   "compint": {
     "inputs": {
-      "Amount (Principal)": "100000 ₹",
-      "Interest Rate": "10 % per year",
-      "Time": "5 years",
-      "Times compounded per year": "1"
+      "Amount (Principal)": "50000 ₹",
+      "Interest Rate": "12 % per year",
+      "Time": "10 years",
+      "Times compounded per year": "4"
     },
     "rows": [
       {
         "l": "Interest Earned",
-        "v": "₹61,051.00"
+        "v": "₹1,13,101.89"
       },
       {
         "l": "Total Amount",
-        "v": "₹1,61,051.00"
+        "v": "₹1,63,101.89"
       }
     ],
-    "intro": "A realistic Compound Interest example, filled in below.",
-    "outro": "Compound Interest settles it with With p the Amount (Principal), r the Interest Rate in per cent per year, t the Time in years and n the Times compounded per year, the balance is p × (1 + r ÷ 100 ÷ n) ^ (n × t). Edit any input above.",
-    "hi_intro": "Ek realistic Compound Interest example, neeche bhara hua.",
-    "hi_outro": "Compound Interest ka formula: p = Amount (Principal), r = Interest Rate (per cent per year), t = Time (years) aur n = Times compounded per year lete hue balance = p × (1 + r ÷ 100 ÷ n) ^ (n × t). Koi bhi field badlo."
+    "intro": "Fifty thousand rupees left in a deposit that compounds quarterly, at 12% a year for ten years.",
+    "outro": "Set Times compounded per year to 1 and the same ₹50,000 ends at ₹1,55,292.41 — ₹7,809.48 of the answer is the compounding frequency alone. Edit any input above.",
+    "hi_intro": "Pachhas hazaar rupaye quarterly compounding wali deposit me, 12% par das saal ke liye.",
+    "hi_outro": "Times compounded per year ko 1 kar do to wahi ₹50,000 ₹1,55,292.41 par rukta hai — ₹7,809.48 ka farak sirf compounding frequency ka hai. Koi bhi field badlo."
   },
   "emi": {
     "inputs": {
@@ -513,9 +513,9 @@
       }
     ],
     "intro": "A realistic Customer Lifetime Value (LTV) example, filled in below.",
-    "outro": "Customer Lifetime Value (LTV) settles it with LTV = Average Order Value × Purchases per Year × Customer Lifespan (years) × Gross Margin %. Edit any input above.",
+    "outro": "Customer Lifetime Value (LTV) settles it with LTV = Average Order Value × Purchases per Year × Customer Lifespan in years × Gross Margin %. Edit any input above.",
     "hi_intro": "Ek realistic Customer Lifetime Value (LTV) example, neeche bhara hua.",
-    "hi_outro": "Customer Lifetime Value (LTV) ka formula: LTV = Average Order Value × Saal me Purchases × Customer Lifespan (saal) × Gross Margin %. Koi bhi field badlo."
+    "hi_outro": "Customer Lifetime Value (LTV) ka formula: LTV = Average Order Value × Purchases per Year × Customer Lifespan in years × Gross Margin %. Koi bhi field badlo."
   },
   "ltvcac": {
     "inputs": {
@@ -1230,9 +1230,9 @@
       }
     ],
     "intro": "A realistic Client Lifetime Value (LTV) example, filled in below.",
-    "outro": "Client Lifetime Value (LTV) settles it with LTV = Monthly Revenue × Average Lifetime in months. Edit any input above.",
+    "outro": "Client Lifetime Value (LTV) settles it with LTV = Monthly Client Revenue × Average Lifetime in months. Edit any input above.",
     "hi_intro": "Ek realistic Client Lifetime Value (LTV) example, neeche bhara hua.",
-    "hi_outro": "Client Lifetime Value (LTV) ka formula: LTV = Monthly Revenue × Average Lifetime in months. Koi bhi field badlo."
+    "hi_outro": "Client Lifetime Value (LTV) ka formula: LTV = Monthly Client Revenue × Average Lifetime in months. Koi bhi field badlo."
   },
   "agencymargin": {
     "inputs": {

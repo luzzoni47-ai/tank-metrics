@@ -3,11 +3,6 @@
  "pages_with_a_near_duplicate": 0,
  "worst_pairs": [
   {
-   "overlap": 0.065,
-   "a": "/compound-interest",
-   "b": "/simple-interest"
-  },
-  {
    "overlap": 0.059,
    "a": "/rashi-moon-sign-calculator",
    "b": "/zodiac-sign-calculator"
@@ -61,17 +56,14 @@
    "overlap": 0.049,
    "a": "/age-calculator",
    "b": "/zodiac-sign-calculator"
+  },
+  {
+   "overlap": 0.049,
+   "a": "/age-calculator",
+   "b": "/lucky-number-calculator"
   }
  ],
  "worst_pages": [
-  {
-   "page": "/compound-interest",
-   "closest_overlap": 0.065
-  },
-  {
-   "page": "/simple-interest",
-   "closest_overlap": 0.065
-  },
   {
    "page": "/rashi-moon-sign-calculator",
    "closest_overlap": 0.059
@@ -111,7 +103,15 @@
   {
    "page": "/return-on-capital-employed",
    "closest_overlap": 0.052
+  },
+  {
+   "page": "/return-on-investment-roi",
+   "closest_overlap": 0.052
+  },
+  {
+   "page": "/age-calculator",
+   "closest_overlap": 0.051
   }
  ],
- "median_overlap": 0.041
+ "median_overlap": 0.04
 }
