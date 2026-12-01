@@ -34,17 +34,24 @@ const retiredRedirects = Object.entries(retired).flatMap(([from, to]) => [
  * The site is a set of static pages with their logic inline, so 'unsafe-inline'
  * is required for scripts and styles; hashes would have to be regenerated for
  * all 111 files on every edit. The policy still blocks the important classes of
- * attack: no third-party script origins, no framing (clickjacking), no object
- * embeds, and no form posts to another origin. */
+ * attack: no framing (clickjacking), no object embeds, and no form posts to
+ * another origin.
+ *
+ * Google AdSense and its Google-certified consent message need their own
+ * script, frame, image and connect origins, or the loader is blocked and no ad
+ * ever renders. `img-src` has to allow plain `https:` because ad creatives are
+ * served from whichever advertiser CDN wins the auction. */
 const csp = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com",
+  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com https://*.googletagservices.com https://adservice.google.com https://*.google.com https://fundingchoicesmessages.google.com",
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' https://fonts.gstatic.com",
-  "img-src 'self' data:",
+  "img-src 'self' data: https:",
   // script.google.com is the contact form's Apps Script endpoint; it
   // answers from script.googleusercontent.com after the redirect.
-  "connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.googletagmanager.com https://script.google.com https://script.googleusercontent.com",
+  "connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://script.google.com https://script.googleusercontent.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com https://adservice.google.com https://*.google.com https://fundingchoicesmessages.google.com",
+  // Ad units and the consent message render inside third-party iframes.
+  "frame-src https://*.doubleclick.net https://*.googlesyndication.com https://*.googleadservices.com https://*.googletagservices.com https://*.google.com https://fundingchoicesmessages.google.com",
   // The PWA needs to load its manifest and its service worker.
   "manifest-src 'self'",
   "worker-src 'self'",

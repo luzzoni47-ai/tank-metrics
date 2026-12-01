@@ -1,0 +1,5 @@
+{
+  "_comment": "Paste the AdSense publisher ID here after creating the account at adsense.com. It must be ca-pub- plus 16 digits. While it is the placeholder below, tools/add_adsense.py injects nothing and ships no ads.txt.",
+  "client": "ca-pub-XXXXXXXXXXXXXXXX",
+  "auto_ads": true
+}

@@ -77,6 +77,8 @@ echo "==> fix_site_fonts (home page typography on every page)"
 python3 tools/fix_site_fonts.py
 echo "==> add_site_theme (dark mode + scroll progress + rating card)"
 python3 tools/add_site_theme.py
+echo "==> add_adsense (AdSense loader, ads.txt and consent from tools/adsense.json)"
+python3 tools/add_adsense.py
 # Must be last of the page writers. wire_crawl_graph wrote the sitemap with a
 # placeholder lastmod because every step after it rewrites the pages; this is
 # the step that hashes the shipped files and puts the real date in.

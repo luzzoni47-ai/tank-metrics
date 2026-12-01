@@ -38,6 +38,9 @@ fi
 # Generate first, so the derived files are part of the commit rather than left
 # behind as a dirty tree that the GitHub build never sees.
 echo "==> refreshing generated files"
+# AdSense tags/ads.txt are config-driven; apply before hashing so lastmod sees
+# the shipped bytes.
+python3 tools/add_adsense.py
 # wire_crawl_graph.py writes the sitemap with a 1970-01-01 placeholder lastmod
 # and only lastmod_stamp.py replaces it. A 1970 date on every URL makes Google
 # discount the whole sitemap, so stamp here and hard-stop if any survive.
