@@ -1259,16 +1259,16 @@
    ]
   },
   "rashi": {
-   "what": "The Rashi calculator settles one narrow question: when you know only a birth date, which Vedic moon sign is a daily rashi forecast, a panchang or a matching table written for? Rashi is the sign the moon occupied at birth, and it is the sign Vedic practice reads for daily forecasts, so it decides which of the twelve forecast columns belongs to the person. The tool takes Date of Birth and returns the approximate rashi, named in the traditional order Mesha through Meena.\n\nThe word \"approximate\" is the honest part, and it is what separates this tool from a kundli. The moon stays in each rashi for about two and a half days, so it crosses a boundary roughly every 54 hours; a birth date within a day of one of those crossings can fall on either side, and only the birth time settles it. The tool reads the day of the month, so it is right in the middle of a rashi and explicitly unsure at the edge - use it to pick the right forecast column, not to time a muhurat.",
-   "formula": "The moon completes the zodiac in about 27.3 days, so it spends roughly 2.25 days in each of the twelve rashis. The tool reads the day of the month from the date you enter (its input is dob) and maps it in order onto Mesha, Vrishabha, Mithuna, Karka, Simha, Kanya, Tula, Vrishchika, Dhanu, Makara, Kumbha, Meena, returning the rashi for that day as Approximate Rashi. The day of the month stands in for the moon's actual longitude, which is why the answer holds in the middle of a rashi and can be off by one near a boundary. A precise rashi needs the birth time and place.",
+   "what": "The Rashi (Moon Sign) Calculator answers one question and no other: with only a date of birth, which of the twelve Vedic moon signs does a daily rashi forecast, a panchang column or a matching table mean for this person? Rashi is the sign the moon stood in at birth, and Vedic practice reads it for the daily forecast, so it decides which of the twelve columns is yours. The tool takes a single field, Date of Birth, and returns the sign in the traditional order Mesha, Vrishabha, Mithuna, Karka, Simha, Kanya, Tula, Vrishchika, Dhanu, Makara, Kumbha, Meena.\n\nThat is deliberately not a kundli. The moon spends about two and a quarter days in each rashi, so it crosses into the next one roughly every 54 hours; a birth date sitting within a day of that crossing can land on either side, and only the birth time settles it. The tool works from the day of the month, so it is reliable in the middle of a rashi and openly unsure at the edge. Use it to pick the correct forecast column, never to time a muhurat or a wedding.",
+   "formula": "The tool reads the day of the month from the Date of Birth field and steps through the twelve rashis in order, Mesha first and Meena last, returning the one that day falls on as Approximate Rashi. A worked example: a birth on 15 June 1995 reads as Karka. The moon completes the zodiac in about 27.3 days, so each rashi holds roughly 2.25 days; the day number is only a stand-in for the moon's true longitude, which is why the answer is solid mid-rashi and can slip by one sign at a boundary. An exact rashi needs the birth time and place.",
    "mistakes": [
-    "Treating the date-only rashi as final. Within about a day of a boundary the real rashi needs the birth time, and the estimate can name the neighbouring rashi.",
-    "Confusing rashi with the Western sun sign. They draw on the same twelve names in different languages and sit on different dates; the Western sign comes from the sun, not the moon.",
-    "Using a date-only rashi to fix a muhurat, a wedding date or a property purchase. Those need a full kundli from a jyotish, not a day-of-month estimate."
+    "Treating the date-only answer as final. Within about a day of a rashi boundary the true sign needs the birth time, and this estimate can name the neighbouring one.",
+    "Reading rashi as the Western sun sign. The two share twelve names in different languages but sit on different dates, because rashi comes from the moon and the sun sign from the sun.",
+    "Booking a wedding, a property purchase or any muhurat off this number. Those need a full kundli with birth time and place, not a day-of-month estimate."
    ],
    "when": [
-    "You are reading a daily rashi forecast or a panchang and want to know which of the twelve columns is yours.",
-    "You remember your birth date but not the time, and want the closest moon sign you can get.",
+    "A daily rashi forecast, a panchang or a temple calendar asks which of the twelve columns is yours and you only have the date.",
+    "You remember your birthday but not the hour, and want the closest moon sign that a date alone can give.",
     "You are matching rashi with a friend or partner and neither of you has a birth record handy."
    ]
   },
@@ -1545,17 +1545,17 @@
    ]
   },
   "zodiac": {
-   "what": "The Zodiac calculator settles the one astrology question a birth date answers exactly: which Western sun sign that date falls in. Unlike a moon sign, the sun sign is fixed by the calendar - the sun is in Aries from about 21 March to 19 April every year - so a date alone is enough. The tool takes Date of Birth and returns the sign whose band contains that month and day, which is what a horoscope column, a dating profile or a form asking for \"zodiac sign\" wants.\n\nIts real job is the cusp. A birthday on 20 March or 21 June sits close to a boundary where the sign flips, and people genuinely do not know which side they are on. The tool names the exact date range it used, so a cusp birthday is settled against the published boundaries rather than guessed. The one thing it cannot do is handle a boundary that moves: the ranges shift by about a day across a leap year, so a date sitting right on the line can differ from a table printed in a non-leap year.",
-   "formula": "Each sign owns a fixed band of the calendar. Capricorn runs 22 December to 19 January, Aquarius 20 January to 18 February, Pisces 19 February to 20 March, Aries 21 March to 19 April, Taurus 20 April to 20 May, Gemini 21 May to 20 June, Cancer 21 June to 22 July, Leo 23 July to 22 August, Virgo 23 August to 22 September, Libra 23 September to 22 October, Scorpio 23 October to 21 November, Sagittarius 22 November to 21 December, and Capricorn closes the year from 22 December. The tool reads the month and day from dob, tests them against these boundaries in order, and returns the matching sign as Zodiac Sign.",
+   "what": "The Zodiac Sign Calculator settles the one astrology question a birth date answers exactly: which Western sun sign that date falls in. The sun sign is fixed by the calendar, not by the hour - the sun is in Aries from about 21 March to 19 April every year - so a single date is enough. The tool takes Date of Birth and returns the sign whose date band contains that month and day, which is exactly what a horoscope column, a dating profile or a form asking for \"zodiac sign\" expects.\n\nIts real job is the cusp. A birthday on 20 March or 21 June sits on a line where the sign flips, and people honestly do not know which side they are on. The tool names the exact range it applied, so the cusp is settled against published boundaries rather than guessed. What it cannot do is follow a boundary that moves: the ranges shift by about a day across a leap year, so a date right on the line can read differently from a table printed in another year.",
+   "formula": "Each sign owns a fixed band of the calendar, and the tool tests the month and day from the Date of Birth field against them in order. Capricorn runs 22 December to 19 January, Aquarius 20 January to 18 February, Pisces 19 February to 20 March, Aries 21 March to 19 April, Taurus 20 April to 20 May, Gemini 21 May to 20 June, Cancer 21 June to 22 July, Leo 23 July to 22 August, Virgo 23 August to 22 September, Libra 23 September to 22 October, Scorpio 23 October to 21 November, and Sagittarius 22 November to 21 December. A worked example: 15 June falls inside the Gemini band, so the tool returns Gemini. There is no arithmetic beyond that comparison, and no birth time is needed.",
    "mistakes": [
-    "Reading a cusp birthday as certain. On the boundary date the sign depends on the birth time, and a table printed in another year can differ by a day.",
-    "Using the Western sun sign for a Vedic question. Rashi comes from the moon and needs the birth time; the sun sign does not.",
-    "Assuming the date ranges never move. A leap year pushes the boundaries by about a day, so 20 March reads as Pisces in one year and can tip to Aries in another."
+    "Calling a cusp birthday certain. On the boundary date the sign depends on the birth time, and a table printed in another year can differ by a day.",
+    "Using the Western sun sign to answer a Vedic question. Rashi is read from the moon and needs the birth time; the sun sign is not a substitute.",
+    "Assuming the date bands never move. A leap year nudges the boundaries by about a day, so a date like 20 March can tip from Pisces to Aries."
    ],
    "when": [
-    "A horoscope or an app asks for your sun sign and you only have the date.",
-    "Your birthday sits on a cusp and you want the sign the date alone points to.",
-    "You are filling a profile or a quiz that wants a zodiac sign and you do not want to look up a chart."
+    "A horoscope, an app or a quiz asks for your sun sign and you only have the date.",
+    "Your birthday sits on a cusp and you want the sign the date alone points to before you commit.",
+    "You are filling a profile or a form that wants a zodiac sign and you do not want to look up a full chart."
    ]
   },
   "dscr": {
