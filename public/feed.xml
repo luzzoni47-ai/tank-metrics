@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Tue, 01 Dec 2026 01:34:48 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 03:36:34 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Rocket Shuts Down: A 2-Month Runway, In Numbers</title>
@@ -14,6 +14,14 @@
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <category>Startups</category>
     <description>Rocket raised $15 Mn, sought $500 Mn, and now closes on December 31 with a couple of months of runway. The ARR gap and the runway sum, in plain numbers.</description>
+  </item>
+  <item>
+    <title>FD Payout vs Cumulative: Which Pays More</title>
+    <link>https://tankmetrics.in/fd-monthly-payout-vs-cumulative</link>
+    <guid isPermaLink="true">https://tankmetrics.in/fd-monthly-payout-vs-cumulative</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>A monthly payout FD pays ₹500 a month on one lakh at 6%. A cumulative FD pays about ₹6,140 at maturity. See which payout suits a small shop&#x27;s cash flow.</description>
   </item>
   <item>
     <title>GST Registration Can Be Cancelled Automatically From Dec 1</title>
@@ -238,14 +246,6 @@
     <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     <category>Funding</category>
     <description>A 50-year-old Chennai food chain sold a majority stake for $180 million. Here is the arithmetic behind the valuation, and what a small shop can take from it.</description>
-  </item>
-  <item>
-    <title>Rental Yield Explained: What Your Flat Earns</title>
-    <link>https://tankmetrics.in/rental-yield-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/rental-yield-explained</guid>
-    <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Rental yield explained: yearly rent as a percent of the flat&#x27;s price, a ₹9,000 rent worked through, gross vs net yield, and why brokers quote the higher one.</description>
   </item>
 </channel>
 </rss>

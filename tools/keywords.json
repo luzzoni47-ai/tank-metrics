@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-01T01:33:11Z",
+ "generated": "2026-12-01T03:33:14Z",
  "seed_count": 149,
- "suggestion_count": 1046,
+ "suggestion_count": 1045,
  "keywords": [
   {
    "query": "fd calculator sbi",
@@ -40,6 +40,15 @@
    ]
   },
   {
+   "query": "msme loan apply",
+   "demand": 11,
+   "covered": false,
+   "score": 20.24,
+   "from": [
+    "msme loan"
+   ]
+  },
+  {
    "query": "cagr calculator finology",
    "demand": 10,
    "covered": false,
@@ -73,15 +82,6 @@
    "score": 18.4,
    "from": [
     "franchise roi"
-   ]
-  },
-  {
-   "query": "msme loan apply",
-   "demand": 10,
-   "covered": false,
-   "score": 18.4,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -193,6 +193,15 @@
    ]
   },
   {
+   "query": "msme loan kya hota hai",
+   "demand": 9,
+   "covered": false,
+   "score": 16.56,
+   "from": [
+    "msme loan"
+   ]
+  },
+  {
    "query": "property valuation report",
    "demand": 9,
    "covered": false,
@@ -280,15 +289,6 @@
    "score": 14.72,
    "from": [
     "income tax calculator"
-   ]
-  },
-  {
-   "query": "msme loan kya hota hai",
-   "demand": 8,
-   "covered": false,
-   "score": 14.72,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -397,6 +397,15 @@
    "score": 12.88,
    "from": [
     "income tax calculator"
+   ]
+  },
+  {
+   "query": "msme loan apply online",
+   "demand": 7,
+   "covered": false,
+   "score": 12.88,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -577,21 +586,12 @@
    ]
   },
   {
-   "query": "msme loan apply online",
+   "query": "msme loan for women",
    "demand": 6,
    "covered": false,
    "score": 11.04,
    "from": [
     "msme loan"
-   ]
-  },
-  {
-   "query": "property valuation bangalore",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "property valuation"
    ]
   },
   {
@@ -652,7 +652,7 @@
    ]
   },
   {
-   "query": "startup valuation methods duke university",
+   "query": "startup valuation model",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -699,16 +699,6 @@
    ]
   },
   {
-   "query": "property valuation calculator",
-   "demand": 15,
-   "covered": true,
-   "score": 10.35,
-   "from": [
-    "property valuation",
-    "property valuation calculator"
-   ]
-  },
-  {
    "query": "rental yield calculator india",
    "demand": 15,
    "covered": true,
@@ -716,15 +706,6 @@
    "from": [
     "rental yield",
     "rental yield calculator"
-   ]
-  },
-  {
-   "query": "customer acquisition cost meaning in tamil",
-   "demand": 7,
-   "covered": false,
-   "score": 10.08,
-   "from": [
-    "customer acquisition cost"
    ]
   },
   {
@@ -745,6 +726,16 @@
    "from": [
     "client lifetime value ltv",
     "customer lifetime value ltv"
+   ]
+  },
+  {
+   "query": "property valuation calculator",
+   "demand": 14,
+   "covered": true,
+   "score": 9.66,
+   "from": [
+    "property valuation",
+    "property valuation calculator"
    ]
   },
   {
@@ -772,15 +763,6 @@
    "score": 9.2,
    "from": [
     "cagr compound annual growth rate"
-   ]
-  },
-  {
-   "query": "distributor margin in balaji wafers",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "distributor margin"
    ]
   },
   {
@@ -820,21 +802,21 @@
    ]
   },
   {
-   "query": "msme loan for women",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
    "query": "pre money post money safe",
    "demand": 5,
    "covered": false,
    "score": 9.2,
    "from": [
     "pre money post money"
+   ]
+  },
+  {
+   "query": "property valuation bangalore",
+   "demand": 5,
+   "covered": false,
+   "score": 9.2,
+   "from": [
+    "property valuation"
    ]
   },
   {
@@ -847,7 +829,7 @@
    ]
   },
   {
-   "query": "startup valuation model",
+   "query": "startup valuation pdf",
    "demand": 5,
    "covered": false,
    "score": 9.2,
@@ -1578,6 +1560,15 @@
    ]
   },
   {
+   "query": "customer acquisition cost meaning in tamil",
+   "demand": 6,
+   "covered": false,
+   "score": 8.64,
+   "from": [
+    "customer acquisition cost"
+   ]
+  },
+  {
    "query": "average order value aov formula",
    "demand": 12,
    "covered": true,
@@ -2280,6 +2271,16 @@
    ]
   },
   {
+   "query": "property valuation calculator in west bengal",
+   "demand": 15,
+   "covered": true,
+   "score": 8.1,
+   "from": [
+    "property valuation",
+    "property valuation calculator"
+   ]
+  },
+  {
    "query": "age calculator online",
    "demand": 11,
    "covered": true,
@@ -2676,15 +2677,6 @@
    ]
   },
   {
-   "query": "msme loan scheme",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
    "query": "net profit margin meaning",
    "demand": 11,
    "covered": true,
@@ -2901,31 +2893,12 @@
    ]
   },
   {
-   "query": "property valuation calculator in west bengal",
-   "demand": 14,
-   "covered": true,
-   "score": 7.56,
-   "from": [
-    "property valuation",
-    "property valuation calculator"
-   ]
-  },
-  {
    "query": "ask assignment calculator",
    "demand": 4,
    "covered": false,
    "score": 7.36,
    "from": [
     "ask calculator"
-   ]
-  },
-  {
-   "query": "ebitda full form in finance",
-   "demand": 4,
-   "covered": false,
-   "score": 7.36,
-   "from": [
-    "ebitda"
    ]
   },
   {
@@ -2965,15 +2938,6 @@
    ]
   },
   {
-   "query": "marketplace fee refund offer",
-   "demand": 4,
-   "covered": false,
-   "score": 7.36,
-   "from": [
-    "marketplace fees"
-   ]
-  },
-  {
    "query": "property valuation online maharashtra",
    "demand": 4,
    "covered": false,
@@ -2998,15 +2962,6 @@
    "score": 7.36,
    "from": [
     "market share calculator"
-   ]
-  },
-  {
-   "query": "startup valuation pdf",
-   "demand": 4,
-   "covered": false,
-   "score": 7.36,
-   "from": [
-    "startup valuation"
    ]
   },
   {
@@ -3170,15 +3125,6 @@
    "score": 6.9,
    "from": [
     "salary take home estimator"
-   ]
-  },
-  {
-   "query": "churn rate meaning in hindi",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "churn rate"
    ]
   },
   {
@@ -3346,7 +3292,7 @@
    ]
   },
   {
-   "query": "gst calculator cgst sgst",
+   "query": "gst calculator india",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3379,15 +3325,6 @@
    "score": 6.9,
    "from": [
     "income tax calculator"
-   ]
-  },
-  {
-   "query": "inventory turnover ratio in days",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "inventory turnover ratio"
    ]
   },
   {
@@ -3451,6 +3388,15 @@
    "score": 6.9,
    "from": [
     "markup vs margin"
+   ]
+  },
+  {
+   "query": "msme loan eligibility",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -3544,7 +3490,7 @@
    ]
   },
   {
-   "query": "revenue multiple valuation by industry",
+   "query": "revenue multiple meaning",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3598,6 +3544,15 @@
    ]
   },
   {
+   "query": "savings goal calculator no interest",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "savings goal"
+   ]
+  },
+  {
    "query": "share market calculator sip",
    "demand": 10,
    "covered": true,
@@ -3622,6 +3577,51 @@
    "score": 6.9,
    "from": [
     "stamp duty calculator"
+   ]
+  },
+  {
+   "query": "technical co founder equity split",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "co founder equity split"
+   ]
+  },
+  {
+   "query": "wacc calculator online",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "wacc calculator"
+   ]
+  },
+  {
+   "query": "working capital loan interest rate",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "working capital loan"
+   ]
+  },
+  {
+   "query": "working capital turnover ratio",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "working capital"
+   ]
+  },
+  {
+   "query": "zodiac sign calculator tamil",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "zodiac sign calculator"
    ]
   }
  ]

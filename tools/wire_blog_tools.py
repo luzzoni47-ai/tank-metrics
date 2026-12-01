@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-fd-monthly-payout-vs-cumulative": [
+        ("/fd-fixed-deposit-calculator", "FD (Fixed Deposit) Calculator",
+         "put your own deposit, rate and term in to see the monthly payout or the maturity value this post compares"),
+        ("/rd-recurring-deposit-calculator", "RD (Recurring Deposit) Calculator",
+         "check what reinvesting the monthly payout at the same rate would earn"),
+    ],
     "blog-low-investment-business-ideas-india": [
         ("/break-even-point", "Break-Even Point",
          "put your own monthly fixed costs and contribution per sale in to see how many sales the month needs"),
