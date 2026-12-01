@@ -2,6 +2,67 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "rocket-shuts-down-500-mn-round-collapse-runway",
+   "title": "Rocket Shuts Down: A 2-Month Runway, In Numbers",
+   "dek": "Rocket raised $15 Mn, sought $500 Mn, and now closes on December 31 with a couple of months of runway. The ARR gap and the runway sum, in plain numbers.",
+   "category": "Startups",
+   "date": "2026-12-01",
+   "date_display": "December 1, 2026",
+   "source_name": "Inc42",
+   "source_url": "https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/",
+   "cta": {
+    "text": "How many months does your cash actually buy? Do the division once.",
+    "href": "/burn-rate-and-runway",
+    "label": "Open the Burn Rate & Runway Calculator"
+   },
+   "related": [
+    {
+     "slug": "burn-rate-runway-guide",
+     "title": "Burn Rate and Runway Explained"
+    },
+    {
+     "slug": "runway-calculator-startups-india",
+     "title": "Runway Calculator for Startups India"
+    }
+   ],
+   "body_en": [
+    "<p>Rocket, the Surat-based app-building startup that used to be called DhiWise, told its users on November 28 that it will shut down on December 31. The email ended a fundraise aimed at $40-50 Mn at a valuation of around $500 Mn, and it is the clearest lesson this month in how fast a startup's runway disappears when the next cheque does not arrive.</p>",
+    "<h2>What happened, in order</h2>",
+    "<p>Rocket raised $15 Mn in September 2025 in a round led by Salesforce Ventures and Accel, with Together Fund joining. Founded in 2021 by Vishal Virani, Rahul Shingala and Deepak Dhanak, it sold subscriptions at $25, $50 and $100 a month and competed with Emergent, Lovable, Bolt and Replit.</p>",
+    "<p>The next round, reported by Inc42, was to bring in 360 ONE Asset and Avataar at a valuation of around $500 Mn. EY ran the financial due diligence. According to Moneycontrol, that diligence flagged discrepancies, including an alleged overstatement of annual recurring revenue: the company had reportedly told investors it was at about $60 Mn ARR, and due diligence put the figure in the single-digit millions. The report also cited alleged inconsistencies in marketing spend, invoices and vendor payments.</p>",
+    "<p>Rocket denied the allegations. A spokesperson said there was no mismatch between accounted and reported revenue, that all receipts came through banking channels, and that monthly recurring revenue is reported on standard industry definitions. The spokesperson said legal due diligence closed with no adverse findings, and that closing documents were being negotiated when cofounder and CEO Vishal Virani had a nearly fatal medical event in late September 2026 and was later diagnosed with a critical heart ailment. Investors cancelled the round, and with only a couple of months of runway left, the stakeholders chose to wind down.</p>",
+    "<h2>The ARR gap, as arithmetic</h2>",
+    "<p>Forget the labels for a moment and just do the division. $500 Mn divided by $60 Mn of ARR is about 8x revenue. That is a full price for a software company, but not an absurd one, which is why the number mattered so much to the deal.</p>",
+    "<p>Now keep the $500 Mn and change only the revenue. Single-digit millions means anything from $1 Mn to $9 Mn. At $9 Mn the same cheque is 55x revenue. At $5 Mn it is 100x. A founder can argue about 8x. Nobody signs 100x for a company that is still burning cash.</p>",
+    "<p>That is the whole point of due diligence. It is not a test of whether a founder is honest. It is a test of whether the number in the deck survives a look at bank statements, invoices and vendor payments.</p>",
+    "<h2>Runway: what a couple of months means</h2>",
+    "<p>Runway is the simplest number in business: cash in the bank divided by the cash you spend each month. A shop with ₹12,00,000 in the account and ₹2,00,000 of monthly costs, rent, salaries and stock included, has 6 months. Spend ₹3,00,000 a month and the same ₹12,00,000 lasts 4 months. Nothing else changes. Cash does not care about the plan.</p>",
+    "<p>Rocket is not a shop and its burn is in dollars, but the sum is identical, and it is why the shutdown date is December 31 and not someday. When the round collapsed, the cash left covered a couple of months. That is the definition of a company that has to close, whatever its product does.</p>",
+    "<h2>If you pay for a tool like this</h2>",
+    "<p>Three dates matter to Rocket's users. Building with existing tokens or credits works until December 5. From December 6, credit-consuming features, including app building, switch off. Everything, accounts, projects and data, becomes inaccessible after December 31, and websites hosted there, custom domains included, go offline. Paid periods that run past December 5 are refunded for the unused part, to the original payment method, expected before December 31. If you build on a small vendor, download your projects now, not on the last day.</p>",
+    "<h2>What it means for you</h2>",
+    "<p>Two habits protect a small business here. First, know your runway this week, not at the end of the quarter: cash divided by monthly spend, in round numbers, is enough. Second, keep your own copy of anything you depend on, whether that is a website, a customer list or an order book. A vendor's funding round is no guarantee that the vendor will be there next year.</p>"
+   ],
+   "body_hinglish": [
+    "<p>Rocket, Surat ki app-building startup jo pehle DhiWise ke naam se jaani jaati thi, ne 28 November ko users ko bataya ki woh 31 December ko band ho rahi hai. Is email ne us fundraise ko khatam kiya jo $40-50 Mn ke liye, takriban $500 Mn valuation par chal raha tha, aur yahi is mahine ka sabse saaf sabaq hai ki agla cheque na aaye to runway kitni jaldi khatam hoti hai.</p>",
+    "<h2>Kya hua, ek-ek karke</h2>",
+    "<p>Rocket ne September 2025 mein $15 Mn uthaye the, jismein Salesforce Ventures aur Accel lead the aur Together Fund bhi shamil tha. 2021 mein Vishal Virani, Rahul Shingala aur Deepak Dhanak ne ise shuru kiya tha. Yeh $25, $50 aur $100 mahine ke subscription bechti thi aur Emergent, Lovable, Bolt aur Replit se muqabla karti thi.</p>",
+    "<p>Agla round, jaisa Inc42 ne report kiya, 360 ONE Asset aur Avataar ko takriban $500 Mn valuation par laana tha. Financial due diligence EY ne ki. Moneycontrol ke mutabik us diligence ne kai gadbad pakdi, jismein annual recurring revenue ko badha-chadha kar batane ka aarop bhi hai: company ne reportedly investors ko kaha tha ki ARR takriban $60 Mn hai, aur due diligence ne ise single-digit millions mein rakha. Report ne marketing kharch, invoices aur vendor payments mein bhi alleged gadbad ka zikr kiya.</p>",
+    "<p>Rocket ne in aaropon ko mana kiya. Ek spokesperson ne kaha ki accounted aur reported revenue mein koi antar nahi tha, saari receipts banking channels se aayi thi, aur monthly recurring revenue industry ki standard definition ke hisaab se bataya jaata hai. Spokesperson ne kaha ki legal due diligence bina kisi adverse finding ke poori hui, aur closing documents par baat chal rahi thi jab cofounder aur CEO Vishal Virani ko late September 2026 mein ek lagbhag jaanleva medical event hua aur baad mein dil ki gambhir bimari pata chali. Investors ne round cancel kar diya, aur sirf kuch mahine ki runway bachi thi, isliye stakeholders ne business band karne ka faisla kiya.</p>",
+    "<h2>ARR ka gap, seedha hisaab</h2>",
+    "<p>Labels bhool jaayein aur bas divide karein. $500 Mn ko $60 Mn ARR se divide karein to takriban 8x revenue banta hai. Software company ke liye yeh poora price hai, lekin pagalpan nahi, isiliye yeh number deal ke liye itna maayne rakhta tha.</p>",
+    "<p>Ab $500 Mn wahi rakhein aur sirf revenue badlein. Single-digit millions ka matlab $1 Mn se $9 Mn tak kuch bhi. $9 Mn par wahi cheque 55x revenue hai. $5 Mn par 100x. Founder 8x par bahas kar sakta hai. 100x par koi cash jala rahi company ko sign nahi karta.</p>",
+    "<p>Due diligence ka poora matlab yahi hai. Yeh imaandaari ka test nahi hai. Yeh yeh test hai ki deck ka number bank statements, invoices aur vendor payments dekhne ke baad bachta hai ya nahi.</p>",
+    "<h2>Runway: kuch mahine ka matlab</h2>",
+    "<p>Runway business ka sabse aasan number hai: bank mein cash, divided by har mahine ka kharch. Ek dukaan ke account mein ₹12,00,000 hain aur mahine ka kharch ₹2,00,000 hai, jismein kiraya, salary aur stock shamil hai, to runway 6 mahine hai. Mahine ka kharch ₹3,00,000 ho to wahi ₹12,00,000 4 mahine chalega. Aur kuch nahi badalta. Cash ko plan se matlab nahi.</p>",
+    "<p>Rocket dukaan nahi hai aur uska burn dollar mein hai, lekin hisaab bilkul wahi hai, aur isi wajah se shutdown date 31 December hai, koi door ki taareekh nahi. Round toota, aur jo cash bacha tha woh kuch mahine ka tha. Jo company band karni pade, uski definition yahi hai, chahe uska product kuch bhi ho.</p>",
+    "<h2>Agar aap aisa tool kharidte hain</h2>",
+    "<p>Rocket ke users ke liye teen taareekhein maayne rakhti hain. Bachche tokens ya credits se kaam 5 December tak chalega. 6 December se credit lene wale features, jismein app building bhi hai, band ho jaayenge. 31 December ke baad sab kuch, accounts, projects aur data, access se bahar ho jaayega, aur wahan host ki gayi websites, custom domains ke saath, offline ho jaayengi. 5 December ke baad wale paid period ka jo hissa bacha hai woh original payment method par refund hoga, ummeed hai 31 December se pehle. Kisi chhote vendor par kaam banate hain to projects aaj download karein, aakhri din nahi.</p>",
+    "<h2>Aapke liye iska matlab</h2>",
+    "<p>Do aadatein chhote business ko bachati hain. Pehli, runway is hafte pata karein, quarter ke end par nahi: cash divided by monthly kharch, round numbers mein, kaafi hai. Doosri, jis cheez par aap depend karte hain uska apna copy rakhein, chahe woh website ho, customer list ho ya order book. Vendor ka funding round is baat ki guarantee nahi ki vendor agle saal bhi rahega.</p>"
+   ]
+  },
+  {
    "slug": "gst-registration-cancellation-automatic-december-1-2026",
    "title": "GST Registration Can Be Cancelled Automatically From Dec 1",
    "dek": "From 1 December 2026, a compliant taxpayer's GST cancellation is processed by the portal itself, with no officer order and no monthly turnover limit at all.",
