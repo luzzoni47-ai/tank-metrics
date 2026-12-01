@@ -84,9 +84,16 @@ def main() -> int:
         if ads.exists():
             fails.append("ads.txt survived after clearing the publisher id")
 
-    # the placeholder config must resolve to None, never to a fake id
-    if add_adsense.read_client() is not None:
-        fails.append("the shipped tools/adsense.json placeholder was treated as a real id")
+    # the shipped config must either be a placeholder (None) or a valid ca-pub
+    # id, and read_client must agree with it
+    import json as _json
+    cfg = _json.loads((ROOT / "tools" / "adsense.json").read_text(encoding="utf-8"))
+    client = add_adsense.read_client()
+    if add_adsense.CLIENT_RE.match((cfg.get("client") or "").strip()):
+        if client != cfg["client"].strip():
+            fails.append("read_client did not return the configured ca-pub id")
+    elif client is not None:
+        fails.append("the placeholder client was treated as a real id")
 
     csp = (ROOT / "next.config.mjs").read_text(encoding="utf-8")
     for origin in ("googlesyndication.com", "doubleclick.net", "fundingchoicesmessages.google.com"):

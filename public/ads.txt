@@ -1,0 +1,2 @@
+# managed by tools/add_adsense.py
+google.com, pub-2465916151498732, DIRECT, f08c47fec0942fa0
