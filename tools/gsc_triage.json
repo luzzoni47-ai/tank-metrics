@@ -351,7 +351,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T04:15:42Z",
-   "overlap": null,
+   "overlap": 0.05,
    "canonical_ok": true
   },
   {
@@ -1167,7 +1167,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T21:35:59Z",
-   "overlap": 0.051,
+   "overlap": null,
    "canonical_ok": true
   },
   {
@@ -1203,7 +1203,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T23:47:03Z",
-   "overlap": 0.059,
+   "overlap": 0.056,
    "canonical_ok": true
   },
   {
@@ -1215,7 +1215,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T20:50:35Z",
-   "overlap": 0.059,
+   "overlap": 0.056,
    "canonical_ok": true
   },
   {

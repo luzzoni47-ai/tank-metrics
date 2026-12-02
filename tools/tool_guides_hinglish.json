@@ -494,17 +494,17 @@
    ]
   },
   "compatibility": {
-   "what": "Compatibility Calculator do naam leta hai, First Name aur Second Name, aur 0 se 100 ke beech ek percentage deta hai. Yeh letters par ek hi fixed scoring rule hai: na astrology, na psychology, aur na hi kisi insaan ka koi data. Site ise entertainment likhti hai kyunki spelling se nikla number do logon ke asli rishte ke baare mein kuch nahi bata sakta.\n\nIs tool ko dekhne layak baat iska rule kitna patla hai. Dono naam usi order mein jode jaate hain jis order mein aap type karte ho, jo letter nahi hai woh hata diya jaata hai, aur har bache hue letter ko ek weight se multiply kiya jaata hai jo pehle letter ke liye 3 se shuru hota hai aur har letter par ek badhta hai. Weighted total ko 101 se divide karke remainder hi score banta hai. \"Amit\" phir \"Neha\" 79% deta hai; wahi do naam ulta type karo toh 38% aata hai. Jo tool naam ke order se 41 point badal jaaye, woh rishte ka kuch measure nahi kar raha tha.",
-   "formula": "Calculator name1 aur name2 ko lowercase karta hai, a se z ke alawa har character hata deta hai, aur dono ko bina space ke ek string mein jod deta hai. Phir index i ko 0 se le kar rule chalta hai: score = (score + letterCode x (i + 3)) mod 101, jahan letterCode letter ka character code hai (a ke liye 97, b ke liye 98, aur aage bhi). Aakhri letter ke baad jo remainder bachta hai wahi percentage hai. Pehla letter 3 se weight hota hai aur har agla letter pichle se ek zyada, isliye lambe surname ka tail first name se zyada bhaari padta hai, aur kyunki answer 101 se kam remainder hai, woh 100 tak pahunch sakta hai, 101 kabhi nahi.",
-   "when": [
-    "Do logon ke beech ek halka number share karna hai, aur aapko pata hai ki yeh sirf ek game hai.",
-    "Kisi ko dikhana hai ki name-scoring formula kaise behave karta hai: dono naam ulta type karo aur score uchhalte dekho.",
-    "Ise Love Calculator se compare karna hai, jo wahi loop chalata hai bas weights 1 se shuru hote hain, 3 se nahi."
-   ],
+   "what": "Compatibility Calculator ka naam lagta hai ki do logon ko compare karta hai, lekin kaam sirf itna hai: do naam ek fix order mein type karo aur ek fixed letter rule se number nikaal do. Yeh name1 aur name2 ko aapas mein compare nahi karta - dono ko jod kar ek hi string banata hai aur usi string ko score karta hai. Asli sawaal ye hai ki jo percentage aaya, usse aage kuch sochna chahiye ya nahi. Nahi - wahi do naam ulta type karne par number badal jaata hai, matlab score typing ka result hai, rishte ka nahi.\n\nRule mein ek baat dekhne layak hai. Pehle letter ka weight 3 hai aur har agle letter par ek badhta hai, isliye string ka tail answer ka bada hissa tay karta hai. \"Rohan\" ke saath \"Isha\" 75% deta hai; \"Isha\" ke saath \"Rohan\" wahi jodi 13% deti hai. Space, dot aur digit hata diye jaate hain, par letters nahi, isliye \"Amit\" ke saath \"Amit\" bhi 49% deta hai. Do bilkul same naam ko beech ka score dene wala tool compatibility measure nahi kar raha.",
+   "formula": "Dono fields name1 aur name2 ke roop mein aate hain. Inhe lowercase karo, a se z ke alawa har character phenk do, aur jo bacha use bina space ke jod kar s bana lo. Ab s par ek hi baar chalo aur zero se shuru hone wala running total rakho; position i par (zero se count) s[i] ka character code i + 3 se multiply karke jodo, aur 101 se divide karne ke baad sirf remainder rakho. Loop khatam hone par wahi remainder percentage hai. Shuru ke character par weight 3, agle par 4, aur har step par ek zyada - isliye lamba second name result par haavi rehta hai. 101 ka divisor output ko 100 par rokta hai, aur judne ke baad dono naam alag inputs ki tarah kabhi nahi dekhe jaate.",
    "mistakes": [
-    "Percentage ko rishte ka measure samajhna. Yeh spelling par arithmetic hai, aur log calculation mein aate hi nahi.",
-    "Ye maanna ki naamon ka order matter nahi karta. \"Amit\" phir \"Neha\" 79% deta hai jabki ulta 38%, kyunki har letter ka weight uski joined string mein position par depend karta hai.",
-    "Kam score ko warning samajhna. 101 se kam koi bhi remainder kisi cheez ka diagnosis nahi hai, aur zyada score bhi green signal nahi."
+    "Number ko jodi ka faisla samajhna. Loop name1 ko name2 se compare hi nahi karta; ek judi hui string score hoti hai, isliye do same naam bhi number dete hain (\"Amit\" aur \"Amit\" 49%).",
+    "Ye maanna ki result symmetric hai. Nahi hai: \"Rohan\" ke saath \"Isha\" 75% deta hai, jabki \"Isha\" ke saath \"Rohan\" 13%, kyunki har letter ki position aur weight badal jaati hai.",
+    "Score badhane ke liye spelling sudharna. Middle name, surname ya extra initial jodne se string lambi hoti hai aur uske baad har letter ka weight shift ho jaata hai, isliye number un wajahon se badalta hai jinse logon ka koi lena-dena nahi."
+   ],
+   "when": [
+    "Koi aapko compatibility score bheje aur aap ek click mein dekhna chahein ki kaunse letters ne woh number banaya.",
+    "Aapki kisi se bet ho ki do naam ulta karne par result badalta hai ya nahi - badalta hai, aur gap bada ho sakta hai.",
+    "Group chat ke liye ek halka number chahiye aur aage bhejne se pehle jaanna hai ki woh kis cheez par bana hai."
    ]
   },
   "compint": {
@@ -938,17 +938,17 @@
    ]
   },
   "lovefun": {
-   "what": "Love Calculator Your Name aur Their Name ko ek hi string mein jodta hai aur us string se ek percentage bana deta hai. Yeh ek name game hai jiska rule khula hua hai: sirf letters, ek fixed weighting, aur aakhir mein remainder. Kisi insaan ke baare mein kuch padha nahi jaata, aur kuch predict bhi nahi hota. Site ise entertainment likhti hai, aur yahi sahi description hai, baad mein chipkaya gaya disclaimer nahi.\n\nWeighting hi samajhne wali cheez hai. Joined string mein pehla letter ek baar ginta hai, doosra do baar, teesra teen baar, aur aage bhi, isliye doosre naam ke aakhri letters answer ka bada hissa tay karte hain aur shuru ke letters mushkil se ginte hain. \"Rahul\" ke saath \"Priya\" 38% deta hai; order badal ke \"Priya\" ke saath \"Rahul\" karo toh wahi do log 94% padhte hain, kyunki har letter nayi position par chala gaya aur dobara weight ho gaya. Space, dot aur digit ginti se pehle hata diye jaate hain, isliye \"Rahul K.\" bilkul \"Rahul\" jaisa score karta hai.",
-   "formula": "Tool name1 aur name2 ko type kiye gaye order mein jodta hai, lowercase karta hai, a se z ke bahar sab kuch hata deta hai, phir bachi hui string par index i ko 0 se shuru karke chalta hai. Har letter ke liye letterCode x (i + 1) running total mein judta hai aur total ko modulo 101 rakha jaata hai, jahan letterCode letter ka character code hai (a ke liye 97, b ke liye 98, aur aage bhi). Aakhri letter ke baad jo remainder bachta hai wahi percentage hai. \"RahulPriya\" is rule par 38 banta hai, isliye answer 38% aata hai. Wahi letters usi order mein hamesha wahi number dete hain, aur modulo 101 hi output ko 0 se 100 ke beech rakhta hai.",
-   "when": [
-    "Group chat ke liye ek harmless number chahiye aur woh ek click mein chahiye.",
-    "Kisi ko dikhana hai ki sirf spelling hi score fix karti hai - ek letter badlo aur number hil jaata hai.",
-    "Ek aisa worked example dekhna hai jo prediction jaisa lagta hai par sirf letters par arithmetic hai."
-   ],
+   "what": "Love Calculator do naam ka percentage deta hai, aur samajhne wali baat ye hai ki woh percentage kis cheez se bana hai. Tool Your Name aur Their Name ko ek string mein jodta hai aur us par ek fixed letter rule chalata hai. Na birth date dekhta hai, na personality, na messages, na kisi insaan ka koi data - aur dono naamon ko aapas mein compare bhi nahi karta. Sawaal simple hai: yeh number rishte ki baat mein aata hai ya nahi? Nahi aata, lekin yeh achha example hai ki kaise ek jaana-pehchana score sirf arithmetic hota hai.\n\nWeighting hi isse plausible banati hai. Judi hui string ka pehla letter ek baar ginta hai, doosra do baar, teesra teen baar, aur aage bhi, isliye Their Name ke aakhri letters sabse zyada weight rakhte hain aur shuru ke letters lagbhag kuch nahi. \"Zoya\" ke saath \"Kabir\" 17% deta hai; wahi do naam ulta karne par 87%. Middle initial punctuation ki tarah ignore nahi hota: \"Rahul K.\" ke saath \"Priya\" 17% deta hai, jabki \"Rahul\" ke saath \"Priya\" 38%, kyunki K ek letter jodta hai aur aage ke har letter ko ek position aage dhakel deta hai.",
+   "formula": "Maan lo s = Your Name ke baad Their Name, lowercase, bina kisi non-letter ke aur dono ke beech koi separator nahi. Tool s par total jodta jaata hai: position i par (zero se count) letter ka character code i + 1 se multiply hota hai aur har jodne ke baad total ka modulo 101 liya jaata hai. Aakhir mein jo value bachti hai wahi percentage hai. Multiplier position plus one hai, isliye shuru ke letters sabse kam aur aakhri letters sabse zyada ginte hain. Is jodne mein dono naamon ka koi comparison nahi hota - arithmetic sirf judi hui string dekhti hai.",
    "mistakes": [
-    "Percentage ko rishte ka faisla maan lena. Calculation ko log dikhte hi nahi, sirf unke type kiye letters dikhte hain.",
-    "Naam alag tarah se dobara type karke score upar karna. Sirf letters aur unka order ginte hain, isliye wahi jodi hamesha wahi number deti hai.",
-    "Ye sochna ki lamba naam zyada score karega. Total 101 se divide hone ke baad ka remainder hai, isliye lambi string chhote number par bhi pahunch sakti hai."
+    "Zyada score ko green signal aur kam score ko warning maanna. Formula mein compatibility ka concept hi nahi hai; woh letters aur positions ko ek remainder mein badal deta hai.",
+    "Ye sochna ki middle initial ya nickname ignore ho jaata hai. Space aur dot hate hain par letters rakhe jaate hain, isliye \"Rahul K.\" ke saath \"Priya\" 17% deta hai jabki \"Rahul\" ke saath \"Priya\" 38%.",
+    "Ye umeed karna ki lamba naam zyada score karega, ya wahi jodi dono order mein same score degi. Total 101 se kam ka remainder hai, aur naam ka order har letter ka weight badal deta hai."
+   ],
+   "when": [
+    "Group chat mein daalne ke liye harmless number chahiye, aur share karne se pehle pakka karna hai ki yeh spelling ka hash hai, faisla nahi.",
+    "Kisi ko dikhana hai ki ek letter ya ek swapped naam result badal deta hai - \"Zoya\" ke saath \"Kabir\" 17%, \"Kabir\" ke saath \"Zoya\" 87%.",
+    "Party game ya quiz bana rahe hain aur aisa rule chahiye jo ek line mein samjhaya ja sake aur haath se dobara banaya ja sake."
    ]
   },
   "ltv": {
