@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-average-order-value-explained": [
+        ("/average-order-value-aov", "Average Order Value (AOV)",
+         "put your own net sales and order count in to get the AOV this post explains"),
+        ("/contribution-margin", "Contribution Margin",
+         "check what each order actually leaves after its direct costs, which is what a bigger basket must protect"),
+    ],
     "blog-fd-monthly-payout-vs-cumulative": [
         ("/fd-fixed-deposit-calculator", "FD (Fixed Deposit) Calculator",
          "put your own deposit, rate and term in to see the monthly payout or the maturity value this post compares"),

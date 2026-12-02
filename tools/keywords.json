@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T01:33:00Z",
+ "generated": "2026-12-02T03:32:57Z",
  "seed_count": 149,
  "suggestion_count": 1046,
  "keywords": [
@@ -1208,15 +1208,6 @@
    ]
   },
   {
-   "query": "lucky number calculator",
-   "demand": 13,
-   "covered": true,
-   "score": 8.97,
-   "from": [
-    "lucky number calculator"
-   ]
-  },
-  {
    "query": "market share calculator",
    "demand": 13,
    "covered": true,
@@ -1596,7 +1587,7 @@
    ]
   },
   {
-   "query": "break even point formula",
+   "query": "break even point meaning",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1866,7 +1857,7 @@
    ]
   },
   {
-   "query": "gst calculator india",
+   "query": "gst calculator online",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1944,6 +1935,15 @@
    "score": 8.28,
    "from": [
     "ltv cac ratio"
+   ]
+  },
+  {
+   "query": "lucky number calculator in tamil",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "lucky number calculator"
    ]
   },
   {
@@ -2290,7 +2290,7 @@
    ]
   },
   {
-   "query": "break even point meaning",
+   "query": "break even point formula",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2596,7 +2596,7 @@
    ]
   },
   {
-   "query": "lucky number calculator in tamil",
+   "query": "lucky number calculator numerology",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -3011,6 +3011,15 @@
    ]
   },
   {
+   "query": "lucky number calculator by date of birth",
+   "demand": 13,
+   "covered": true,
+   "score": 7.02,
+   "from": [
+    "lucky number calculator"
+   ]
+  },
+  {
    "query": "pre money and post money valuation",
    "demand": 13,
    "covered": true,
@@ -3337,7 +3346,7 @@
    ]
   },
   {
-   "query": "lucky number calculator numerology",
+   "query": "lucky number calculator by name",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3613,16 +3622,6 @@
    "score": 6.48,
    "from": [
     "compatibility calculator"
-   ]
-  },
-  {
-   "query": "customer acquisition cost cac vs lifetime value ltv",
-   "demand": 12,
-   "covered": true,
-   "score": 6.48,
-   "from": [
-    "client acquisition cost cac",
-    "customer acquisition cost cac"
    ]
   }
  ]

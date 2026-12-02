@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Wed, 02 Dec 2026 01:35:24 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 03:35:27 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>RBI Meets Friday: What a 50 bps Hike Costs a Shop</title>
@@ -14,6 +14,14 @@
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>The repo rate is 5.50% and economists are split between 25 and 50 basis points on Friday. What half a percentage point does to a shop&#x27;s EMI and margin.</description>
+  </item>
+  <item>
+    <title>Average Order Value: How to Raise It</title>
+    <link>https://tankmetrics.in/average-order-value-explained</link>
+    <guid isPermaLink="true">https://tankmetrics.in/average-order-value-explained</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>Average order value is net sales divided by orders. See the formula, a worked example in rupees, and four ways to raise AOV without spending more on ads.</description>
   </item>
   <item>
     <title>Rocket Shuts Down: A 2-Month Runway, In Numbers</title>
@@ -238,14 +246,6 @@
     <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     <category>Startup</category>
     <description>India&#x27;s deep tech startups raised $914 million in 2025, yet they took only 1.6% of the world&#x27;s capital. Here is what that funding gap means for a founder.</description>
-  </item>
-  <item>
-    <title>How to Set Your Freelancer Hourly Rate</title>
-    <link>https://tankmetrics.in/freelancer-hourly-rate-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/freelancer-hourly-rate-explained</guid>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Freelancers undercharge by dividing target income by every working hour. See the one-line formula, a worked example, and the costs a real rate must cover.</description>
   </item>
 </channel>
 </rss>
