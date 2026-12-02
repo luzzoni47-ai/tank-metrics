@@ -56,8 +56,8 @@
   "lastmod": "2026-12-01"
  },
  "/blog": {
-  "hash": "a89d050653c54ea9916d7d87db75e8cf9dfcd6c6127b30414a173143b01ea0ce",
-  "lastmod": "2026-12-01"
+  "hash": "5d284f4dd4abb0ef11bc7030bcc380f6e52e2cf524ef547557c38bacffe608c8",
+  "lastmod": "2026-12-02"
  },
  "/bmi-calculator": {
   "hash": "8d36f725d1f14c488d3b8d65eb744579a06bc41c18dab10d6e02c52564968286",
@@ -656,8 +656,8 @@
   "lastmod": "2026-12-01"
  },
  "/news": {
-  "hash": "b833bc01ecd5372a0da9955ee04f74ef1531f67c8292881c08f1380a94201b70",
-  "lastmod": "2026-12-01"
+  "hash": "a1e02085b0da1f005f8c0bd469d93218b2cab2a2e3c1abb010ae551ff046baf4",
+  "lastmod": "2026-12-02"
  },
  "/nps-calculator": {
   "hash": "fab360757fb03002a9a6028d0df330cbaf313a2a4d9ef9e8b2be43790bdc0c2b",
@@ -750,6 +750,10 @@
  "/razorpay-sebi-ipo-approval-49000-crore-valuation-2026": {
   "hash": "803f647b14fc369523c1d31bcf010602d0ebc8b09a7d81401445b254d4dc5b42",
   "lastmod": "2026-11-10"
+ },
+ "/rbi-meets-friday-what-a-50-bps-hike-costs-a-shop": {
+  "hash": "2db97dc1d413ffc6a36547f0c7f45517d6ae5d71c15a13cb64896eef4518cbe5",
+  "lastmod": "2026-12-02"
  },
  "/rbi-rate-hike-october-2026-what-it-costs-your-loan": {
   "hash": "40af9ee740b6b9a150afc9ccdcc7d3fa2743861ac2b7e4447962d5fe2e52d38c",

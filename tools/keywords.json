@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-01T03:33:14Z",
+ "generated": "2026-12-02T01:33:00Z",
  "seed_count": 149,
- "suggestion_count": 1045,
+ "suggestion_count": 1046,
  "keywords": [
   {
    "query": "fd calculator sbi",
@@ -40,15 +40,6 @@
    ]
   },
   {
-   "query": "msme loan apply",
-   "demand": 11,
-   "covered": false,
-   "score": 20.24,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
    "query": "cagr calculator finology",
    "demand": 10,
    "covered": false,
@@ -82,6 +73,15 @@
    "score": 18.4,
    "from": [
     "franchise roi"
+   ]
+  },
+  {
+   "query": "msme loan apply",
+   "demand": 10,
+   "covered": false,
+   "score": 18.4,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -193,15 +193,6 @@
    ]
   },
   {
-   "query": "msme loan kya hota hai",
-   "demand": 9,
-   "covered": false,
-   "score": 16.56,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
    "query": "property valuation report",
    "demand": 9,
    "covered": false,
@@ -229,7 +220,7 @@
    ]
   },
   {
-   "query": "startup valuation ranking",
+   "query": "startup valuation pdf",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -292,6 +283,15 @@
    ]
   },
   {
+   "query": "msme loan kya hota hai",
+   "demand": 8,
+   "covered": false,
+   "score": 14.72,
+   "from": [
+    "msme loan"
+   ]
+  },
+  {
    "query": "share market calculator nifty 50",
    "demand": 8,
    "covered": false,
@@ -307,6 +307,15 @@
    "score": 14.72,
    "from": [
     "small business tax india"
+   ]
+  },
+  {
+   "query": "startup valuation ranking",
+   "demand": 8,
+   "covered": false,
+   "score": 14.72,
+   "from": [
+    "startup valuation"
    ]
   },
   {
@@ -355,15 +364,6 @@
    ]
   },
   {
-   "query": "cagr calculator cleartax",
-   "demand": 7,
-   "covered": false,
-   "score": 12.88,
-   "from": [
-    "cagr calculator"
-   ]
-  },
-  {
    "query": "customer lifetime value clv ltv",
    "demand": 7,
    "covered": false,
@@ -400,16 +400,7 @@
    ]
   },
   {
-   "query": "msme loan apply online",
-   "demand": 7,
-   "covered": false,
-   "score": 12.88,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
-   "query": "rental yield in dubai",
+   "query": "rental yield in bangalore",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -445,15 +436,6 @@
    ]
   },
   {
-   "query": "startup valuation course",
-   "demand": 7,
-   "covered": false,
-   "score": 12.88,
-   "from": [
-    "startup valuation"
-   ]
-  },
-  {
    "query": "burn rate and runway",
    "demand": 16,
    "covered": true,
@@ -470,15 +452,6 @@
    "score": 11.04,
    "from": [
     "burn rate"
-   ]
-  },
-  {
-   "query": "cagr cumulative annual growth rate",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "cagr compound annual growth rate"
    ]
   },
   {
@@ -549,7 +522,7 @@
    ]
   },
   {
-   "query": "gross margin meaning in hindi",
+   "query": "gross margin kya hota hai",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -586,7 +559,7 @@
    ]
   },
   {
-   "query": "msme loan for women",
+   "query": "msme loan apply online",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -615,7 +588,7 @@
    ]
   },
   {
-   "query": "rental yield in bangalore",
+   "query": "rental yield in dubai",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -652,7 +625,7 @@
    ]
   },
   {
-   "query": "startup valuation model",
+   "query": "startup valuation course",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -757,21 +730,12 @@
    ]
   },
   {
-   "query": "cagr cumulative average growth rate",
+   "query": "cagr calculator cleartax",
    "demand": 5,
    "covered": false,
    "score": 9.2,
    "from": [
-    "cagr compound annual growth rate"
-   ]
-  },
-  {
-   "query": "fd calculator monthly payout",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "fd calculator"
+    "cagr calculator"
    ]
   },
   {
@@ -784,7 +748,7 @@
    ]
   },
   {
-   "query": "gross margin kya hota hai",
+   "query": "gross margin meaning in hindi",
    "demand": 5,
    "covered": false,
    "score": 9.2,
@@ -799,6 +763,15 @@
    "score": 9.2,
    "from": [
     "landed cost"
+   ]
+  },
+  {
+   "query": "msme loan for women",
+   "demand": 5,
+   "covered": false,
+   "score": 9.2,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -829,7 +802,7 @@
    ]
   },
   {
-   "query": "startup valuation pdf",
+   "query": "startup valuation model",
    "demand": 5,
    "covered": false,
    "score": 9.2,
@@ -1407,6 +1380,15 @@
    ]
   },
   {
+   "query": "rental yield",
+   "demand": 13,
+   "covered": true,
+   "score": 8.97,
+   "from": [
+    "rental yield"
+   ]
+  },
+  {
    "query": "return on capital employed formula",
    "demand": 13,
    "covered": true,
@@ -1884,7 +1866,7 @@
    ]
   },
   {
-   "query": "gst calculator online",
+   "query": "gst calculator india",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2091,15 +2073,6 @@
    ]
   },
   {
-   "query": "rental yield",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "rental yield"
-   ]
-  },
-  {
    "query": "return on investment roi meaning",
    "demand": 12,
    "covered": true,
@@ -2281,7 +2254,7 @@
    ]
   },
   {
-   "query": "age calculator online",
+   "query": "age calculator by year",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2677,6 +2650,15 @@
    ]
   },
   {
+   "query": "msme loan scheme",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "msme loan"
+   ]
+  },
+  {
    "query": "net profit margin meaning",
    "demand": 11,
    "covered": true,
@@ -3047,15 +3029,6 @@
    ]
   },
   {
-   "query": "age calculator by year",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "age calculator"
-   ]
-  },
-  {
    "query": "bid ask calculator",
    "demand": 10,
    "covered": true,
@@ -3292,7 +3265,7 @@
    ]
   },
   {
-   "query": "gst calculator india",
+   "query": "gst calculator cgst sgst",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3388,15 +3361,6 @@
    "score": 6.9,
    "from": [
     "markup vs margin"
-   ]
-  },
-  {
-   "query": "msme loan eligibility",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -3622,6 +3586,43 @@
    "score": 6.9,
    "from": [
     "zodiac sign calculator"
+   ]
+  },
+  {
+   "query": "age calculator by date of birth",
+   "demand": 12,
+   "covered": true,
+   "score": 6.48,
+   "from": [
+    "age calculator"
+   ]
+  },
+  {
+   "query": "cagr compound annual growth rate calculator",
+   "demand": 12,
+   "covered": true,
+   "score": 6.48,
+   "from": [
+    "cagr compound annual growth rate"
+   ]
+  },
+  {
+   "query": "compatibility calculator by date of birth",
+   "demand": 12,
+   "covered": true,
+   "score": 6.48,
+   "from": [
+    "compatibility calculator"
+   ]
+  },
+  {
+   "query": "customer acquisition cost cac vs lifetime value ltv",
+   "demand": 12,
+   "covered": true,
+   "score": 6.48,
+   "from": [
+    "client acquisition cost cac",
+    "customer acquisition cost cac"
    ]
   }
  ]

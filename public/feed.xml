@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Tue, 01 Dec 2026 05:35:08 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 01:35:24 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>RBI Meets Friday: What a 50 bps Hike Costs a Shop</title>
+    <link>https://tankmetrics.in/news/rbi-meets-friday-what-a-50-bps-hike-costs-a-shop</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/rbi-meets-friday-what-a-50-bps-hike-costs-a-shop</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Small Business</category>
+    <description>The repo rate is 5.50% and economists are split between 25 and 50 basis points on Friday. What half a percentage point does to a shop&#x27;s EMI and margin.</description>
+  </item>
   <item>
     <title>Rocket Shuts Down: A 2-Month Runway, In Numbers</title>
     <link>https://tankmetrics.in/news/rocket-shuts-down-500-mn-round-collapse-runway</link>
@@ -238,14 +246,6 @@
     <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Freelancers undercharge by dividing target income by every working hour. See the one-line formula, a worked example, and the costs a real rate must cover.</description>
-  </item>
-  <item>
-    <title>A2B Sells Majority Stake to Bodhi Tree for $180M</title>
-    <link>https://tankmetrics.in/news/a2b-bodhi-tree-180-million-majority-stake-food-chain</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/a2b-bodhi-tree-180-million-majority-stake-food-chain</guid>
-    <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Funding</category>
-    <description>A 50-year-old Chennai food chain sold a majority stake for $180 million. Here is the arithmetic behind the valuation, and what a small shop can take from it.</description>
   </item>
 </channel>
 </rss>

@@ -2,6 +2,65 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "rbi-meets-friday-what-a-50-bps-hike-costs-a-shop",
+   "title": "RBI Meets Friday: What a 50 bps Hike Costs a Shop",
+   "dek": "The repo rate is 5.50% and economists are split between 25 and 50 basis points on Friday. What half a percentage point does to a shop's EMI and margin.",
+   "category": "Small Business",
+   "date": "2026-12-02",
+   "date_display": "December 2, 2026",
+   "source_name": "CNBC-TV18",
+   "source_url": "https://www.cnbctv18.com/economy/rbi-citizens-mpc-panel-rate-hike-december-4-repo-rate-alpha-article-20045150.htm",
+   "cta": {
+    "text": "Half a percentage point on 10 lakh is 5,000 rupees a year. Put your own loan numbers in.",
+    "href": "/loan-emi-calculator",
+    "label": "Open the Loan EMI Calculator"
+   },
+   "related": [
+    {
+     "slug": "msme-loan-eligibility",
+     "title": "MSME Loan Eligibility: What Banks Check"
+    },
+    {
+     "slug": "working-capital-explained",
+     "title": "How Much Working Capital Your Shop Needs"
+    }
+   ],
+   "body_en": [
+    "<p>The Reserve Bank of India's Monetary Policy Committee meets from December 2 to 4, and the repo rate decision lands on Friday, December 4, at 10 am. The rate is 5.50% today, after a 25 basis point hike in October, the first increase since February 2023. The stance is \"calibrated tightening\", which is central-bank language for this: the next move is more likely up than down.</p>",
+    "<p>Forecasts are split. A CNBC-TV18 panel of five economists voted four to one for a 50 basis point hike to 6%: Sajjid Chinoy of JPMorgan, Soumya Kanti Ghosh of SBI, Samiran Chakraborty of Citi and Sonal Varma of Nomura called for 50 basis points, while Pronab Sen argued for 25. A Moneycontrol poll of economists pointed to 25 basis points, to 5.75%. Most of the CNBC panel see 6% as the peak of this cycle. Nothing is decided until Friday's announcement.</p>",
+    "<h2>Why the RBI is likely to move again</h2>",
+    "<p>Retail inflation crossed the RBI's 6% upper tolerance limit in October. The RBI's own October projections put CPI inflation for 2026-27 at 5.2% and real GDP growth at 7.1%, so the economy is not the problem; prices are. When inflation sits above the band, the RBI raises the price of money to slow borrowing and spending.</p>",
+    "<h2>The 0.5% that shows up in your EMI</h2>",
+    "<p>Fifty basis points is half a percentage point. On a loan of 10 lakh, half a percentage point is 5,000 rupees of extra interest a year; on 40 lakh of debt it is 20,000. The arithmetic is plain: principal times 0.005.</p>",
+    "<p>Take a 10 lakh business loan for five years at 12%. The EMI is about 22,250 rupees a month. If the bank passes on the full 50 basis points and your rate becomes 12.5%, the EMI is about 22,500 rupees, roughly 250 rupees more every month, or about 15,000 rupees across the five years. On a 40 lakh loan the same 50 basis points is about 1,000 rupees a month, about 60,000 rupees over five years.</p>",
+    "<p>Not every loan reprices on Friday. A home loan linked to the repo resets quickly. A business loan priced off the bank's MCLR or base rate moves only when the bank revises that rate, which can take weeks. A fixed-rate loan agreed at signing does not change at all. The real cost is not Friday's headline; it is the reset that follows it.</p>",
+    "<h2>What 5,000 rupees of extra interest costs in sales</h2>",
+    "<p>Interest is paid out of profit, so the useful question is how much extra sale that profit needs. At a 5% net margin, 5,000 rupees of extra interest needs 1,00,000 rupees of extra sales to absorb. At the same margin, the 20,000 rupees on 40 lakh of debt needs 4,00,000 rupees of extra sales. A shop doing 10 lakh of sales a month at a 5% net margin keeps 50,000 rupees; one 50 basis point hike on 40 lakh of debt eats 40% of that.</p>",
+    "<p>Working capital behaves the same way, with one difference: interest is charged on what you actually draw, month by month. A seasonal shop feels less of it in a slow month than in a festival month. If you draw 10 lakh on your cash credit limit through the year, 50 basis points is 5,000 rupees.</p>",
+    "<h2>What to do before Friday</h2>",
+    "<p>Three things are worth doing this week. First, list every loan with its rate type: repo-linked, MCLR-linked or fixed. Only the first two can move. Second, ask your bank what the reset would cost in rupees per month, not in basis points, and check it against the EMI calculator. Third, if you plan to borrow for stock or a new machine next quarter, price the loan at 1% higher than today's quote and see whether the numbers still work; if they only work at today's rate, the plan is too thin.</p>",
+    "<p>Deposits move the other way, and only for new money: a 25 basis point rise on a 10 lakh fixed deposit is about 2,500 rupees a year, and existing deposits keep the rate they were booked at.</p>",
+    "<p>The decision itself is a forecast, not a fact, until Friday at 10 am. What is already true is that money is getting costlier in this cycle: the repo rate has gone from 5.25% to 5.50% since October, and the economists above see 6% as the likely peak. For a shop owner, the number to watch is not the repo rate. It is the monthly interest line in your own books.</p>"
+   ],
+   "body_hinglish": [
+    "<p>RBI ki Monetary Policy Committee 2 se 4 December tak baith rahi hai, aur repo rate ka faisla Friday, 4 December, subah 10 baje aayega. Aaj rate 5.50% hai, October mein 25 basis point badhne ke baad, jo February 2023 ke baad pehla hike tha. Stance \"calibrated tightening\" hai, matlab RBI ka signal saaf hai: agla kadam neeche jaane se zyada upar jaane ka hai.</p>",
+    "<p>Anumaan bante hue nahi, bante-bikhar rahe hain. CNBC-TV18 ke paanch arthshastriyon ke panel ne 4 ke mukable 1 vote se 6% tak 50 basis point hike ka kaha: JPMorgan ke Sajjid Chinoy, SBI ke Soumya Kanti Ghosh, Citi ke Samiran Chakraborty aur Nomura ki Sonal Varma ne 50 basis point, jabki Pronab Sen ne 25 ka paksh liya. Moneycontrol ke ek poll mein arthshastriyon ne 25 basis point, yani 5.75%, ka ishara diya. CNBC panel ke zyadatar log 6% ko is cycle ki chhat maante hain. Friday ki ghoshna tak kuch tay nahi hai.</p>",
+    "<h2>RBI phir kadam kyun badha sakti hai</h2>",
+    "<p>October mein retail mehengai RBI ki 6% upper tolerance limit ke paar chali gayi. RBI ke apne October anumaan 2026-27 ke liye CPI mehengai 5.2% aur asli GDP growth 7.1% dikhate hain, matlab dikkat economy nahi, keemat hai. Jab mehengai band se upar baithti hai, RBI paisa mehnga karti hai taaki udhaar aur kharch dheeme ho.</p>",
+    "<h2>Wahi 0.5% jo aapki EMI mein dikhta hai</h2>",
+    "<p>Pachas basis point matlab aadha percentage point. 10 lakh ke loan par aadha percentage point saal ka 5,000 rupaye extra byaaj hai; 40 lakh ke karz par 20,000 rupaye. Ganit seedha hai: principal guna 0.005.</p>",
+    "<p>Maan lijiye 10 lakh ka business loan paanch saal ke liye 12% par hai. EMI takreeban 22,250 rupaye mahina hai. Agar bank poore 50 basis point pass kare aur aapka rate 12.5% ho jaye, to EMI takreeban 22,500 rupaye ho jaayegi, har mahine kareeb 250 rupaye zyada, ya paanch saal mein kareeb 15,000 rupaye zyada. 40 lakh ke loan par wahi 50 basis point takreeban 1,000 rupaye mahina hai, paanch saal mein kareeb 60,000 rupaye.</p>",
+    "<p>Har loan Friday ko badal nahi jaata. Repo se juda home loan jaldi reset hota hai. Bank ke MCLR ya base rate par tika business loan tab badalta hai jab bank khud apna rate badhaye, jisme hafte lag sakte hain. Jo loan shuru mein fixed rate par tay hua tha, wo bilkul nahi badalta. Asli kharcha Friday ki headline nahi, uske baad aane wala reset hai.</p>",
+    "<h2>5,000 rupaye extra byaaj kitni bikri maangta hai</h2>",
+    "<p>Byaaj munafe se diya jaata hai, isliye asli sawaal ye hai ki us munafe ke liye kitni extra bikri chahiye. 5% net margin par 5,000 rupaye extra byaaj ko absorb karne ke liye 1,00,000 rupaye ki extra bikri chahiye. Usi margin par 40 lakh ke karz ka 20,000 rupaye 4,00,000 rupaye ki extra bikri maangta hai. Mahine ke 10 lakh sales aur 5% net margin wali dukaan 50,000 rupaye rakhti hai; 40 lakh ke karz par ek 50 basis point hike uska 40% kha jaata hai.</p>",
+    "<p>Working capital ka hisaab wahi hai, bas ek farq: byaaj us par lagta hai jo aap mahine-dar-mahine kheenchte hain. Mausmi dukaan ko slow mahine mein kam aur festival mahine mein zyada mehsoos hota hai. Agar saal bhar cash credit limit par 10 lakh kheenchte hain, to 50 basis point 5,000 rupaye hai.</p>",
+    "<h2>Friday se pehle kya karein</h2>",
+    "<p>Is hafte teen kaam karne layak hain. Pehla, har loan ko rate type ke saath likh lein: repo-linked, MCLR-linked ya fixed. Sirf pehle do hil sakte hain. Doosra, bank se poochhein ki reset ka kharcha basis point mein nahi, rupaye per month mein kitna hoga, aur use EMI calculator par milayein. Teesra, agar agle quarter mein stock ya nayi machine ke liye udhaar lene ka plan hai, to loan ko aaj ke quote se 1% zyada par price karein aur dekhein ki hisaab phir bhi ban raha hai; agar sirf aaj ke rate par ban raha hai, to plan patla hai.</p>",
+    "<p>Fixed deposit ka rukh ulta hai, aur sirf naye paise par: 10 lakh ki FD par 25 basis point ka badhawa saal ka kareeb 2,500 rupaye hai, aur purani FD apne book huye rate par hi chalti rehti hai.</p>",
+    "<p>Faisla khud Friday subah 10 baje tak ek anumaan hai, tathya nahi. Jo pehle se sach hai wo ye ki is cycle mein paisa mehnga ho raha hai: October se repo rate 5.25% se 5.50% hua hai, aur upar wale arthshastri 6% ko sambhavit chhat maante hain. Dukaan ke maalik ke liye dekhne wala number repo rate nahi. Wo number aapki apni kitaab mein monthly byaaj ki line hai.</p>"
+   ]
+  },
+  {
    "slug": "rocket-shuts-down-500-mn-round-collapse-runway",
    "title": "Rocket Shuts Down: A 2-Month Runway, In Numbers",
    "dek": "Rocket raised $15 Mn, sought $500 Mn, and now closes on December 31 with a couple of months of runway. The ARR gap and the runway sum, in plain numbers.",
