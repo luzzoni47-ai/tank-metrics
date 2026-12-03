@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Wed, 02 Dec 2026 05:34:52 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 01:34:54 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Govt Paid 78% of Soket AI&#x27;s $27M Round, Mostly in GPUs</title>
+    <link>https://tankmetrics.in/news/soket-ai-27-million-seed-round-government-gpu-subsidy</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/soket-ai-27-million-seed-round-government-gpu-subsidy</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Funding</category>
+    <description>The Centre put $21 million into Soket AI&#x27;s $27 million seed round, nearly 78% of it. Most of that money is GPU time rather than cash. Here is the arithmetic.</description>
+  </item>
   <item>
     <title>RBI Meets Friday: What a 50 bps Hike Costs a Shop</title>
     <link>https://tankmetrics.in/news/rbi-meets-friday-what-a-50-bps-hike-costs-a-shop</link>
@@ -238,14 +246,6 @@
     <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Contribution margin is selling price minus variable cost. See the formula, a ₹500 worked example, and why the ratio matters more than the rupees you keep.</description>
-  </item>
-  <item>
-    <title>India Deep Tech Raised $914M: The Growth Gap</title>
-    <link>https://tankmetrics.in/news/india-deep-tech-funding-914-million-growth-gap-2026</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/india-deep-tech-funding-914-million-growth-gap-2026</guid>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Startup</category>
-    <description>India&#x27;s deep tech startups raised $914 million in 2025, yet they took only 1.6% of the world&#x27;s capital. Here is what that funding gap means for a founder.</description>
   </item>
 </channel>
 </rss>

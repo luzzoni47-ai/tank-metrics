@@ -1,6 +1,6 @@
-# SEO check (local) - 2026-12-02
+# SEO check (local) - 2026-12-03
 
-Pages checked: **250**
+Pages checked: **251**
 All 200: **yes**
 Problems: **0**
 

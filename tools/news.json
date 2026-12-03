@@ -2,6 +2,67 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "soket-ai-27-million-seed-round-government-gpu-subsidy",
+   "title": "Govt Paid 78% of Soket AI's $27M Round, Mostly in GPUs",
+   "dek": "The Centre put $21 million into Soket AI's $27 million seed round, nearly 78% of it. Most of that money is GPU time rather than cash. Here is the arithmetic.",
+   "category": "Funding",
+   "date": "2026-12-03",
+   "date_display": "December 3, 2026",
+   "source_name": "Mint",
+   "source_url": "https://www.livemint.com/companies/start-ups/centre-leads-soket-ai-s-27-million-seed-round-amid-sovereign-ai-push-11796110921353.html",
+   "cta": {
+    "text": "A 249 crore round with 70 crore of cash is a 70 crore round. Put your own burn and runway in.",
+    "href": "/burn-rate-and-runway",
+    "label": "Open the Burn Rate & Runway Calculator"
+   },
+   "related": [
+    {
+     "slug": "burn-rate-runway-guide",
+     "title": "Burn Rate and Runway Explained"
+    },
+    {
+     "slug": "runway-calculator-startups-india",
+     "title": "Runway Calculator for Startups India"
+    }
+   ],
+   "body_en": [
+    "<p>Soket AI, a 20-person startup in Bengaluru, said on Tuesday that it had raised a $27 million seed round, about 249 crore rupees. The lead investor was not a fund. It was the IndiaAI Mission, run by the Ministry of Electronics and IT. The Centre's share is $21 million, or about 195 crore rupees, which Mint puts at nearly 78% of the round. The private cheques came from Bajaj Finance through Finserv Intelligence, Pennant Technologies, Finvolve and India Accelerator, about $6 million in all.</p>",
+    "<p>Along with the money, the company released the open weights of EKA-1, a 26.3-billion-parameter model that it says understands more than 100 Indian and global languages. The model sits on Hugging Face and AIKosh. Anyone can download it.</p>",
+    "<h2>Where the 195 crore actually goes</h2>",
+    "<p>This is the part to read twice. Of the government's $21 million, $17.6 million is computing, $1.8 million is storage, and only $1.6 million is cash. Compute and storage together are about 72% of the whole round.</p>",
+    "<p>So of a \"$27 million\" round, the cash in the bank is roughly $7.6 million: the $6 million from private investors plus $1.6 million from the government. That is about 70 crore rupees. Spread over 20 people, it is 3.5 crore rupees of cash per employee.</p>",
+    "<p>The government did not hand over a cheque for chips either. Under the IndiaAI Mission allocation, Soket gets 1,536 Nvidia H100 GPUs for a year through Yotta, and it says it has used 40% to 50% of that allocation. Entrackr reports that the compute support is currently unpriced and is expected to convert into equity after about a year, at the valuation of that time.</p>",
+    "<h2>The discount, in arithmetic</h2>",
+    "<p>Moneycontrol reports that 55% to 60% of the government's support is structured as an investment, and the rest is a straight grant. The investment converts into equity at the next priced round, at a 25% to 30% discount to that price.</p>",
+    "<p>Take the middle of both ranges: $21 million, with 60% converting and 40% free. The converting part is $12.6 million, call it $13 million. At a 30% discount, every $1 buys shares priced as if it were 70 cents, so $13 million buys about $18 million of shares at the next round's price. The free part is $8.4 million, call it $8 million, which never comes back as equity.</p>",
+    "<p>If the next round prices at $300 million, and the company says it is in talks to raise up to that amount, the discount alone is worth roughly $5 million. That is the cheapest capital a founder in India can raise today. A shop cannot get it.</p>",
+    "<h2>Why a shop should still care</h2>",
+    "<p>Because the output is free to use. Open weights mean the model file can be downloaded and run on hardware you rent, with no licence fee and no per-message bill to a foreign API. A 26-billion-parameter model needs a rented GPU server, not a laptop, so your cost is the machine and the electricity.</p>",
+    "<p>For a shop, the useful part is language. A model that reads and writes Hindi, Marathi, Tamil and 100-odd other languages, at this size, is what makes a WhatsApp order bot or a voice-call summary affordable in a local language. Before this, that work went to an English-first model at a dollar price.</p>",
+    "<p>There is a catch worth naming. Soket is pre-revenue: its FY25 filings show zero revenue and a loss of 61.1 lakh rupees, and a 26-billion-parameter model is mid-size, not frontier. Sarvam AI, another IndiaAI Mission pick, raised $234 million at a $1.5 billion valuation in June. Soket is at the start of that road, not the end of it.</p>",
+    "<h2>What it means for you</h2>",
+    "<p>Three things. First, if you are building a product, the IndiaAI Mission has an outlay of more than 10,300 crore rupees and has selected 12 organisations. It pays in compute, not cash, and that is worth applying for. Second, if you are buying, expect Indian-language AI tools to get cheaper over the next year, because the model layer just became free to copy. Third, and most useful: judge a funding headline by the cash inside it. A 249 crore round holding 70 crore of cash is a 70 crore round with a large gift in kind attached. Your own numbers deserve the same honesty, and that is what the runway calculator is for.</p>"
+   ],
+   "body_hinglish": [
+    "<p>Soket AI, Bengaluru ki 20 logon ki startup, ne Tuesday ko bataya ki usne $27 million ka seed round uthaya hai, lagbhag 249 crore rupaye. Lead investor koi fund nahi tha. Woh IndiaAI Mission tha, jo Ministry of Electronics and IT ke under aata hai. Centre ka hissa $21 million hai, yani lagbhag 195 crore rupaye, aur Mint ke mutabik yeh round ka takriban 78% hai. Private paisa Bajaj Finance ki taraf se Finserv Intelligence, Pennant Technologies, Finvolve aur India Accelerator se aaya, kul milakar lagbhag $6 million.</p>",
+    "<p>Paisa ke saath company ne EKA-1 ke open weights bhi release kiye. Yeh 26.3 billion parameter ka model hai, aur company kehti hai ki yeh 100 se zyada Indian aur global bhashayein samajhta hai. Model Hugging Face aur AIKosh par hai. Koi bhi download kar sakta hai.</p>",
+    "<h2>195 crore asal mein kahan jaata hai</h2>",
+    "<p>Yeh hissa do baar padhne layak hai. Government ke $21 million mein se $17.6 million computing hai, $1.8 million storage hai, aur sirf $1.6 million cash hai. Compute aur storage milkar poore round ka lagbhag 72% hain.</p>",
+    "<p>Yani \"$27 million\" ke round mein bank mein cash sirf lagbhag $7.6 million hai: private investors ke $6 million aur government ke $1.6 million. Yeh lagbhag 70 crore rupaye banta hai. 20 logon par baantein to per employee 3.5 crore rupaye cash.</p>",
+    "<p>Government ne chips ka cheque bhi nahi diya. IndiaAI Mission allocation ke under Soket ko Yotta ke through ek saal ke liye 1,536 Nvidia H100 GPU milte hain, aur company kehti hai ki usne 40% se 50% allocation use kar liya hai. Entrackr ke mutabik compute support abhi unpriced hai aur lagbhag ek saal baad us waqt ki valuation par equity mein convert hoga.</p>",
+    "<h2>Discount ka hisaab</h2>",
+    "<p>Moneycontrol ke mutabik government support ka 55% se 60% investment ki tarah structured hai, aur baaki seedha grant hai. Investment agle priced round par equity mein convert hota hai, us price se 25% se 30% discount par.</p>",
+    "<p>Dono ranges ka beech lein: $21 million, jisme 60% convert hoga aur 40% free. Convert hone wala hissa $12.6 million, yani lagbhag $13 million. 30% discount par har $1 aise shares kharidta hai jaise price 70 paise ho, to $13 million agle round ke price par lagbhag $18 million ke shares dega. Free hissa $8.4 million, yani lagbhag $8 million, jo equity ki tarah kabhi wapas nahi aayega.</p>",
+    "<p>Agar agla round $300 million par price hota hai, aur company kehti hai ki woh utna tak raise karne ki baat kar rahi hai, to sirf discount ki value lagbhag $5 million hai. Yeh India mein founder ke liye sabse sasta capital hai. Dukaan ko yeh nahi milta.</p>",
+    "<h2>Dukaandar ko phir bhi kyun farak padta hai</h2>",
+    "<p>Kyunki output use karna free hai. Open weights ka matlab hai ki model file download karke kisi bhi kiraye ke hardware par chalayi ja sakti hai, na licence fee, na kisi videshi API ko per message bill. 26 billion parameter ka model laptop par nahi, kiraye ke GPU server par chalta hai, to aapki cost machine aur bijli hai.</p>",
+    "<p>Dukaan ke liye asli fayda bhasha hai. Hindi, Marathi, Tamil aur 100 se zyada bhashayein padhne likhne wala model, is size par, hi WhatsApp order bot ya voice call summary ko local bhasha mein affordable banata hai. Pehle yeh kaam English-first model ko dollar price par karna padta tha.</p>",
+    "<p>Ek catch bhi hai. Soket pre-revenue hai: FY25 filings mein zero revenue aur 61.1 lakh rupaye ka loss hai, aur 26 billion parameter ka model mid-size hai, frontier nahi. Sarvam AI, IndiaAI Mission ki doosri pick, ne June mein $1.5 billion valuation par $234 million uthaye the. Soket us raste ki shuruaat par hai, anth par nahi.</p>",
+    "<h2>Aapke liye iska matlab</h2>",
+    "<p>Teen baatein. Pehli, agar aap product bana rahe hain, to IndiaAI Mission ka outlay 10,300 crore rupaye se zyada hai aur usne 12 organisations chune hain. Woh cash nahi, compute deta hai, aur uske liye apply karna worth hai. Doosri, agar aap kharid rahe hain, to agle saal Indian-language AI tools saste honge, kyunki model layer ab copy karne ke liye free ho gaya hai. Teesri, aur sabse kaam ki: funding headline ko andar ke cash se judge karein. 70 crore cash wala 249 crore ka round asal mein 70 crore ka round hai, jiske saath bada in-kind gift hai. Aapke apne numbers bhi isi imaandari ke haqdaar hain, aur runway calculator isi ke liye hai.</p>"
+   ]
+  },
+  {
    "slug": "rbi-meets-friday-what-a-50-bps-hike-costs-a-shop",
    "title": "RBI Meets Friday: What a 50 bps Hike Costs a Shop",
    "dek": "The repo rate is 5.50% and economists are split between 25 and 50 basis points on Friday. What half a percentage point does to a shop's EMI and margin.",

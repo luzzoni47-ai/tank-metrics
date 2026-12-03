@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T03:32:57Z",
+ "generated": "2026-12-03T01:32:31Z",
  "seed_count": 149,
- "suggestion_count": 1046,
+ "suggestion_count": 1045,
  "keywords": [
   {
    "query": "fd calculator sbi",
@@ -1208,6 +1208,15 @@
    ]
   },
   {
+   "query": "lucky number calculator",
+   "demand": 13,
+   "covered": true,
+   "score": 8.97,
+   "from": [
+    "lucky number calculator"
+   ]
+  },
+  {
    "query": "market share calculator",
    "demand": 13,
    "covered": true,
@@ -1368,15 +1377,6 @@
    "score": 8.97,
    "from": [
     "rent vs buy calculator"
-   ]
-  },
-  {
-   "query": "rental yield",
-   "demand": 13,
-   "covered": true,
-   "score": 8.97,
-   "from": [
-    "rental yield"
    ]
   },
   {
@@ -1587,7 +1587,7 @@
    ]
   },
   {
-   "query": "break even point meaning",
+   "query": "break even point formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1938,15 +1938,6 @@
    ]
   },
   {
-   "query": "lucky number calculator in tamil",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "lucky number calculator"
-   ]
-  },
-  {
    "query": "market share calculator online",
    "demand": 12,
    "covered": true,
@@ -2070,6 +2061,15 @@
    "score": 8.28,
    "from": [
     "rent vs buy calculator"
+   ]
+  },
+  {
+   "query": "rental yield",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "rental yield"
    ]
   },
   {
@@ -2254,7 +2254,7 @@
    ]
   },
   {
-   "query": "age calculator by year",
+   "query": "age calculator online",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2290,7 +2290,7 @@
    ]
   },
   {
-   "query": "break even point formula",
+   "query": "break even point meaning",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2524,7 +2524,7 @@
    ]
   },
   {
-   "query": "gst calculator formula",
+   "query": "gst calculator india",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2596,7 +2596,7 @@
    ]
   },
   {
-   "query": "lucky number calculator numerology",
+   "query": "lucky number calculator in tamil",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -3011,15 +3011,6 @@
    ]
   },
   {
-   "query": "lucky number calculator by date of birth",
-   "demand": 13,
-   "covered": true,
-   "score": 7.02,
-   "from": [
-    "lucky number calculator"
-   ]
-  },
-  {
    "query": "pre money and post money valuation",
    "demand": 13,
    "covered": true,
@@ -3035,6 +3026,15 @@
    "score": 7.02,
    "from": [
     "runway"
+   ]
+  },
+  {
+   "query": "age calculator by year",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "age calculator"
    ]
   },
   {
@@ -3274,7 +3274,7 @@
    ]
   },
   {
-   "query": "gst calculator cgst sgst",
+   "query": "gst calculator formula",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3346,7 +3346,7 @@
    ]
   },
   {
-   "query": "lucky number calculator by name",
+   "query": "lucky number calculator numerology",
    "demand": 10,
    "covered": true,
    "score": 6.9,
