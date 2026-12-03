@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Thu, 03 Dec 2026 01:34:54 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 03:35:36 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Govt Paid 78% of Soket AI&#x27;s $27M Round, Mostly in GPUs</title>
@@ -14,6 +14,14 @@
     <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     <category>Funding</category>
     <description>The Centre put $21 million into Soket AI&#x27;s $27 million seed round, nearly 78% of it. Most of that money is GPU time rather than cash. Here is the arithmetic.</description>
+  </item>
+  <item>
+    <title>Gross Margin: What Each Sale Really Keeps</title>
+    <link>https://tankmetrics.in/gross-margin-explained</link>
+    <guid isPermaLink="true">https://tankmetrics.in/gross-margin-explained</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>Gross margin shows what a sale leaves after the product cost. Learn what belongs in COGS, real Indian benchmarks, common mistakes and five ways to lift it.</description>
   </item>
   <item>
     <title>RBI Meets Friday: What a 50 bps Hike Costs a Shop</title>
@@ -238,14 +246,6 @@
     <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Festive retail is set to hit Rs 1.55 lakh crore, up 29%, but the average basket fell 1.5%. Here is what more, smaller orders mean for a small shop&#x27;s margins.</description>
-  </item>
-  <item>
-    <title>Contribution Margin: What Each Sale Adds</title>
-    <link>https://tankmetrics.in/contribution-margin-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/contribution-margin-explained</guid>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Contribution margin is selling price minus variable cost. See the formula, a ₹500 worked example, and why the ratio matters more than the rupees you keep.</description>
   </item>
 </channel>
 </rss>

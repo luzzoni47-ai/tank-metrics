@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-03T01:32:31Z",
+ "generated": "2026-12-03T03:31:38Z",
  "seed_count": 149,
- "suggestion_count": 1045,
+ "suggestion_count": 1046,
  "keywords": [
   {
    "query": "fd calculator sbi",
@@ -1181,7 +1181,7 @@
    ]
   },
   {
-   "query": "loan emi calculator",
+   "query": "loan emi calculator sbi",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1911,7 +1911,7 @@
    ]
   },
   {
-   "query": "loan emi calculator sbi",
+   "query": "loan emi calculator online",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2254,7 +2254,7 @@
    ]
   },
   {
-   "query": "age calculator online",
+   "query": "age calculator by year",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2578,7 +2578,7 @@
    ]
   },
   {
-   "query": "loan emi calculator online",
+   "query": "loan emi calculator car",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -3029,15 +3029,6 @@
    ]
   },
   {
-   "query": "age calculator by year",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "age calculator"
-   ]
-  },
-  {
    "query": "bid ask calculator",
    "demand": 10,
    "covered": true,
@@ -3319,7 +3310,7 @@
    ]
   },
   {
-   "query": "loan emi calculator car",
+   "query": "loan emi calculator monthly",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3622,6 +3613,16 @@
    "score": 6.48,
    "from": [
     "compatibility calculator"
+   ]
+  },
+  {
+   "query": "customer acquisition cost cac vs lifetime value ltv",
+   "demand": 12,
+   "covered": true,
+   "score": 6.48,
+   "from": [
+    "client acquisition cost cac",
+    "customer acquisition cost cac"
    ]
   }
  ]
