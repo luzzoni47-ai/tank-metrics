@@ -3,11 +3,6 @@
  "pages_with_a_near_duplicate": 0,
  "worst_pairs": [
   {
-   "overlap": 0.056,
-   "a": "/rashi-moon-sign-calculator",
-   "b": "/zodiac-sign-calculator"
-  },
-  {
    "overlap": 0.055,
    "a": "/nps-calculator",
    "b": "/sip-calculator"
@@ -39,11 +34,6 @@
   },
   {
    "overlap": 0.05,
-   "a": "/age-calculator",
-   "b": "/rashi-moon-sign-calculator"
-  },
-  {
-   "overlap": 0.05,
    "a": "/return-on-capital-employed",
    "b": "/return-on-investment-roi"
   },
@@ -51,27 +41,9 @@
    "overlap": 0.049,
    "a": "/age-calculator",
    "b": "/lucky-number-calculator"
-  },
-  {
-   "overlap": 0.049,
-   "a": "/age-calculator",
-   "b": "/zodiac-sign-calculator"
-  },
-  {
-   "overlap": 0.047,
-   "a": "/home-loan-emi-calculator",
-   "b": "/loan-emi-calculator"
   }
  ],
  "worst_pages": [
-  {
-   "page": "/rashi-moon-sign-calculator",
-   "closest_overlap": 0.056
-  },
-  {
-   "page": "/zodiac-sign-calculator",
-   "closest_overlap": 0.056
-  },
   {
    "page": "/nps-calculator",
    "closest_overlap": 0.055
@@ -102,14 +74,6 @@
   },
   {
    "page": "/ebitda-multiple",
-   "closest_overlap": 0.05
-  },
-  {
-   "page": "/revenue-multiple",
-   "closest_overlap": 0.05
-  },
-  {
-   "page": "/lucky-number-calculator",
    "closest_overlap": 0.05
   }
  ],

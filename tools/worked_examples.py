@@ -86,7 +86,7 @@ OVERRIDES: dict[str, dict[str, str]] = {
     "babyname": {"name": "Aarav"},
     "numerology": {"name": "Aarav", "dob": "2019-08-14"},
     "agefun": {"dob": "1995-06-15"},
-    "zodiac": {"dob": "1995-06-15"},
+    "zodiac": {"dob": "1992-11-30"},
     "rashi": {"dob": "1995-06-15"},
     "luckynumber": {"dob": "1995-06-15"},
     "daysbetween": {"start": "2026-04-01", "end": "2026-10-21"},

@@ -129,6 +129,13 @@ def faqs(c: dict) -> list[tuple[str, str]]:
     tool-specific line. Questions that only restated the guide's own mistakes
     and when-to-use sections are gone — they repeated the page, not answered it.
     """
+    # A hand-written guide may carry its own FAQ. The four generated frames are
+    # identical on every page with the same inputs, so two tools that share one
+    # field (both date-of-birth tools, say) ship word-for-word the same Q&A and
+    # read as duplicates. An authored list replaces the frames for that page.
+    override = GUIDES["calcs"].get(c["id"], {}).get("faq")
+    if override:
+        return [(str(q), str(a)) for q, a in override]
     name = c["name"]
     d = re.sub(r"\s+", " ", c["desc"]).strip()
     labels = [i["l"] for i in c["inputs"]]

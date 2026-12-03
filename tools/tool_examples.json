@@ -1741,9 +1741,9 @@
       }
     ],
     "intro": "A realistic Love Calculator example, filled in below.",
-    "outro": "Love Calculator settles it with The tool concatenates name1 and name2 in the order typed, lowercases the result, deletes every character outside a to z, then walks the remaining string with an index i starting at 0. Edit any input above.",
+    "outro": "Love Calculator settles it with Let s be Your Name followed by Their Name, lowercased, with every non-letter removed and no separator between them. Edit any input above.",
     "hi_intro": "Ek realistic Love Calculator example, neeche bhara hua.",
-    "hi_outro": "Love Calculator ka formula: Tool name1 aur name2 ko type kiye gaye order mein jodta hai, lowercase karta hai, a se z ke bahar sab kuch hata deta hai, phir bachi hui string par index i ko 0 se shuru karke chalta hai. Koi bhi field badlo."
+    "hi_outro": "Love Calculator ka formula: Maan lo s = Your Name ke baad Their Name, lowercase, bina kisi non-letter ke aur dono ke beech koi separator nahi. Koi bhi field badlo."
   },
   "numerology": {
     "inputs": {
@@ -1763,18 +1763,18 @@
   },
   "zodiac": {
     "inputs": {
-      "Date of Birth": "1995-06-15"
+      "Date of Birth": "1992-11-30"
     },
     "rows": [
       {
         "l": "Zodiac Sign",
-        "v": "Gemini"
+        "v": "Sagittarius"
       }
     ],
     "intro": "A realistic Zodiac Sign Calculator example, filled in below.",
-    "outro": "Zodiac Sign Calculator settles it with Each sign owns a fixed band of the calendar. Edit any input above.",
+    "outro": "Zodiac Sign Calculator settles it with Each sign owns a fixed band of the calendar, and the tool tests the month and day from the Date of Birth field against them in order. Edit any input above.",
     "hi_intro": "Ek realistic Zodiac Sign Calculator example, neeche bhara hua.",
-    "hi_outro": "Zodiac Sign Calculator ka formula: Har sign ka calendar me ek fixed band hai. Koi bhi field badlo."
+    "hi_outro": "Zodiac Sign Calculator ka formula: Har sign ka calendar me ek fixed band hai, aur tool Date of Birth ke mahine aur din ko order me in boundaries se test karta hai. Koi bhi field badlo."
   },
   "rashi": {
     "inputs": {
@@ -1787,9 +1787,9 @@
       }
     ],
     "intro": "A realistic Rashi (Moon Sign) Calculator example, filled in below.",
-    "outro": "Rashi (Moon Sign) Calculator settles it with The moon completes the zodiac in about 27.3 days, so it spends roughly 2.25 days in each of the twelve rashis. Edit any input above.",
+    "outro": "Rashi (Moon Sign) Calculator settles it with The tool reads the day of the month from the Date of Birth field and steps through the twelve rashis in order, Mesha first and Meena last, returning the one that day lands on as Approximate Rashi. Edit any input above.",
     "hi_intro": "Ek realistic Rashi (Moon Sign) Calculator example, neeche bhara hua.",
-    "hi_outro": "Rashi (Moon Sign) Calculator ka formula: Chaand poora zodiac lagbhag 27.3 din me tay karta hai, yaani har rashi me takreeban 2.25 din. Koi bhi field badlo."
+    "hi_outro": "Rashi (Moon Sign) Calculator ka formula: Tool aapki Date of Birth se mahine ka din padhta hai aur twelve rashi ko order me, Mesha pehle aur Meena aakhir, ginta hua wahi rashi lauta deta hai jis din par wo padta hai, output Approximate Rashi. Koi bhi field badlo."
   },
   "babyname": {
     "inputs": {
@@ -1833,9 +1833,9 @@
       }
     ],
     "intro": "A realistic Compatibility Calculator example, filled in below.",
-    "outro": "Compatibility Calculator settles it with The calculator lowercases name1 and name2, strips every character that is not a to z, and concatenates the two into one string with no space between them. Edit any input above.",
+    "outro": "Compatibility Calculator settles it with Both fields arrive as name1 and name2. Edit any input above.",
     "hi_intro": "Ek realistic Compatibility Calculator example, neeche bhara hua.",
-    "hi_outro": "Compatibility Calculator ka formula: Calculator name1 aur name2 ko lowercase karta hai, a se z ke alawa har character hata deta hai, aur dono ko bina space ke ek string mein jod deta hai. Koi bhi field badlo."
+    "hi_outro": "Compatibility Calculator ka formula: Dono fields name1 aur name2 ke roop mein aate hain. Koi bhi field badlo."
   },
   "daysbetween": {
     "inputs": {
