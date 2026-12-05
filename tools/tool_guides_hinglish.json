@@ -1094,17 +1094,17 @@
    ]
   },
   "nps": {
-   "what": "NPS yaani National Pension Scheme, sarkar ka PFRDA ke through chalaya gaya retirement account hai. Aap har saal paisa daalte ho, wo aapke chune equity aur debt funds me invest hota hai, aur 60 saal se pehle nikal nahi sakte. Return fixed nahi hai - funds par depend karta hai. Calculator aapki monthly contribution, umar aur maan liye gaye return se 60 par corpus project karta hai, taaki pata chale ki aaj ki saving se wahi retirement milega ya nahi.",
-   "formula": "Corpus = Monthly Contribution x [((1 + r)^n - 1) / r] x (1 + r), jahan r monthly rate (annual / 12) aur n 60 tak ke mahine. Iske upar employer ka basic ka 14% (Section 80CCD(2)) aur 80CCD(1B) ke tahat extra 50,000 rupaye ki deduction judti hai.",
+   "what": "NPS yaani National Pension Scheme, PFRDA ke through chalne wala sarkar ka market-linked retirement account hai. Ye calculator ek hi sawaal ka jawab deta hai: diye gaye monthly contribution, maane gaye return aur 60 tak bache saalon par corpus kitna banega? Wo sirf teen input se project karta hai - har mahine ka paisa, return assumption aur bache saal - aur NPS account ki baaki cheezein, jaise 80CCD deductions, employer ka hissa aur 60 par khareedni padne wali annuity, sab ignore karta hai. Ise arithmetic baseline maano, phir 40% annuity wale hisse aur apne EPF ya PPF pot ko jodkar dekho ki monthly amount kaafi hai ya nahi.",
+   "formula": "Corpus = monthly x [((1 + r)^n - 1) / r] x (1 + r), jahan r = rate / 1200 (monthly rate) aur n = 12 x years. Aakhir wala (1 + r) har contribution ko mahine ke shuru me invest maanta hai. Projection corpus par ruk jaata hai: 60 par rules ke hisaab se kam se kam 40% corpus se annuity kharidni padti hai, isliye withdraw karne wala lump sum dikhaye figure ka lagbhag 60% hota hai, aur annuity ki pension us waqt milne wali rate par depend karti hai.",
    "when": [
-    "Aap salaried ho aur jaanna chahte ho ki 80CCD(1B) ki extra 50,000 rupaye deduction ki asli value kitni hai.",
-    "NPS aur PPF me choose kar rahe ho aur dono ka corpus saath dekhna chahte ho.",
-    "Aap dekhna chahte ho ki 10 saal late start karne par kya hota hai - jawab usually brutal hota hai."
+    "Aap salaried ho, EPF hai, aur jaanna chahte ho ki 80CCD(1B) ki extra 50,000 rupaye deduction ke liye NPS jodne se 60 ka corpus itna badhta hai ki lagane layak ho.",
+    "Retirement goal ke liye NPS Tier-I ko PPF ya ELSS se compare kar rahe ho aur 60 par lock corpus chahiye.",
+    "Dekhna chahte ho ki wahi monthly amount 10 saal late shuru karne par corpus ko kitna girata hai - shortfall hi aaj shuru karne ki wajah hai."
    ],
    "mistakes": [
-    "Calculator ka return guaranteed maan lena. NPS equity funds upar-neeche hote hain; 10% planning number hai, promise nahi.",
-    "Ye bhoolna ki 60 par corpus ka 40% annuity kharidna padta hai. Withdraw karne wala lump sum dikhaye corpus se kam hai.",
-    "NPS ko sirf tax par ELSS se compare karna. NPS paisa 60 tak lock karta hai; ELSS 3 saal me khulta hai."
+    "Corpus ko kharch karne layak paisa maan lena. 60 par kam se kam 40% se annuity kharidni padti hai; sirf bacha 60% lump sum hai, isliye 38 lakh ka corpus asal me lagbhag 23 lakh hota hai.",
+    "Har saal 10% maan lena. NPS market-linked hai aur active choice me equity 75% tak capped hai, isliye ek kharab decade projection se kam de sakta hai, aur 60 par annuity rate alag unknown hai.",
+    "80CCD(1B) ki 50,000 rupaye deduction ko double count karna. Ye 1.5 lakh 80C cap ke upar hai, par ye tax break hai, extra contribution nahi - jab tak aap zyada invest nahi karte, corpus nahi badhta."
    ]
   },
   "numerology": {
@@ -1451,17 +1451,17 @@
    "hi_outro": "Yahan kuch compound nahi hota: ₹50,000 ka charge original ₹1,00,000 ka 10% hai, har saal wahi dohraata hai. Koi bhi field badlo."
   },
   "sip": {
-   "what": "SIP matlab har mahine ek fixed amount mutual fund me daalna. Calculator ka poora point compounding hai: 10,000 rupaye mahina 20 saal 12% par 24 lakh ka contribution nahi, lagbhag 99 lakh banta hai, aur usme se teen-chauthai wo growth hai jo aapne kabhi jama hi nahi ki. Calculator aapka paisa aur growth alag dikhata hai, aur yahi number logon ko SIP shuru karwata hai.",
-   "formula": "Future Value = P x [((1 + i)^n - 1) / i] x (1 + i), jahan P monthly amount, i monthly rate (annual / 12 / 100) aur n instalments. Contribution = P x n; Growth = Future Value - Contribution.",
+   "what": "SIP matlab har mahine mutual fund me ek fixed amount daalna, aur ye calculator iska ek hi sawaal hal karta hai: ek steady monthly instalment, maane gaye return aur chune gaye horizon par pot kitna banta hai, aur usme se kitna paisa aapne asal me daala? Total se zyada split matter karta hai. 10,000 rupaye ki SIP 10 saal 12% par lagbhag 12 lakh contribution aur 23 lakh ke aas-paas value dikhati hai, aur ye 11 lakh ka gap wahi compounding hai jo calculator saaf dikhata hai. Ise goal size karne ya bada monthly amount lene layak hai ya nahi, ye test karne ke liye use karo.",
+   "formula": "Future Value = P x [((1 + i)^n - 1) / i] x (1 + i), jahan P = monthly, i = rate / 1200 aur n = 12 x years. Contribution = P x n aur Growth = Future Value - Contribution. Aakhir wala (1 + i) maanta hai ki har instalment mahine ke shuru me invest hui; month-end par debit hone wali SIP thoda kam deti hai. Formula return ko constant rakhta hai, isliye kharab decade nahi dikha sakta.",
    "when": [
-    "Aap SIP 5,000 rupaye badhane ka soch rahe ho aur 20 saal ka farak dekhna chahte ho.",
-    "Aapko jaanna hai ki jo afford kar sakte ho usse goal kitne saal me pura hoga.",
-    "10% aur 12% fund me choose kar rahe ho aur dekhna chahte ho ki risk ke layak gap hai ya nahi."
+    "Kisi goal - bachche ki fees ya ghar ke down payment - ke liye monthly amount fix kar rahe ho aur 10, 15, 20 saal ki value ek assumed return par chahiye.",
+    "SIP ko har saal step up karne ka soch rahe ho aur flat instalment ka figure baseline ke roop me chahiye.",
+    "Do funds ke long-run average me lagbhag 2% ka farak hai aur choose karne se pehle apne horizon par rupee ka gap dekhna chahte ho."
    ],
    "mistakes": [
-    "Fund ke pichhle saal ke return ko assumption bana lena. SIP long-run average par plan hoti hai, pichhle saal ke best par nahi.",
-    "Girte market me SIP band kar dena - aur yahi waqt hai jab har rupee par sabse zyada units milte hain.",
-    "Expense ratio ignore karna. 1% zyada ratio 20 saal ke corpus ka lagbhag dasva hissa kha jata hai."
+    "Poore period ke liye ek hi constant return daalna. Calculator kharab pehla decade nahi dikha sakta, aur SIP me returns ka order ye badal deta hai ki bechte waqt asal me kitna milega.",
+    "Aakhir wale (1 + i) ko extra growth samajhna. Wo sirf maanta hai ki har instalment mahine ke shuru me invest hui; asli SIP fixed date par debit hoti hai, isliye sach thoda kam hota hai.",
+    "Final value ko lump sum ke CAGR se compare karna. SIP ka paisa average me kam samay invest rehta hai, isliye like-for-like comparison ke liye XIRR chahiye, end value ka growth rate nahi."
    ]
   },
   "stampduty": {

@@ -3,11 +3,6 @@
  "pages_with_a_near_duplicate": 0,
  "worst_pairs": [
   {
-   "overlap": 0.055,
-   "a": "/nps-calculator",
-   "b": "/sip-calculator"
-  },
-  {
    "overlap": 0.054,
    "a": "/cac-payback-period",
    "b": "/franchise-store-roi"
@@ -31,27 +26,9 @@
    "overlap": 0.05,
    "a": "/lucky-number-calculator",
    "b": "/numerology-calculator"
-  },
-  {
-   "overlap": 0.05,
-   "a": "/return-on-capital-employed",
-   "b": "/return-on-investment-roi"
-  },
-  {
-   "overlap": 0.049,
-   "a": "/age-calculator",
-   "b": "/lucky-number-calculator"
   }
  ],
  "worst_pages": [
-  {
-   "page": "/nps-calculator",
-   "closest_overlap": 0.055
-  },
-  {
-   "page": "/sip-calculator",
-   "closest_overlap": 0.055
-  },
   {
    "page": "/cac-payback-period",
    "closest_overlap": 0.054
@@ -71,10 +48,6 @@
   {
    "page": "/return-on-investment-roi",
    "closest_overlap": 0.052
-  },
-  {
-   "page": "/ebitda-multiple",
-   "closest_overlap": 0.05
   }
  ],
  "median_overlap": 0.04
