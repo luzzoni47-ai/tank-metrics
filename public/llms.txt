@@ -132,6 +132,7 @@ Every page below is a working calculator with a worked example, a formula and th
 - [Coffee Shop Profit Margin: What You Keep](https://tankmetrics.in/coffee-shop-profit-margin)
 - [COGS Calculator India - Cost of Goods Sold](https://tankmetrics.in/cogs-calculator-india)
 - [Contribution Margin: What Each Sale Adds](https://tankmetrics.in/contribution-margin-explained)
+- [CPM vs CPC: The Real Cost of a Click](https://tankmetrics.in/cpm-vs-cpc-explained)
 - [CTC vs In-Hand Salary: What You Really Get](https://tankmetrics.in/ctc-vs-in-hand-salary)
 - [What a Dark Store Franchise Really Earns](https://tankmetrics.in/dark-store-franchise-roi-explained)
 - [Dilution Calculator for Founders - How Much You Lose?](https://tankmetrics.in/dilution-calculator-founders)

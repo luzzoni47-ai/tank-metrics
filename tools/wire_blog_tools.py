@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-cpm-vs-cpc-explained": [
+        ("/cpm-to-cpc-converter", "CPM to CPC Converter",
+         "put your own CPM and click-through rate in to see what each click really costs"),
+        ("/return-on-ad-spend-roas", "Return on Ad Spend (ROAS)",
+         "check what each rupee of ad spend brings back once the clicks turn into orders"),
+    ],
     "blog-gross-margin-explained": [
         ("/gross-profit-and-margin", "Gross Profit & Margin",
          "put your own revenue and cost of goods sold in to get the gross margin this post explains"),

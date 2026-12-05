@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T01:31:48Z",
+ "generated": "2026-12-05T03:32:17Z",
  "seed_count": 149,
  "suggestion_count": 1049,
  "keywords": [
@@ -1675,6 +1675,15 @@
    "score": 8.28,
    "from": [
     "rashi moon sign calculator"
+   ]
+  },
+  {
+   "query": "cash conversion cycle formula",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "cash conversion cycle"
    ]
   },
   {
@@ -3614,15 +3623,6 @@
    "score": 6.9,
    "from": [
     "working capital"
-   ]
-  },
-  {
-   "query": "zodiac sign calculator tamil",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "zodiac sign calculator"
    ]
   }
  ]

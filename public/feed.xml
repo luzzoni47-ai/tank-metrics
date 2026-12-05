@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Sat, 05 Dec 2026 01:33:19 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 03:33:58 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Why 94 of 100 New Indian Startups Aren&#x27;t Profitable</title>
@@ -14,6 +14,14 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <category>Startups</category>
     <description>The ICRIER and Prosus study tracked a decade of Indian tech startups. Only 6% make a profit, and the way the money is counted changes the story for a shop.</description>
+  </item>
+  <item>
+    <title>CPM vs CPC: The Real Cost of a Click</title>
+    <link>https://tankmetrics.in/cpm-vs-cpc-explained</link>
+    <guid isPermaLink="true">https://tankmetrics.in/cpm-vs-cpc-explained</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>CPM prices a thousand ad impressions and CPC prices one click. See how the two connect, why a cheap click can cost more, and which number to watch first.</description>
   </item>
   <item>
     <title>Govt Paid 78% of Soket AI&#x27;s $27M Round, Mostly in GPUs</title>
@@ -238,14 +246,6 @@
     <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Employee productivity rate explained: the formula, a worked example from a small Indian workshop, and how to compare output per employee fairly every month.</description>
-  </item>
-  <item>
-    <title>Henfruit Raises $15 Million: A ₹7 Egg, ₹350 Crore Brand</title>
-    <link>https://tankmetrics.in/news/henfruit-15-million-series-a-egg-brand-maths</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/henfruit-15-million-series-a-egg-brand-maths</guid>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Funding</category>
-    <description>Egg brand Henfruit took its first outside money in 12 years. The unit maths behind it: ₹350 crore of sales, four crore eggs a month, and about ₹7 an egg.</description>
   </item>
 </channel>
 </rss>
