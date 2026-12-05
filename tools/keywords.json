@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-03T03:31:38Z",
+ "generated": "2026-12-05T01:31:48Z",
  "seed_count": 149,
- "suggestion_count": 1046,
+ "suggestion_count": 1049,
  "keywords": [
   {
    "query": "fd calculator sbi",
@@ -400,7 +400,16 @@
    ]
   },
   {
-   "query": "rental yield in bangalore",
+   "query": "marketplace fees facebook",
+   "demand": 7,
+   "covered": false,
+   "score": 12.88,
+   "from": [
+    "marketplace fees"
+   ]
+  },
+  {
+   "query": "rental yield in dubai",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -409,7 +418,7 @@
    ]
   },
   {
-   "query": "roi calculator personal loan",
+   "query": "roi calculator for personal loan",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -550,12 +559,31 @@
    ]
   },
   {
+   "query": "landed cost calculator",
+   "demand": 16,
+   "covered": true,
+   "score": 11.04,
+   "from": [
+    "landed cost",
+    "landed cost calculator"
+   ]
+  },
+  {
    "query": "landed cost in odoo",
    "demand": 6,
    "covered": false,
    "score": 11.04,
    "from": [
     "landed cost"
+   ]
+  },
+  {
+   "query": "marketplace fees roblox",
+   "demand": 6,
+   "covered": false,
+   "score": 11.04,
+   "from": [
+    "marketplace fees"
    ]
   },
   {
@@ -578,6 +606,15 @@
    ]
   },
   {
+   "query": "property valuation online maharashtra",
+   "demand": 6,
+   "covered": false,
+   "score": 11.04,
+   "from": [
+    "property valuation"
+   ]
+  },
+  {
    "query": "rental yield calculator",
    "demand": 16,
    "covered": true,
@@ -588,7 +625,7 @@
    ]
   },
   {
-   "query": "rental yield in dubai",
+   "query": "rental yield in bangalore",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -757,12 +794,21 @@
    ]
   },
   {
-   "query": "landed cost in odoo 19",
+   "query": "landed cost in d365",
    "demand": 5,
    "covered": false,
    "score": 9.2,
    "from": [
     "landed cost"
+   ]
+  },
+  {
+   "query": "marketplace fees depop",
+   "demand": 5,
+   "covered": false,
+   "score": 9.2,
+   "from": [
+    "marketplace fees"
    ]
   },
   {
@@ -781,15 +827,6 @@
    "score": 9.2,
    "from": [
     "pre money post money"
-   ]
-  },
-  {
-   "query": "property valuation bangalore",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "property valuation"
    ]
   },
   {
@@ -1118,7 +1155,7 @@
    ]
   },
   {
-   "query": "home loan emi calculator",
+   "query": "home loan emi calculator sbi",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1163,15 +1200,6 @@
    ]
   },
   {
-   "query": "landed cost calculator",
-   "demand": 13,
-   "covered": true,
-   "score": 8.97,
-   "from": [
-    "landed cost calculator"
-   ]
-  },
-  {
    "query": "landed cost meaning",
    "demand": 13,
    "covered": true,
@@ -1181,7 +1209,7 @@
    ]
   },
   {
-   "query": "loan emi calculator sbi",
+   "query": "loan emi calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1650,15 +1678,6 @@
    ]
   },
   {
-   "query": "cash conversion cycle formula",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "cash conversion cycle"
-   ]
-  },
-  {
    "query": "churn rate meaning",
    "demand": 12,
    "covered": true,
@@ -1839,7 +1858,7 @@
    ]
   },
   {
-   "query": "gratuity calculator india",
+   "query": "gratuity calculator for private employees",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1866,7 +1885,7 @@
    ]
   },
   {
-   "query": "home loan emi calculator sbi",
+   "query": "home loan emi calculator hdfc",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1911,7 +1930,7 @@
    ]
   },
   {
-   "query": "loan emi calculator online",
+   "query": "loan emi calculator sbi",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2073,7 +2092,7 @@
    ]
   },
   {
-   "query": "return on investment roi meaning",
+   "query": "return on investment roi formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2254,7 +2273,7 @@
    ]
   },
   {
-   "query": "age calculator by year",
+   "query": "age calculator online",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2497,7 +2516,7 @@
    ]
   },
   {
-   "query": "gratuity calculator for private employees",
+   "query": "gratuity calculator online",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2530,15 +2549,6 @@
    "score": 7.59,
    "from": [
     "gst calculator"
-   ]
-  },
-  {
-   "query": "home loan emi calculator hdfc",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "home loan emi calculator"
    ]
   },
   {
@@ -2578,7 +2588,7 @@
    ]
   },
   {
-   "query": "loan emi calculator car",
+   "query": "loan emi calculator online",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2596,7 +2606,7 @@
    ]
   },
   {
-   "query": "lucky number calculator in tamil",
+   "query": "lucky number calculator numerology",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2731,7 +2741,7 @@
    ]
   },
   {
-   "query": "rental yield calculator mumbai",
+   "query": "rental yield calculator formula",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2749,7 +2759,7 @@
    ]
   },
   {
-   "query": "return on investment roi formula",
+   "query": "return on investment roi meaning",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2848,7 +2858,7 @@
    ]
   },
   {
-   "query": "wacc calculator excel",
+   "query": "wacc calculator online",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2893,15 +2903,6 @@
    ]
   },
   {
-   "query": "fd calculator pnb",
-   "demand": 4,
-   "covered": false,
-   "score": 7.36,
-   "from": [
-    "fd calculator"
-   ]
-  },
-  {
    "query": "freelance hourly rate netherlands",
    "demand": 4,
    "covered": false,
@@ -2911,7 +2912,7 @@
    ]
   },
   {
-   "query": "landed cost in d365",
+   "query": "landed cost in odoo 19",
    "demand": 4,
    "covered": false,
    "score": 7.36,
@@ -2920,7 +2921,16 @@
    ]
   },
   {
-   "query": "property valuation online maharashtra",
+   "query": "marketplace fees uber",
+   "demand": 4,
+   "covered": false,
+   "score": 7.36,
+   "from": [
+    "marketplace fees"
+   ]
+  },
+  {
+   "query": "property valuation bangalore",
    "demand": 4,
    "covered": false,
    "score": 7.36,
@@ -2944,6 +2954,15 @@
    "score": 7.36,
    "from": [
     "market share calculator"
+   ]
+  },
+  {
+   "query": "startup valuation methods duke university",
+   "demand": 4,
+   "covered": false,
+   "score": 7.36,
+   "from": [
+    "startup valuation"
    ]
   },
   {
@@ -3026,6 +3045,24 @@
    "score": 7.02,
    "from": [
     "runway"
+   ]
+  },
+  {
+   "query": "age calculator by year",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "age calculator"
+   ]
+  },
+  {
+   "query": "arr vs recurring revenue",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "arpu mrr and arr"
    ]
   },
   {
@@ -3238,7 +3275,7 @@
    ]
   },
   {
-   "query": "gratuity calculator online",
+   "query": "gratuity calculator formula",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3271,6 +3308,15 @@
    "score": 6.9,
    "from": [
     "gst calculator"
+   ]
+  },
+  {
+   "query": "home loan emi calculator google",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "home loan emi calculator"
    ]
   },
   {
@@ -3310,7 +3356,7 @@
    ]
   },
   {
-   "query": "loan emi calculator monthly",
+   "query": "loan emi calculator car",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3337,7 +3383,7 @@
    ]
   },
   {
-   "query": "lucky number calculator numerology",
+   "query": "lucky number calculator in tamil",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3427,16 +3473,7 @@
    ]
   },
   {
-   "query": "recurring revenue vs arr",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "arpu mrr and arr"
-   ]
-  },
-  {
-   "query": "rental yield calculator formula",
+   "query": "rental yield calculator bangalore",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3472,7 +3509,7 @@
    ]
   },
   {
-   "query": "roi calculator online",
+   "query": "roi calculator formula",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3553,7 +3590,7 @@
    ]
   },
   {
-   "query": "wacc calculator online",
+   "query": "wacc calculator nepal",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3586,43 +3623,6 @@
    "score": 6.9,
    "from": [
     "zodiac sign calculator"
-   ]
-  },
-  {
-   "query": "age calculator by date of birth",
-   "demand": 12,
-   "covered": true,
-   "score": 6.48,
-   "from": [
-    "age calculator"
-   ]
-  },
-  {
-   "query": "cagr compound annual growth rate calculator",
-   "demand": 12,
-   "covered": true,
-   "score": 6.48,
-   "from": [
-    "cagr compound annual growth rate"
-   ]
-  },
-  {
-   "query": "compatibility calculator by date of birth",
-   "demand": 12,
-   "covered": true,
-   "score": 6.48,
-   "from": [
-    "compatibility calculator"
-   ]
-  },
-  {
-   "query": "customer acquisition cost cac vs lifetime value ltv",
-   "demand": 12,
-   "covered": true,
-   "score": 6.48,
-   "from": [
-    "client acquisition cost cac",
-    "customer acquisition cost cac"
    ]
   }
  ]

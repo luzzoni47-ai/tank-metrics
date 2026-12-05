@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Thu, 03 Dec 2026 05:35:18 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 01:33:19 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Why 94 of 100 New Indian Startups Aren&#x27;t Profitable</title>
+    <link>https://tankmetrics.in/news/icrier-prosus-study-only-6-percent-indian-startups-profitable</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/icrier-prosus-study-only-6-percent-indian-startups-profitable</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Startups</category>
+    <description>The ICRIER and Prosus study tracked a decade of Indian tech startups. Only 6% make a profit, and the way the money is counted changes the story for a shop.</description>
+  </item>
   <item>
     <title>Govt Paid 78% of Soket AI&#x27;s $27M Round, Mostly in GPUs</title>
     <link>https://tankmetrics.in/news/soket-ai-27-million-seed-round-government-gpu-subsidy</link>
@@ -238,14 +246,6 @@
     <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     <category>Funding</category>
     <description>Egg brand Henfruit took its first outside money in 12 years. The unit maths behind it: ₹350 crore of sales, four crore eggs a month, and about ₹7 an egg.</description>
-  </item>
-  <item>
-    <title>Festive Sales Up 29%: Smaller Baskets, More Orders</title>
-    <link>https://tankmetrics.in/news/festive-sales-2026-smaller-baskets-more-orders</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/festive-sales-2026-smaller-baskets-more-orders</guid>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>Festive retail is set to hit Rs 1.55 lakh crore, up 29%, but the average basket fell 1.5%. Here is what more, smaller orders mean for a small shop&#x27;s margins.</description>
   </item>
 </channel>
 </rss>
