@@ -43,7 +43,9 @@ OVERRIDES: dict[str, dict[str, str]] = {
     "gratuity": {"salary": "50000", "years": "10"},
     "incometax": {"income": "1000000", "deductions": "100000"},
     "hra": {"hra": "20000", "rent": "20000", "salary": "60000", "metro": "1"},
-    "takehome": {"ctc": "1200000", "ded": "100000"},
+    # `ded` is a percentage field; 100000 read as 100000% and the page shipped a
+    # negative in-hand figure (₹-1,19,88,00,000 a year).
+    "takehome": {"ctc": "1200000", "ded": "12"},
     "gst": {"amt": "10000", "rate": "18"},
     # ₹10,000 of market, ₹6,000 sold — 60%, checkable in your head.
     "marketplace": {"sp": "10000", "comm": "10", "ship": "500", "other": "500"},
@@ -62,6 +64,10 @@ OVERRIDES: dict[str, dict[str, str]] = {
     "runrate": {"lm": "100000"},
     "breakeven": {"fixed": "100000", "sp": "1000", "vc": "600"},
     "roi": {"profit": "100000", "inv": "1000000"},
+    # "Monthly revenue" and "Monthly profit" match the generic "month" rule and
+    # became 24, so both pages shipped a payback of 104,166 / 18,750 months.
+    "payback": {"cac": "6000", "mrev": "3000", "gm": "40"},
+    "franchise": {"inv": "1000000", "mprofit": "50000"},
     "impval": {"amt": "1000000", "eq": "10"},
     "prepost": {"pre": "9000000", "amt": "1000000"},
     "dilution": {"before": "100", "offered": "10"},

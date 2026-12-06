@@ -103,16 +103,16 @@
   "takehome": {
     "inputs": {
       "Annual CTC": "1200000 ₹",
-      "Estimated Deductions": "100000 %"
+      "Estimated Deductions": "12 %"
     },
     "rows": [
       {
         "l": "Estimated Yearly In-Hand",
-        "v": "₹-1,19,88,00,000"
+        "v": "₹10,56,000"
       },
       {
         "l": "Estimated Monthly In-Hand",
-        "v": "₹-9,99,00,000"
+        "v": "₹88,000"
       }
     ],
     "intro": "A realistic Salary Take-Home Estimator example, filled in below.",
@@ -535,20 +535,20 @@
   },
   "payback": {
     "inputs": {
-      "CAC": "450000 ₹",
-      "Avg Monthly Revenue / Customer": "24 ₹",
-      "Gross Margin": "18 %"
+      "CAC": "6000 ₹",
+      "Avg Monthly Revenue / Customer": "3000 ₹",
+      "Gross Margin": "40 %"
     },
     "rows": [
       {
         "l": "Payback Period",
-        "v": "1,04,166.7 months"
+        "v": "5.0 months"
       }
     ],
     "intro": "A realistic CAC Payback Period example, filled in below.",
-    "outro": "CAC Payback Period settles it with Payback Period (months) = CAC ÷ (Monthly Revenue per Customer × Gross Margin %). Edit any input above.",
+    "outro": "CAC Payback Period settles it with Payback Period (months) = CAC ÷ (Average Monthly Revenue per Customer × Gross Margin %). Edit any input above.",
     "hi_intro": "Ek realistic CAC Payback Period example, neeche bhara hua.",
-    "hi_outro": "CAC Payback Period ka formula: Payback Period (months) = CAC ÷ (Monthly Revenue per Customer × Gross Margin %). Koi bhi field badlo."
+    "hi_outro": "CAC Payback Period ka formula: Payback Period (months) = CAC ÷ (Average Monthly Revenue per Customer × Gross Margin %). Koi bhi field badlo."
   },
   "aov": {
     "inputs": {
@@ -1032,19 +1032,19 @@
   },
   "franchise": {
     "inputs": {
-      "Starting Investment": "450000 ₹",
-      "Monthly Profit": "24 ₹"
+      "Starting Investment": "1000000 ₹",
+      "Monthly Profit": "50000 ₹"
     },
     "rows": [
       {
         "l": "Payback Period",
-        "v": "18,750.0 months"
+        "v": "20.0 months"
       }
     ],
     "intro": "A realistic Franchise / Store ROI example, filled in below.",
-    "outro": "Franchise / Store ROI settles it with Payback Period in months = Starting Investment ÷ Monthly Profit. Edit any input above.",
+    "outro": "Franchise / Store ROI settles it with Payback Period (months) = Starting Investment ÷ Monthly Profit. Edit any input above.",
     "hi_intro": "Ek realistic Franchise / Store ROI example, neeche bhara hua.",
-    "hi_outro": "Franchise / Store ROI ka formula: Payback Period mahino mein = Starting Investment ÷ Monthly Profit. Koi bhi field badlo."
+    "hi_outro": "Franchise / Store ROI ka formula: Payback Period (months) = Starting Investment ÷ Monthly Profit. Koi bhi field badlo."
   },
   "revperemp": {
     "inputs": {
@@ -1583,9 +1583,9 @@
       }
     ],
     "intro": "A realistic SIP Calculator example, filled in below.",
-    "outro": "SIP Calculator settles it with Future Value = P x [((1 + i)^n - 1) / i] x (1 + i), where P is the monthly amount, i is the monthly rate (annual / 12 / 100) and n is the number of instalments. Edit any input above.",
+    "outro": "SIP Calculator settles it with Future Value = P x [((1 + i)^n - 1) / i] x (1 + i), where P = monthly, i = rate / 1200 and n = 12 x years. Edit any input above.",
     "hi_intro": "Ek realistic SIP Calculator example, neeche bhara hua.",
-    "hi_outro": "SIP Calculator ka formula: Future Value = P x [((1 + i)^n - 1) / i] x (1 + i), jahan P monthly amount, i monthly rate (annual / 12 / 100) aur n instalments. Koi bhi field badlo."
+    "hi_outro": "SIP Calculator ka formula: Future Value = P x [((1 + i)^n - 1) / i] x (1 + i), jahan P = monthly, i = rate / 1200 aur n = 12 x years. Koi bhi field badlo."
   },
   "ppf": {
     "inputs": {
@@ -1710,9 +1710,9 @@
       }
     ],
     "intro": "A realistic NPS Calculator example, filled in below.",
-    "outro": "NPS Calculator settles it with Corpus = Monthly Contribution x [((1 + r)^n - 1) / r] x (1 + r), where r is the monthly rate (annual / 12) and n is months to 60. Edit any input above.",
+    "outro": "NPS Calculator settles it with Corpus = monthly x [((1 + r)^n - 1) / r] x (1 + r), where r = rate / 1200 (the monthly rate) and n = 12 x years. Edit any input above.",
     "hi_intro": "Ek realistic NPS Calculator example, neeche bhara hua.",
-    "hi_outro": "NPS Calculator ka formula: Corpus = Monthly Contribution x [((1 + r)^n - 1) / r] x (1 + r), jahan r monthly rate (annual / 12) aur n 60 tak ke mahine. Koi bhi field badlo."
+    "hi_outro": "NPS Calculator ka formula: Corpus = monthly x [((1 + r)^n - 1) / r] x (1 + r), jahan r = rate / 1200 (monthly rate) aur n = 12 x years. Koi bhi field badlo."
   },
   "agefun": {
     "inputs": {

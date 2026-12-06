@@ -750,17 +750,17 @@
    ]
   },
   "franchise": {
-   "what": "A franchise or store ROI calculator answers the one question that decides whether to open: how long until I get my money back? The upfront cost of a store - franchise fee, deposit, fit-out, initial stock - is large and mostly sunk, and the monthly profit is what pays it back. An outlet that costs ₹25 lakh to open and makes ₹1.5 lakh a month takes about 17 months to pay back, and that is the number to compare against the franchise agreement's term.",
-   "formula": "Payback Period in months = Starting Investment ÷ Monthly Profit. A ₹25 lakh investment earning ₹1,50,000 a month pays back in about 17 months. Return on investment is the yearly profit divided by the investment: ₹18,00,000 ÷ ₹25,00,000 = 72% a year, which looks excellent until you check whether the ₹1.5 lakh is the realistic month or the best month. Payback past the agreement's term means the model does not work.",
-   "when": [
-    "You are evaluating a franchise offer and want the payback before signing.",
-    "You are comparing two locations with different rents and expected sales.",
-    "You are deciding whether to open a second outlet."
-   ],
+   "what": "The franchise and store ROI calculator answers the question that comes before the profit-and-loss projection: how many months of trading does it take to earn back the money that leaves your account on day one? Opening an outlet is front-loaded - franchise fee, security deposit, civil work, kitchen or shelving equipment, the first stock order - and none of it comes back if the location fails. ₹10,00,000 to open and ₹50,000 of monthly profit after rent, wages, royalty and marketing is a 20-month payback, which fits inside a five-year agreement with room to spare; the same ₹10,00,000 against ₹25,000 a month is 40 months, and that outlet is working for the landlord and the brand, not for you.\n\nThe two inputs are blunt on purpose, because the offer document is not. Starting Investment has to be the all-in cash figure: the deposit and the fit-out, plus the stock and two months of running costs the store needs before sales settle. Monthly Profit has to be what the outlet keeps after the franchisor takes its royalty and brand fund, after rent escalation and after staff wages - the number on the profit-and-loss line, not the sales figure on the brochure. The tool marks payback at 18 months or less green and 30 months or more red, so the useful comparison is between two shortlisted locations at the same conservative sales assumption, not between two sales projections.",
+   "formula": "Payback Period (months) = Starting Investment ÷ Monthly Profit. At ₹10,00,000 to open and ₹50,000 of monthly profit, the outlet repays its opening cost in 20 months, which the calculator shows amber because it sits between the 18-month green line and the 30-month red line. Annual return on the same figures is ₹6,00,000 ÷ ₹10,00,000 = 60%, but that return only exists if ₹50,000 is the average month; a first quarter at ₹80,000 followed by a slow monsoon at ₹25,000 changes the payback far more than it changes the annual average.",
    "mistakes": [
-    "Using the franchisor's projected sales instead of a conservative figure of your own.",
-    "Leaving working capital out of the investment. The store needs stock and cash before it earns.",
-    "Ignoring the royalty and marketing fees, which come off monthly profit before you see it."
+    "Taking the franchisor's projected sales as monthly profit. The projection usually stops at revenue and leaves out royalty, brand fund, rent escalation and the staff you need on a Sunday.",
+    "Leaving working capital out of Starting Investment. Stock, utility deposits and two months of wages are real cash out of your account, and they move the payback by several months.",
+    "Comparing payback without the agreement term. A 20-month payback is comfortable inside a ten-year lease and tight inside a three-year one with a two-year lock-in, because you cannot walk away before the money is back."
+   ],
+   "when": [
+    "You have a franchise disclosure document and want the payback before paying the fee.",
+    "You are choosing between two locations with different rent, deposit and footfall.",
+    "You are deciding whether a second outlet earns more than the same money left in the first."
    ]
   },
   "freelance": {
@@ -1176,17 +1176,17 @@
    ]
   },
   "payback": {
-   "what": "CAC payback period is how many months of a customer's profit it takes to earn back what you spent winning them. It is the cash-flow version of the LTV:CAC ratio: a healthy ratio can still hide a payback so long that the business runs out of money before it profits. Enter the acquisition cost, the monthly revenue per customer and the gross margin, and you get the number of months. A payback under twelve months lets you reinvest quickly; three years means every new customer is a bet on money you will not see for a long time.",
-   "formula": "Payback Period (months) = CAC ÷ (Monthly Revenue per Customer × Gross Margin %). If a customer costs ₹5,000 to win, pays ₹1,000 a month and you keep 40% as margin, the payback is ₹5,000 ÷ ₹400 = 12.5 months. The margin is what makes the payback real; on revenue alone the same customer looks like a five-month payback that never arrives.",
-   "when": [
-    "You are deciding how aggressively to spend on acquisition.",
-    "You have raised money and want to know how fast it recycles into new customers.",
-    "You are comparing two customer segments with very different payback speeds."
-   ],
+   "what": "The CAC payback period is the month in which a customer finally hands back the money you spent winning them. It settles a funding question rather than a marketing one: at a ₹6,000 acquisition cost and ₹1,200 of gross profit a month, a customer repays the CAC in five months, so the same rupee can be spent again inside the same year; at twenty months it cannot, and the gap has to be bridged with cash from the bank or an investor. Two companies with identical LTV:CAC ratios can have five-month and twenty-month paybacks, and only one of them can grow out of its own bank account.\n\nThe calculator needs three numbers that most dashboards blur together. CAC is everything spent to win one customer in the period - ad spend, the sales team's salary, the agency retainer, the demo tooling - divided by the customers actually won, not the leads captured. Monthly revenue per customer is what a typical account pays each month, and gross margin is what is left after delivery cost: hosting, support, the freelancer who does the work. A payback inside 12 months is the target most self-funded Indian businesses use; the tool marks 12 to 18 months amber and anything longer red, because past 18 months each new customer is funded by debt or equity rather than by the last one.",
+   "formula": "Payback Period (months) = CAC ÷ (Average Monthly Revenue per Customer × Gross Margin %). The calculator turns the last two inputs into monthly gross profit and divides the CAC by it. With CAC ₹6,000, monthly revenue ₹3,000 and a 40% gross margin, the customer contributes ₹3,000 × 40% = ₹1,200 a month, so ₹6,000 ÷ ₹1,200 = 5.0 months, shown green because it is under the 12-month line. Drop the margin to 20% and the same customer takes 10 months; leave the margin out entirely and you get ₹6,000 ÷ ₹3,000 = 2 months, a figure that pays for the sale but not for the service.",
    "mistakes": [
-    "Using revenue instead of gross-margin profit in the denominator, which halves the apparent payback.",
-    "Forgetting that a long payback is only survivable if the cash to fund it is already in the bank.",
-    "Ignoring churn - customers who leave before the payback month never repay the cost."
+    "Dividing by revenue instead of gross profit. The two-month payback that comes out ignores hosting, support and delivery cost, and that omission is the most common way a unit-economics sheet flatters itself.",
+    "Using a blended CAC across organic, referral and paid channels. The blended figure hides the paid channel whose own payback is 30 months, and that channel is the one that decides how much cash the quarter needs.",
+    "Quoting payback against a customer who stays forever. If median retention is four months, a five-month payback is never collected, so read the payback next to the churn month rather than next to the lifetime value."
+   ],
+   "when": [
+    "Before increasing paid spend: what CAC can this margin support without borrowing?",
+    "When a founder or investor asks how quickly last quarter's marketing budget comes back as cash.",
+    "When two plans or two channels share a CAC but pay a different amount each month."
    ]
   },
   "percent": {
