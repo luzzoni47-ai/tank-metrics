@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T03:32:17Z",
+ "generated": "2026-12-06T01:31:51Z",
  "seed_count": 149,
  "suggestion_count": 1049,
  "keywords": [
@@ -1155,7 +1155,7 @@
    ]
   },
   {
-   "query": "home loan emi calculator sbi",
+   "query": "home loan emi calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1606,7 +1606,7 @@
    ]
   },
   {
-   "query": "bmi calculator for men",
+   "query": "bmi calculator for women",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1867,7 +1867,7 @@
    ]
   },
   {
-   "query": "gratuity calculator for private employees",
+   "query": "gratuity calculator india",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1894,7 +1894,7 @@
    ]
   },
   {
-   "query": "home loan emi calculator hdfc",
+   "query": "home loan emi calculator sbi",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2282,7 +2282,7 @@
    ]
   },
   {
-   "query": "age calculator online",
+   "query": "age calculator by year",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2309,7 +2309,7 @@
    ]
   },
   {
-   "query": "bmi calculator for women",
+   "query": "bmi calculator for men",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2525,7 +2525,7 @@
    ]
   },
   {
-   "query": "gratuity calculator online",
+   "query": "gratuity calculator for private employees",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2558,6 +2558,15 @@
    "score": 7.59,
    "from": [
     "gst calculator"
+   ]
+  },
+  {
+   "query": "home loan emi calculator hdfc",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "home loan emi calculator"
    ]
   },
   {
@@ -3057,15 +3066,6 @@
    ]
   },
   {
-   "query": "age calculator by year",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "age calculator"
-   ]
-  },
-  {
    "query": "arr vs recurring revenue",
    "demand": 10,
    "covered": true,
@@ -3284,7 +3284,7 @@
    ]
   },
   {
-   "query": "gratuity calculator formula",
+   "query": "gratuity calculator online",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3317,15 +3317,6 @@
    "score": 6.9,
    "from": [
     "gst calculator"
-   ]
-  },
-  {
-   "query": "home loan emi calculator google",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "home loan emi calculator"
    ]
   },
   {
@@ -3623,6 +3614,15 @@
    "score": 6.9,
    "from": [
     "working capital"
+   ]
+  },
+  {
+   "query": "zodiac sign calculator tamil",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "zodiac sign calculator"
    ]
   }
  ]

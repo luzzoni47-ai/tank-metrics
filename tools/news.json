@@ -2,6 +2,61 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "farmart-35-million-series-c-325-crore-who-earns-on-your-vegetables",
+   "title": "FarMart's ₹325 Crore Round: Who Earns on Your Vegetables",
+   "dek": "FarMart raised $35 million, about ₹325 crore, to move food without owning it. The maths of 12 lakh tonnes and $500 million of orders explains the shop floor.",
+   "category": "Funding",
+   "date": "2026-12-06",
+   "date_display": "December 6, 2026",
+   "source_name": "Moneycontrol",
+   "source_url": "https://www.moneycontrol.com/news/business/funding/farmart-raises-35-million-in-funding-led-by-ifdk-orios-capital-and-bio-14094423.html",
+   "cta": {
+    "text": "A trader's margin sits on the goods. A platform's sits on the fee. Put your own buying and selling price in and see what each shelf earns.",
+    "href": "/distributor-and-retailer-margin",
+    "label": "Open the Distributor & Retailer Margin Calculator"
+   },
+   "related": [
+    {
+     "slug": "fmcg-distributor-margin-explained",
+     "title": "FMCG Distributor Margin: Who Earns What"
+    },
+    {
+     "slug": "inventory-turnover-ratio-explained",
+     "title": "Inventory Turnover: What It Tells You"
+    }
+   ],
+   "body_en": [
+    "<p>FarMart, a Gurugram company that moves food between farmers and buyers without owning the stock, has raised $35 million in a Series C round. The round, announced on 3 December 2026, works out to about ₹325 crore. Impact Fund Denmark, Orios Capital and the Belgian Investment Company for Developing Countries led it, with General Catalyst, Omidyar Network and Z47 putting in more.</p>",
+    "<h2>What the money buys</h2>",
+    "<p>The company says the fresh capital goes into its AI matching systems, more farmers and processors on the platform, better logistics and quality checks, and its own food brands. The scale it is starting from is the interesting part. FarMart says it connects 4.2 million farms, 140,000 village-level aggregators and 1,100 processors with more than 500 large buyers across food, FMCG, biofuels, animal feed and protein.</p>",
+    "<p>It also says it is profitable before interest, tax, depreciation and amortisation, and that the value of orders placed through it runs at $500 million a year. That is unusual in a sector where growth has usually been bought with losses.</p>",
+    "<h2>The volume, divided</h2>",
+    "<p>About 1.2 million tonnes of food moves through the platform in a year. Spread over twelve months, that is 1,00,000 tonnes a month, close to the 110,000 tonnes a month the company itself quotes. Divide by 30 and roughly 3,600 tonnes leave a warehouse every day.</p>",
+    "<p>Now divide the order value by the tonnage. $500 million across 1.2 million tonnes is about $417 a tonne. At the exchange rate the round implies, ₹325 crore for $35 million and roughly ₹93 to the dollar, that is about ₹39,000 a tonne, or ₹39 a kilogram. These are commodity loads: maize, soy, feed, staples. The platform is not getting rich on the price of a bag of rice. It is earning a fee every time a bag changes hands.</p>",
+    "<h2>Why asset-light matters</h2>",
+    "<p>FarMart does not buy the goods. It does not hold inventory and it does not take the risk that prices fall between the day it buys and the day it sells. That single choice changes the arithmetic of the whole chain. A trader who buys 10,000 rupees of stock and sells it at a 6% margin makes 600 rupees, but only after he has found the cash, rented the space and carried the risk of spoilage. A platform that charges a 2% fee on the same 10,000 rupees makes 200 rupees and carries none of it. The trader needs one good trade at 6%. The platform needs three trades at 2%, and it can do them without a warehouse of its own.</p>",
+    "<h2>Where the margin hides</h2>",
+    "<p>The company is also building its own brands, Pantry and TrulySafe, which it says have reached a run rate above 80 crore rupees a year, mostly sold online. Set that against the $500 million order value and the brands are still a small slice, under 2%. But a brand earns a retail margin, not a matching fee, and that is why the company wants to grow it. The fee business pays for the network. The brand business is where a bigger share of each rupee can stay.</p>",
+    "<h2>What it means for a shop owner</h2>",
+    "<p>Three things. First, the price your wholesaler quotes is increasingly set by software that knows what a thousand other buyers paid this week. That is not a reason to distrust the price, but it is a reason to ask what the platform fee is and who pays it. Second, know your own margin in rupees, not in percentages. If a shelf of goods costs you 10,000 rupees and you sell it for 11,200, you have made 1,200 rupees. If the same 10,000 rupees of stock turns over twelve times a year, the shelf earns 14,400 rupees a year before rent and salary. If it turns six times, it earns 7,200. The goods are the same. The speed is the difference. Third, the reason a platform like this is worth $500 million in orders is that it never owns the bag. A shop always does. The way to compete is not to buy cheaper. It is to sell the stock faster than the shop next door and to know which shelf earns and which one only looks full.</p>"
+   ],
+   "body_hinglish": [
+    "<p>FarMart, Gurugram ki ek company jo kisanon aur kharidaron ke beech khana move karti hai bina stock apne paas rakhe, ne Series C round mein $35 million uthaye hain. 3 December 2026 ko announce hua yeh round karib ₹325 crore ka hai. Impact Fund Denmark, Orios Capital aur Belgian Investment Company for Developing Countries ne ise lead kiya, aur General Catalyst, Omidyar Network aur Z47 ne bhi paisa lagaya.</p>",
+    "<h2>Paisa kis cheez mein jaayega</h2>",
+    "<p>Company kehti hai ki naya paisa uske AI matching systems, platform par zyada kisan aur processors, behtar logistics aur quality checks, aur apne food brands mein lagega. Shuruaat ka scale hi sabse dilchasp hissa hai. FarMart kehti hai ki woh 42 lakh khet, 1,40,000 village-level aggregators aur 1,100 processors ko food, FMCG, biofuels, animal feed aur protein ke 500 se zyada bade buyers se jodti hai.</p>",
+    "<p>Yeh bhi kehti hai ki company interest, tax, depreciation aur amortisation se pehle profitable hai, aur uske through aane wale orders ki value saal mein $500 million ke run rate par hai. Aisi sector mein jahan growth aksar losses se kharidi jaati hai, yeh baat alag hai.</p>",
+    "<h2>Volume ko divide karo</h2>",
+    "<p>Saal mein karib 12 lakh tonne khana platform se guzarta hai. Barah mahine mein baant do to 1,00,000 tonne mahina, jo company ke apne 110,000 tonne mahine ke figure ke kareeb hai. 30 se divide karo to rozana karib 3,600 tonne warehouse se nikalta hai.</p>",
+    "<p>Ab order value ko tonnage se divide karo. $500 million ko 12 lakh tonne par baanto to karib $417 ek tonne. Jis exchange rate par round hua, $35 million ke liye ₹325 crore, matlab karib ₹93 ek dollar, us par yeh karib ₹39,000 ek tonne, ya ₹39 ek kilo. Yeh commodity loads hain: makka, soy, feed, staples. Platform chawal ke ek bag ke price par ameer nahi ho rahi. Woh har baar fee kamati hai jab bag ek haath se doosre haath jaata hai.</p>",
+    "<h2>Asset-light kyun maayne rakhta hai</h2>",
+    "<p>FarMart maal nahi kharidti. Na inventory rakhti hai, na yeh risk leti hai ki kharidne aur bechne ke beech price gir jaaye. Yeh ek choice poori chain ka hisaab badal deti hai. Jo trader 10,000 rupaye ka stock kharid kar 6% margin par bechta hai, woh 600 rupaye kamata hai, lekin tabhi jab usne cash diya, jagah kiraye par li aur kharab hone ka risk uthaya. Jo platform usi 10,000 rupaye par 2% fee leti hai, woh 200 rupaye kamati hai aur koi risk nahi uthaati. Trader ko 6% par ek acchi deal chahiye. Platform ko 2% par teen deals chahiye, aur woh apna warehouse banaye bina kar sakti hai.</p>",
+    "<h2>Margin kahan chhupa hai</h2>",
+    "<p>Company apne brands Pantry aur TrulySafe bhi bana rahi hai, jin ka run rate company ke mutabik saal mein 80 crore rupaye se zyada hai, zyadatar online bikri se. $500 million order value ke saamne yeh abhi chhota hissa hai, 2% se kam. Lekin brand retail margin kamata hai, matching fee nahi, aur isi liye company ise badhana chahti hai. Fee ka business network ka kharcha uthata hai. Brand ka business woh jagah hai jahan har rupee ka zyada hissa ruk sakta hai.</p>",
+    "<h2>Dukaan malik ke liye iska matlab</h2>",
+    "<p>Teen baatein. Pehli, aapke wholesaler ka quote ab aksar aise software se tay hota hai jo jaanta hai ki iss hafte hazaar doosre buyers ne kya diya. Isliye price par shak mat karo, lekin poocho ki platform fee kitni hai aur kaun deta hai. Doosri, apna margin rupaye mein jaano, sirf percentage mein nahi. Agar ek shelf ka maal 10,000 rupaye ka hai aur aap 11,200 mein bechte hain, to 1,200 rupaye bane. Wahi 10,000 rupaye ka stock saal mein barah baar ghoomta hai to shelf saal mein 14,400 rupaye kamata hai, rent aur salary se pehle. Chhah baar ghoomta hai to 7,200. Maal wahi hai. Speed ka farak hai. Teesri, aisi platform $500 million ke orders par isliye qeemti hai ki woh bag kabhi apne paas nahi rakhti. Dukaan hamesha rakhti hai. Muqabla sasta kharidne se nahi hota. Muqabla yeh hai ki stock padosi dukaan se tez bike, aur aap ko pata ho kaunsi shelf kamati hai aur kaunsi sirf bhari dikhti hai.</p>"
+   ]
+  },
+  {
    "slug": "icrier-prosus-study-only-6-percent-indian-startups-profitable",
    "title": "Why 94 of 100 New Indian Startups Aren't Profitable",
    "dek": "The ICRIER and Prosus study tracked a decade of Indian tech startups. Only 6% make a profit, and the way the money is counted changes the story for a shop.",

@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Sat, 05 Dec 2026 05:34:23 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 01:34:14 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>FarMart&#x27;s ₹325 Crore Round: Who Earns on Your Vegetables</title>
+    <link>https://tankmetrics.in/news/farmart-35-million-series-c-325-crore-who-earns-on-your-vegetables</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/farmart-35-million-series-c-325-crore-who-earns-on-your-vegetables</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Funding</category>
+    <description>FarMart raised $35 million, about ₹325 crore, to move food without owning it. The maths of 12 lakh tonnes and $500 million of orders explains the shop floor.</description>
+  </item>
   <item>
     <title>Why 94 of 100 New Indian Startups Aren&#x27;t Profitable</title>
     <link>https://tankmetrics.in/news/icrier-prosus-study-only-6-percent-indian-startups-profitable</link>
@@ -238,14 +246,6 @@
     <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>A Rs 5,000 crore fund backs collateral-free Mudra loans up to Rs 20 lakh until 2031, and the guarantee fee fell from 1% to 0.75%. Here is what a shop saves.</description>
-  </item>
-  <item>
-    <title>Employee Productivity Rate: The Formula</title>
-    <link>https://tankmetrics.in/employee-productivity-rate-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/employee-productivity-rate-explained</guid>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Employee productivity rate explained: the formula, a worked example from a small Indian workshop, and how to compare output per employee fairly every month.</description>
   </item>
 </channel>
 </rss>
