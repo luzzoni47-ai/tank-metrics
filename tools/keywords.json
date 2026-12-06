@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T01:31:51Z",
+ "generated": "2026-12-06T03:31:44Z",
  "seed_count": 149,
  "suggestion_count": 1049,
  "keywords": [
@@ -1606,7 +1606,7 @@
    ]
   },
   {
-   "query": "bmi calculator for women",
+   "query": "bmi calculator for men",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2282,7 +2282,7 @@
    ]
   },
   {
-   "query": "age calculator by year",
+   "query": "age calculator online",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2309,7 +2309,7 @@
    ]
   },
   {
-   "query": "bmi calculator for men",
+   "query": "bmi calculator for women",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -3066,6 +3066,15 @@
    ]
   },
   {
+   "query": "age calculator by year",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "age calculator"
+   ]
+  },
+  {
    "query": "arr vs recurring revenue",
    "demand": 10,
    "covered": true,
@@ -3614,15 +3623,6 @@
    "score": 6.9,
    "from": [
     "working capital"
-   ]
-  },
-  {
-   "query": "zodiac sign calculator tamil",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "zodiac sign calculator"
    ]
   }
  ]

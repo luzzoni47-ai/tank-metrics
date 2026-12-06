@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Sun, 06 Dec 2026 01:34:14 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 03:35:17 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>FarMart&#x27;s ₹325 Crore Round: Who Earns on Your Vegetables</title>
@@ -14,6 +14,14 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>Funding</category>
     <description>FarMart raised $35 million, about ₹325 crore, to move food without owning it. The maths of 12 lakh tonnes and $500 million of orders explains the shop floor.</description>
+  </item>
+  <item>
+    <title>Working Capital Turnover Ratio Explained</title>
+    <link>https://tankmetrics.in/working-capital-turnover-ratio</link>
+    <guid isPermaLink="true">https://tankmetrics.in/working-capital-turnover-ratio</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>Working capital turnover shows how much sales each rupee of working capital earns. Learn the formula, one worked example, and what a low ratio signals.</description>
   </item>
   <item>
     <title>Why 94 of 100 New Indian Startups Aren&#x27;t Profitable</title>
@@ -238,14 +246,6 @@
     <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Property valuation in India: how carpet area times the going per sq ft rate sets a flat&#x27;s worth, what moves that rate, and why a bank&#x27;s valuation is lower.</description>
-  </item>
-  <item>
-    <title>Mudra Guarantee Extended to 2031: Fee Cut to 0.75%</title>
-    <link>https://tankmetrics.in/news/mudra-loan-guarantee-extended-2031-fee-cut-075</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/mudra-loan-guarantee-extended-2031-fee-cut-075</guid>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>A Rs 5,000 crore fund backs collateral-free Mudra loans up to Rs 20 lakh until 2031, and the guarantee fee fell from 1% to 0.75%. Here is what a shop saves.</description>
   </item>
 </channel>
 </rss>

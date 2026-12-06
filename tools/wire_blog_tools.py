@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-working-capital-turnover-ratio": [
+        ("/working-capital", "Working Capital",
+         "put your own stock, customer dues and supplier bills into the number this post divides sales by"),
+        ("/cash-conversion-cycle", "Cash Conversion Cycle",
+         "see the days your money stays tied up, which is what slows the turnover"),
+    ],
     "blog-cpm-vs-cpc-explained": [
         ("/cpm-to-cpc-converter", "CPM to CPC Converter",
          "put your own CPM and click-through rate in to see what each click really costs"),
