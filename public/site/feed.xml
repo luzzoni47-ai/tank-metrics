@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Sun, 06 Dec 2026 05:33:44 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 01:34:40 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>RBI Opens Business Bank Data to Lenders: What Changes</title>
+    <link>https://tankmetrics.in/news/rbi-account-aggregator-company-bank-accounts-msme-loans</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/rbi-account-aggregator-company-bank-accounts-msme-loans</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Small Business</category>
+    <description>RBI wants company and joint bank accounts inside India&#x27;s Account Aggregator network. Lenders say MSME approvals, now under 5%, could double or triple.</description>
+  </item>
   <item>
     <title>FarMart&#x27;s ₹325 Crore Round: Who Earns on Your Vegetables</title>
     <link>https://tankmetrics.in/news/farmart-35-million-series-c-325-crore-who-earns-on-your-vegetables</link>
@@ -238,14 +246,6 @@
     <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Boba Bhai raised $18 million with 120 stores and Rs 70 crore of FY26 sales. Here is what each outlet must ring up, and why fast growth still burns cash.</description>
-  </item>
-  <item>
-    <title>Property Valuation: Area × Rate Explained</title>
-    <link>https://tankmetrics.in/property-valuation-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/property-valuation-explained</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Property valuation in India: how carpet area times the going per sq ft rate sets a flat&#x27;s worth, what moves that rate, and why a bank&#x27;s valuation is lower.</description>
   </item>
 </channel>
 </rss>

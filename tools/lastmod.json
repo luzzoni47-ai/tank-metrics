@@ -60,8 +60,8 @@
   "lastmod": "2026-12-05"
  },
  "/blog": {
-  "hash": "87515c2c5e08c970ebf342db7a1db5a28a3f5e8943f6dfdcd54fe5a219e3ab0f",
-  "lastmod": "2026-12-06"
+  "hash": "996e5cfa6b1c04f316f528083c9a71893bb493a307e89aaa07d2929f798b1d05",
+  "lastmod": "2026-12-07"
  },
  "/bmi-calculator": {
   "hash": "8d36f725d1f14c488d3b8d65eb744579a06bc41c18dab10d6e02c52564968286",
@@ -676,8 +676,8 @@
   "lastmod": "2026-12-05"
  },
  "/news": {
-  "hash": "ac560a6e9204fed399c0a027c25c90f86f7287e83100c3710875a5d7495b035f",
-  "lastmod": "2026-12-06"
+  "hash": "075ac3cf9b3a1730a8771d37fc3dea745c6b12fe05896a5fea337256413afbeb",
+  "lastmod": "2026-12-07"
  },
  "/nps-calculator": {
   "hash": "97616f9cb3c7e6b94d4ab24b9f4699a6a5cedb245895fbdacd1e820d1f2b5421",
@@ -770,6 +770,10 @@
  "/razorpay-sebi-ipo-approval-49000-crore-valuation-2026": {
   "hash": "803f647b14fc369523c1d31bcf010602d0ebc8b09a7d81401445b254d4dc5b42",
   "lastmod": "2026-11-10"
+ },
+ "/rbi-account-aggregator-company-bank-accounts-msme-loans": {
+  "hash": "c4c3977ae095621293db7c709f3d2f408ece6154c4855fd9c849894b8e1e44c1",
+  "lastmod": "2026-12-07"
  },
  "/rbi-meets-friday-what-a-50-bps-hike-costs-a-shop": {
   "hash": "2db97dc1d413ffc6a36547f0c7f45517d6ae5d71c15a13cb64896eef4518cbe5",

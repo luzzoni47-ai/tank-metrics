@@ -2,6 +2,81 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "rbi-account-aggregator-company-bank-accounts-msme-loans",
+   "title": "RBI Opens Business Bank Data to Lenders: What Changes",
+   "dek": "RBI wants company and joint bank accounts inside India's Account Aggregator network. Lenders say MSME approvals, now under 5%, could double or triple.",
+   "category": "Small Business",
+   "date": "2026-12-07",
+   "date_display": "December 7, 2026",
+   "source_name": "The Economic Times",
+   "source_url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-expanded-account-aggregator-framework-set-to-revolutionize-loan-approval-for-small-businesses/articleshow/136508622.cms",
+   "cta": {
+    "text": "Your EMI depends on the rate you sign at, not the rate you were quoted. Put your own loan amount, rate and tenure in and see the monthly figure before you sign.",
+    "href": "/loan-emi-calculator",
+    "label": "Open the Loan EMI Calculator"
+   },
+   "related": [
+    {
+     "slug": "msme-loan-eligibility",
+     "title": "MSME Loan Eligibility: What Banks Check"
+    },
+    {
+     "slug": "working-capital-explained",
+     "title": "How Much Working Capital Your Shop Needs"
+    }
+   ],
+   "body_en": [
+    "<p>On 4 December, at its December monetary policy announcement, the Reserve Bank of India proposed a change to a system most shop owners have never heard of, and it could decide how easily they get a business loan. RBI Governor Sanjay Malhotra said the central bank will enable the sharing of financial information for deposit accounts held jointly by two or more people, and for accounts held by legal entities, through the Account Aggregator network.</p>",
+    "<p>The change is not live yet. The RBI said it will issue draft amendment directions for stakeholder consultation, so the consent rules and the timeline are still open. But the direction is clear: business bank data, which lenders currently chase as PDFs, is meant to move digitally, with the account holder's permission.</p>",
+    "<h2>What the Account Aggregator actually does</h2>",
+    "<p>An Account Aggregator is an RBI-regulated entity that sits between you and a lender. You give consent for a stated purpose and a stated period, and the lender pulls your bank statement data straight from the bank. No printing, no emailing six months of statements, no edited PDF.</p>",
+    "<p>Today the framework mostly covers accounts held by individuals. That is the gap being closed. If you run a private limited company or an LLP, your business account cannot be shared this way, so lenders fall back on paper statements, or on the promoter's personal account.</p>",
+    "<h2>Why a lender cares</h2>",
+    "<p>Underwriting a small business is largely a paperwork problem. Ashish Thekkekara, co-founder and managing director of Capital Stack, put it plainly: “Anyone who has underwritten a business knows how much time goes into collecting bank statements, checking that they are genuine and working out the actual cash flows. If that data comes directly from the source, with consent, much of this becomes easier and there is less room for tampering.”</p>",
+    "<p>Alok Mittal, co-founder and executive chairman of Indifi, called it “a pretty significant development”, because it opens “seamless access to information for LLPs, partnerships and privately held companies, particularly the micro and small enterprises”. He said LLPs and private limited companies are about 25% of Indifi's portfolio. That is one rupee in four of its book sitting in a segment that cannot share statements this way.</p>",
+    "<h2>The number that explains the urgency: under 5%</h2>",
+    "<p>Tushar Aggarwal, co-founder and chief executive of Stashfin, said about half of its borrowers are small businesses and its approval rate for them is below 5%. Out of every 100 MSME applications, fewer than 5 get money. He expects authenticated account data to lift that rate, possibly doubling or tripling it.</p>",
+    "<p>Run the arithmetic. At 5%, 1,000 applications produce 50 loans. Double the rate to 10% and the same 1,000 applications produce 100 loans. Triple it to 15% and you get 150. The applications do not change. What changes is how many of them a lender can actually read.</p>",
+    "<p>Visibility is part of the reason. A shop may bank with three banks: one for UPI collections, one current account for supplier payments, one loan account. A lender that sees one statement sees a third of the business. A lender that sees all three, with consent, sees the cash flow.</p>",
+    "<h2>What borrowing costs today</h2>",
+    "<p>Timing matters because money is not cheap right now. At the same policy meeting the RBI raised the repo rate by 50 basis points to 6%. Lending rates follow the repo. If your loan is priced at repo plus 8 percentage points, that works out to about 14%.</p>",
+    "<p>Take a 5 lakh loan at 14% repaid over three years. The EMI is close to 17,000 a month, and the interest over the full term comes to roughly 1.15 lakh. Every extra week spent collecting and verifying statements is a week of that interest, and a week in which a supplier may refuse to extend credit.</p>",
+    "<h2>What is still unresolved</h2>",
+    "<p>Consent is the hard part, and the RBI has not answered it yet. Who signs for a company: every director, or any authorised signatory? What happens when signatories change? In a joint account, is one holder's consent enough? Can consent be withdrawn after the loan is sanctioned? The draft directions will settle these, and until they are issued and implemented, nothing changes at your bank.</p>",
+    "<p>Treat this as a direction of travel, not a December change. The earlier round of work on this framework, in October, was about letting customers move between NBFC account aggregators without registering again. This one is about whose accounts can be read at all.</p>",
+    "<h2>What to do this month</h2>",
+    "<p>Three habits make you ready either way. Keep the business account separate from your personal account, so the cash flow a lender reads belongs to the business. Bank all sales into the business account, including UPI collections, so the turnover on the statement matches your GST returns. And keep 12 months of statements clean: no round-tripping, no personal spends from the current account.</p>",
+    "<p>When the change arrives, the consent is still yours to give. An Account Aggregator consent is purpose-limited and time-limited, and it can be revoked. The lender gets a read, not a key.</p>",
+    "<h2>What it means for you</h2>",
+    "<p>The headline is not the rule. It is the approval rate. If authenticated business data lifts MSME approvals from under 5% to 10% or 15%, the biggest change is not the interest rate, it is how many applications clear at all. For a shop rejected twice on paperwork, that is the difference between a loan and a lost season. Until then, the statement you keep today is the one a lender will read tomorrow.</p>"
+   ],
+   "body_hinglish": [
+    "<p>4 December ko December monetary policy ke announcement mein Reserve Bank of India ne ek aise system mein badlav propose kiya hai jiske baare mein zyada tar dukandaron ne kabhi suna bhi nahi hoga, aur yahi decide kar sakta hai ki unhe business loan kitni aasani se milega. RBI Governor Sanjay Malhotra ne kaha ki central bank do ya do se zyada logon ke joint deposit accounts aur legal entities ke accounts ki financial information Account Aggregator network se share karne ki suvidha dega.</p>",
+    "<p>Ye badlav abhi lagu nahi hua hai. RBI ne kaha hai ki draft amendment directions stakeholder consultation ke liye jaldi jaari honge, isliye consent ke rules aur timeline abhi khule hain. Lekin direction saaf hai: business bank data, jise lenders aaj PDF ke roop mein mangte hain, account holder ki permission ke saath digitally aana chahiye.</p>",
+    "<h2>Account Aggregator asal mein kya karta hai</h2>",
+    "<p>Account Aggregator ek RBI-regulated entity hoti hai jo aapke aur lender ke beech baithti hai. Aap ek tay maksad aur tay samay ke liye consent dete hain, aur lender aapka bank statement data seedha bank se le leta hai. Na print, na chhah mahine ke statements email, na edited PDF.</p>",
+    "<p>Aaj ye framework zyada tar individual accounts tak seemit hai. Yahi gap band ho raha hai. Agar aap private limited company ya LLP chalate hain, to aapka business account is tarah share nahi ho sakta, isliye lenders paper statements par ya promoter ke personal account par nirbhar rehte hain.</p>",
+    "<h2>Lender ko isse kya fayda</h2>",
+    "<p>Chhote business ko underwrite karna zyada tar paperwork ki problem hai. Capital Stack ke co-founder aur managing director Ashish Thekkekara ne seedhe shabdon mein kaha: “Anyone who has underwritten a business knows how much time goes into collecting bank statements, checking that they are genuine and working out the actual cash flows. If that data comes directly from the source, with consent, much of this becomes easier and there is less room for tampering.”</p>",
+    "<p>Indifi ke co-founder aur executive chairman Alok Mittal ne ise “a pretty significant development” kaha, kyunki isse LLPs, partnerships aur private companies, khaas taur par micro aur small enterprises ke liye information ka seedha access khulta hai. Unhone kaha ki LLPs aur private limited companies Indifi ke portfolio ka lagbhag 25% hain. Yani har chaar rupee mein se ek rupee aise segment mein hai jo is tarah statements share nahi kar sakta.</p>",
+    "<h2>Wajah batane wala number: 5% se kam</h2>",
+    "<p>Stashfin ke co-founder aur chief executive Tushar Aggarwal ne kaha ki unke lagbhag aadhe borrowers chhote businesses hain aur unke liye approval rate 5% se kam hai. Har 100 MSME applications mein 5 se bhi kam ko paisa milta hai. Unka anuman hai ki authenticated account data is rate ko badha dega, shayad double ya triple kar dega.</p>",
+    "<p>Hisaab lagaiye. 5% par 1,000 applications se 50 loan bante hain. Rate double karke 10% kar dijiye to usi 1,000 applications se 100 loan bante hain. Triple karke 15% kar dijiye to 150. Applications nahi badalte. Badalta hai to bas ye ki lender kitni applications ko sach mein padh paata hai.</p>",
+    "<p>Ek wajah visibility hai. Ek dukaan teen bankon mein account rakh sakti hai: ek UPI collections ke liye, ek current account supplier payments ke liye, ek loan account. Jo lender ek statement dekhta hai wo business ka sirf ek tihai dekhta hai. Jo teenon dekhta hai, consent ke saath, wo cash flow dekhta hai.</p>",
+    "<h2>Aaj udhaar ka kharcha</h2>",
+    "<p>Samay maayne rakhta hai kyunki paisa abhi sasta nahi hai. Usi policy meeting mein RBI ne repo rate 50 basis points badhakar 6% kiya. Lending rates repo ke peeche chalte hain. Agar aapka loan repo plus 8 percentage points par priced hai, to wo lagbhag 14% banta hai.</p>",
+    "<p>5 lakh ka loan 14% par, teen saal mein chukane ke liye lijiye. EMI lagbhag 17,000 rupaye mahina banti hai, aur poore samay ka byaj takriban 1.15 lakh rupaye. Statements jama karne aur verify karne mein lagne wala har extra hafta us byaj ka hafta hai, aur wo hafta bhi jab supplier udhaar dene se mana kar sakta hai.</p>",
+    "<h2>Kya abhi tay nahi hua</h2>",
+    "<p>Consent sabse mushkil hissa hai, aur RBI ne ise abhi tay nahi kiya. Company ki taraf se kaun sign karega: har director ya koi bhi authorised signatory? Signatories badal jayein to kya hoga? Joint account mein ek holder ka consent kaafi hai? Loan sanction ke baad consent wapas liya ja sakta hai? Draft directions in sab ko tay karenge, aur jab tak wo jaari aur lagu nahi hote, aapke bank par kuch nahi badalta.</p>",
+    "<p>Ise jaane ki disha samjhiye, December ka badlav nahi. Is framework par pichhla kaam October mein is baare mein tha ki customer bina dobara register kiye NBFC account aggregators ke beech move kar sake. Ye wala is baare mein hai ki kis-kis ke accounts padhe ja sakte hain.</p>",
+    "<h2>Is mahine kya karein</h2>",
+    "<p>Teen aadatein aapko dono soorat mein taiyar rakhengi. Business account ko personal account se alag rakhiye, taaki lender jo cash flow padhe wo business ka ho. Saari sales business account mein jama karaiye, UPI collections samet, taaki statement ka turnover aapke GST returns se mile. Aur 12 mahine ke statements saaf rakhiye: na round-tripping, na current account se personal kharch.</p>",
+    "<p>Jab ye badlav aayega, consent phir bhi aapka hi hoga. Account Aggregator ka consent maksad aur samay se bandha hota hai, aur ise revoke kiya ja sakta hai. Lender ko padhne ka haq milta hai, chaabi nahi.</p>",
+    "<h2>Aapke liye iska matlab</h2>",
+    "<p>Headline rule nahi hai. Approval rate hai. Agar authenticated business data MSME approvals ko 5% se kam se 10% ya 15% tak le jaata hai, to sabse bada badlav interest rate nahi, ye hai ki kitni applications pass hoti hain. Jo dukaan paperwork par do baar reject ho chuki hai, uske liye ye loan aur ek kho chuke season ka farq hai. Tab tak, aaj aap jo statement saaf rakhte hain wahi kal lender padhega.</p>"
+   ]
+  },
+  {
    "slug": "farmart-35-million-series-c-325-crore-who-earns-on-your-vegetables",
    "title": "FarMart's ₹325 Crore Round: Who Earns on Your Vegetables",
    "dek": "FarMart raised $35 million, about ₹325 crore, to move food without owning it. The maths of 12 lakh tonnes and $500 million of orders explains the shop floor.",

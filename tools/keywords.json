@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:31:44Z",
+ "generated": "2026-12-07T01:31:47Z",
  "seed_count": 149,
  "suggestion_count": 1049,
  "keywords": [
@@ -1218,7 +1218,7 @@
    ]
   },
   {
-   "query": "love calculator name",
+   "query": "love calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1948,7 +1948,7 @@
    ]
   },
   {
-   "query": "love calculator",
+   "query": "love calculator name",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2912,6 +2912,15 @@
    ]
   },
   {
+   "query": "customer acquisition cost adalah",
+   "demand": 4,
+   "covered": false,
+   "score": 7.36,
+   "from": [
+    "customer acquisition cost"
+   ]
+  },
+  {
    "query": "employee productivity rate kpi",
    "demand": 4,
    "covered": false,
@@ -3614,15 +3623,6 @@
    "score": 6.9,
    "from": [
     "working capital loan"
-   ]
-  },
-  {
-   "query": "working capital turnover ratio",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "working capital"
    ]
   }
  ]
