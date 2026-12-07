@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Mon, 07 Dec 2026 01:34:40 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 03:36:23 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>RBI Opens Business Bank Data to Lenders: What Changes</title>
@@ -14,6 +14,14 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>RBI wants company and joint bank accounts inside India&#x27;s Account Aggregator network. Lenders say MSME approvals, now under 5%, could double or triple.</description>
+  </item>
+  <item>
+    <title>DSCR Explained: The Ratio Banks Check First</title>
+    <link>https://tankmetrics.in/dscr-explained</link>
+    <guid isPermaLink="true">https://tankmetrics.in/dscr-explained</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>DSCR explained in rupees: what the debt service coverage ratio means, the number a bank wants, and how to work out your own before you apply for an MSME loan.</description>
   </item>
   <item>
     <title>FarMart&#x27;s ₹325 Crore Round: Who Earns on Your Vegetables</title>
@@ -238,14 +246,6 @@
     <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Exit load is the fee a mutual fund charges when you sell units early. Learn how it is calculated, which funds charge it, and how to time a redemption.</description>
-  </item>
-  <item>
-    <title>Boba Bhai&#x27;s $18M Round: What One Store Must Earn</title>
-    <link>https://tankmetrics.in/news/boba-bhai-18-million-series-b-120-stores-store-maths</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/boba-bhai-18-million-series-b-120-stores-store-maths</guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>Boba Bhai raised $18 million with 120 stores and Rs 70 crore of FY26 sales. Here is what each outlet must ring up, and why fast growth still burns cash.</description>
   </item>
 </channel>
 </rss>

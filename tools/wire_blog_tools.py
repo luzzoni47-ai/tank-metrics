@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-dscr-explained": [
+        ("/debt-service-coverage-ratio-dscr", "Debt Service Coverage Ratio (DSCR)",
+         "put your own monthly cash and loan instalment in to get the multiple this post explains"),
+        ("/loan-emi-calculator", "Loan EMI Calculator",
+         "work out the monthly instalment that sits in the bottom half of the DSCR fraction"),
+    ],
     "blog-working-capital-turnover-ratio": [
         ("/working-capital", "Working Capital",
          "put your own stock, customer dues and supplier bills into the number this post divides sales by"),
