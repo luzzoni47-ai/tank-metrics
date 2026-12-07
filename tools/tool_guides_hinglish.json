@@ -1337,26 +1337,26 @@
    ]
   },
   "roas": {
-   "what": "Return on Ad Spend batata hai ki ads pe kharch hue har rupee pe kitne rupee revenue wapas aaye. Ads se aayi revenue ko ad spend se divide karo: ₹20,000 ads se ₹1,00,000 revenue matlab ROAS 5x. Campaign chal raha hai ya nahi, ye jaanne ka ye sabse tez tareeka hai, par revenue profit nahi hai. Patli margin wale product pe 5x ROAS bhi cost of goods, shipping aur returns ke baad paisa kha sakta hai. ROAS se campaign screen karo, phir scale karne se pehle margin check karo.",
-   "formula": "ROAS = Revenue from Ads ÷ Ad Spend. ₹1,00,000 ÷ ₹20,000 = 5x. Isko break-even test banane ke liye 1 ko gross margin se divide karo: 25% margin pe product ki cost cover karne ke liye hi ROAS 4x se upar chahiye, profit se pehle. Low-margin product pe high ROAS bhi loss ho sakta hai.",
+   "what": "Return on Ad Spend batata hai ki ads pe kharch hue har rupee pe kitne rupee revenue wapas aaye. Ads se aayi revenue ko ad spend se divide karo: ₹20,000 ads se ₹1,00,000 revenue matlab ROAS 5x. Campaign chal raha hai ya nahi, ye jaanne ka ye sabse tez tareeka hai, par revenue profit nahi hai.\n\nYe number ek hi faisla leta hai: kal ka budget kahan jaayega. 5x wala campaign aur 1.4x wala campaign dono ko scale nahi kar sakte, aur P&L kholne se pehle ROAS hi pehla filter hai. Ek hi channel, ek hi attribution window aur ek hi tax basis par rakho, warna teen alag number compare karke unhe league table keh rahe honge. Indian ad accounts me order value aksar GST ke saath dikhti hai aur ad invoice GST ke bina, isliye sirf basis match karne se ROAS kareeb 18% hil sakta hai.",
+   "formula": "ROAS = Revenue from Ads ÷ Ad Spend. ₹1,00,000 ÷ ₹20,000 = 5x. Break-even ROAS = 1 ÷ gross margin, matlab 25% margin pe product cost cover karne ke liye hi 4x chahiye, 40% pe 2.5x aur 60% pe 1.67x. Multiple khud profit nahi hai: upar wale 5x campaign me ₹1,00,000 revenue par 25% margin se ₹25,000 gross profit bachta hai, ₹20,000 ad spend ke against, yani fixed cost se pehle ₹5,000. Blended ROAS = total revenue ÷ total spend, saare channels milakar; per-campaign ROAS wahi hisaab ad account ki ek line par.",
    "when": [
-    "Campaign scale karne layak hai ya nahi, ye check kar rahe ho.",
-    "Alag cost aur return wale channels compare kar rahe ho.",
-    "Agency ya media buyer ke liye target ROAS set kar rahe ho."
+    "Jab aap tay kar rahe ho ki kal ka budget kaunse campaign ko milega.",
+    "Jab agency ya media buyer ke liye target ROAS set kar rahe ho, aur usse round number ki jagah margin se jodna chahte ho.",
+    "Jab koi channel strong ROAS dikha raha hai par bank balance waisa hi hai, aur dekhna hai ki gap margin ka hai ya attribution ka."
    ],
    "mistakes": [
-    "Revenue-based ROAS ko profit maan lena - ye cost of goods, shipping aur returns ignore karta hai.",
-    "Alag margin wale products ka ROAS aapas me compare karna jaise number ek jaisa ho.",
-    "Achhe ROAS pe scale kar dena, ye check kiye bina ki extra orders fulfil ho sakte hain."
+    "Revenue-based ROAS ko profit maan lena - ye cost of goods, shipping aur returns ignore karta hai, isliye patli margin pe 5x bhi paisa kha sakta hai.",
+    "Alag margin wale products ka ROAS aapas me compare karna: 25% margin pe 4x break-even hai, 60% pe 4x bahut profitable.",
+    "Ek hi comparison me basis mila dena - revenue GST ke saath aur spend GST ke bina, ya 7-day click window ko 28-day view window se - jisse wahi channel chamakta hai jiska attribution dheela hai."
    ]
   },
   "roce": {
-   "what": "Return on Capital Employed wahi sawaal uthata hai jo ROI nahi uthata: is business me jo bhi paisa laga hai - aapka ho ya bank ka - wo kitni mehnat kar raha hai? Capital employed matlab shareholders' equity plus long-term debt, isliye ek bina-karz ki dukaan aur ek bhaari loan wali dukaan ek hi scale par aa jaati hain. Do business ka ROI same ho sakta hai aur ROCE bilkul alag, aur wo gap aam taur par udhaar ka hota hai.\n\nJab aap acquisition, nayi machine ya doosri branch ko pehle se lage paise se compare kar rahe ho, tab yahi tool kholo. Ye interest se pehle ka number hai: tool operating profit ko capital employed se divide karta hai aur wahin ruk jaata hai, kyunki paisa kahan se aaya yahi to dekhna hai.",
-   "formula": "ROCE = operating profit (EBIT) / capital employed x 100. Is tool me 'Operating Profit' ebit field hai aur 'Capital Employed' ce field. Capital employed matlab total assets minus current liabilities, jo shareholders' equity plus long-term debt ke barabar hai. Rs 4,50,000 operating profit par Rs 18,00,000 capital employed = 25%. Kyunki upar wala number interest aur tax se pehle nikalta hai, ROCE udhaar badalne se nahi hilta - isi wajah se alag-alag funded companies compare ho paati hain.",
+   "what": "Return on Capital Employed wahi sawaal uthata hai jo ROI nahi uthata: is business me jo bhi paisa laga hai - aapka ho ya bank ka - wo kitni mehnat kar raha hai? Capital employed matlab shareholders' equity plus long-term debt, isliye ek bina-karz ki dukaan aur ek bhaari loan wali dukaan ek hi scale par aa jaati hain. Do business ka ROI same ho sakta hai aur ROCE bilkul alag, aur wo gap aam taur par udhaar ka hota hai.\n\nIsko naye udhaar ke interest rate se tulna karo: 25% ROCE wala business 11% par udhaar lekar value badha sakta hai, 9% wala nahi. Yahi faisla ye number leta hai - kya karz apni cost se zyada return la raha hai - aur isi wajah se lender aur acquirer ROI ki jagah ROCE maangte hain. Jab acquisition, nayi machine ya doosri branch ko pehle se lage paise se compare kar rahe ho, tab yahi tool kholo.",
+   "formula": "ROCE = operating profit (EBIT) ÷ capital employed × 100. Is tool me 'Operating Profit' ebit field hai aur 'Capital Employed' ce field; capital employed matlab total assets minus current liabilities, jo shareholders' equity plus long-term debt ke barabar hai. ₹4,50,000 operating profit par ₹18,00,000 capital employed = 25%. Agar saal ke beech koi bada asset aaya ho to opening aur closing capital employed ka average lo, warna ratio us kharid ke saal ko chamka deta hai. Kyunki upar wala number interest aur tax se pehle nikalta hai, ROCE udhaar badalne se nahi hilta - isi wajah se alag-alag funded companies compare ho paati hain.",
    "when": [
     "Jab do companies ka karz alag ho aur aap like-for-like return dekhna chahte ho.",
     "Jab aap tay kar rahe ho ki nayi machine ya nayi branch business me lage paise se zyada kamayegi ya nahi.",
-    "Jab investor poochta hai ki company poori balance sheet ka kitna acha use kar rahi hai, sirf founders ke paise ka nahi."
+    "Jab investor ya lender poochta hai ki company poori balance sheet ka kitna acha use kar rahi hai, sirf founders ke paise ka nahi."
    ],
    "mistakes": [
     "Numerator me interest ke baad ka profit daal dena. ROCE jaan-boojhkar EBIT leta hai taki karz number ko na chamkaye na dabaye; net profit ROE ka kaam hai.",

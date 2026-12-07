@@ -1379,31 +1379,67 @@
    ]
   },
   "roas": {
-   "what": "Return on Ad Spend tells you how many rupees of revenue came back for every rupee spent on ads. Divide revenue from ads by the ad spend: ₹1,00,000 of revenue from ₹20,000 of ads is a ROAS of 5x. It is the fastest read on whether a campaign is working, but revenue is not profit. A 5x ROAS on a product with a thin margin can still lose money once cost of goods, shipping and returns are paid. Use ROAS to screen campaigns, then check the margin before scaling.",
-   "formula": "ROAS = Revenue from Ads ÷ Ad Spend. ₹1,00,000 ÷ ₹20,000 = 5x. To turn it into a break-even test, divide 1 by your gross margin: at a 25% margin you need a ROAS above 4x just to cover the cost of the product, before any profit. A high ROAS on a low-margin product can still be a loss.",
+   "what": "Return on Ad Spend tells you how many rupees of revenue came back for every rupee spent on ads. Divide revenue from ads by the ad spend: ₹1,00,000 of revenue from ₹20,000 of ads is a ROAS of 5x. It is the fastest read on whether a campaign is working, but revenue is not profit.\n\nThe decision it settles is where tomorrow's budget goes: a campaign at 5x and one at 1.4x cannot both be scaled, and ROAS is the first cut before anyone opens a P&L. Keep it to one channel, one attribution window and one tax basis, or you are ranking three different numbers and calling it a league table. Indian ad accounts usually report order value inclusive of GST while the ad invoice excludes it, so aligning the basis alone can move ROAS by about 18%.",
+   "formula": "ROAS = Revenue from Ads ÷ Ad Spend. ₹1,00,000 ÷ ₹20,000 = 5x. Break-even ROAS is 1 ÷ gross margin, so a 25% margin needs 4x just to cover the product cost, a 40% margin needs 2.5x and a 60% margin needs 1.67x. Profit is not the multiple itself: on the 5x campaign above, ₹1,00,000 of revenue at a 25% margin leaves ₹25,000 of gross profit against ₹20,000 of ad spend, which is ₹5,000 before fixed costs. Blended ROAS is total revenue ÷ total spend across every channel; per-campaign ROAS runs the same sum on one line of the ad account.",
    "when": [
-    "You are checking whether a campaign is worth scaling.",
-    "You are comparing channels with different costs and returns.",
-    "You are setting a target ROAS for an agency or a media buyer."
+    "You are deciding which campaign gets tomorrow's budget.",
+    "You are setting a target ROAS for an agency or a media buyer, and want it tied to margin rather than to a round number.",
+    "A channel reports a strong ROAS but the bank balance is flat, and you need to see whether the gap is margin or attribution."
    ],
    "mistakes": [
-    "Treating revenue-based ROAS as profit - it ignores cost of goods, shipping and returns.",
-    "Comparing ROAS across products with different margins as if the number were comparable.",
-    "Scaling on a good ROAS without checking that the extra orders can actually be fulfilled."
+    "Treating revenue-based ROAS as profit - it ignores cost of goods, shipping and returns, so a 5x on a thin margin can still lose money.",
+    "Comparing ROAS across products with different margins: 4x is break-even at a 25% margin but very profitable at 60%.",
+    "Mixing bases inside one comparison - revenue with GST against spend without it, or a 7-day click window against a 28-day view window - which flatters whichever channel has the looser attribution."
+   ],
+   "faq": [
+    [
+     "Does a 5x ROAS mean I am making a 500% profit?",
+     "No. ROAS is revenue divided by ad spend, before product cost, shipping, returns and fixed costs. At a 25% gross margin, 5x on ₹20,000 of ads means ₹1,00,000 of revenue, ₹25,000 of gross profit and ₹5,000 left before everything else."
+    ],
+    [
+     "What ROAS do I need to break even?",
+     "One divided by your gross margin. A 25% margin needs 4x, a 40% margin needs 2.5x and a 60% margin needs 1.67x. Below that line every extra sale loses money, however healthy the multiple looks."
+    ],
+    [
+     "Is ROAS the same as ROI?",
+     "No. ROI is (revenue − product cost − ad spend) ÷ ad spend, so it is a profit percentage; ROAS is a revenue multiple. A 5x ROAS is an ROI of 25% at a 25% margin and 0% at a 20% margin."
+    ],
+    [
+     "Should the revenue figure include GST?",
+     "Use one basis on both sides. Platforms usually report order value including GST while the ad invoice excludes it; comparing the two inflates ROAS by roughly 18% before any real performance difference."
+    ]
    ]
   },
   "roce": {
-   "what": "Return on Capital Employed answers a question ROI cannot: how hard is every rupee inside this business working, whether it came from you or from a lender? Capital employed is shareholders' equity plus long-term debt, so ROCE puts a debt-free shop and a heavily borrowed one on the same ruler. Two businesses can post the same ROI and very different ROCE, and the gap is almost always the borrowing.\n\nReach for it when you are weighing an acquisition, a new machine or a second outlet against the money already tied up in the first one. It is a before-interest number: the tool divides operating profit by capital employed and stops there, because how the capital was financed is exactly the thing you are trying to see past.",
-   "formula": "ROCE is operating profit (EBIT) divided by capital employed, times 100. In this tool 'Operating Profit' is the ebit field and 'Capital Employed' is the ce field. Capital employed is total assets minus current liabilities, which is the same as shareholders' equity plus long-term debt. Rs 4,50,000 of operating profit on Rs 18,00,000 of capital employed gives 25%. Because the numerator is struck before interest and tax, ROCE does not move when the debt does, and that is what makes two differently financed companies comparable.",
+   "what": "Return on Capital Employed answers a question ROI cannot: how hard is every rupee inside this business working, whether it came from you or from a lender? Capital employed is shareholders' equity plus long-term debt, so ROCE puts a debt-free shop and a heavily borrowed one on the same ruler. Two businesses can post the same ROI and very different ROCE, and the gap is almost always the borrowing.\n\nThe number to hold it against is the interest rate on new borrowing: a business earning 25% ROCE can borrow at 11% and add value, while one earning 9% cannot. That is the decision it settles - whether debt funds a return above its own cost - and it is why lenders and acquirers ask for ROCE rather than ROI. Reach for it when you are weighing an acquisition, a new machine or a second outlet against the money already tied up in the first one.",
+   "formula": "ROCE = operating profit (EBIT) ÷ capital employed × 100. In this tool 'Operating Profit' is the ebit field and 'Capital Employed' is the ce field; capital employed is total assets minus current liabilities, which is the same as shareholders' equity plus long-term debt. ₹4,50,000 of operating profit on ₹18,00,000 of capital employed gives 25%. Use the average of opening and closing capital employed when a large asset arrived mid-year, or the ratio flatters the year of the purchase. Because the numerator is struck before interest and tax, ROCE does not move when the debt does, which is what makes two differently financed companies comparable.",
    "when": [
     "You are comparing two companies with different debt levels and want a like-for-like return.",
     "You are deciding whether a new machine or outlet earns more than the capital already sitting in the business.",
-    "An investor asks how well the company uses the whole balance sheet, not just the founders' money."
+    "An investor or a lender asks how well the company uses the whole balance sheet, not just the founders' money."
    ],
    "mistakes": [
     "Putting profit after interest in the numerator. ROCE takes EBIT on purpose so the debt neither flatters nor punishes the number; net profit belongs in ROE, not here.",
     "Tinkering with capital employed - subtracting short-term creditors twice, or dropping cash entirely - so the ratio jumps while nothing real has changed.",
     "Cheering a high ROCE on a business with almost no capital employed. A services firm that rents everything can show 200% and still own nothing worth buying."
+   ],
+   "faq": [
+    [
+     "What is the difference between ROCE and ROI?",
+     "ROI measures the return on the money you put in; ROCE measures the return on all the capital in the business, including long-term debt. The same profit on the same assets gives two different numbers once borrowing is added."
+    ],
+    [
+     "Should I use profit before or after interest?",
+     "Before interest and tax - EBIT. Using profit after interest makes a heavily borrowed company's ROCE fall because of how it was financed, which is exactly the comparison ROCE exists to make fair."
+    ],
+    [
+     "Is a 25% ROCE good?",
+     "Judge it against the cost of capital. A term loan in India often costs 9-11%, so 25% earns well above the borrowing cost; below roughly 11% each extra rupee of debt destroys value."
+    ],
+    [
+     "Which capital employed figure should I enter - opening, closing or average?",
+     "Use the average of opening and closing when a large asset was added during the year. Closing alone flatters the year after a big purchase and punishes the year of it."
+    ]
    ]
   },
   "roi": {

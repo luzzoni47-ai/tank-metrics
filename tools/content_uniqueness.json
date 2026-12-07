@@ -3,16 +3,6 @@
  "pages_with_a_near_duplicate": 0,
  "worst_pairs": [
   {
-   "overlap": 0.052,
-   "a": "/return-on-ad-spend-roas",
-   "b": "/return-on-capital-employed"
-  },
-  {
-   "overlap": 0.052,
-   "a": "/return-on-ad-spend-roas",
-   "b": "/return-on-investment-roi"
-  },
-  {
    "overlap": 0.05,
    "a": "/ebitda-multiple",
    "b": "/revenue-multiple"
@@ -21,11 +11,6 @@
    "overlap": 0.05,
    "a": "/lucky-number-calculator",
    "b": "/numerology-calculator"
-  },
-  {
-   "overlap": 0.05,
-   "a": "/return-on-capital-employed",
-   "b": "/return-on-investment-roi"
   },
   {
    "overlap": 0.049,
@@ -61,21 +46,24 @@
    "overlap": 0.043,
    "a": "/ppf-calculator",
    "b": "/rd-recurring-deposit-calculator"
+  },
+  {
+   "overlap": 0.043,
+   "a": "/brokerage-agent-commission",
+   "b": "/cpc-to-cpa-converter"
+  },
+  {
+   "overlap": 0.043,
+   "a": "/landed-cost-calculator",
+   "b": "/rent-vs-buy-calculator"
+  },
+  {
+   "overlap": 0.042,
+   "a": "/break-even-point",
+   "b": "/contribution-margin"
   }
  ],
  "worst_pages": [
-  {
-   "page": "/return-on-ad-spend-roas",
-   "closest_overlap": 0.052
-  },
-  {
-   "page": "/return-on-capital-employed",
-   "closest_overlap": 0.052
-  },
-  {
-   "page": "/return-on-investment-roi",
-   "closest_overlap": 0.052
-  },
   {
    "page": "/ebitda-multiple",
    "closest_overlap": 0.05
@@ -111,7 +99,19 @@
   {
    "page": "/operating-margin",
    "closest_overlap": 0.047
+  },
+  {
+   "page": "/rent-vs-buy-calculator",
+   "closest_overlap": 0.046
+  },
+  {
+   "page": "/rental-yield-calculator",
+   "closest_overlap": 0.046
+  },
+  {
+   "page": "/markup-vs-margin",
+   "closest_overlap": 0.045
   }
  ],
- "median_overlap": 0.04
+ "median_overlap": 0.039
 }
