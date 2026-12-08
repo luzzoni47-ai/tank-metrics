@@ -2,6 +2,85 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "razorpay-ipo-papers-27-paise-on-every-100-processed",
+   "title": "Razorpay IPO Papers: 27 Paise on Every ₹100",
+   "dek": "Razorpay's IPO papers show ₹4,400 crore of revenue, a ₹390 crore loss, and 27 paise of revenue on every ₹100 it processes. What your card fee pays for.",
+   "category": "Small Business",
+   "date": "2026-12-08",
+   "date_display": "December 8, 2026",
+   "source_name": "CNBC-TV18",
+   "source_url": "https://www.cnbctv18.com/market/stocks/razorpay-files-updated-drhp-with-sebi-for-ipo-plans-rs-2700-crore-fresh-issue-20047474.htm",
+   "cta": {
+    "text": "Fees and commissions eat your margin one sale at a time. Put your own price, fee and cost into the calculator and see what is actually left after every sale.",
+    "href": "/marketplace-fee-calculator",
+    "label": "Open the Marketplace Fee Calculator"
+   },
+   "related": [
+    {
+     "slug": "marketplace-fees-explained",
+     "title": "Marketplace Fees Explained: Why an ₹800 Sale Pays You ₹580"
+    },
+    {
+     "slug": "discount-impact-on-profit-explained",
+     "title": "Why a 10% Discount Cuts Your Profit by 25%"
+    }
+   ],
+   "body_en": [
+    "<p>On 3 December, Razorpay made its IPO papers public. The updated draft red herring prospectus filed with SEBI puts the payments company's accounts in front of everyone for the first time: a fresh issue of up to ₹2,700 crore, an offer for sale of up to 30 crore shares by existing holders, and three years of numbers that were previously private.</p>",
+    "<p>If you run a shop, this matters for a dull reason. Razorpay is one of the pipes that carries your card and UPI payments, so its accounts also describe what a payments business can earn from your till, and what it costs to earn it.</p>",
+    "<h2>What the filing says</h2>",
+    "<p>In the year to March 2026, revenue from operations was ₹4,400 crore, up 17% from ₹3,760 crore the year before. The company still lost money: the restated loss after tax was ₹390 crore, against ₹1,225 crore in FY25. The earlier year carried one-off costs from merging with its former US parent, so the smaller loss is not only an operating improvement.</p>",
+    "<p>Razorpay processed about ₹16 lakh crore of payments across 452 crore transactions in FY26, and had onboarded 22.7 lakh businesses by September 2026.</p>",
+    "<p>The first half of this financial year is the more interesting set of numbers. Revenue for April to September 2026 was ₹2,400 crore, up 9.8%. Gross profit rose 26.5% to ₹920 crore, and the half-year loss narrowed to ₹170 crore from ₹225 crore.</p>",
+    "<p>Read those two growth rates together. Revenue grew 17% in FY26 and under 10% in the first half of FY27. For a business already processing ₹16 lakh crore a year, that is the sound of a market maturing, not of a company failing.</p>",
+    "<h2>27 paise on every ₹100 processed</h2>",
+    "<p>Divide revenue by the money processed and you get the number that decides everything else. ₹4,400 crore of revenue on ₹16 lakh crore of payments is about 27 paise for every ₹100 that passes through Razorpay. In the first half of FY27 the same sum gives 27 paise again, so the rate has not moved.</p>",
+    "<p>That looks small next to the fee on your card sales, and it is small for a reason: most of India's payment value is UPI, where the merchant pays nothing. The expensive payment is the card. Take a 2% card fee, the kind most gateways quote: on a ₹10,000 sale you pay ₹200, and ₹36 as 18% GST, so about ₹240 leaves your account.</p>",
+    "<p>Now put that against your margin. If your shop keeps 8% on that sale, your profit is ₹800 and the fee has taken 30% of it. To earn that ₹240 back at an 8% margin you need ₹3,000 of extra sales.</p>",
+    "<p>After paying banks, card networks and processing costs, Razorpay's own gross profit in the first half of FY27 was ₹920 crore on ₹8.78 lakh crore of payments, about 10 paise for every ₹100. Most of your card fee is not the gateway's income. It is the cost of the rails.</p>",
+    "<h2>Where the revenue goes</h2>",
+    "<p>Payment processing charges and allied costs were ₹2,000 crore in FY26, about 46 paise of every rupee of revenue. Employee benefits came to ₹940 crore, about a fifth. Total expenses of ₹4,840 crore ran about ₹440 crore ahead of revenue, and the company reported a loss of ₹390 crore for the year.</p>",
+    "<p>That is a business spending ₹1.10 for every ₹1 it earns. It can do that while investors fund the gap. An IPO is a way of asking the public to fund it instead.</p>",
+    "<p>One part is already profitable. The India business-to-business payouts arm, which moves money out to sellers and workers rather than collecting from buyers, made an EBITDA profit of ₹39 crore in the first half of FY27. The group as a whole was still negative at the EBITDA line in FY26, by about ₹280 crore.</p>",
+    "<h2>Fresh money is not the same as shares being sold</h2>",
+    "<p>The issue has two halves and they do different things. The fresh issue of up to ₹2,700 crore goes into the company's bank account. The offer for sale of up to 30 crore shares goes to the people selling them, including co-founders Harshil Mathur and Shashank Kumar, who are each selling up to 60 lakh shares. Razorpay also has the option of a pre-IPO placement of up to ₹540 crore, which would reduce the fresh issue by the same amount.</p>",
+    "<p>The fresh money has a stated plan: ₹530 crore for cloud infrastructure, ₹440 crore for AI tools and technology subscriptions, and ₹375 crore for salaries in its international and cross-border business, spent between FY28 and FY30.</p>",
+    "<p>When you read any IPO, keep the two halves apart. A big headline number tells you nothing until you know how much of it the company itself receives.</p>",
+    "<h2>What this means for your shop</h2>",
+    "<p>Three things. First, treat gateway fees as a line you can measure, not a rounding error. ₹240 on a ₹10,000 card sale is 30% of an 8% margin; on 100 such sales a month that is ₹24,000 a year.</p>",
+    "<p>Second, expect the fee conversation to keep changing. A payments company growing at under 10% needs more revenue from each merchant, and the cheapest place to find it is the merchant it already has. Watch your settlement statement for changes in rate, in rent for terminals, and in charges for refunds and chargebacks.</p>",
+    "<p>Third, the price you pay is not the gateway's income. Knowing that about 46 paise of every rupee goes back into processing tells you which part of the chain has room to negotiate, and which does not.</p>",
+    "<p>No price band has been announced yet, so the valuation is not in these papers. The numbers above will not change.</p>"
+   ],
+   "body_hinglish": [
+    "<p>3 December ko Razorpay ne apne IPO papers public kar diye. SEBI ke saath file kiya gaya updated draft red herring prospectus pehli baar company ke accounts sabke saamne rakhta hai: ₹2,700 crore tak ka fresh issue, purane shareholders ki taraf se 30 crore shares tak ka offer for sale, aur teen saal ke aise numbers jo pehle private the.</p>",
+    "<p>Agar aap dukan chalate hain, to ye baat ek boring wajah se important hai. Razorpay un pipes mein se ek hai jo aapke card aur UPI payments le jaati hain, isliye uske accounts ye bhi batate hain ki ek payments business aapke counter se kitna kama sakta hai, aur usse kamane mein kitna kharch hota hai.</p>",
+    "<h2>Filing mein kya likha hai</h2>",
+    "<p>March 2026 tak ke saal mein revenue from operations ₹4,400 crore rahi, jo pichhle saal ke ₹3,760 crore se 17% zyada hai. Company abhi bhi ghaate mein hai: restated loss after tax ₹390 crore, jo FY25 mein ₹1,225 crore thi. Pichhle saal mein apne purane US parent ke saath merger ka ek-baar ka kharcha tha, isliye chhota ghaata sirf operating improvement nahi hai.</p>",
+    "<p>FY26 mein company ne 452 crore transactions mein kareeb ₹16 lakh crore ke payments process kiye, aur September 2026 tak 22.7 lakh businesses onboard kiye.</p>",
+    "<p>Is financial year ka pehla half zyada interesting hai. April se September 2026 mein revenue ₹2,400 crore rahi, 9.8% zyada. Gross profit 26.5% badhkar ₹920 crore hua, aur half-year ka ghaata ₹170 crore raha, ₹225 crore se kam.</p>",
+    "<p>Dono growth rates saath padhiye. FY26 mein revenue 17% badhi aur FY27 ke pehle half mein 10% se kam. Jo business pehle se saal mein ₹16 lakh crore process karta hai, uske liye ye market ke mature hone ki awaaz hai, company ke fail hone ki nahi.</p>",
+    "<h2>Har ₹100 par 27 paise</h2>",
+    "<p>Revenue ko process kiye gaye paise se divide kijiye, to wahi number milta hai jo baaki sab decide karta hai. ₹16 lakh crore ke payments par ₹4,400 crore revenue matlab har ₹100 par kareeb 27 paise. FY27 ke pehle half mein bhi yahi hisaab 27 paise deta hai, yani rate nahi badla.</p>",
+    "<p>Card sale ki fee ke saamne ye chhota lagta hai, aur wajah bhi hai: India ka zyada tar payment value UPI hai, jahan dukandar kuch nahi deta. Mehnga payment card hai. 2% card fee lijiye, jo zyada tar gateways bolte hain: ₹10,000 ki sale par ₹200, aur 18% GST ke ₹36, yani kareeb ₹240 aapke account se jaate hain.</p>",
+    "<p>Ab ise apne margin se milaiye. Agar dukan us sale par 8% rakhti hai, to profit ₹800 hai, aur fee us profit ka 30% le gayi. Wahi ₹240 8% margin par wapas kamane ke liye ₹3,000 ki extra sale chahiye.</p>",
+    "<p>Banks, card networks aur processing cost dene ke baad FY27 ke pehle half mein Razorpay ka apna gross profit ₹8.78 lakh crore ke payments par ₹920 crore tha, yani har ₹100 par kareeb 10 paise. Aapki card fee ka bada hissa gateway ki income nahi hai. Wo rails ka kharcha hai.</p>",
+    "<h2>Revenue kahan jaati hai</h2>",
+    "<p>FY26 mein payment processing charges aur allied costs ₹2,000 crore the, yani revenue ke har rupee par kareeb 46 paise. Employee benefits ₹940 crore, kareeb ek-panchwa hissa. Total expenses ₹4,840 crore revenue se kareeb ₹440 crore zyada the, aur company ne saal mein ₹390 crore ka ghaata dikhaya.</p>",
+    "<p>Yani business har ₹1 kamane par ₹1.10 kharch kar rahi hai. Ye tab tak chal sakta hai jab tak investors gap bharte hain. IPO public se yahi gap bharne ki request hai.</p>",
+    "<p>Ek hissa pehle se profitable hai. India B2B payouts business, jo sellers aur workers ko paisa bhejta hai, FY27 ke pehle half mein ₹39 crore ka EBITDA profit kamaya. Poora group FY26 mein EBITDA line par kareeb ₹280 crore negative tha.</p>",
+    "<h2>Naya paisa aur bikne wale shares alag hain</h2>",
+    "<p>Issue ke do hisse hain aur dono alag kaam karte hain. ₹2,700 crore tak ka fresh issue company ke bank account mein jaata hai. 30 crore shares tak ka offer for sale un logon ko jaata hai jo bech rahe hain, jismein co-founders Harshil Mathur aur Shashank Kumar bhi hain, jo har ek 60 lakh shares tak bech rahe hain. Razorpay ke paas ₹540 crore tak ke pre-IPO placement ka option bhi hai, jo fresh issue ko utna hi kam kar dega.</p>",
+    "<p>Naye paise ka plan saaf likha hai: cloud infrastructure par ₹530 crore, AI tools aur technology subscriptions par ₹440 crore, aur international aur cross-border business ki salaries par ₹375 crore, FY28 se FY30 ke beech.</p>",
+    "<p>Koi bhi IPO padhte waqt dono hisson ko alag rakhiye. Bada headline number tab tak kuch nahi batata jab tak aapko ye na pata ho ki company ko usme se kitna milta hai.</p>",
+    "<h2>Aapki dukan ke liye iska matlab</h2>",
+    "<p>Teen baatein. Pehli, gateway fee ko naapne wali line maaniye, rounding error nahi. ₹10,000 ki card sale par ₹240, 8% margin ka 30%; mahine mein aisi 100 sale par ye saal ka ₹24,000 hai.</p>",
+    "<p>Doosri, fee ki baat badalti rahegi. 10% se kam badhne wali payments company ko har merchant se zyada revenue chahiye, aur sabse sasta rasta wahi merchant hai jo pehle se hai. Apne settlement statement mein rate, terminal ke rent, aur refund aur chargeback ke charges par nazar rakhiye.</p>",
+    "<p>Teesri, aap jo dete hain wo gateway ki income nahi hai. Ye jaanna ki revenue ke har rupee mein se kareeb 46 paise processing mein wapas jaate hain, aapko batata hai ki chain ke kis hisse mein mol-bhav kiya ja sakta hai aur kahan nahi.</p>",
+    "<p>Papers mein abhi price band announce nahi hua hai, isliye valuation in numbers mein nahi hai. Upar ke numbers nahi badlenge.</p>"
+   ]
+  },
+  {
    "slug": "rbi-account-aggregator-company-bank-accounts-msme-loans",
    "title": "RBI Opens Business Bank Data to Lenders: What Changes",
    "dek": "RBI wants company and joint bank accounts inside India's Account Aggregator network. Lenders say MSME approvals, now under 5%, could double or triple.",

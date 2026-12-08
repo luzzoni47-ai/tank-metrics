@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Mon, 07 Dec 2026 05:34:21 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 01:35:38 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Razorpay IPO Papers: 27 Paise on Every ₹100</title>
+    <link>https://tankmetrics.in/news/razorpay-ipo-papers-27-paise-on-every-100-processed</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/razorpay-ipo-papers-27-paise-on-every-100-processed</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Small Business</category>
+    <description>Razorpay&#x27;s IPO papers show ₹4,400 crore of revenue, a ₹390 crore loss, and 27 paise of revenue on every ₹100 it processes. What your card fee pays for.</description>
+  </item>
   <item>
     <title>RBI Opens Business Bank Data to Lenders: What Changes</title>
     <link>https://tankmetrics.in/news/rbi-account-aggregator-company-bank-accounts-msme-loans</link>
@@ -238,14 +246,6 @@
     <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Banks raised FD rates across November after the RBI&#x27;s October hike. Here is the arithmetic of locking in now versus waiting for the December 4 decision.</description>
-  </item>
-  <item>
-    <title>Mutual Fund Exit Load Explained</title>
-    <link>https://tankmetrics.in/mutual-fund-exit-load-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/mutual-fund-exit-load-explained</guid>
-    <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Exit load is the fee a mutual fund charges when you sell units early. Learn how it is calculated, which funds charge it, and how to time a redemption.</description>
   </item>
 </channel>
 </rss>

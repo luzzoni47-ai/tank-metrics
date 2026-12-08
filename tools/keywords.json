@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T03:33:37Z",
+ "generated": "2026-12-08T01:32:20Z",
  "seed_count": 149,
  "suggestion_count": 1049,
  "keywords": [
@@ -40,7 +40,16 @@
    ]
   },
   {
-   "query": "cagr calculator finology",
+   "query": "msme loan apply",
+   "demand": 11,
+   "covered": false,
+   "score": 20.24,
+   "from": [
+    "msme loan"
+   ]
+  },
+  {
+   "query": "cagr calculator excel",
    "demand": 10,
    "covered": false,
    "score": 18.4,
@@ -73,15 +82,6 @@
    "score": 18.4,
    "from": [
     "franchise roi"
-   ]
-  },
-  {
-   "query": "msme loan apply",
-   "demand": 10,
-   "covered": false,
-   "score": 18.4,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -148,7 +148,7 @@
    ]
   },
   {
-   "query": "cagr calculator excel",
+   "query": "cagr calculator finology",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -175,21 +175,21 @@
    ]
   },
   {
-   "query": "landed cost meaning in hindi",
-   "demand": 9,
-   "covered": false,
-   "score": 16.56,
-   "from": [
-    "landed cost"
-   ]
-  },
-  {
    "query": "marketplace fees kya hoti hai",
    "demand": 9,
    "covered": false,
    "score": 16.56,
    "from": [
     "marketplace fees"
+   ]
+  },
+  {
+   "query": "msme loan kya hota hai",
+   "demand": 9,
+   "covered": false,
+   "score": 16.56,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -283,12 +283,21 @@
    ]
   },
   {
-   "query": "msme loan kya hota hai",
+   "query": "landed cost meaning in hindi",
    "demand": 8,
    "covered": false,
    "score": 14.72,
    "from": [
-    "msme loan"
+    "landed cost"
+   ]
+  },
+  {
+   "query": "roas calculator shopee",
+   "demand": 8,
+   "covered": false,
+   "score": 14.72,
+   "from": [
+    "roas calculator"
    ]
   },
   {
@@ -409,6 +418,15 @@
    ]
   },
   {
+   "query": "msme loan apply online",
+   "demand": 7,
+   "covered": false,
+   "score": 12.88,
+   "from": [
+    "msme loan"
+   ]
+  },
+  {
    "query": "rental yield in dubai",
    "demand": 7,
    "covered": false,
@@ -471,16 +489,6 @@
    "from": [
     "cpm to cpc",
     "cpm to cpc converter"
-   ]
-  },
-  {
-   "query": "customer acquisition cost cac formula",
-   "demand": 16,
-   "covered": true,
-   "score": 11.04,
-   "from": [
-    "client acquisition cost cac",
-    "customer acquisition cost cac"
    ]
   },
   {
@@ -587,7 +595,7 @@
    ]
   },
   {
-   "query": "msme loan apply online",
+   "query": "msme loan for women",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -603,15 +611,6 @@
    "from": [
     "property valuation",
     "property valuation calculator"
-   ]
-  },
-  {
-   "query": "property valuation online maharashtra",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "property valuation"
    ]
   },
   {
@@ -671,15 +670,6 @@
    ]
   },
   {
-   "query": "target roas calculator",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "roas calculator"
-   ]
-  },
-  {
    "query": "valuation implied returns",
    "demand": 6,
    "covered": false,
@@ -696,6 +686,16 @@
    "from": [
     "working capital",
     "working capital loan"
+   ]
+  },
+  {
+   "query": "customer acquisition cost cac formula",
+   "demand": 15,
+   "covered": true,
+   "score": 10.35,
+   "from": [
+    "client acquisition cost cac",
+    "customer acquisition cost cac"
    ]
   },
   {
@@ -758,15 +758,6 @@
    ]
   },
   {
-   "query": "break even roas calculator dropshipping",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "roas calculator"
-   ]
-  },
-  {
    "query": "cagr calculator cleartax",
    "demand": 5,
    "covered": false,
@@ -812,21 +803,21 @@
    ]
   },
   {
-   "query": "msme loan for women",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
    "query": "pre money post money safe",
    "demand": 5,
    "covered": false,
    "score": 9.2,
    "from": [
     "pre money post money"
+   ]
+  },
+  {
+   "query": "property valuation bangalore",
+   "demand": 5,
+   "covered": false,
+   "score": 9.2,
+   "from": [
+    "property valuation"
    ]
   },
   {
@@ -845,6 +836,15 @@
    "score": 9.2,
    "from": [
     "startup valuation"
+   ]
+  },
+  {
+   "query": "target roas calculator",
+   "demand": 5,
+   "covered": false,
+   "score": 9.2,
+   "from": [
+    "roas calculator"
    ]
   },
   {
@@ -998,6 +998,15 @@
    "score": 8.97,
    "from": [
     "customer acquisition cost"
+   ]
+  },
+  {
+   "query": "customer acquisition cost cac",
+   "demand": 13,
+   "covered": true,
+   "score": 8.97,
+   "from": [
+    "customer acquisition cost cac"
    ]
   },
   {
@@ -1155,7 +1164,7 @@
    ]
   },
   {
-   "query": "home loan emi calculator",
+   "query": "home loan emi calculator sbi",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1233,15 +1242,6 @@
    "score": 8.97,
    "from": [
     "ltv cac ratio"
-   ]
-  },
-  {
-   "query": "lucky number calculator",
-   "demand": 13,
-   "covered": true,
-   "score": 8.97,
-   "from": [
-    "lucky number calculator"
    ]
   },
   {
@@ -1723,15 +1723,6 @@
    ]
   },
   {
-   "query": "customer acquisition cost cac",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "customer acquisition cost cac"
-   ]
-  },
-  {
    "query": "customer acquisition cost meaning",
    "demand": 12,
    "covered": true,
@@ -1894,7 +1885,7 @@
    ]
   },
   {
-   "query": "home loan emi calculator sbi",
+   "query": "home loan emi calculator hdfc",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1963,6 +1954,15 @@
    "score": 8.28,
    "from": [
     "ltv cac ratio"
+   ]
+  },
+  {
+   "query": "lucky number calculator in tamil",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "lucky number calculator"
    ]
   },
   {
@@ -2543,7 +2543,7 @@
    ]
   },
   {
-   "query": "gross profit and margin formula",
+   "query": "gross profit and margin difference",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2558,15 +2558,6 @@
    "score": 7.59,
    "from": [
     "gst calculator"
-   ]
-  },
-  {
-   "query": "home loan emi calculator hdfc",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "home loan emi calculator"
    ]
   },
   {
@@ -2675,15 +2666,6 @@
    "score": 7.59,
    "from": [
     "savings goal planner"
-   ]
-  },
-  {
-   "query": "msme loan scheme",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -2912,6 +2894,15 @@
    ]
   },
   {
+   "query": "break even roas calculator dropshipping",
+   "demand": 4,
+   "covered": false,
+   "score": 7.36,
+   "from": [
+    "roas calculator"
+   ]
+  },
+  {
    "query": "customer acquisition cost adalah",
    "demand": 4,
    "covered": false,
@@ -2957,7 +2948,7 @@
    ]
   },
   {
-   "query": "property valuation bangalore",
+   "query": "property valuation online maharashtra",
    "demand": 4,
    "covered": false,
    "score": 7.36,
@@ -2984,7 +2975,7 @@
    ]
   },
   {
-   "query": "startup valuation methods duke university",
+   "query": "startup valuation website",
    "demand": 4,
    "covered": false,
    "score": 7.36,
@@ -3054,6 +3045,15 @@
    "score": 7.02,
    "from": [
     "income tax calculator old vs new regime"
+   ]
+  },
+  {
+   "query": "lucky number calculator by date of birth",
+   "demand": 13,
+   "covered": true,
+   "score": 7.02,
+   "from": [
+    "lucky number calculator"
    ]
   },
   {
@@ -3302,7 +3302,7 @@
    ]
   },
   {
-   "query": "gratuity calculator online",
+   "query": "gratuity calculator formula",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3320,7 +3320,7 @@
    ]
   },
   {
-   "query": "gross profit and margin difference",
+   "query": "gross profit and margin calculator",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3329,12 +3329,21 @@
    ]
   },
   {
-   "query": "gst calculator formula",
+   "query": "gst calculator cgst sgst",
    "demand": 10,
    "covered": true,
    "score": 6.9,
    "from": [
     "gst calculator"
+   ]
+  },
+  {
+   "query": "home loan emi calculator google",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "home loan emi calculator"
    ]
   },
   {
@@ -3401,7 +3410,7 @@
    ]
   },
   {
-   "query": "lucky number calculator in tamil",
+   "query": "lucky number calculator by name",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3425,6 +3434,15 @@
    "score": 6.9,
    "from": [
     "markup vs margin"
+   ]
+  },
+  {
+   "query": "msme loan eligibility",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -3527,7 +3545,7 @@
    ]
   },
   {
-   "query": "roi calculator formula",
+   "query": "roi calculator online",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3605,24 +3623,6 @@
    "score": 6.9,
    "from": [
     "co founder equity split"
-   ]
-  },
-  {
-   "query": "wacc calculator nepal",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "wacc calculator"
-   ]
-  },
-  {
-   "query": "working capital loan interest rate",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "working capital loan"
    ]
   }
  ]
