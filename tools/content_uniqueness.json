@@ -4,11 +4,6 @@
  "worst_pairs": [
   {
    "overlap": 0.05,
-   "a": "/ebitda-multiple",
-   "b": "/revenue-multiple"
-  },
-  {
-   "overlap": 0.05,
    "a": "/lucky-number-calculator",
    "b": "/numerology-calculator"
   },
@@ -21,6 +16,11 @@
    "overlap": 0.047,
    "a": "/home-loan-emi-calculator",
    "b": "/loan-emi-calculator"
+  },
+  {
+   "overlap": 0.047,
+   "a": "/ebitda-multiple",
+   "b": "/revenue-multiple"
   },
   {
    "overlap": 0.047,
@@ -65,14 +65,6 @@
  ],
  "worst_pages": [
   {
-   "page": "/ebitda-multiple",
-   "closest_overlap": 0.05
-  },
-  {
-   "page": "/revenue-multiple",
-   "closest_overlap": 0.05
-  },
-  {
    "page": "/lucky-number-calculator",
    "closest_overlap": 0.05
   },
@@ -90,6 +82,14 @@
   },
   {
    "page": "/loan-emi-calculator",
+   "closest_overlap": 0.047
+  },
+  {
+   "page": "/ebitda-multiple",
+   "closest_overlap": 0.047
+  },
+  {
+   "page": "/revenue-multiple",
    "closest_overlap": 0.047
   },
   {
