@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T01:32:20Z",
+ "generated": "2026-12-08T03:32:15Z",
  "seed_count": 149,
  "suggestion_count": 1049,
  "keywords": [
@@ -49,7 +49,7 @@
    ]
   },
   {
-   "query": "cagr calculator excel",
+   "query": "cagr calculator finology",
    "demand": 10,
    "covered": false,
    "score": 18.4,
@@ -148,7 +148,7 @@
    ]
   },
   {
-   "query": "cagr calculator finology",
+   "query": "cagr calculator excel",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -220,7 +220,7 @@
    ]
   },
   {
-   "query": "startup valuation pdf",
+   "query": "startup valuation course",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -319,7 +319,7 @@
    ]
   },
   {
-   "query": "startup valuation ranking",
+   "query": "startup valuation pdf",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -460,6 +460,15 @@
    "score": 12.88,
    "from": [
     "employee utilization rate"
+   ]
+  },
+  {
+   "query": "startup valuation ranking",
+   "demand": 7,
+   "covered": false,
+   "score": 12.88,
+   "from": [
+    "startup valuation"
    ]
   },
   {
@@ -661,15 +670,6 @@
    ]
   },
   {
-   "query": "startup valuation course",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "startup valuation"
-   ]
-  },
-  {
    "query": "valuation implied returns",
    "demand": 6,
    "covered": false,
@@ -812,7 +812,7 @@
    ]
   },
   {
-   "query": "property valuation bangalore",
+   "query": "property valuation online maharashtra",
    "demand": 5,
    "covered": false,
    "score": 9.2,
@@ -1242,6 +1242,15 @@
    "score": 8.97,
    "from": [
     "ltv cac ratio"
+   ]
+  },
+  {
+   "query": "lucky number calculator",
+   "demand": 13,
+   "covered": true,
+   "score": 8.97,
+   "from": [
+    "lucky number calculator"
    ]
   },
   {
@@ -1750,7 +1759,7 @@
    ]
   },
   {
-   "query": "distributor margin calculator",
+   "query": "distributor margin formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1759,7 +1768,7 @@
    ]
   },
   {
-   "query": "down payment calculator for bike",
+   "query": "down payment calculator car",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1954,15 +1963,6 @@
    "score": 8.28,
    "from": [
     "ltv cac ratio"
-   ]
-  },
-  {
-   "query": "lucky number calculator in tamil",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "lucky number calculator"
    ]
   },
   {
@@ -2354,7 +2354,7 @@
    ]
   },
   {
-   "query": "cac payback period calculation",
+   "query": "cac payback period meaning",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2435,7 +2435,7 @@
    ]
   },
   {
-   "query": "distributor margin formula",
+   "query": "distributor margin calculator",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2444,7 +2444,7 @@
    ]
   },
   {
-   "query": "down payment calculator car",
+   "query": "down payment calculator for bike",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2615,7 +2615,7 @@
    ]
   },
   {
-   "query": "lucky number calculator numerology",
+   "query": "lucky number calculator in tamil",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2642,7 +2642,7 @@
    ]
   },
   {
-   "query": "markup vs margin difference",
+   "query": "markup vs margin formula",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2921,6 +2921,15 @@
    ]
   },
   {
+   "query": "fd calculator indusind bank",
+   "demand": 4,
+   "covered": false,
+   "score": 7.36,
+   "from": [
+    "fd calculator"
+   ]
+  },
+  {
    "query": "freelance hourly rate netherlands",
    "demand": 4,
    "covered": false,
@@ -2948,7 +2957,7 @@
    ]
   },
   {
-   "query": "property valuation online maharashtra",
+   "query": "property valuation bangalore",
    "demand": 4,
    "covered": false,
    "score": 7.36,
@@ -3048,15 +3057,6 @@
    ]
   },
   {
-   "query": "lucky number calculator by date of birth",
-   "demand": 13,
-   "covered": true,
-   "score": 7.02,
-   "from": [
-    "lucky number calculator"
-   ]
-  },
-  {
    "query": "pre money and post money valuation",
    "demand": 13,
    "covered": true,
@@ -3147,7 +3147,7 @@
    ]
   },
   {
-   "query": "cac payback period meaning",
+   "query": "cac payback period calculation",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3410,7 +3410,7 @@
    ]
   },
   {
-   "query": "lucky number calculator by name",
+   "query": "lucky number calculator numerology",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3428,7 +3428,7 @@
    ]
   },
   {
-   "query": "markup vs margin formula",
+   "query": "markup vs margin difference",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3545,7 +3545,7 @@
    ]
   },
   {
-   "query": "roi calculator online",
+   "query": "roi calculator formula",
    "demand": 10,
    "covered": true,
    "score": 6.9,

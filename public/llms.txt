@@ -177,6 +177,7 @@ Every page below is a working calculator with a worked example, a formula and th
 - [Profit Margin Calculator in Rupees (₹)](https://tankmetrics.in/profit-margin-calculator-rupees)
 - [Property Valuation: Area × Rate Explained](https://tankmetrics.in/property-valuation-explained)
 - [Rental Yield Explained: What Your Flat Earns](https://tankmetrics.in/rental-yield-explained)
+- [Return on Capital Employed (ROCE) Explained](https://tankmetrics.in/return-on-capital-employed-explained)
 - [Revenue Multiple Calculator India](https://tankmetrics.in/revenue-multiple-calculator-india)
 - [Revenue Per Employee: What It Tells You](https://tankmetrics.in/revenue-per-employee-explained)
 - [Reverse Pricing: Find Your Cost Ceiling First](https://tankmetrics.in/reverse-pricing-explained)

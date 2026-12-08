@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Tue, 08 Dec 2026 01:35:38 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 03:34:51 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Razorpay IPO Papers: 27 Paise on Every ₹100</title>
@@ -14,6 +14,14 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Razorpay&#x27;s IPO papers show ₹4,400 crore of revenue, a ₹390 crore loss, and 27 paise of revenue on every ₹100 it processes. What your card fee pays for.</description>
+  </item>
+  <item>
+    <title>Return on Capital Employed (ROCE) Explained</title>
+    <link>https://tankmetrics.in/return-on-capital-employed-explained</link>
+    <guid isPermaLink="true">https://tankmetrics.in/return-on-capital-employed-explained</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>Return on capital employed (ROCE) shows what each rupee of capital really earns: the formula, a worked shop example, and why it beats plain profit and ROE.</description>
   </item>
   <item>
     <title>RBI Opens Business Bank Data to Lenders: What Changes</title>
@@ -238,14 +246,6 @@
     <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Advance tax explained in rupees: who must pay, the four instalment dates, what a missed quarter costs in interest, and how to set the money aside monthly.</description>
-  </item>
-  <item>
-    <title>FD Rates Are Rising: Where a Shop Owner Parks Cash</title>
-    <link>https://tankmetrics.in/news/fd-rates-rise-ahead-of-rbi-december-meeting-what-to-do</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/fd-rates-rise-ahead-of-rbi-december-meeting-what-to-do</guid>
-    <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>Banks raised FD rates across November after the RBI&#x27;s October hike. Here is the arithmetic of locking in now versus waiting for the December 4 decision.</description>
   </item>
 </channel>
 </rss>

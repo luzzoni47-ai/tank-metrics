@@ -32,6 +32,14 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-return-on-capital-employed-explained": [
+        ("/return-on-capital-employed", "Return on Capital Employed (ROCE)",
+         "put your own operating profit and capital employed into the ratio this post explains"),
+        ("/return-on-investment-roi", "Return on Investment (ROI)",
+         "compare a single investment's return with the business-wide ROCE"),
+        ("/working-capital", "Working Capital",
+         "see how stock and supplier credit set the capital you have to fund"),
+    ],
     "blog-dscr-explained": [
         ("/debt-service-coverage-ratio-dscr", "Debt Service Coverage Ratio (DSCR)",
          "put your own monthly cash and loan instalment in to get the multiple this post explains"),
