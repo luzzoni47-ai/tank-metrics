@@ -23,44 +23,14 @@
    "b": "/revenue-multiple"
   },
   {
-   "overlap": 0.047,
-   "a": "/agency-profit-margin",
-   "b": "/operating-margin"
-  },
-  {
    "overlap": 0.046,
    "a": "/rent-vs-buy-calculator",
    "b": "/rental-yield-calculator"
   },
   {
-   "overlap": 0.045,
-   "a": "/agency-profit-margin",
-   "b": "/markup-vs-margin"
-  },
-  {
    "overlap": 0.044,
    "a": "/churn-rate",
    "b": "/employee-utilization-rate"
-  },
-  {
-   "overlap": 0.043,
-   "a": "/ppf-calculator",
-   "b": "/rd-recurring-deposit-calculator"
-  },
-  {
-   "overlap": 0.043,
-   "a": "/brokerage-agent-commission",
-   "b": "/cpc-to-cpa-converter"
-  },
-  {
-   "overlap": 0.043,
-   "a": "/landed-cost-calculator",
-   "b": "/rent-vs-buy-calculator"
-  },
-  {
-   "overlap": 0.042,
-   "a": "/break-even-point",
-   "b": "/contribution-margin"
   }
  ],
  "worst_pages": [
@@ -87,30 +57,6 @@
   {
    "page": "/ebitda-multiple",
    "closest_overlap": 0.047
-  },
-  {
-   "page": "/revenue-multiple",
-   "closest_overlap": 0.047
-  },
-  {
-   "page": "/agency-profit-margin",
-   "closest_overlap": 0.047
-  },
-  {
-   "page": "/operating-margin",
-   "closest_overlap": 0.047
-  },
-  {
-   "page": "/rent-vs-buy-calculator",
-   "closest_overlap": 0.046
-  },
-  {
-   "page": "/rental-yield-calculator",
-   "closest_overlap": 0.046
-  },
-  {
-   "page": "/markup-vs-margin",
-   "closest_overlap": 0.045
   }
  ],
  "median_overlap": 0.039

@@ -213,17 +213,17 @@
    ]
   },
   "agencymargin": {
-   "what": "Agency profit margin matlab delivery aur operating costs ke baad revenue ka kitna bachta hai, aur agencies revenue ko profit samajhne ke liye mashhoor hain. ₹1 crore ki agency jiska kharch ₹95 lakh hai, woh ₹5 lakh ka business hai, ₹1 crore ka nahi. Do sabse bade leaks hain delivery cost - har client jo team ka waqt khaata hai - aur woh overhead jo agency ke saath chup-chaap badhta hai: zyada tools, badi office, zyada admin.",
-   "formula": "Profit Margin % = (Revenue − Total Costs) ÷ Revenue × 100. ₹1,00,00,000 revenue, ₹95,00,000 costs: ₹5,00,000 bachta hai, 5% margin. Services agency ke liye 20% se 30% healthy hai aur 40% excellent. Sabse tez fix aksar price hota hai, cost nahi: same cost base par 10% price badhane se 5% margin 14.5% ho jaata hai, jitna tool-cutting se kabhi nahi hoga.",
+   "what": "Agency Profit Margin calculator do fields leta hai, Agency Revenue aur Total Costs, aur wapas deta hai rupee Profit aur uska Profit Margin. Ye ek hi sawaal settle karta hai jis par agency owner har quarter bahas karta hai: business jo bill kar raha hai usme se kuch bacha bhi raha hai, ya woh sirf pass-through hai jo team, tools aur landlord ko pay karke baaki lauta deta hai? Do numbers andar, ek seedha jawab, beech mein koi cost-allocation spreadsheet nahi.\n\nYe jaan-boojhkar general margin calculator nahi hai jispe agency ka label laga ho. Iska cost base agency ka apna hai: billable delivery ke liye salaries aur freelancer invoices, plus woh overhead jo headcount ke saath badhta hai - rent, software seats, admin. Jo ye nahi karta woh agency P&L chup-chaap karti hai: kaam karne wale founder ko free maan lena. Agar owner token salary leta hai ya kuch nahi, to is tool ka margin us role ki market cost se achha dikhta hai jo agency ke bina nahi chalti, aur sach wala number kam hota hai. ₹1,00,00,000 revenue aur ₹95,00,000 Total Costs matlab ₹5,00,000 ka business, 5% par - crore ka nahi. Yahi figure bank, buyer ya partner baad mein maangega, isliye pehle khud jaan lena behtar hai.",
+   "formula": "Profit = Agency Revenue − Total Costs, aur Profit Margin % = Profit ÷ Agency Revenue × 100. ₹1,00,00,000 Agency Revenue aur ₹95,00,000 Total Costs par Profit ₹5,00,000 hai, 5% margin; wahi revenue ₹75,00,000 cost par ₹25,00,000 aur 25% deta hai. Services agency ke liye 20% se 30% healthy hai aur 40% excellent; 10% se neeche ek kharab mahina poora saal kha jaata hai. Asymmetry yahi hai jo zyada owners miss karte hain: ₹10,00,000 cost kaatne se 5% seedha 15% hota hai, poore das point, jabki same cost base par 10% price badhane se 5% sirf 13.6% hota hai, kyunki margin us revenue se divide hota hai jo price rise se khud badh jaata hai.",
    "when": [
-    "Saal review kar rahe ho aur jaanna hai agency ne actually kitna kamaya.",
-    "Agle saal ki pricing set kar rahe ho aur zaroori margin chahiye.",
-    "Ek mahine ko pichhle saal ke same mahine se compare kar rahe ho."
+    "Saal close kar rahe ho aur woh ek number chahiye jo bata de agency ne sabko pay karne ke baad kuch kamaya ya nahi, owner ko bhi.",
+    "Agle saal ka rate card set kar rahe ho aur chahiye margin se ulta chal kar dekho ki current cost base par kitni revenue chahiye.",
+    "Buyer, bank ya partner poochta hai agency actually kitna kamati hai, aur due-diligence wala figure unse pehle khud dekhna behtar lagta hai."
    ],
    "mistakes": [
-    "Revenue ko profit kehna. Agency mein dono bahut alag hote hain.",
-    "Owner ki apni salary cost base se bahar chhod dena, jisse margin achha dikhta hai.",
-    "Tools aur software kaatna jab asli problem ye hai ki kaam ka price kam hai."
+    "Business mein kaam karne wale founder ko free maanna. Market salary par owner payroll se bahar ho to margin us role ki cost ke barabar achha dikhta hai jo agency ko waise bhi bharna padta.",
+    "Delivery cost ko general overhead mein daal dena. Ek client par laga team aur freelancer waqt usi client ki revenue ke against Total Costs mein jaana chahiye, warna asli loss wala account chhupa rehta hai.",
+    "5% margin ko chhota profit samajhna, jabki woh patla margin hai. 5% par ek client jaane ya ek unbilled mahine se saal negative ho jaata hai; wahi revenue 20% par dono jhel leta hai."
    ]
   },
   "aov": {
@@ -1024,17 +1024,17 @@
    ]
   },
   "markup": {
-   "what": "Markup aur margin ek hi profit ko batane ke do tareeke hain, aur inhe mix kar dena business ki sabse mehngi chhoti galtiyon mein se ek hai. Markup profit hai aapki cost ka percentage. Margin profit hai aapke selling price ka percentage. Isliye ek hi sale par markup hamesha bada number hota hai. Jo trader markup mein sochta hai par distributor ko margin bata deta hai, woh khud ko 20% kam price par pa sakta hai.",
-   "formula": "Markup % = (Selling Price − Cost Price) ÷ Cost Price × 100. Margin % = (Selling Price − Cost Price) ÷ Selling Price × 100. ₹600 mein kharido, ₹1,000 mein becho: profit ₹400, jo 66.7% markup hai par sirf 40% margin. Yahi gap hai isliye '40% margin' wala product '40% markup' wala nahi hota, aur dono confuse karne se bade order par asli paisa jaata hai.",
+   "what": "Markup vs Margin calculator Cost Price aur Selling Price leta hai aur ek hi sale ke dono percentage deta hai. Ye woh bahas settle karta hai jo chup-chaap trader ka paisa khaati hai: distributor margin maangta hai, aap markup bata dete ho, aur dono mein bada number baat mein chala jaata hai. ₹600 mein kharido, ₹1,000 mein becho, aur wahi ₹400 profit 66.7% markup hai par sirf 40% margin. Ek sale, do sachche percentage, aur ek price jo aap buyer ke kisi bhi hisaab mein defend kar sako.\n\nDono rival opinion nahi hain, do denominators hain. Markup profit ko aapki cost se divide karta hai; margin profit ko customer ne jo diya us se. Kyunki selling price kam se kam cost hoti hai, markup hamesha bada number hota hai, aur dono sirf zero profit par barabar hote hain. Yahi gap hai isliye '40% margin' wala product '40% markup' wala nahi hota, aur isliye ye calculator dono apne figures par ek nazar mein dikhata hai, buyer ke saamne dimaag mein convert karne ke bajaye.",
+   "formula": "Profit = Selling Price − Cost Price. Markup % = Profit ÷ Cost Price × 100. Margin % = Profit ÷ Selling Price × 100. Cost Price ₹600 aur Selling Price ₹1,000 par Profit ₹400 hai: Markup 400 ÷ 600 × 100 = 66.7% aur Margin 400 ÷ 1,000 × 100 = 40%. Ulta chalane ke liye Selling Price = Cost Price ÷ (1 − target margin), isliye ₹600 par 40% margin ke liye price ₹1,000 chahiye, jabki ₹600 mein seedha 40% jodne se ₹840 aata hai jo sirf 28.6% margin hai.",
    "when": [
-    "Product ki pricing kar rahe ho aur profit dono tarah se sahi batana hai.",
-    "Buyer margin maang raha hai aur usse woh price nikaalni hai jo charge karni padegi.",
-    "Competitor ki pricing se compare kar rahe ho aur barabar ka number chahiye."
+    "Product ki pricing kar rahe ho aur profit us tarah batana hai jaise khareedne wala ginta hai - retailer ko margin, workshop ko parts ka markup.",
+    "Buyer apna zaroori margin bata raha hai aur usse woh price nikaalni hai jo charge karni padegi, woh nahi jo cost mein sirf 40% jod deti hai.",
+    "Competitor ki pricing se compare kar rahe ho aur barabar ka number chahiye, ye decide karne se pehle ki asal mein kaun sasta hai."
    ],
    "mistakes": [
-    "Buyer ko margin ki jagah markup bata dena, jisse aapki price zyada lagti hai.",
-    "Cost par margin jodkar selling price nikaalna, jabki margin selling price ka hissa hota hai.",
-    "Ye bhool jaana ki discount dene par dono numbers girti hain, kyunki selling price badal gaya."
+    "Margin ko cost mein jod dena, one minus margin se divide karne ke bajaye. ₹600 cost plus 40% se ₹840 banta hai, jo 28.6% margin hai, woh 40% nahi jo promise kiya tha.",
+    "Margin maangne wale buyer ko markup bata dena. 66.7% markup ko 66.7% margin bata kar ₹600 cost par ₹1,800 ka price imply hota hai, aur order meeting mein hi mar jaata hai.",
+    "Discount ke baad percentages ko same maanna. ₹1,000 par 10% off se margin 40% se 33.3% aur markup 66.7% se 50% ho jaata hai, kyunki discount profit se nikalta hai, price se nahi."
    ]
   },
   "moicirr": {

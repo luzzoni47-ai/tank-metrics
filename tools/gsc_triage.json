@@ -339,7 +339,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-29T10:00:13Z",
-   "overlap": 0.05,
+   "overlap": 0.047,
    "canonical_ok": true
   },
   {
@@ -351,7 +351,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T04:15:42Z",
-   "overlap": 0.05,
+   "overlap": 0.047,
    "canonical_ok": true
   },
   {

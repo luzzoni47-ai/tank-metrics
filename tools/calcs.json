@@ -343,6 +343,7 @@
       "cat": "profit",
       "name": "Markup vs Margin",
       "desc": "Two numbers people often mix up — get both instantly from cost and selling price.",
+      "seo_desc": "Markup vs margin from cost and selling price: buy at ₹600, sell at ₹1,000 and the same profit is a 66.7% markup but a 40% margin. See both numbers at once.",
       "bench": "Markup is always a bigger number than margin, on the same sale.",
       "inputs": [
         {
@@ -1572,6 +1573,7 @@
       "cat": "agency",
       "name": "Agency Profit Margin",
       "desc": "See what percentage of agency revenue remains after delivery and operating costs.",
+      "seo_desc": "Agency profit margin from revenue and costs: ₹1 crore revenue with ₹95 lakh of costs is a 5% margin, not a crore-rupee business. See both figures instantly.",
       "bench": "Healthy margins give your agency room to hire, learn, and handle slow months.",
       "inputs": [
         {

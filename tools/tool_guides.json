@@ -213,17 +213,17 @@
    ]
   },
   "agencymargin": {
-   "what": "Agency profit margin is what is left of your revenue after delivery and operating costs, and agencies are famous for confusing revenue with profit. A ₹1 crore agency with ₹95 lakh of costs is a ₹5 lakh business, not a ₹1 crore one. The two biggest leaks are delivery cost - the team time each client consumes - and the overhead that grows quietly as the agency does: more tools, a bigger office, more admin.",
-   "formula": "Profit Margin % = (Revenue − Total Costs) ÷ Revenue × 100. Revenue of ₹1,00,00,000 with ₹95,00,000 of costs leaves ₹5,00,000, a 5% margin. For a services agency, 20% to 30% is healthy and 40% is excellent. The fastest fix is usually price, not cost: a 10% price rise on the same cost base takes that 5% margin to 14.5%, which no amount of tool-cutting can match.",
+   "what": "The Agency Profit Margin calculator takes two fields, Agency Revenue and Total Costs, and returns the rupee Profit and the Profit Margin it represents. It settles the one question an agency owner argues about every quarter: is this business keeping a slice of what it bills, or is it a pass-through that pays the team, the tools and the landlord and hands back the rest? Two numbers in, one verdict out, with no cost-allocation spreadsheet in between.\n\nIt is deliberately not a general margin calculator wearing an agency label. The cost base it assumes is the agency's own: salaries and freelancer invoices for billable delivery, plus the overhead that grows with headcount - rent, software seats, admin. What it will not do is the thing agency P&Ls do quietly: treat a working founder as free. If the owner draws a token salary or nothing at all, the margin this tool reports is flattered by the market cost of a role the agency cannot run without, and the honest version of the number is lower. Revenue of ₹1,00,00,000 against Total Costs of ₹95,00,000 is a ₹5,00,000 business at 5% - not a crore-rupee business. That is the figure a bank, a buyer or a nervous partner will eventually ask for, so it is better to know it first.",
+   "formula": "Profit = Agency Revenue − Total Costs, and Profit Margin % = Profit ÷ Agency Revenue × 100. Agency Revenue ₹1,00,00,000 with Total Costs ₹95,00,000 gives Profit ₹5,00,000, a 5% margin; the same revenue at ₹75,00,000 of costs gives ₹25,00,000 and 25%. For a services agency 20% to 30% is healthy and 40% is excellent; under 10% one bad month erases the year. The asymmetry is what most owners miss: cutting ₹10,00,000 of cost takes 5% to 15%, ten full points, while a 10% price rise on the same cost base takes 5% to 13.6%, because margin is divided by a revenue figure the price rise also enlarges.",
    "when": [
-    "You are reviewing the year and want to know what the agency actually earned.",
-    "You are setting next year's pricing and want to know the margin you need.",
-    "You are comparing a month against the same month last year."
+    "You are closing the year and need the single number that says whether the agency earned anything after it paid everyone, the owner included.",
+    "You are setting next year's rate card and want to work backwards from the margin you need to the revenue the current cost base must produce.",
+    "A buyer, a bank or a partner asks what the agency actually makes, and you would rather see the due-diligence figure before they do."
    ],
    "mistakes": [
-    "Calling revenue profit. The two are wildly different in an agency.",
-    "Leaving the owner's own salary out of the cost base, which flatters the margin.",
-    "Cutting tools and software when the real problem is that the work is priced too low."
+    "Counting a founder who works in the business as free. An owner outside payroll at market salary lifts the margin by the cost of a role the agency genuinely needs filled.",
+    "Loading delivery cost into general overhead. Team and freelancer time spent on one client belongs in Total Costs against that client's revenue, or the account that is actually losing money stays hidden.",
+    "Reading a 5% margin as a small profit instead of a thin one. At 5% a single client leaving or one unbilled month turns the year negative; the same revenue at 20% absorbs both."
    ]
   },
   "aov": {
@@ -1026,17 +1026,17 @@
    "outro": "6,000 out of 10,000 is 60%. Change either number above and the share updates as you type — the arithmetic stays that simple."
   },
   "markup": {
-   "what": "Markup and margin are two ways of describing the same profit, and mixing them up is one of the most expensive small mistakes in business. Markup is the profit as a percentage of your cost. Margin is the profit as a percentage of your selling price. So markup is always the bigger number on the same sale. A trader who thinks in markup but quotes a margin to a distributor can find themselves pricing 20% below what they intended.",
-   "formula": "Markup % = (Selling Price − Cost Price) ÷ Cost Price × 100. Margin % = (Selling Price − Cost Price) ÷ Selling Price × 100. Buy at ₹600, sell at ₹1,000: the profit is ₹400, which is a 66.7% markup but only a 40% margin. That gap is why a '40% margin' product is not a '40% markup' product, and confusing the two can cost you real money on a big order.",
+   "what": "The Markup vs Margin calculator takes a Cost Price and a Selling Price and returns both percentages for the same sale. It settles the argument that quietly costs traders money: a distributor asks for your margin, you quote your markup, and the bigger of the two numbers goes into the conversation. Buy at ₹600, sell at ₹1,000, and the same ₹400 of profit is a 66.7% markup but only a 40% margin. One sale, two honest percentages, and a price you can defend whichever way the buyer counts.\n\nThe two are not rival opinions, they are two denominators. Markup divides the profit by what the goods cost you; margin divides it by what the customer paid. Because the selling price is at least the cost, markup is always the larger number, and the two are equal only at zero profit. That gap is why a product sold at a '40% margin' is not a product sold at a '40% markup', and why this calculator shows both on your own figures in one glance instead of making you convert in your head while a buyer waits.",
+   "formula": "Profit = Selling Price − Cost Price. Markup % = Profit ÷ Cost Price × 100. Margin % = Profit ÷ Selling Price × 100. Cost Price ₹600 and Selling Price ₹1,000 give a Profit of ₹400: Markup is 400 ÷ 600 × 100 = 66.7% and Margin is 400 ÷ 1,000 × 100 = 40%. To run it backwards, Selling Price = Cost Price ÷ (1 − target margin), so a 40% margin on ₹600 needs a price of ₹1,000, while simply adding 40% to ₹600 gives ₹840, which is only a 28.6% margin.",
    "when": [
-    "You are pricing a product and want to state the profit both ways correctly.",
-    "A buyer asks for a margin and you want to convert it into the price you must charge.",
-    "You are comparing your pricing with a competitor's and want a like-for-like number."
+    "You are pricing a product and need to state the profit the way the person buying counts it - margin for a retailer, markup for a workshop quoting on parts.",
+    "A buyer names the margin they need and you have to turn it into the price you must charge, not the price that merely adds 40% to your cost.",
+    "You are comparing your pricing with a competitor's and want a like-for-like number before deciding which of you is actually cheaper."
    ],
    "mistakes": [
-    "Quoting markup as margin to a buyer, which makes your prices look higher than they are.",
-    "Working out a selling price by adding the margin to the cost, when a margin is a share of the selling price.",
-    "Forgetting that both numbers shrink the moment you offer a discount, because the selling price changed."
+    "Adding the margin to the cost instead of dividing by one minus the margin. Cost ₹600 plus 40% is ₹840, a 28.6% margin, not the 40% that was promised.",
+    "Quoting markup to a buyer who asked for margin. Presenting a 66.7% markup as a 66.7% margin implies a price of ₹1,800 on ₹600 of cost, and the order dies in the meeting.",
+    "Holding the percentages fixed through a discount. At 10% off ₹1,000 the margin drops from 40% to 33.3% and the markup from 66.7% to 50%, because the discount comes out of the profit, not the price."
    ]
   },
   "moicirr": {
