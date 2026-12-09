@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Tue, 08 Dec 2026 05:33:37 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 01:34:29 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>slice&#x27;s $100M Round Values the Bank at ₹5,300 Crore</title>
+    <link>https://tankmetrics.in/news/slice-100-million-round-5300-crore-valuation</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/slice-100-million-round-5300-crore-valuation</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Small Business</category>
+    <description>slice raised $100 million on 8 December at a ₹5,300 crore valuation, up from ₹4,200 crore in September. Here is the deposit, dilution and ownership maths.</description>
+  </item>
   <item>
     <title>Razorpay IPO Papers: 27 Paise on Every ₹100</title>
     <link>https://tankmetrics.in/news/razorpay-ipo-papers-27-paise-on-every-100-processed</link>
@@ -238,14 +246,6 @@
     <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Style Union raised ₹485 crore to open 250 more stores. The maths behind the round: each store now earns about ₹7 crore a year, up from ₹3 crore in FY23.</description>
-  </item>
-  <item>
-    <title>Advance Tax: The Four Dates Founders Miss</title>
-    <link>https://tankmetrics.in/advance-tax-four-dates</link>
-    <guid isPermaLink="true">https://tankmetrics.in/advance-tax-four-dates</guid>
-    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Advance tax explained in rupees: who must pay, the four instalment dates, what a missed quarter costs in interest, and how to set the money aside monthly.</description>
   </item>
 </channel>
 </rss>

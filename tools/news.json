@@ -2,6 +2,59 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "slice-100-million-round-5300-crore-valuation",
+   "title": "slice's $100M Round Values the Bank at ₹5,300 Crore",
+   "dek": "slice raised $100 million on 8 December at a ₹5,300 crore valuation, up from ₹4,200 crore in September. Here is the deposit, dilution and ownership maths.",
+   "category": "Small Business",
+   "date": "2026-12-09",
+   "date_display": "December 9, 2026",
+   "source_name": "StartupTalky",
+   "source_url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-8-december-2026",
+   "cta": {
+    "text": "Put a valuation and a cheque into the calculator and see what slice of the company the money buys. Change the valuation and watch your own share move.",
+    "href": "/pre-money-and-post-money-valuation",
+    "label": "Open the Pre-Money & Post-Money Valuation Calculator"
+   },
+   "related": [
+    {
+     "slug": "pre-money-post-money-valuation-india",
+     "title": "Pre Money vs Post Money Valuation India Explained"
+    },
+    {
+     "slug": "how-to-calculate-startup-valuation-india",
+     "title": "How to Calculate Valuation of Startup in India"
+    }
+   ],
+   "body_en": [
+    "<p>On 8 December, fintech company slice said it had raised $100 million in a fresh round. Goodwater Capital and Neo Group Private Equity Fund led the round. Kado Global joined as a new investor, and Blume Ventures and Moore Strategic Ventures also put in money. The money comes in two parts. The first tranche closed in September at a valuation of about ₹4,200 crore. The second tranche, which still needs approvals, values the company at about ₹5,300 crore.</p>",
+    "<p>That gap is the story. Between September and December, slice's valuation rose by about ₹1,100 crore, roughly a quarter higher, without the company launching a new product line. It is the same business, priced again a few months later. For anyone building a company or thinking about selling a slice of it, that is worth understanding: a valuation is not a fixed number. It is a price agreed between a buyer and a seller on one day.</p>",
+    "<h2>What slice actually does</h2>",
+    "<p>slice began life as a credit-card app and now runs as a regulated small finance bank. It offers savings accounts, a UPI credit card, debit cards, fixed deposits and loans. The bank part is what matters here. A bank's raw material is deposits. In November 2026, slice held about ₹7,400 crore of deposits, up from about ₹1,700 crore two years earlier. That is roughly four and a half times in two years, and the bank opens more than 5 lakh new savings accounts a month.</p>",
+    "<h2>The dilution maths</h2>",
+    "<p>Here is the arithmetic a founder needs. The round is $100 million. At the second-tranche valuation of about ₹5,300 crore, which is about $570 million, the new investors end up owning roughly 18% of the bank, or about one-sixth. At the September valuation of about ₹4,200 crore, which is about $450 million, the same $100 million would have bought about 22%. The difference is about five percentage points of the company. That is what a higher valuation is worth: it is not vanity, it is ownership you keep.</p>",
+    "<h2>Deposits are not profit</h2>",
+    "<p>The ₹7,400 crore of deposits is the number that makes slice look huge, but it is also the number to read carefully. Customer deposits are money the bank owes back. They sit on the balance sheet as a liability, not as earnings. That is why a bank can hold about ₹7,400 crore of deposits and still be valued at about ₹5,300 crore for its equity. The bank earns from the gap between the interest it pays savers and the interest it charges borrowers, after its costs and bad loans. Reports say the new money will go into an AI-native banking platform and better cybersecurity, including threat detection.</p>",
+    "<h2>What it means if you run a shop or a startup</h2>",
+    "<p>If you run a shop, the practical point is where your deposits go. When you park your daily collection in a savings account or a fixed deposit, the bank lends most of it out and keeps a slice ready for withdrawals. Your money earns you a small rate; the bank earns a bigger one from borrowers. Knowing that helps you choose: cash you may need for next week's stock is not the same as money you can lock away for a year.</p>",
+    "<p>If you are building a company, the lesson is the three-month gap. slice was priced at about ₹4,200 crore in September and about ₹5,300 crore in December. Founders who improve the numbers before the next round, with more revenue, better margins and cleaner accounts, can raise the same money for less dilution. Before you sign, ask what the valuation is before and after the new money, and what percentage the cheque buys. Those three numbers decide what you own at the end.</p>",
+    "<p>Finally, a note on the headline. Two fintechs, slice and Navi, each raised $100 million on the same day. That tells you investors are still writing large cheques for regulated financial businesses with real customers, even in a year when overall startup funding has been subdued. The money is going to deposit books, loan books and transaction volumes, not to slide decks. If you want a backer, build the boring numbers first.</p>"
+   ],
+   "body_hinglish": [
+    "<p>8 December ko fintech company slice ne ek naya round kiya aur $100 million uthaye. Goodwater Capital aur Neo Group Private Equity Fund ne round ko lead kiya. Kado Global naye investor ke roop mein aaye, aur Blume Ventures aur Moore Strategic Ventures ne bhi paisa lagaya. Paisa do hisson mein aata hai. Pehla tranche September mein band hua, jahan valuation lagbhag ₹4,200 crore thi. Doosra tranche, jise abhi approvals chahiye, company ki value lagbhag ₹5,300 crore lagata hai.</p>",
+    "<p>Yahi gap asli baat hai. September se December ke beech slice ki valuation lagbhag ₹1,100 crore badhi, yaani tqreeban ek chauthai zyada, aur company ne koi nayi product line launch nahi ki. Wahi business hai, bas kuchh mahine baad dobara price kiya gaya. Jo bhi apni company bana raha hai ya uski hissedaari bechne ki soch raha hai, uske liye ye samajhna zaroori hai: valuation ek fix number nahi hota. Ye ek din par kharidaar aur bechne wale ke beech tay hui keemat hai.</p>",
+    "<h2>slice asal mein kya karta hai</h2>",
+    "<p>slice ki shuruaat ek credit-card app ke roop mein hui thi aur ab ye ek regulated small finance bank ki tarah chalta hai. Ye savings account, UPI credit card, debit card, fixed deposit aur loan deta hai. Yahan bank wala hissa maayne rakhta hai. Bank ka kachcha maal deposit hota hai. November 2026 mein slice ke paas lagbhag ₹7,400 crore deposit thi, jo do saal pehle lagbhag ₹1,700 crore thi. Ye do saal mein tqreeban sava chaar guna hai, aur bank har mahine 5 lakh se zyada naye savings account kholta hai.</p>",
+    "<h2>Dilution ka hisaab</h2>",
+    "<p>Yahan wo ganit hai jo ek founder ko chahiye. Round $100 million ka hai. Doosre tranche ki lagbhag ₹5,300 crore valuation par, jo tqreeban $570 million hai, naye investor bank ke lagbhag 18% ke maalik ban jaate hain, yaani tqreeban chhata hissa. September ki lagbhag ₹4,200 crore valuation par, jo tqreeban $450 million hai, wahi $100 million lagbhag 22% khareed leta. Farq company ke lagbhag paanch percentage point ka hai. Ucchi valuation ki keemat yahi hai: ye dikhawa nahi, ye wo ownership hai jo aap apne paas rakhte hain.</p>",
+    "<h2>Deposit profit nahi hota</h2>",
+    "<p>₹7,400 crore ka deposit hi slice ko bada dikhata hai, lekin yahi number dhyan se padhne wala bhi hai. Customer ka deposit wo paisa hai jo bank ko wapas karna hota hai. Ye balance sheet par liability ban kar baithta hai, kamai nahi. Isliye ek bank lagbhag ₹7,400 crore deposit rakh kar bhi apni equity ke liye lagbhag ₹5,300 crore par value ho sakta hai. Bank savers ko diye interest aur borrowers se liye interest ke farq se kamata hai, apni lagat aur bad loans nikaalne ke baad. Reports kehti hain naya paisa AI-native banking platform aur behtar cybersecurity, jismein threat detection shaamil hai, mein jayega.</p>",
+    "<h2>Agar aap dukaan ya startup chalate hain to iska matlab</h2>",
+    "<p>Agar aap dukaan chalate hain, to asli baat ye hai ki aapka deposit kahan jaata hai. Jab aap apni roz ki kamai savings account ya fixed deposit mein rakhte hain, bank uska zyada hissa udhaar de deta hai aur thoda sa nikalne ke liye bacha rakhta hai. Aapke paise par aapko chhota rate milta hai; bank borrowers se bada rate kamata hai. Ye jaanna chunav mein madad karta hai: agle hafte ke stock ke liye chahiye paisa aur saal bhar ke liye lock karne wala paisa ek jaisa nahi hota.</p>",
+    "<p>Agar aap company bana rahe hain, to sabak teen mahine ka gap hai. slice ki keemat September mein lagbhag ₹4,200 crore aur December mein lagbhag ₹5,300 crore thi. Jo founder agle round se pehle numbers sudhaar lete hain, zyada revenue, behtar margin aur saaf accounts ke saath, wo wahi paisa kam dilution mein utha lete hain. Sign karne se pehle poochhiye ki naye paise se pehle aur baad valuation kya hai, aur cheque kitna percentage khareedta hai. Ye teen number tay karte hain ki aakhir mein aapka kya bachta hai.</p>",
+    "<p>Aakhir mein headline par ek baat. Do fintech, slice aur Navi, ne ek hi din $100 million uthaye. Isse pata chalta hai ki investor abhi bhi un regulated financial businesses mein bade cheque likh rahe hain jinke paas asli customers hain, chahe saal bhar startup funding dheemi rahi ho. Paisa deposit book, loan book aur transaction volume mein ja raha hai, slide deck mein nahi. Agar aapko backer chahiye, to pehle boring numbers banao.</p>"
+   ]
+  },
+  {
    "slug": "razorpay-ipo-papers-27-paise-on-every-100-processed",
    "title": "Razorpay IPO Papers: 27 Paise on Every ₹100",
    "dek": "Razorpay's IPO papers show ₹4,400 crore of revenue, a ₹390 crore loss, and 27 paise of revenue on every ₹100 it processes. What your card fee pays for.",

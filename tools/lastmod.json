@@ -60,8 +60,8 @@
   "lastmod": "2026-12-07"
  },
  "/blog": {
-  "hash": "669ba0db3e72270ab94a25e6a1948bad71ece3f4e91125bd278c62087dceaf72",
-  "lastmod": "2026-12-08"
+  "hash": "50a5b1674ddbc14b16b4c13ad25ef37a2abed7a0e3ca00f51ea838a1ede9fd34",
+  "lastmod": "2026-12-09"
  },
  "/bmi-calculator": {
   "hash": "8d36f725d1f14c488d3b8d65eb744579a06bc41c18dab10d6e02c52564968286",
@@ -680,8 +680,8 @@
   "lastmod": "2026-12-07"
  },
  "/news": {
-  "hash": "25ab3e87ac4be14e0c50537247fbe14f797d5824880e528d15ed87a3d0ca5653",
-  "lastmod": "2026-12-08"
+  "hash": "59dc3432c23b09ea189423a4d695fa010240241f6eb6f9ece5618cfac222af37",
+  "lastmod": "2026-12-09"
  },
  "/nps-calculator": {
   "hash": "97616f9cb3c7e6b94d4ab24b9f4699a6a5cedb245895fbdacd1e820d1f2b5421",
@@ -942,6 +942,10 @@
  "/sip-calculator": {
   "hash": "b014d5eab7d5e465475da4d6edc30de47d5c3067c6010627b49006ef84471d20",
   "lastmod": "2026-12-07"
+ },
+ "/slice-100-million-round-5300-crore-valuation": {
+  "hash": "9df5e4e0d935d8898bae9e9ff6647abaef3640f18c41ae2fee83bddeaaa99739",
+  "lastmod": "2026-12-09"
  },
  "/soket-ai-27-million-seed-round-government-gpu-subsidy": {
   "hash": "6d2f2ee5249e84858240fd1d6e977c2f1cd8220ee6da9cf87865648b53f2c74d",

@@ -1,8 +1,17 @@
 {
- "generated": "2026-12-08T03:32:15Z",
+ "generated": "2026-12-09T01:31:43Z",
  "seed_count": 149,
- "suggestion_count": 1049,
+ "suggestion_count": 1053,
  "keywords": [
+  {
+   "query": "debt equity transaction",
+   "demand": 12,
+   "covered": false,
+   "score": 22.08,
+   "from": [
+    "debt equity deal"
+   ]
+  },
   {
    "query": "fd calculator sbi",
    "demand": 12,
@@ -19,6 +28,15 @@
    "score": 22.08,
    "from": [
     "income tax calculator"
+   ]
+  },
+  {
+   "query": "dealflow debt equity",
+   "demand": 11,
+   "covered": false,
+   "score": 20.24,
+   "from": [
+    "debt equity deal"
    ]
   },
   {
@@ -175,6 +193,15 @@
    ]
   },
   {
+   "query": "landed cost meaning in hindi",
+   "demand": 9,
+   "covered": false,
+   "score": 16.56,
+   "from": [
+    "landed cost"
+   ]
+  },
+  {
    "query": "marketplace fees kya hoti hai",
    "demand": 9,
    "covered": false,
@@ -202,7 +229,7 @@
    ]
   },
   {
-   "query": "roas calculator dropshipping",
+   "query": "roas calculator shopee",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -283,24 +310,6 @@
    ]
   },
   {
-   "query": "landed cost meaning in hindi",
-   "demand": 8,
-   "covered": false,
-   "score": 14.72,
-   "from": [
-    "landed cost"
-   ]
-  },
-  {
-   "query": "roas calculator shopee",
-   "demand": 8,
-   "covered": false,
-   "score": 14.72,
-   "from": [
-    "roas calculator"
-   ]
-  },
-  {
    "query": "share market calculator nifty 50",
    "demand": 8,
    "covered": false,
@@ -352,6 +361,15 @@
    "score": 12.96,
    "from": [
     "customer acquisition cost"
+   ]
+  },
+  {
+   "query": "why is debt cheaper than equity",
+   "demand": 9,
+   "covered": false,
+   "score": 12.96,
+   "from": [
+    "debt equity deal"
    ]
   },
   {
@@ -433,6 +451,15 @@
    "score": 12.88,
    "from": [
     "rental yield"
+   ]
+  },
+  {
+   "query": "roas calculator dropshipping",
+   "demand": 7,
+   "covered": false,
+   "score": 12.88,
+   "from": [
+    "roas calculator"
    ]
   },
   {
@@ -1020,6 +1047,15 @@
    ]
   },
   {
+   "query": "debt equity deal",
+   "demand": 13,
+   "covered": true,
+   "score": 8.97,
+   "from": [
+    "debt equity deal"
+   ]
+  },
+  {
    "query": "dilution calculator",
    "demand": 13,
    "covered": true,
@@ -1242,15 +1278,6 @@
    "score": 8.97,
    "from": [
     "ltv cac ratio"
-   ]
-  },
-  {
-   "query": "lucky number calculator",
-   "demand": 13,
-   "covered": true,
-   "score": 8.97,
-   "from": [
-    "lucky number calculator"
    ]
   },
   {
@@ -1966,6 +1993,15 @@
    ]
   },
   {
+   "query": "lucky number calculator in tamil",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "lucky number calculator"
+   ]
+  },
+  {
    "query": "market share calculator online",
    "demand": 12,
    "covered": true,
@@ -2606,6 +2642,15 @@
    ]
   },
   {
+   "query": "love calculator name test",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "love calculator"
+   ]
+  },
+  {
    "query": "ltv cac ratio benchmark",
    "demand": 11,
    "covered": true,
@@ -2615,7 +2660,7 @@
    ]
   },
   {
-   "query": "lucky number calculator in tamil",
+   "query": "lucky number calculator numerology",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -3057,6 +3102,15 @@
    ]
   },
   {
+   "query": "lucky number calculator by date of birth",
+   "demand": 13,
+   "covered": true,
+   "score": 7.02,
+   "from": [
+    "lucky number calculator"
+   ]
+  },
+  {
    "query": "pre money and post money valuation",
    "demand": 13,
    "covered": true,
@@ -3218,6 +3272,15 @@
    "from": [
     "client lifetime value ltv",
     "customer lifetime value ltv"
+   ]
+  },
+  {
+   "query": "debt equity meaning",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "debt equity deal"
    ]
   },
   {
@@ -3392,7 +3455,7 @@
    ]
   },
   {
-   "query": "love calculator name test",
+   "query": "love calculator by me",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3410,7 +3473,7 @@
    ]
   },
   {
-   "query": "lucky number calculator numerology",
+   "query": "lucky number calculator by name",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3560,69 +3623,6 @@
    "score": 6.9,
    "from": [
     "royalty deal"
-   ]
-  },
-  {
-   "query": "run rate meaning",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "run rate"
-   ]
-  },
-  {
-   "query": "salary take home",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "salary take home"
-   ]
-  },
-  {
-   "query": "savings goal calculator no interest",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "savings goal"
-   ]
-  },
-  {
-   "query": "share market calculator sip",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "market share calculator"
-   ]
-  },
-  {
-   "query": "sip calculator with step up",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "sip calculator"
-   ]
-  },
-  {
-   "query": "stamp duty calculator gujarat",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "stamp duty calculator"
-   ]
-  },
-  {
-   "query": "technical co founder equity split",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "co founder equity split"
    ]
   }
  ]
