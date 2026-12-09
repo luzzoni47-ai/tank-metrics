@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T01:31:43Z",
+ "generated": "2026-12-09T03:32:18Z",
  "seed_count": 149,
  "suggestion_count": 1053,
  "keywords": [
@@ -58,15 +58,6 @@
    ]
   },
   {
-   "query": "msme loan apply",
-   "demand": 11,
-   "covered": false,
-   "score": 20.24,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
    "query": "cagr calculator finology",
    "demand": 10,
    "covered": false,
@@ -100,6 +91,15 @@
    "score": 18.4,
    "from": [
     "franchise roi"
+   ]
+  },
+  {
+   "query": "msme loan apply",
+   "demand": 10,
+   "covered": false,
+   "score": 18.4,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -211,15 +211,6 @@
    ]
   },
   {
-   "query": "msme loan kya hota hai",
-   "demand": 9,
-   "covered": false,
-   "score": 16.56,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
    "query": "property valuation report",
    "demand": 9,
    "covered": false,
@@ -307,6 +298,15 @@
    "score": 14.72,
    "from": [
     "income tax calculator"
+   ]
+  },
+  {
+   "query": "msme loan kya hota hai",
+   "demand": 8,
+   "covered": false,
+   "score": 14.72,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -436,15 +436,6 @@
    ]
   },
   {
-   "query": "msme loan apply online",
-   "demand": 7,
-   "covered": false,
-   "score": 12.88,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
    "query": "rental yield in dubai",
    "demand": 7,
    "covered": false,
@@ -557,15 +548,6 @@
    ]
   },
   {
-   "query": "fd calculator icici",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "fd calculator"
-   ]
-  },
-  {
    "query": "freelance hourly rate graphic design",
    "demand": 6,
    "covered": false,
@@ -631,7 +613,7 @@
    ]
   },
   {
-   "query": "msme loan for women",
+   "query": "msme loan apply online",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -794,6 +776,15 @@
    ]
   },
   {
+   "query": "fd calculator indusind bank",
+   "demand": 5,
+   "covered": false,
+   "score": 9.2,
+   "from": [
+    "fd calculator"
+   ]
+  },
+  {
    "query": "freelance hourly rate for marketing",
    "demand": 5,
    "covered": false,
@@ -827,6 +818,15 @@
    "score": 9.2,
    "from": [
     "marketplace fees"
+   ]
+  },
+  {
+   "query": "msme loan for women",
+   "demand": 5,
+   "covered": false,
+   "score": 9.2,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -1200,7 +1200,7 @@
    ]
   },
   {
-   "query": "home loan emi calculator sbi",
+   "query": "home loan emi calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1278,6 +1278,15 @@
    "score": 8.97,
    "from": [
     "ltv cac ratio"
+   ]
+  },
+  {
+   "query": "lucky number calculator",
+   "demand": 13,
+   "covered": true,
+   "score": 8.97,
+   "from": [
+    "lucky number calculator"
    ]
   },
   {
@@ -1642,7 +1651,7 @@
    ]
   },
   {
-   "query": "bmi calculator for men",
+   "query": "bmi calculator for women",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1921,7 +1930,7 @@
    ]
   },
   {
-   "query": "home loan emi calculator hdfc",
+   "query": "home loan emi calculator sbi",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1990,15 +1999,6 @@
    "score": 8.28,
    "from": [
     "ltv cac ratio"
-   ]
-  },
-  {
-   "query": "lucky number calculator in tamil",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "lucky number calculator"
    ]
   },
   {
@@ -2345,7 +2345,7 @@
    ]
   },
   {
-   "query": "bmi calculator for women",
+   "query": "bmi calculator for men",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2597,6 +2597,15 @@
    ]
   },
   {
+   "query": "home loan emi calculator hdfc",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "home loan emi calculator"
+   ]
+  },
+  {
    "query": "hra exemption calculator income tax",
    "demand": 11,
    "covered": true,
@@ -2642,15 +2651,6 @@
    ]
   },
   {
-   "query": "love calculator name test",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "love calculator"
-   ]
-  },
-  {
    "query": "ltv cac ratio benchmark",
    "demand": 11,
    "covered": true,
@@ -2660,7 +2660,7 @@
    ]
   },
   {
-   "query": "lucky number calculator numerology",
+   "query": "lucky number calculator in tamil",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2711,6 +2711,15 @@
    "score": 7.59,
    "from": [
     "savings goal planner"
+   ]
+  },
+  {
+   "query": "msme loan scheme",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -2966,7 +2975,7 @@
    ]
   },
   {
-   "query": "fd calculator indusind bank",
+   "query": "fd calculator icici",
    "demand": 4,
    "covered": false,
    "score": 7.36,
@@ -3099,15 +3108,6 @@
    "score": 7.02,
    "from": [
     "income tax calculator old vs new regime"
-   ]
-  },
-  {
-   "query": "lucky number calculator by date of birth",
-   "demand": 13,
-   "covered": true,
-   "score": 7.02,
-   "from": [
-    "lucky number calculator"
    ]
   },
   {
@@ -3401,15 +3401,6 @@
    ]
   },
   {
-   "query": "home loan emi calculator google",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "home loan emi calculator"
-   ]
-  },
-  {
    "query": "hra exemption calculator online",
    "demand": 10,
    "covered": true,
@@ -3455,7 +3446,7 @@
    ]
   },
   {
-   "query": "love calculator by me",
+   "query": "love calculator name test",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3473,7 +3464,7 @@
    ]
   },
   {
-   "query": "lucky number calculator by name",
+   "query": "lucky number calculator numerology",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3497,15 +3488,6 @@
    "score": 6.9,
    "from": [
     "markup vs margin"
-   ]
-  },
-  {
-   "query": "msme loan eligibility",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -3623,6 +3605,24 @@
    "score": 6.9,
    "from": [
     "royalty deal"
+   ]
+  },
+  {
+   "query": "run rate meaning",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "run rate"
+   ]
+  },
+  {
+   "query": "salary take home",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "salary take home"
    ]
   }
  ]

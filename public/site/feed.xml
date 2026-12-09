@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Wed, 09 Dec 2026 01:34:29 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 03:36:31 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>slice&#x27;s $100M Round Values the Bank at ₹5,300 Crore</title>
@@ -14,6 +14,14 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>slice raised $100 million on 8 December at a ₹5,300 crore valuation, up from ₹4,200 crore in September. Here is the deposit, dilution and ownership maths.</description>
+  </item>
+  <item>
+    <title>Why Debt Is Cheaper Than Equity</title>
+    <link>https://tankmetrics.in/debt-vs-equity-cost</link>
+    <guid isPermaLink="true">https://tankmetrics.in/debt-vs-equity-cost</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>Debt costs interest and is repaid; equity sells a slice of the business forever. See why debt is cheaper, what each really costs, and how to choose wisely.</description>
   </item>
   <item>
     <title>Razorpay IPO Papers: 27 Paise on Every ₹100</title>
@@ -238,14 +246,6 @@
     <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>FD interest is taxed at your own slab rate, and the bank deducts TDS once yearly interest crosses the limit. See what a fixed deposit really leaves you.</description>
-  </item>
-  <item>
-    <title>Style Union&#x27;s ₹485 Crore Round: ₹7 Crore a Store</title>
-    <link>https://tankmetrics.in/news/style-union-485-crore-series-e-7-crore-a-store</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/style-union-485-crore-series-e-7-crore-a-store</guid>
-    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>Style Union raised ₹485 crore to open 250 more stores. The maths behind the round: each store now earns about ₹7 crore a year, up from ₹3 crore in FY23.</description>
   </item>
 </channel>
 </rss>

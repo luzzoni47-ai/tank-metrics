@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-debt-vs-equity-cost": [
+        ("/wacc-calculator", "WACC Calculator",
+         "put your own equity, debt and their costs in to see the blended cost of capital this post explains"),
+        ("/loan-emi-calculator", "Loan EMI Calculator",
+         "turn the interest rate on borrowed money into the monthly instalment it actually costs"),
+    ],
     "blog-return-on-capital-employed-explained": [
         ("/return-on-capital-employed", "Return on Capital Employed (ROCE)",
          "put your own operating profit and capital employed into the ratio this post explains"),

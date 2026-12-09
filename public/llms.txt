@@ -135,6 +135,7 @@ Every page below is a working calculator with a worked example, a formula and th
 - [CPM vs CPC: The Real Cost of a Click](https://tankmetrics.in/cpm-vs-cpc-explained)
 - [CTC vs In-Hand Salary: What You Really Get](https://tankmetrics.in/ctc-vs-in-hand-salary)
 - [What a Dark Store Franchise Really Earns](https://tankmetrics.in/dark-store-franchise-roi-explained)
+- [Why Debt Is Cheaper Than Equity](https://tankmetrics.in/debt-vs-equity-cost)
 - [Dilution Calculator for Founders - How Much You Lose?](https://tankmetrics.in/dilution-calculator-founders)
 - [Why a 10% Discount Cuts Profit by 25%](https://tankmetrics.in/discount-impact-on-profit-explained)
 - [DSCR Explained: The Ratio Banks Check First](https://tankmetrics.in/dscr-explained)
