@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Thu, 10 Dec 2026 01:35:17 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 03:34:36 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>India&#x27;s Trade-Deal Week: What Small Exporters Get</title>
@@ -14,6 +14,14 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>India could announce trade deals with Canada, the US and the EU between December 11 and 16. Here is what the tariff maths really means for a small exporter.</description>
+  </item>
+  <item>
+    <title>Churn Rate: What Each Lost Customer Costs</title>
+    <link>https://tankmetrics.in/churn-rate-explained</link>
+    <guid isPermaLink="true">https://tankmetrics.in/churn-rate-explained</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>Churn rate is the share of customers you lose each month. Learn the formula, work it out from your own orders, and see what every lost customer costs you.</description>
   </item>
   <item>
     <title>slice&#x27;s $100M Round Values the Bank at ₹5,300 Crore</title>
@@ -238,14 +246,6 @@
     <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>RTO and COD returns quietly eat D2C profit. See what one failed delivery really costs, how to price it into every order, and how to cut your RTO rate.</description>
-  </item>
-  <item>
-    <title>Shree Anandhaas raises ₹110 crore at 7x sales</title>
-    <link>https://tankmetrics.in/news/shree-anandhaas-110-crore-round-1908-crore-valuation</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/shree-anandhaas-110-crore-round-1908-crore-valuation</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>A 61-outlet sweets chain from Coimbatore has raised ₹110 crore and a ₹1,908 crore tag. Its ₹284 crore of sales last year left just ₹7.64 crore of profit.</description>
   </item>
 </channel>
 </rss>

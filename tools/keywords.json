@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T01:31:57Z",
+ "generated": "2026-12-10T03:31:45Z",
  "seed_count": 149,
  "suggestion_count": 1053,
  "keywords": [
@@ -1191,7 +1191,7 @@
    ]
   },
   {
-   "query": "home loan emi calculator",
+   "query": "home loan emi calculator sbi",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1921,7 +1921,7 @@
    ]
   },
   {
-   "query": "home loan emi calculator sbi",
+   "query": "home loan emi calculator hdfc",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2218,7 +2218,7 @@
    ]
   },
   {
-   "query": "sip calculator sbi",
+   "query": "sip calculator with step up",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2588,15 +2588,6 @@
    ]
   },
   {
-   "query": "home loan emi calculator hdfc",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "home loan emi calculator"
-   ]
-  },
-  {
    "query": "hra exemption calculator income tax",
    "demand": 11,
    "covered": true,
@@ -2873,15 +2864,6 @@
    "score": 7.59,
    "from": [
     "simple interest"
-   ]
-  },
-  {
-   "query": "sip calculator with step up",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "sip calculator"
    ]
   },
   {
@@ -3401,6 +3383,15 @@
    ]
   },
   {
+   "query": "home loan emi calculator google",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "home loan emi calculator"
+   ]
+  },
+  {
    "query": "hra exemption calculator online",
    "demand": 10,
    "covered": true,
@@ -3623,6 +3614,15 @@
    "score": 6.9,
    "from": [
     "salary take home"
+   ]
+  },
+  {
+   "query": "savings goal calculator no interest",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "savings goal"
    ]
   }
  ]

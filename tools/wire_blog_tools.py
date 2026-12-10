@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-churn-rate-explained": [
+        ("/churn-rate", "Churn Rate",
+         "put your own starting customers and lost customers in to get the rate this post explains"),
+        ("/repeat-rate-retention-and-churn", "Repeat Rate, Retention & Churn",
+         "read retention and repeat rate beside churn, which is how the post says to use them"),
+    ],
     "blog-debt-vs-equity-cost": [
         ("/wacc-calculator", "WACC Calculator",
          "put your own equity, debt and their costs in to see the blended cost of capital this post explains"),

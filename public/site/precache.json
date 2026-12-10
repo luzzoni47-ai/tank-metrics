@@ -1,5 +1,5 @@
 {
- "version": "cfec087eedc1",
+ "version": "4848da60d2fe",
  "paths": [
   "/",
   "/blog",
@@ -136,6 +136,7 @@
   "/cagr-explained",
   "/cap-table-calculator-india",
   "/cash-conversion-cycle-explained",
+  "/churn-rate-explained",
   "/cod-rto-loss-explained",
   "/coffee-shop-profit-margin",
   "/cogs-calculator-india",
