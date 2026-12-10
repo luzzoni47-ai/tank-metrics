@@ -3,16 +3,6 @@
  "pages_with_a_near_duplicate": 0,
  "worst_pairs": [
   {
-   "overlap": 0.05,
-   "a": "/lucky-number-calculator",
-   "b": "/numerology-calculator"
-  },
-  {
-   "overlap": 0.049,
-   "a": "/age-calculator",
-   "b": "/lucky-number-calculator"
-  },
-  {
    "overlap": 0.047,
    "a": "/home-loan-emi-calculator",
    "b": "/loan-emi-calculator"
@@ -31,21 +21,49 @@
    "overlap": 0.044,
    "a": "/churn-rate",
    "b": "/employee-utilization-rate"
+  },
+  {
+   "overlap": 0.043,
+   "a": "/ppf-calculator",
+   "b": "/rd-recurring-deposit-calculator"
+  },
+  {
+   "overlap": 0.043,
+   "a": "/brokerage-agent-commission",
+   "b": "/cpc-to-cpa-converter"
+  },
+  {
+   "overlap": 0.043,
+   "a": "/landed-cost-calculator",
+   "b": "/rent-vs-buy-calculator"
+  },
+  {
+   "overlap": 0.042,
+   "a": "/break-even-point",
+   "b": "/contribution-margin"
+  },
+  {
+   "overlap": 0.042,
+   "a": "/client-lifetime-value-ltv",
+   "b": "/customer-lifetime-value-ltv"
+  },
+  {
+   "overlap": 0.042,
+   "a": "/net-profit-margin",
+   "b": "/operating-margin"
+  },
+  {
+   "overlap": 0.042,
+   "a": "/churn-rate",
+   "b": "/run-rate"
+  },
+  {
+   "overlap": 0.041,
+   "a": "/churn-rate",
+   "b": "/month-on-month-year-on-year-growth"
   }
  ],
  "worst_pages": [
-  {
-   "page": "/lucky-number-calculator",
-   "closest_overlap": 0.05
-  },
-  {
-   "page": "/numerology-calculator",
-   "closest_overlap": 0.05
-  },
-  {
-   "page": "/age-calculator",
-   "closest_overlap": 0.049
-  },
   {
    "page": "/home-loan-emi-calculator",
    "closest_overlap": 0.047
@@ -57,6 +75,42 @@
   {
    "page": "/ebitda-multiple",
    "closest_overlap": 0.047
+  },
+  {
+   "page": "/revenue-multiple",
+   "closest_overlap": 0.047
+  },
+  {
+   "page": "/rent-vs-buy-calculator",
+   "closest_overlap": 0.046
+  },
+  {
+   "page": "/rental-yield-calculator",
+   "closest_overlap": 0.046
+  },
+  {
+   "page": "/churn-rate",
+   "closest_overlap": 0.044
+  },
+  {
+   "page": "/employee-utilization-rate",
+   "closest_overlap": 0.044
+  },
+  {
+   "page": "/ppf-calculator",
+   "closest_overlap": 0.043
+  },
+  {
+   "page": "/rd-recurring-deposit-calculator",
+   "closest_overlap": 0.043
+  },
+  {
+   "page": "/brokerage-agent-commission",
+   "closest_overlap": 0.043
+  },
+  {
+   "page": "/cpc-to-cpa-converter",
+   "closest_overlap": 0.043
   }
  ],
  "median_overlap": 0.039

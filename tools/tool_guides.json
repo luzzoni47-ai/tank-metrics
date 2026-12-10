@@ -980,20 +980,38 @@
    ]
   },
   "luckynumber": {
-   "what": "The Lucky Number Calculator takes a single input, Date of Birth, and returns one digit between 1 and 9. It writes the date out as eight digits (YYYYMMDD), adds all eight, then keeps adding the digits of that total until a single digit is left. 15 June 1995 becomes 1+9+9+5+0+6+1+5 = 36, and 3+6 = 9.\n\nThe property that makes this page worth understanding is that adding digits never changes a number's remainder when it is divided by nine. The answer is therefore just the birth date taken modulo 9, with 0 shown as 9. Any route reaches the same digit: reduce the day, month and year separately and then add them, or add all eight digits at once. It also means the digit repeats on a nine-year cycle, so 15 June 1995, 15 June 2004 and 15 June 2013 are all 9.",
-   "formula": "Strip the hyphens from Date of Birth and add the eight digits of YYYYMMDD. While the total is above nine, replace it with the sum of its own digits. 1995-06-15 gives 1+9+9+5+0+6+1+5 = 36, then 3+6 = 9. The loop stops only at a single digit, so 11 and 22 are not kept as master numbers here. Because a digit sum preserves the remainder mod 9, the result equals YYYYMMDD mod 9, printed as 9 when the remainder is 0. A real date never totals zero, so the answer is always 1-9.",
+   "what": "The Lucky Number Calculator reads one field, Date of Birth, and prints a single value from 1 to 9. It rewrites the date as eight digits in YYYYMMDD order, totals all eight, then keeps totalling the digits of each running total until only one digit survives. 15 June 1995 is written 19950615, which totals 1+9+9+5+0+6+1+5 = 36, and 36 totals 3+6 = 9. Nothing else on the page moves the answer: no name, no hour, no device setting.\n\nThe reason the digit is so stable is that totalling digits never changes a number's remainder when it is divided by nine. So the printed value is simply the birth date taken modulo nine, with a remainder of zero shown as nine instead of zero. That also explains the nine-year cycle: 15 June 1995, 15 June 2004 and 15 June 2013 all land on 9, because nine years add a multiple of nine to the eight-digit date.",
+   "formula": "Delete the hyphens from Date of Birth to get the eight digits of YYYYMMDD and add them. While the running total is above nine, replace it with the total of its own digits. 1995-06-15 gives 1+9+9+5+0+6+1+5 = 36, then 3+6 = 9. The loop halts only at a single digit, so 11, 22 and 33 are collapsed here rather than kept as master numbers. Because a digit total keeps the remainder modulo nine, the answer equals YYYYMMDD mod 9, printed as 9 when the remainder is 0. A genuine calendar date never totals zero, so the result stays inside 1-9.",
    "when": [
-    "A profile or numerology reading asks for the birth number behind a date of birth and you want the digit without doing the reduction by hand.",
-    "Someone quotes a number and you want to test which birth dates could produce it - dates nine days or nine years apart share it.",
-    "You are comparing two people's dates and want to see whether they land on the same digit before reading anything into it."
+    "A profile or numerology reading wants the birth number behind a date of birth and you would rather not do the reduction by hand.",
+    "Someone quotes a digit and you want to know which birth dates could produce it - dates nine days or nine years apart share it.",
+    "You are comparing two people's dates and want to see, before reading anything into it, whether they land on the same digit."
    ],
    "mistakes": [
-    "Stopping at a two-digit total. 36 is not the answer; the tool reduces again to 9, and it never keeps 11, 22 or 33 as a master number.",
-    "Believing the order matters. Reducing day, month and year separately and then adding gives the same digit, because digit sums are preserved modulo 9.",
-    "Reading the digit as a daily forecast. It is fixed by the birth date and does not change from one day to the next."
+    "Stopping at a two-digit total. 36 is not the answer; the tool reduces once more to 9, and it deliberately does not preserve 11, 22 or 33 as master numbers.",
+    "Assuming the order of addition matters. Reducing day, month and year separately and then adding them returns the same digit, because a digit total is preserved modulo nine.",
+    "Treating the digit as a daily forecast. It is fixed by the birth date and cannot change from one day to the next, however often you refresh the page."
    ],
    "intro": "A date of birth is the only input, so the answer is fixed the moment you type it: 15 June 1995 adds to 36 and then to 9.",
-   "outro": "Nine years later the same day still returns 9 - 2004-06-15 and 2013-06-15 both reduce to 9, because a nine-year step changes the digit total by a multiple of nine. Change the Date of Birth and the digit moves with it."
+   "outro": "Nine years later the same day still returns 9 - 2004-06-15 and 2013-06-15 both reduce to 9, because a nine-year step changes the digit total by a multiple of nine. Change the Date of Birth and the digit moves with it.",
+   "faq": [
+    [
+     "Is the Lucky Number Calculator the same as a life-path number?",
+     "No. It reduces only the birth date, and it keeps no master numbers, so 11, 22 and 33 all collapse to 2, 4 and 6. A life-path reading also folds in the letters of the name; this page never looks at a name."
+    ],
+    [
+     "Why do two dates nine years apart give the same digit?",
+     "Because adding digits keeps the remainder after dividing by nine, and nine years add a multiple of nine to YYYYMMDD. 15 June 1995, 2004 and 2013 all reduce to 9 for that reason, not by coincidence."
+    ],
+    [
+     "Can the result ever be a 0 or a 10?",
+     "Never. A real calendar date has at least one non-zero digit, so the reduced total lands in 1 to 9 and is printed as-is; there is no zero to show and no second pass beyond a single digit."
+    ],
+    [
+     "Does the time of day or the time zone change the answer?",
+     "No. Only the three parts of the date you type are read, as YYYYMMDD text, so the hour, the clock and the device all leave the digit untouched."
+    ]
+   ]
   },
   "marketplace": {
    "what": "The Marketplace Fee Calculator shows what a seller actually banks from an order on Amazon, Flipkart or Meesho after the platform takes its cut. The commission is the headline charge, but it is rarely the only one: shipping, closing fees, payment-gateway charges and any fixed other fees come out of the same order. The tool subtracts all of them from the selling price and shows the amount that lands in your account. It is the number that decides whether a product is worth listing at a price the platform's own fee table can eat alive.",
@@ -1130,20 +1148,38 @@
    ]
   },
   "numerology": {
-   "what": "The Numerology Calculator combines two fields, Name and Date of Birth, into one digit between 1 and 9. It is not the alphabet-position sum that most numerology sites use: this tool adds the character code of every letter in the name, so A counts as 65 and a counts as 97, then adds the digit total of the birth date and reduces everything to a single digit. \"Aarav\" alone sums to 491 and reduces to 5; fold in 14 August 2019 and the total becomes 516, which lands on 3.\n\nBecause the case of a letter changes its code by 32, one name can give three different answers: \"Aarav\" is 5, \"ARAAV\" is 3 and \"aarav\" is 1. Spaces, hyphens and other punctuation are stripped before counting, so \"Aarav \" and \"Aarav\" agree exactly. The number depends on the letters, their case and any digits in the field, and on nothing else.",
-   "formula": "Remove everything from Name except letters and digits, then add the character code of each remaining character (A = 65, a = 97, the digit 2 = 50). Add the digit sum of the eight digits of Date of Birth, then keep replacing the running total with the sum of its own digits until one digit from 1 to 9 is left. \"Aarav\" is 65+97+114+97+118 = 491, then 4+9+1 = 14, then 1+4 = 5. Add 2019-08-14 (2+0+1+9+0+8+1+4 = 25) and the total is 516, which reduces to 12 and then 3.",
+   "what": "The Numerology Calculator folds two fields, Name and Date of Birth, into a single value in the range 1 to 9. It is not the alphabet-position sum that most numerology pages use: this tool adds the character code of every letter, so A counts as 65 and a counts as 97, then adds the digit total of the eight birth-date digits and reduces everything until one digit remains. \"Aarav\" alone totals 491 and reduces to 5; fold in 14 August 2019 and the running total becomes 516, which lands on 3.\n\nThe case of each letter is part of the arithmetic, because an upper-case letter's code sits exactly 32 below its lower-case twin. One name can therefore give three answers: \"Aarav\" is 5, \"ARAAV\" is 3 and \"aarav\" is 1. Spaces, hyphens and other punctuation are discarded before counting, so \"Aarav \" and \"Aarav\" agree exactly. The result depends on the letters, their case, any digits in the name and the birth date, and on nothing else.",
+   "formula": "Strip everything from Name except letters and digits, then add the character code of each remaining character (A = 65, a = 97, the digit 2 = 50). Add the digit total of the eight YYYYMMDD digits of Date of Birth, then keep folding the running total into its own digit total until a single value from 1 to 9 is left. \"Aarav\" is 65+97+114+97+118 = 491, then 4+9+1 = 14, then 1+4 = 5. Add 2019-08-14 (2+0+1+9+0+8+1+4 = 25) and the running total is 516, which folds to 12 and then 3.",
    "when": [
     "You have a name and a birth date and want the one combined digit this tool produces, rather than two separate readings.",
     "You are comparing spellings or capitalisations of the same name and want to see how far apart they land.",
-    "Someone quotes a numerology number and you want to check whether it could have come from this character-code method or from an alphabet-position method - the two never agree."
+    "Someone quotes a numerology number and you want to check whether it could have come from this character-code method or from an alphabet-position one - the two never agree."
    ],
    "mistakes": [
-    "Assuming it matches a classical reading. Alphabet-position numerology gives \"Aarav\" a different number, because this tool adds character codes rather than positions, so the two methods never agree.",
-    "Expecting a trailing space or a hyphen to matter. They are stripped before counting, so \"Aarav \", \"Aar-av\" and \"Aarav\" are all 5.",
-    "Mixing cases across a name. Typing the surname in capitals and the first name in lower case shifts the total by 32 for every letter, so \"Aarav\" (5) and \"ARAAV\" (3) part company."
+    "Assuming it matches a classical reading. Alphabet-position numerology scores \"Aarav\" differently, because this tool adds character codes rather than positions, so the two methods never agree.",
+    "Expecting a trailing space or a hyphen to count. They are stripped first, so \"Aarav \", \"Aar-av\" and \"Aarav\" all reach 5.",
+    "Mixing cases across a name. Typing the surname in capitals and the first name in lower case shifts the total by 32 for every capitalised letter, so \"Aarav\" (5) and \"ARAAV\" (3) part company."
    ],
    "intro": "The name alone is enough: \"Aarav\" sums to 491 and reduces to 5. Add a birth date and the same field moves to a different digit.",
-   "outro": "With 14 August 2019 folded in, the total is 516 and the answer is 3. Type the name in lower case instead and it falls to 1 - a 32-point gap per letter, which is why the case of the name is part of the answer."
+   "outro": "With 14 August 2019 folded in, the total is 516 and the answer is 3. Type the name in lower case instead and it falls to 1 - a 32-point gap per letter, which is why the case of the name is part of the answer.",
+   "faq": [
+    [
+     "Is this the alphabet-position numerology used by most sites?",
+     "No. It adds character codes, so A counts as 65 and a counts as 97, while the classical method counts A as 1. The two methods give different answers for the same name and never reconcile."
+    ],
+    [
+     "Why does capitalising my name change the number?",
+     "Because an upper-case letter has a code 32 lower than its lower-case twin, so each capitalised letter shifts the running total by 32. \"Aarav\" reduces to 5, \"ARAAV\" to 3 and \"aarav\" to 1."
+    ],
+    [
+     "Do Name and Date of Birth both have to be filled in?",
+     "No. The Name alone produces a digit; a Date of Birth, when present, adds the digit total of its eight YYYYMMDD digits before the final reduction. Leave the date empty to read the name by itself."
+    ],
+    [
+     "Does a hyphen or a space in the name matter?",
+     "No. Everything except letters and digits is stripped before counting, so \"Aar-av\", \"Aar av\" and \"Aarav\" all add up to 491 and reduce to the same 5."
+    ]
+   ]
   },
   "numwords": {
    "what": "Number to Words spells a figure out the Indian way - lakh and crore rather than million and billion. It is built for cheques, invoices, legal documents, rent agreements and any form that asks for the amount in words as well as in figures. Getting this wrong is a common reason a bank or a registrar sends a document back, so the tool shows the exact wording and the Indian grouping at once.",

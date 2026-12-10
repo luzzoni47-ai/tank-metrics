@@ -980,17 +980,17 @@
    ]
   },
   "luckynumber": {
-   "what": "Lucky Number Calculator sirf ek input leta hai, Date of Birth, aur 1 se 9 ke beech ek digit deta hai. Ye date ko aath digits (YYYYMMDD) me likhta hai, sabko jodta hai, aur us total ke digits tab tak jodta rehta hai jab tak ek digit na bache. 15 June 1995 se 1+9+9+5+0+6+1+5 = 36, phir 3+6 = 9.\n\nIs page ki asli baat ye hai ki digits jodne se kisi number ka nau se bhaag dene par bacha remainder kabhi nahi badalta. Isliye jawab seedha date mod 9 hota hai, aur remainder 0 ho to 9 dikhaya jaata hai. Har raasta wahi digit deta hai: din, mahina aur saal alag-alag reduce karke jodo ya aathon digits ek saath. Isi wajah se number nau saal ke cycle me dohrata hai, to 15 June 1995, 15 June 2004 aur 15 June 2013 teeno 9 hain.",
-   "formula": "Date of Birth se hyphen hata kar YYYYMMDD ke aath digits jodo. Jab tak total nau se zyada ho, use uske apne digits ke sum se badal do. 1995-06-15 se 1+9+9+5+0+6+1+5 = 36, phir 3+6 = 9. Loop sirf ek digit par rukta hai, isliye 11 ya 22 yahan master number ke roop me nahi rehte. Digit sum nau se bhaag dene par remainder nahi badalta, to jawab YYYYMMDD mod 9 ke barabar hota hai, aur remainder 0 par 9. Asli date ka total kabhi zero nahi hota, isliye answer hamesha 1-9.",
+   "what": "Lucky Number Calculator sirf ek field padhta hai, Date of Birth, aur 1 se 9 tak ek value dikhata hai. Ye date ko YYYYMMDD order me aath digits me likhta hai, aathon ko jodta hai, aur har running total ke digits tab tak jodta rehta hai jab tak sirf ek digit na bache. 15 June 1995 ko 19950615 likha jaata hai, jiska total 1+9+9+5+0+6+1+5 = 36, aur 36 ka total 3+6 = 9. Page par aur kuch bhi jawab nahi hilata: na naam, na ghanta, na device ki setting.\n\nDigit itna stable isliye hai ki digits jodne se kisi number ka nau se bhaag dene par bacha remainder kabhi nahi badalta. Isliye dikhayi gayi value seedha birth date mod nine hoti hai, aur remainder zero ho to zero ki jagah nine dikhaya jaata hai. Yahi nau saal ka cycle bhi samjhata hai: 15 June 1995, 15 June 2004 aur 15 June 2013 teeno 9 par aate hain, kyunki nau saal aath-digit date me nau ka multiple jodte hain.",
+   "formula": "Date of Birth se hyphen hata kar YYYYMMDD ke aath digits lo aur jodo. Jab tak running total nau se zyada ho, use uske apne digits ke total se badal do. 1995-06-15 se 1+9+9+5+0+6+1+5 = 36, phir 3+6 = 9. Loop sirf ek digit par rukta hai, isliye 11, 22 aur 33 yahan master number ke roop me nahi bachte. Digit total nau se bhaag dene par remainder same rakhta hai, to jawab YYYYMMDD mod 9 ke barabar hota hai, aur remainder 0 par 9. Asli date ka total kabhi zero nahi hota, isliye result 1-9 me hi rehta hai.",
    "when": [
-    "Koi profile ya numerology reading date of birth ka birth number maangti hai aur aapko bina haath se reduce kiye digit chahiye.",
-    "Koi number batata hai aur aap dekhna chahte ho ki kaunsi dates usse bana sakti hain - nau din ya nau saal ke farak wali dates ek hi digit deti hain.",
-    "Aap do logon ki dates compare kar rahe ho aur dekhna chahte ho ki wo ek hi digit par aati hain ya nahi."
+    "Koi profile ya numerology reading date of birth ka birth number maangti hai aur aap haath se reduce nahi karna chahte.",
+    "Koi digit batata hai aur aap dekhna chahte ho ki kaunsi dates usse bana sakti hain - nau din ya nau saal ke farak wali dates ek hi digit deti hain.",
+    "Aap do logon ki dates compare kar rahe ho aur dekhna chahte ho, kuch bhi matlab nikalne se pehle, ki wo ek hi digit par aati hain ya nahi."
    ],
    "mistakes": [
-    "Do digit ke total par ruk jaana. 36 answer nahi hai; tool use phir 9 tak reduce karta hai, aur 11, 22 ya 33 ko master number nahi maanta.",
-    "Ye maanna ki order matter karta hai. Din, mahina aur saal alag-alag reduce karke jodne par bhi wahi digit aata hai, kyunki digit sum modulo 9 par same rehta hai.",
-    "Digit ko roz ka forecast samajhna. Ye birth date se fix hota hai aur ek din se doosre din nahi badalta."
+    "Do digit ke total par ruk jaana. 36 answer nahi hai; tool use ek baar aur reduce karke 9 karta hai, aur 11, 22 ya 33 ko jaan-boojh kar master number nahi rakhta.",
+    "Ye maanna ki jodne ka order matter karta hai. Din, mahina aur saal alag-alag reduce karke jodne par bhi wahi digit aata hai, kyunki digit total nau ke modulo par same rehta hai.",
+    "Digit ko roz ka forecast samajhna. Ye birth date se fix hota hai aur ek din se doosre din nahi badalta, chahe page kitni baar refresh karo."
    ],
    "hi_intro": "Sirf date of birth daalni hai, to jawab type karte hi fix ho jaata hai: 15 June 1995 pehle 36 banti hai aur phir 9.",
    "hi_outro": "Nau saal baad bhi wahi din 9 hi deta hai - 2004-06-15 aur 2013-06-15 dono 9 par aate hain, kyunki nau saal ka step digit total ko nau ke multiple se badalta hai. Date of Birth badlo aur digit bhi badal jaata hai."
@@ -1108,17 +1108,17 @@
    ]
   },
   "numerology": {
-   "what": "Numerology Calculator do fields, Name aur Date of Birth, ko milakar 1 se 9 ke beech ek digit banata hai. Ye wo alphabet-position wala sum nahi hai jo zyadatar numerology sites use karti hain: ye tool naam ke har letter ka character code jodta hai, to A ka 65 aur a ka 97 ginta hai, phir date of birth ka digit total jodta hai aur sab kuch ek digit tak reduce karta hai. Sirf \"Aarav\" ka sum 491 banta hai aur 5 rehta hai; 14 August 2019 milao to total 516 hota hai aur 3 aata hai.\n\nKyunki letter ka case badalne par uske code me 32 ka farak aata hai, ek hi naam teen alag jawab de sakta hai: \"Aarav\" 5 hai, \"ARAAV\" 3 hai aur \"aarav\" 1 hai. Space, hyphen aur baaki punctuation ginti se pehle hata diye jaate hain, isliye \"Aarav \" aur \"Aarav\" bilkul same hain. Number sirf letters, unke case aur field me maujood digits par depend karta hai, aur kisi aur cheez par nahi.",
-   "formula": "Name me se letters aur digits ke alawa sab hata do, phir bache har character ka character code jodo (A = 65, a = 97, digit 2 = 50). Date of Birth ke aath digits ka digit sum jodo, phir running total ko uske apne digits ke sum se tab tak badal do jab tak 1 se 9 ka ek digit na bache. \"Aarav\" ka 65+97+114+97+118 = 491, phir 4+9+1 = 14, phir 1+4 = 5. 2019-08-14 (2+0+1+9+0+8+1+4 = 25) jodo to total 516 banta hai, jo 12 aur phir 3 hota hai.",
+   "what": "Numerology Calculator do fields, Name aur Date of Birth, ko 1 se 9 ke beech ek value me mila deta hai. Ye wo alphabet-position wala sum nahi hai jo zyadatar numerology pages use karte hain: ye tool har letter ka character code jodta hai, to A ka 65 aur a ka 97 ginta hai, phir birth date ke aath digits ka digit total jodta hai aur sab kuch ek digit rehne tak reduce karta hai. Sirf \"Aarav\" ka total 491 banta hai aur 5 rehta hai; 14 August 2019 milao to running total 516 ho jaata hai, jo 3 par aata hai.\n\nHar letter ka case ganit ka hissa hai, kyunki upper-case letter ka code apne lower-case twin se theek 32 kam hota hai. Isliye ek naam teen jawab de sakta hai: \"Aarav\" 5, \"ARAAV\" 3 aur \"aarav\" 1. Space, hyphen aur baaki punctuation ginne se pehle hata diye jaate hain, to \"Aarav \" aur \"Aarav\" bilkul same aate hain. Result letters, unke case, naam me aaye digits aur birth date par depend karta hai, aur kisi aur cheez par nahi.",
+   "formula": "Name se letters aur digits ke alawa sab hata do, phir har bache character ka character code jodo (A = 65, a = 97, digit 2 = 50). Date of Birth ke aath YYYYMMDD digits ka digit total jodo, phir running total ko uske apne digit total me tab tak fold karte raho jab tak 1 se 9 ke beech ek value na bache. \"Aarav\" 65+97+114+97+118 = 491, phir 4+9+1 = 14, phir 1+4 = 5. 2019-08-14 (2+0+1+9+0+8+1+4 = 25) jodo aur running total 516 ho jaata hai, jo 12 aur phir 3 par fold hota hai.",
    "when": [
-    "Aapke paas naam aur date of birth dono hain aur aapko do alag readings ke bajaye ek combined digit chahiye.",
-    "Aap ek hi naam ki spellings ya capitalisation compare kar rahe ho aur dekhna chahte ho ki wo kitna alag aate hain.",
-    "Koi numerology number batata hai aur aap check karna chahte ho ki wo is character-code method se aaya hai ya alphabet-position method se - dono kabhi match nahi karte."
+    "Aapke paas naam aur birth date hai aur aapko is tool ka ek combined digit chahiye, do alag readings nahi.",
+    "Aap ek hi naam ki spellings ya capitalisations compare kar rahe ho aur dekhna chahte ho ki wo kitna alag aate hain.",
+    "Koi numerology number batata hai aur aap check karna chahte ho ki wo is character-code method se aa sakta tha ya alphabet-position method se - dono kabhi match nahi karte."
    ],
    "mistakes": [
-    "Ye maanna ki ye classical reading se match karta hai. Alphabet-position numerology \"Aarav\" ko alag number deti hai, kyunki ye tool position ke bajaye character code jodta hai, to dono methods kabhi match nahi karte.",
-    "Ye umeed karna ki aage ka space ya hyphen farak layega. Wo ginti se pehle hat jaate hain, isliye \"Aarav \", \"Aar-av\" aur \"Aarav\" teeno 5 hain.",
-    "Naam me case mila dena. Surname capital me aur pehla naam small me likhne par har letter ka total 32 badal jaata hai, isliye \"Aarav\" (5) aur \"ARAAV\" (3) alag ho jaate hain."
+    "Ye maanna ki ye classical reading se match karta hai. Alphabet-position numerology \"Aarav\" ko alag score deti hai, kyunki ye tool positions ke bajaye character codes jodta hai, isliye dono methods kabhi match nahi karte.",
+    "Ye sochna ki trailing space ya hyphen ginte hain. Wo pehle hata diye jaate hain, isliye \"Aarav \", \"Aar-av\" aur \"Aarav\" teeno 5 par pahunchte hain.",
+    "Naam me case mila dena. Surname capitals me aur first name small me likhne se har capitalised letter par total 32 khisak jaata hai, isliye \"Aarav\" (5) aur \"ARAAV\" (3) alag ho jaate hain."
    ],
    "hi_intro": "Sirf naam hi kaafi hai: \"Aarav\" ka sum 491 banta hai aur 5 rehta hai. Date of birth milao to wahi field doosre digit par chala jaata hai.",
    "hi_outro": "14 August 2019 jodne par total 516 hota hai aur jawab 3 aata hai. Naam small letters me likho to ye 1 par gir jaata hai - har letter par 32 ka farak, isliye naam ka case bhi jawab ka hissa hai."
