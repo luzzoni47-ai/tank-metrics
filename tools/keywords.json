@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T03:32:18Z",
+ "generated": "2026-12-10T01:31:57Z",
  "seed_count": 149,
  "suggestion_count": 1053,
  "keywords": [
@@ -364,15 +364,6 @@
    ]
   },
   {
-   "query": "why is debt cheaper than equity",
-   "demand": 9,
-   "covered": false,
-   "score": 12.96,
-   "from": [
-    "debt equity deal"
-   ]
-  },
-  {
    "query": "ask taxman calculator",
    "demand": 7,
    "covered": false,
@@ -545,6 +536,15 @@
    "from": [
     "employee utilisation",
     "employee utilization rate"
+   ]
+  },
+  {
+   "query": "fd calculator icici",
+   "demand": 6,
+   "covered": false,
+   "score": 11.04,
+   "from": [
+    "fd calculator"
    ]
   },
   {
@@ -773,15 +773,6 @@
    "score": 9.2,
    "from": [
     "cagr calculator"
-   ]
-  },
-  {
-   "query": "fd calculator indusind bank",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "fd calculator"
    ]
   },
   {
@@ -1651,7 +1642,7 @@
    ]
   },
   {
-   "query": "bmi calculator for women",
+   "query": "bmi calculator for men",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2345,7 +2336,7 @@
    ]
   },
   {
-   "query": "bmi calculator for men",
+   "query": "bmi calculator for women",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2885,6 +2876,15 @@
    ]
   },
   {
+   "query": "sip calculator with step up",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "sip calculator"
+   ]
+  },
+  {
    "query": "stamp duty calculator nsdl",
    "demand": 11,
    "covered": true,
@@ -2975,7 +2975,7 @@
    ]
   },
   {
-   "query": "fd calculator icici",
+   "query": "fd calculator indusind bank",
    "demand": 4,
    "covered": false,
    "score": 7.36,

@@ -2,6 +2,75 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "india-trade-deal-week-what-small-exporters-get",
+   "title": "India's Trade-Deal Week: What Small Exporters Get",
+   "dek": "India could announce trade deals with Canada, the US and the EU between December 11 and 16. Here is what the tariff maths really means for a small exporter.",
+   "category": "Small Business",
+   "date": "2026-12-10",
+   "date_display": "December 10, 2026",
+   "source_name": "CNBC-TV18",
+   "source_url": "https://www.cnbctv18.com/india/india-eyes-trade-deal-hat-trick-with-canada-us-and-eu-during-modis-december-tour-gtri-19846379.htm",
+   "cta": {
+    "text": "Tariffs are charged on the invoice value, and freight and clearing charges pile on top. Put your own price, duty rate and shipping cost in and see the real landed cost before you quote.",
+    "href": "/landed-cost-calculator",
+    "label": "Open the Landed Cost Calculator"
+   },
+   "related": [
+    {
+     "slug": "import-duty-explained",
+     "title": "What Import Duty Really Adds to Your Order"
+    },
+    {
+     "slug": "landed-cost-meaning",
+     "title": "Landed Cost Meaning: What You Really Pay"
+    }
+   ],
+   "body_en": [
+    "<p><strong>India could sign off on three of its biggest trade deals in six days.</strong> A report by the Global Trade Research Institute (GTRI) says agreements with Canada, the United States and the European Union could be announced between December 11 and 16, around Prime Minister Narendra Modi's tour. For a shop that imports components or a small firm that exports, the question is simple: does this change the duty on my goods, and when?</p>",
+    "<p>The short answer is not yet. GTRI projects that implementation of all three agreements could take until mid-2027. An announcement is not a tariff cut. The numbers below show where the money actually sits.</p>",
+    "<h2>What is being announced, and where</h2>",
+    "<p>Modi is due in Toronto on December 11 and Ottawa on December 12, where he and Canadian Prime Minister Mark Carney are expected to announce the conclusion of negotiations for the India-Canada Comprehensive Economic Partnership Agreement (CEPA).</p>",
+    "<p>The most closely watched stop is Miami, where Modi and US President Donald Trump attend the G20 Leaders' Summit on December 14 and 15. The two are expected to announce the first tranche of the India-US Bilateral Trade Agreement (BTA). On December 16, Modi is due in Brussels for the formal signing of the India-EU Free Trade Agreement, nearly 11 months after negotiations concluded in January.</p>",
+    "<p>Size matters here. India's merchandise trade with the US, Canada and the EU together was $287.3 billion in FY26: $164.38 billion of exports and $123 billion of imports, a combined surplus of $42.46 billion. The US alone accounted for $140.8 billion, the EU $72.4 billion, and Canada about $8 billion.</p>",
+    "<h2>The tariff maths, in rupees</h2>",
+    "<p>A tariff is charged on the value of the goods, so a percentage point is real money. Take a consignment invoiced at ₹10,00,000. At 15% duty the bill is ₹1,50,000. If a deal takes that duty to zero, the importer keeps ₹1,50,000, but only on goods that qualify under the agreement's rules.</p>",
+    "<p>The US side is the clearest example in the report. Without an agreement, Indian goods could face additional tariffs of up to 25%. With a deal, the rate could come down to around 17%. On ₹10,00,000 of exports, 25% is ₹2,50,000 and 17% is ₹1,70,000. The deal would save ₹80,000, a real gain, but 17% would still leave Indian exporters facing higher tariffs than 52 other economies get.</p>",
+    "<p>Canada is the smallest of the three markets. India exported $4.67 billion of goods there in FY26 and imported $3.3 billion. GTRI expects limited extra export gains because 69% of India's agricultural products and 79% of its industrial products already enter Canada duty-free, and most of the rest face low tariffs.</p>",
+    "<h2>Rules of origin decide who gets the zero</h2>",
+    "<p>An FTA does not cut duty on everything. It cuts duty on goods that originate in India under the agreement's rules of origin, the rules that decide how much of a product must be made, grown or processed locally. A trader who merely repacks imported goods usually does not qualify.</p>",
+    "<p>The EU shows why this matters. GTRI says less than 45% of India's exports to the EU may benefit from tariff reductions, because around 55% already enter the bloc duty-free. Think of ₹10,00,000 of exports: about ₹5,50,000 is already duty-free, and only the remaining slice can gain anything from the deal. A seller who assumes the whole invoice gets cheaper will misprice the contract.</p>",
+    "<h2>The compliance bill nobody quotes</h2>",
+    "<p>GTRI warns that the agreements go well beyond tariff cuts, covering government procurement, intellectual property, labour, gender and environmental standards. Those rules carry costs, and smaller exporters feel them first.</p>",
+    "<p>For the EU, the Carbon Border Adjustment Mechanism (CBAM) could impose carbon-related costs of 20 to 35% on affected products. Seven regulatory frameworks, covering deforestation, environmental claims, digital product passports, producer responsibility, forced labour, sustainability reporting and corporate due diligence, add paperwork. There are also high registration costs for medical devices and chemicals, strict pesticide residue limits for basmati rice, spices and tea, and extra testing for marine products.</p>",
+    "<p>The US deal has its own asymmetry. GTRI calls it a Bilateral Trade Agreement rather than an FTA because only India is expected to lower its most-favoured-nation tariffs while the US does not offer reciprocal cuts. Opening government procurement could also limit India's ability to use public contracts to support MSMEs.</p>",
+    "<h2>What a small exporter should do now</h2>",
+    "<p>First, price on today's duty, not tomorrow's headline. Check the HSN code and the current duty rate on every line you ship, and agree in writing who pays duty under your Incoterms. Second, ask your buyer which rules of origin apply and what documents prove them. Third, keep a landed-cost sheet that includes duty, freight, insurance and clearing charges, and update it when a notification actually changes the rate. Finally, treat mid-2027 as the realistic date for implementation, not next week.</p>",
+    "<p>The deals may well be good news. But the money arrives line by line, after the rules are written, not on the day of the photograph.</p>"
+   ],
+   "body_hinglish": [
+    "<p><strong>India agle chhah din mein apne teen sabse bade trade deals par haan bol sakta hai.</strong> Global Trade Research Institute (GTRI) ki report kehti hai ki Canada, United States aur European Union ke saath agreements 11 se 16 December ke beech announce ho sakte hain, Prime Minister Narendra Modi ke tour ke aas-paas. Jo dukaan components import karti hai ya chhoti firm export karti hai, uske liye sawaal simple hai: mere goods ka duty badlega ya nahi, aur kab?</p>",
+    "<p>Seedha jawab: abhi nahi. GTRI ka anumaan hai ki teeno agreements ko lagu hone mein mid-2027 tak lag sakta hai. Announcement tariff cut nahi hota. Neeche ke numbers batate hain paisa kahan hai.</p>",
+    "<h2>Kya announce ho raha hai, aur kahan</h2>",
+    "<p>Modi 11 December ko Toronto aur 12 December ko Ottawa ja rahe hain, jahan Canadian PM Mark Carney ke saath India-Canada CEPA ki negotiations khatam hone ka elaan hone ki ummeed hai.</p>",
+    "<p>Sabse zyada nazar Miami par hai, jahan Modi aur US President Donald Trump 14-15 December ko G20 Leaders' Summit mein hain. Wahan India-US Bilateral Trade Agreement (BTA) ke pehle hisse ka elaan expected hai. 16 December ko Modi Brussels mein India-EU Free Trade Agreement par formal signing ke liye hain, January mein negotiations khatam hone ke lagbhag 11 mahine baad.</p>",
+    "<p>Size yahan maayne rakhta hai. FY26 mein US, Canada aur EU ke saath India ka merchandise trade $287.3 billion tha: $164.38 billion export aur $123 billion import, kul $42.46 billion surplus. Akela US $140.8 billion, EU $72.4 billion aur Canada lagbhag $8 billion.</p>",
+    "<h2>Tariff ka hisaab, rupee mein</h2>",
+    "<p>Tariff goods ki value par lagta hai, isliye har percentage point asli paisa hai. Maan lijiye ₹10,00,000 ka consignment. 15% duty par bill ₹1,50,000 banta hai. Agar deal se duty zero ho jaye, importer ke paas ₹1,50,000 bachte hain, lekin sirf un goods par jo agreement ke rules par kharte hain.</p>",
+    "<p>US ka example report mein sabse saaf hai. Agreement ke bina Indian goods par 25% tak extra tariff lag sakta hai. Deal ke saath rate lagbhag 17% tak aa sakta hai. ₹10,00,000 ke export par 25% matlab ₹2,50,000 aur 17% matlab ₹1,70,000. Deal se ₹80,000 bachta hai, asli fayda, lekin 17% par bhi Indian exporters 52 doosri economies se zyada tariff bharenge.</p>",
+    "<p>Canada teen markets mein sabse chhota hai. FY26 mein India ne wahan $4.67 billion ka maal export kiya aur $3.3 billion import kiya. GTRI ko extra export gain kam lagta hai kyunki India ke 69% agricultural aur 79% industrial products Canada mein pehle se duty-free jaate hain, aur baaki par tariff kam hai.</p>",
+    "<h2>Rules of origin tay karte hain kise zero milega</h2>",
+    "<p>FTA har cheez par duty nahi kaatta. Wo un goods par kaatta hai jo agreement ke rules of origin ke hisaab se India mein originate karte hain, yani product ka kitna hissa yahan bana, ugaya ya process hua. Sirf imported maal repack karne wala trader aam taur par qualify nahi karta.</p>",
+    "<p>EU batata hai yeh kyun zaroori hai. GTRI ke mutabik India ke EU exports mein 45% se kam ko tariff reduction ka fayda mil sakta hai, kyunki lagbhag 55% pehle se bloc mein duty-free jaata hai. ₹10,00,000 ke export sochiye: lagbhag ₹5,50,000 pehle se duty-free hai, aur sirf bacha hua hissa deal se kuch pa sakta hai. Jo seller poori invoice ko sasta maan lega, wo contract ka daam galat laga dega.</p>",
+    "<h2>Compliance ka bill jo koi nahi batata</h2>",
+    "<p>GTRI warn karta hai ki agreements tariff cuts se kaafi aage jaate hain, government procurement, intellectual property, labour, gender aur environment standards tak. In rules ka kharcha hota hai, aur chhote exporters ko sabse pehle mehsoos hota hai.</p>",
+    "<p>EU ke liye Carbon Border Adjustment Mechanism (CBAM) affected products par 20 se 35% tak carbon-related cost daal sakta hai. Saat regulatory frameworks, deforestation, environmental claims, digital product passports, producer responsibility, forced labour, sustainability reporting aur corporate due diligence, paperwork badhate hain. Medical devices aur chemicals ki high registration cost, basmati rice, spices aur tea ke liye sakht pesticide limits, aur marine products ki extra testing bhi hai.</p>",
+    "<p>US deal mein apna asymmetry hai. GTRI ise FTA nahi, Bilateral Trade Agreement kehta hai kyunki sirf India apne most-favoured-nation tariffs kam karega, US barabar ka cut nahi de raha. Government procurement kholne se India ki MSMEs ko public contracts se support dene ki taqat bhi kam ho sakti hai.</p>",
+    "<h2>Chhote exporter ko ab kya karna chahiye</h2>",
+    "<p>Pehla: aaj ke duty par price tay kariye, kal ki headline par nahi. Har line ka HSN code aur current duty rate check kariye, aur Incoterms mein likh kar tay kariye ki duty kaun bharega. Doosra: buyer se poochhiye kaunse rules of origin lagte hain aur kaunse documents proof dete hain. Teesra: landed-cost sheet rakhiye jisme duty, freight, insurance aur clearing charges hon, aur jab notification se rate sach mein badle tab update kariye. Aakhri: mid-2027 ko implementation ki asli date maaniye, agle hafte ko nahi.</p>",
+    "<p>Deals achhi khabar ho sakti hain. Lekin paisa line-by-line aata hai, rules likhne ke baad, photo ke din nahi.</p>"
+   ]
+  },
+  {
    "slug": "slice-100-million-round-5300-crore-valuation",
    "title": "slice's $100M Round Values the Bank at ₹5,300 Crore",
    "dek": "slice raised $100 million on 8 December at a ₹5,300 crore valuation, up from ₹4,200 crore in September. Here is the deposit, dilution and ownership maths.",

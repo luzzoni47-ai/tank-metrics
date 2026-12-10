@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Wed, 09 Dec 2026 05:35:50 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 01:35:17 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>India&#x27;s Trade-Deal Week: What Small Exporters Get</title>
+    <link>https://tankmetrics.in/news/india-trade-deal-week-what-small-exporters-get</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/india-trade-deal-week-what-small-exporters-get</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Small Business</category>
+    <description>India could announce trade deals with Canada, the US and the EU between December 11 and 16. Here is what the tariff maths really means for a small exporter.</description>
+  </item>
   <item>
     <title>slice&#x27;s $100M Round Values the Bank at ₹5,300 Crore</title>
     <link>https://tankmetrics.in/news/slice-100-million-round-5300-crore-valuation</link>
@@ -238,14 +246,6 @@
     <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>A 61-outlet sweets chain from Coimbatore has raised ₹110 crore and a ₹1,908 crore tag. Its ₹284 crore of sales last year left just ₹7.64 crore of profit.</description>
-  </item>
-  <item>
-    <title>FD Interest After TDS: What You Really Keep</title>
-    <link>https://tankmetrics.in/fd-interest-after-tds</link>
-    <guid isPermaLink="true">https://tankmetrics.in/fd-interest-after-tds</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>FD interest is taxed at your own slab rate, and the bank deducts TDS once yearly interest crosses the limit. See what a fixed deposit really leaves you.</description>
   </item>
 </channel>
 </rss>
