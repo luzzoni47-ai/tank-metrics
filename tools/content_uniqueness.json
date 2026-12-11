@@ -4,11 +4,6 @@
  "worst_pairs": [
   {
    "overlap": 0.047,
-   "a": "/home-loan-emi-calculator",
-   "b": "/loan-emi-calculator"
-  },
-  {
-   "overlap": 0.047,
    "a": "/ebitda-multiple",
    "b": "/revenue-multiple"
   },
@@ -56,22 +51,9 @@
    "overlap": 0.042,
    "a": "/churn-rate",
    "b": "/run-rate"
-  },
-  {
-   "overlap": 0.041,
-   "a": "/churn-rate",
-   "b": "/month-on-month-year-on-year-growth"
   }
  ],
  "worst_pages": [
-  {
-   "page": "/home-loan-emi-calculator",
-   "closest_overlap": 0.047
-  },
-  {
-   "page": "/loan-emi-calculator",
-   "closest_overlap": 0.047
-  },
   {
    "page": "/ebitda-multiple",
    "closest_overlap": 0.047

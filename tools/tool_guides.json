@@ -692,20 +692,38 @@
    ]
   },
   "emi": {
-   "what": "This is the instalment-loan pricer for every borrowing that is not a house: the car or two-wheeler being financed at the dealership, a personal loan for a wedding or a hospital bill, gold and education loans, and the working-capital loan a shop takes for stock. You type the loan amount, the interest rate per year and the tenure in months, and the tool returns the fixed monthly EMI, the total paid by the last instalment, and the interest hidden inside that total. On ₹8,00,000 at 9% over 60 months the EMI is ₹16,607, the total is ₹9,96,401 and ₹1,96,401 of it is interest — about a quarter of the amount borrowed, paid for the convenience of spreading it out.\n\nThe decision this page settles is whether an instalment plan is a cheap way to buy something or an expensive way to delay paying for it. Two quotes for the same car rarely arrive in the same language: one dealer offers 9% on the outstanding balance, another advertises a flat 10% over three years, and a card offers zero-cost EMI with a processing fee attached. This tool turns any of them into the same two numbers — the monthly outgo and the rupees of interest — so the offers can finally be compared. Tenure is the lever it makes visible: the same ₹8,00,000 at 9% costs ₹1,15,832 of interest over 36 months, ₹1,96,401 over 60 and ₹2,81,186 over 84, for a monthly saving that always looks smaller than the extra interest.",
-   "formula": "The three fields are read as p (Loan Amount), r (Interest Rate per year) and m (Loan Tenure in months). The annual rate becomes a monthly decimal, i = r ÷ 12 ÷ 100, and the instalment is the annuity payment EMI = p × i × (1+i)^m ÷ ((1+i)^m − 1). Nothing is rounded part-way: Total Amount Paid is that unrounded EMI × m, and Total Interest is the total minus p. The amortisation behind the formula is simpler than the formula itself — each month the lender charges the outstanding balance × i, the remainder of the EMI reduces the balance, and the next month's interest is charged on the smaller balance. On ₹8,00,000 at 9% the first month's interest is ₹6,000 of the ₹16,607 instalment, and the final instalment is almost entirely principal.",
+   "what": "This page prices an instalment purchase: the car or scooter being financed at the showroom, a personal loan for a wedding or a hospital bill, a gold loan against jewellery, an education loan, or the working-capital line a shopkeeper draws down for stock. You type the amount borrowed, the yearly rate and how many months you will pay, and it hands back three numbers — the instalment that leaves your account each month, the sum of every instalment, and how much of that sum is pure interest. ₹8,00,000 at 9% over 60 months comes back as ₹16,607 a month, ₹9,96,401 paid in total and ₹1,96,401 of it interest, which is nearly a quarter of the loan handed over simply for the privilege of paying slowly.\n\nThe judgement it settles is whether an instalment plan is a cheap way to own something or an expensive way to postpone paying for it. Showroom quotes arrive in incompatible units: one financier says 9% on the reducing balance, the next advertises a flat 10% over three years, and a credit-card offer calls itself zero-cost while charging a processing fee up front. Put each one through this form and they all collapse into the same two rupees — what leaves your account monthly, and what the borrowing costs over its life. Term length is the dial that matters most: the same ₹8,00,000 at 9% carries ₹1,15,832 of interest across 36 months, ₹1,96,401 across 60 and ₹2,81,186 across 84, so every rupee shaved off the instalment is bought with interest later.",
+   "formula": "The form reads your three entries as p (Loan Amount), r (Interest Rate per year) and m (Loan Tenure in months). The yearly rate is first turned into a monthly decimal, i = r ÷ 12 ÷ 100, and the instalment is the standard annuity payment: EMI = p × i × (1+i)^m ÷ ((1+i)^m − 1). Total Amount Paid is that EMI multiplied by m with no rounding in between, and Total Interest is the total minus p. What the formula hides is a monthly ledger: interest charged is the balance still owed × i, the rest of the instalment cuts the balance, and next month's interest is charged on the smaller figure. At ₹8,00,000 and 9% the opening month charges ₹6,000 of interest and repays ₹10,607 of principal; by the closing instalment almost the whole ₹16,607 is principal.",
    "when": [
-    "You are financing a car, two-wheeler, phone, furniture or hospital bill and a dealer has printed a monthly figure you want to check before signing it.",
-    "One lender quotes a reducing-balance rate and another a flat rate, and both have to be in the same unit before either can be called cheaper.",
-    "You are choosing between a three-year, five-year and seven-year term on the same amount and want the monthly saving set against the extra interest in rupees."
+    "A showroom or an app has printed a monthly figure for a car, scooter, phone or furniture set, and you want the interest behind that figure before signing anything.",
+    "Two financiers quote the same loan in different languages — one on the reducing balance, one flat, one with a fee — and both have to reach a single unit before either can be called cheaper.",
+    "You are deciding whether to stretch a purchase over two, four or seven years and want the extra interest in rupees set against the monthly relief, not just the smaller number."
    ],
    "mistakes": [
-    "Typing years into the Loan Tenure field. It is in months, so a five-year loan is 60; enter 5 and the tool prices a five-month loan with an EMI of ₹1,63,618 instead of ₹16,607.",
-    "Reading a flat rate as an annual one. A flat 10% over three years on ₹5,00,000 charges ₹1,50,000 of interest on the whole amount from day one, an EMI of ₹18,056 — the same as a reducing-balance loan at roughly 18% a year.",
-    "Deciding on the EMI and ignoring the charges outside it. A 1-2% processing fee and a 2-4% foreclosure charge can add more than a percentage point to the real cost, and neither appears in the EMI or in the total this tool shows."
+    "Filling the Loan Tenure box with years. It counts months, so a five-year loan is 60; type 5 and the tool prices a five-month loan with an instalment of ₹1,63,618 instead of ₹16,607.",
+    "Treating a flat rate as an annual one. A flat 10% over three years on ₹5,00,000 charges ₹1,50,000 of interest on the full amount from day one — an instalment of ₹18,056, which is what a reducing-balance loan at roughly 18% a year would cost.",
+    "Comparing only the instalment and forgetting what sits outside it. A 1–2% processing fee plus GST on the fee, and a 2–4% foreclosure charge, never appear in the EMI or the total; a zero-cost EMI on a ₹60,000 phone that gives up a 5% cash discount quietly costs about ₹3,000, close to 10% a year on the average balance."
    ],
-   "intro": "An ₹8,00,000 car loan at 9% over sixty months — the sort of quote a dealership prints on a single page and asks you to sign.",
-   "outro": "Sixty instalments of ₹16,607 add up to ₹9,96,401, of which ₹1,96,401 is interest. Stretch the same loan to eighty-four months and the EMI falls to ₹12,871 while the interest climbs to ₹2,81,186."
+   "faq": [
+    [
+     "Is a smaller EMI always the better deal?",
+     "No. A smaller instalment usually means a longer term: ₹8,00,000 at 9% drops from ₹16,607 over 60 months to ₹12,871 over 84, but the interest rises by ₹84,785."
+    ],
+    [
+     "What does a flat interest rate actually mean?",
+     "Interest is charged on the whole amount for the whole term, not on the balance left. That is why a flat 10% over three years behaves like roughly 18% a year on a reducing balance."
+    ],
+    [
+     "Does this calculator include processing fees or insurance?",
+     "No. It prices the loan itself, so add the one-time processing fee, GST on that fee and any bundled insurance to judge the true cost."
+    ],
+    [
+     "Can I use it for a gold, education or business loan?",
+     "Yes. Any fixed-rate loan repaid in equal monthly instalments is priced the same way; only the rate and term change."
+    ]
+   ],
+   "intro": "A ₹8,00,000 car loan at 9% over five years — the one-page quote a dealership slides across the table.",
+   "outro": "That is ₹16,607 a month and ₹9,96,401 in all, of which ₹1,96,401 is interest. Stretch the same loan to seven years and the instalment eases to ₹12,871 while the interest grows to ₹2,81,186."
   },
   "epf": {
    "what": "An EPF calculator adds up the money that quietly builds in your Employees' Provident Fund account every month and shows what it becomes by the time you retire. Two people pay into it - you and your employer - and both contributions earn interest, which is where the surprise comes from. The employee share is 12% of basic salary, the employer puts in a matching amount, and the balance compounds year after year. A person who joins at 25 and retires at 58 has paid in for 33 years, and in the last ten of those the interest alone earns more than the first twenty years of contributions.",
@@ -835,20 +853,38 @@
    ]
   },
   "homeemi": {
-   "what": "The Home Loan EMI Calculator prices the largest borrowing most households ever take: a flat or a house, twenty to thirty years long, and secured against the property itself. You enter the Loan Amount, the Annual Interest Rate and the Loan Tenure in years — years, the way a bank's sanction letter states it — and the tool returns the fixed monthly EMI and the Total Repayment across the whole term. On ₹30,00,000 at 8% over 20 years the EMI is ₹25,093 and the total is ₹60,22,368: roughly double the amount borrowed, and almost none of that doubling is visible in the monthly figure.\n\nThe question this page actually answers is not \"can I pay ₹25,093\" but \"which tenure, and when do I prepay\". Tenure moves the EMI far less than it moves the interest: on the same ₹30,00,000 at 8%, fifteen years costs ₹28,670 a month and ₹51,60,521 in all, twenty years costs ₹25,093 and ₹60,22,368, and thirty years costs ₹22,013 and ₹79,24,657 — nearly ₹19 lakh more for a monthly saving of about ₹3,000. Prepayment timing matters just as much, because the early EMI is mostly interest: in the first month ₹20,000 of the ₹25,093 is interest and only ₹5,093 reaches the principal.",
-   "formula": "The Loan Tenure field is in years, so the tool converts it to instalments first: n = Loan Tenure × 12, and the rate to a monthly one: i = Annual Interest Rate ÷ 12 ÷ 100. The EMI is Loan Amount × i × (1+i)^n ÷ ((1+i)^n − 1), and Total Repayment is that EMI × n. Month by month the split is easy to follow: interest charged is the outstanding balance × i, and whatever the EMI has left over reduces the balance. For ₹30,00,000 at 8%, i is 0.006667, so month one charges ₹20,000 of interest and repays ₹5,093; by month 137 the principal component overtakes the interest, and from then on each instalment buys more house than it pays in rent to the bank.",
+   "what": "This is the calculator for the biggest debt a household ever signs: a flat or a house, financed over fifteen to thirty years and secured on the property itself. The form takes the amount sanctioned, the annual rate and the term in years — the way a bank's sanction letter writes it — and returns the fixed monthly EMI plus the total repayment across the whole term. On ₹30,00,000 at 8% over 20 years it reports ₹25,093 a month and ₹60,22,368 paid in all, which is close to double the money borrowed and almost invisible in the monthly figure.\n\nWhat the page really decides is not whether ₹25,093 fits a salary but which term to accept and when to prepay. The opening years are almost all interest: ₹20,000 of that first ₹25,093 goes to the bank and only ₹5,093 buys the house. Term length trades one against the other — 15 years costs ₹28,670 a month and ₹51,60,521 overall, 20 years costs ₹25,093 and ₹60,22,368, 30 years costs ₹22,013 and ₹79,24,657 — so the shorter option is dearer monthly and roughly ₹19 lakh cheaper in total. Because the interest bill is front-loaded, a prepayment made in the first five years saves far more than the same rupees paid in year fifteen.",
+   "formula": "Loan Tenure is entered in years, so the calculator first converts it to instalments, n = Loan Tenure × 12, and the rate to a monthly decimal, i = Annual Interest Rate ÷ 12 ÷ 100. The EMI is Loan Amount × i × (1+i)^n ÷ ((1+i)^n − 1), and Total Repayment is that EMI × n. Each month the interest charged equals the outstanding balance × i, and whatever the EMI leaves over reduces the balance. On ₹30,00,000 at 8%, i is 0.006667, so month one takes ₹20,000 in interest and repays ₹5,093; the principal portion only overtakes the interest around instalment 137, after which each payment builds equity faster than it pays rent to the lender.",
    "when": [
-    "You are house-hunting and need to know whether the EMI fits inside about 40% of take-home pay before making an offer, rather than after the sanction letter arrives.",
-    "The bank offers a 20-year and a 30-year option on the same amount and you want the extra interest in rupees before agreeing to the longer one.",
-    "You are weighing a lump-sum prepayment against leaving that money in a fixed deposit and want to see how much of the early EMI is interest a prepayment would cut."
+    "You are shortlisting a property and need the EMI checked against roughly 40% of take-home pay before making an offer, not after the sanction letter lands.",
+    "The bank is offering 15, 20 or 30 years on the same sanction and you want the extra interest in rupees before choosing the longer, cheaper-looking one.",
+    "You are deciding whether to prepay a lump sum in the early years or keep that money in a fixed deposit, and need to see how much of each early EMI is interest that a prepayment would cut."
    ],
    "mistakes": [
-    "Entering the tenure in months. The field is in years, so 240 in it prices a 240-year loan whose EMI of ₹20,000 on ₹30,00,000 covers interest only and never retires the principal.",
-    "Budgeting for the EMI alone. Stamp duty and registration at 5-7% of the property value, the processing fee, legal and valuation charges and home insurance are all paid in the first year outside the EMI, and none of them appear in the Total Repayment.",
-    "Taking the 30-year term because the EMI is lower. It saves about ₹3,000 a month on ₹30,00,000 but adds ₹19,02,289 of interest — the equivalent of about seven more years of instalments for the same house."
+    "Typing months into the Loan Tenure field. It expects years, so 240 in it prices a 240-year loan whose ₹20,000 instalment on ₹30,00,000 covers interest only and never retires the principal.",
+    "Budgeting for the EMI and nothing else. Stamp duty and registration at 5–7% of the property value, the processing fee, legal and valuation charges and home insurance all fall due in year one outside the EMI, and none of them appear in Total Repayment.",
+    "Choosing the 30-year term purely for the lower instalment. On ₹30,00,000 it is about ₹3,080 a month lighter than 20 years but adds ₹19,02,289 of interest — roughly seven extra years of payments for the same house."
+   ],
+   "faq": [
+    [
+     "How much of my monthly income should the EMI take?",
+     "Lenders usually cap total obligations near 40–50% of net monthly income, so a ₹25,093 EMI generally needs a take-home of about ₹55,000–₹60,000."
+    ],
+    [
+     "Should I prepay the home loan or invest the money?",
+     "Compare the loan rate with the post-tax return you expect. At 8%, prepaying earns a guaranteed 8% and is strongest in the first five years when most of the EMI is interest."
+    ],
+    [
+     "Does the calculator include stamp duty and registration?",
+     "No. It prices the loan only; add 5–7% of the property value for stamp duty and registration, plus the processing fee and insurance."
+    ],
+    [
+     "Can I deduct the home loan interest from tax?",
+     "Under the old regime, Section 24(b) allows up to ₹2,00,000 of interest a year on a self-occupied house — about ₹60,000 saved at a 30% slab; the new regime does not allow it for a self-occupied home."
+    ]
    ],
    "intro": "A ₹30,00,000 flat at 8% over twenty years — the loan a first home outside a metro usually needs.",
-   "outro": "Twenty years at 8% gives an EMI of ₹25,093 and a Total Repayment of ₹60,22,368, close to double the amount borrowed. Shorten it to fifteen years and the EMI rises to ₹28,670 while the total falls to ₹51,60,521."
+   "outro": "Twenty years gives ₹25,093 a month and ₹60,22,368 in total, nearly double the amount borrowed. Cut it to fifteen years and the EMI rises to ₹28,670 while the total falls to ₹51,60,521."
   },
   "hra": {
    "what": "An HRA exemption calculator works out how much of your house rent allowance escapes tax, and most salaried people claim less than they are entitled to. The exemption is the smallest of three amounts: the HRA you actually receive, the rent you pay minus 10% of basic salary, and 50% of basic salary if you live in a metro or 40% otherwise. Because it is the smallest of the three, the weakest link sets your exemption - so raising the rent you pay raises your exemption only up to a point.",

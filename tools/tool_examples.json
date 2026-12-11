@@ -78,10 +78,10 @@
         "v": "₹1,96,401.05"
       }
     ],
-    "intro": "An ₹8,00,000 car loan at 9% over sixty months — the sort of quote a dealership prints on a single page and asks you to sign.",
-    "outro": "Sixty instalments of ₹16,607 add up to ₹9,96,401, of which ₹1,96,401 is interest. Stretch the same loan to eighty-four months and the EMI falls to ₹12,871 while the interest climbs to ₹2,81,186.",
-    "hi_intro": "₹8,00,000 ki car loan, 9% par saath mahine — dealership aisa hi ek page ka quote print karke sign karwata hai.",
-    "hi_outro": "₹16,607 ki saath instalments milakar ₹9,96,401 bante hain, jisme ₹1,96,401 byaaj hai. Wahi loan chaurasi mahine kar do to EMI ₹12,871 ho jaati hai aur byaaj ₹2,81,186 tak chadhta hai."
+    "intro": "A ₹8,00,000 car loan at 9% over five years — the one-page quote a dealership slides across the table.",
+    "outro": "That is ₹16,607 a month and ₹9,96,401 in all, of which ₹1,96,401 is interest. Stretch the same loan to seven years and the instalment eases to ₹12,871 while the interest grows to ₹2,81,186.",
+    "hi_intro": "₹8,00,000 ki car loan, 9% par paanch saal — showroom aisa hi ek page ka quote sign karwata hai.",
+    "hi_outro": "Matlab ₹16,607 mahina aur kul ₹9,96,401, jisme ₹1,96,401 byaaj hai. Wahi loan saat saal kar do to instalment ₹12,871 ho jaati hai par byaaj ₹2,81,186 tak badh jaata hai."
   },
   "savegoal": {
     "inputs": {
@@ -244,9 +244,9 @@
       }
     ],
     "intro": "A realistic Markup vs Margin example, filled in below.",
-    "outro": "Markup vs Margin settles it with Markup % = (Selling Price − Cost Price) ÷ Cost Price × 100. Edit any input above.",
+    "outro": "Markup vs Margin settles it with Profit = Selling Price − Cost Price. Edit any input above.",
     "hi_intro": "Ek realistic Markup vs Margin example, neeche bhara hua.",
-    "hi_outro": "Markup vs Margin ka formula: Markup % = (Selling Price − Cost Price) ÷ Cost Price × 100. Koi bhi field badlo."
+    "hi_outro": "Markup vs Margin ka formula: Profit = Selling Price − Cost Price. Koi bhi field badlo."
   },
   "roi": {
     "inputs": {
@@ -276,9 +276,9 @@
       }
     ],
     "intro": "A realistic Return on Capital Employed example, filled in below.",
-    "outro": "Return on Capital Employed settles it with ROCE is operating profit (EBIT) divided by capital employed, times 100. Edit any input above.",
+    "outro": "Return on Capital Employed settles it with ROCE = operating profit (EBIT) ÷ capital employed × 100. Edit any input above.",
     "hi_intro": "Ek realistic Return on Capital Employed example, neeche bhara hua.",
-    "hi_outro": "Return on Capital Employed ka formula: ROCE = operating profit (EBIT) / capital employed x 100. Koi bhi field badlo."
+    "hi_outro": "Return on Capital Employed ka formula: ROCE = operating profit (EBIT) ÷ capital employed × 100. Koi bhi field badlo."
   },
   "impval": {
     "inputs": {
@@ -328,9 +328,9 @@
       }
     ],
     "intro": "A realistic Revenue Multiple example, filled in below.",
-    "outro": "Revenue Multiple settles it with The tool divides the valuation you enter by the annual revenue you enter and shows the result in times. Edit any input above.",
+    "outro": "Revenue Multiple settles it with Take the price (val) and divide it by twelve-month sales (rev): the tool prints val / rev with an x. Edit any input above.",
     "hi_intro": "Ek realistic Revenue Multiple example, neeche bhara hua.",
-    "hi_outro": "Revenue Multiple ka formula: Tool aapki daali valuation ko daale hue saalana revenue se divide karta hai aur jawab times me dikhata hai. Koi bhi field badlo."
+    "hi_outro": "Revenue Multiple ka formula: Price (val) ko barah mahine ki sales (rev) se divide karo: tool val / rev ko x ke saath dikhata hai. Koi bhi field badlo."
   },
   "ebitdamul": {
     "inputs": {
@@ -344,9 +344,9 @@
       }
     ],
     "intro": "A realistic EBITDA Multiple example, filled in below.",
-    "outro": "EBITDA Multiple settles it with The tool takes the two rupee figures you type, Valuation and EBITDA, and returns Valuation divided by EBITDA, shown in times. Edit any input above.",
+    "outro": "EBITDA Multiple settles it with Divide the offer by the operating profit: the tool computes val / ebitda and prints the answer with an x. Edit any input above.",
     "hi_intro": "Ek realistic EBITDA Multiple example, neeche bhara hua.",
-    "hi_outro": "EBITDA Multiple ka formula: Tool aapki daali do rupee figures leta hai, Valuation aur EBITDA, aur Valuation ko EBITDA se divide karke times me lauta deta hai. Koi bhi field badlo."
+    "hi_outro": "EBITDA Multiple ka formula: Offer ko operating profit se divide karo: tool val / ebitda nikaal kar jawab x ke saath dikhata hai. Koi bhi field badlo."
   },
   "dilution": {
     "inputs": {
@@ -1250,9 +1250,9 @@
       }
     ],
     "intro": "A realistic Agency Profit Margin example, filled in below.",
-    "outro": "Agency Profit Margin settles it with Profit Margin % = (Revenue − Total Costs) ÷ Revenue × 100. Edit any input above.",
+    "outro": "Agency Profit Margin settles it with Profit = Agency Revenue − Total Costs, and Profit Margin % = Profit ÷ Agency Revenue × 100. Edit any input above.",
     "hi_intro": "Ek realistic Agency Profit Margin example, neeche bhara hua.",
-    "hi_outro": "Agency Profit Margin ka formula: Profit Margin % = (Revenue − Total Costs) ÷ Revenue × 100. Koi bhi field badlo."
+    "hi_outro": "Agency Profit Margin ka formula: Profit = Agency Revenue − Total Costs, aur Profit Margin % = Profit ÷ Agency Revenue × 100. Koi bhi field badlo."
   },
   "clientprofit": {
     "inputs": {
@@ -1340,9 +1340,9 @@
       }
     ],
     "intro": "A ₹30,00,000 flat at 8% over twenty years — the loan a first home outside a metro usually needs.",
-    "outro": "Twenty years at 8% gives an EMI of ₹25,093 and a Total Repayment of ₹60,22,368, close to double the amount borrowed. Shorten it to fifteen years and the EMI rises to ₹28,670 while the total falls to ₹51,60,521.",
+    "outro": "Twenty years gives ₹25,093 a month and ₹60,22,368 in total, nearly double the amount borrowed. Cut it to fifteen years and the EMI rises to ₹28,670 while the total falls to ₹51,60,521.",
     "hi_intro": "₹30,00,000 ka flat, 8% par bees saal — metro ke bahar pehle ghar ke liye aisa hi loan chahiye hota hai.",
-    "hi_outro": "Bees saal 8% par EMI ₹25,093 aur Total Repayment ₹60,22,368 deta hai, matlab borrowed amount ka lagbhag dugna. Pandrah saal kar do to EMI ₹28,670 ho jaati hai aur total ₹51,60,521 par aa jaata hai."
+    "hi_outro": "Bees saal me ₹25,093 mahina aur kul ₹60,22,368, matlab borrowed amount ka lagbhag dugna. Pandrah saal kar do to EMI ₹28,670 ho jaati hai aur total ₹51,60,521 par aa jaata hai."
   },
   "rentalyield": {
     "inputs": {
