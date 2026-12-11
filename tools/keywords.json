@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T03:31:45Z",
+ "generated": "2026-12-11T01:31:51Z",
  "seed_count": 149,
  "suggestion_count": 1053,
  "keywords": [
@@ -22,7 +22,7 @@
    ]
   },
   {
-   "query": "income tax calculator fy 2025-26",
+   "query": "income tax calculator fy 2026-27",
    "demand": 12,
    "covered": false,
    "score": 22.08,
@@ -49,12 +49,21 @@
    ]
   },
   {
-   "query": "income tax calculator fy 2026-27",
+   "query": "income tax calculator fy 2025-26",
    "demand": 11,
    "covered": false,
    "score": 20.24,
    "from": [
     "income tax calculator"
+   ]
+  },
+  {
+   "query": "msme loan apply",
+   "demand": 11,
+   "covered": false,
+   "score": 20.24,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -91,15 +100,6 @@
    "score": 18.4,
    "from": [
     "franchise roi"
-   ]
-  },
-  {
-   "query": "msme loan apply",
-   "demand": 10,
-   "covered": false,
-   "score": 18.4,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -175,7 +175,7 @@
    ]
   },
   {
-   "query": "fd calculator post office",
+   "query": "fd calculator icici",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -208,6 +208,15 @@
    "score": 16.56,
    "from": [
     "marketplace fees"
+   ]
+  },
+  {
+   "query": "msme loan kya hota hai",
+   "demand": 9,
+   "covered": false,
+   "score": 16.56,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -283,7 +292,7 @@
    ]
   },
   {
-   "query": "fd calculator axis bank",
+   "query": "fd calculator post office",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -298,15 +307,6 @@
    "score": 14.72,
    "from": [
     "income tax calculator"
-   ]
-  },
-  {
-   "query": "msme loan kya hota hai",
-   "demand": 8,
-   "covered": false,
-   "score": 14.72,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -400,7 +400,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc bank",
+   "query": "fd calculator axis bank",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -424,6 +424,15 @@
    "score": 12.88,
    "from": [
     "marketplace fees"
+   ]
+  },
+  {
+   "query": "msme loan apply online",
+   "demand": 7,
+   "covered": false,
+   "score": 12.88,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -539,7 +548,7 @@
    ]
   },
   {
-   "query": "fd calculator icici",
+   "query": "fd calculator hdfc bank",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -613,7 +622,7 @@
    ]
   },
   {
-   "query": "msme loan apply online",
+   "query": "msme loan for women",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -809,15 +818,6 @@
    "score": 9.2,
    "from": [
     "marketplace fees"
-   ]
-  },
-  {
-   "query": "msme loan for women",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -1191,7 +1191,7 @@
    ]
   },
   {
-   "query": "home loan emi calculator sbi",
+   "query": "home loan emi calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1921,7 +1921,7 @@
    ]
   },
   {
-   "query": "home loan emi calculator hdfc",
+   "query": "home loan emi calculator sbi",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2218,7 +2218,7 @@
    ]
   },
   {
-   "query": "sip calculator with step up",
+   "query": "sip calculator sbi",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2588,6 +2588,15 @@
    ]
   },
   {
+   "query": "home loan emi calculator hdfc",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "home loan emi calculator"
+   ]
+  },
+  {
    "query": "hra exemption calculator income tax",
    "demand": 11,
    "covered": true,
@@ -2693,15 +2702,6 @@
    "score": 7.59,
    "from": [
     "savings goal planner"
-   ]
-  },
-  {
-   "query": "msme loan scheme",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -3383,15 +3383,6 @@
    ]
   },
   {
-   "query": "home loan emi calculator google",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "home loan emi calculator"
-   ]
-  },
-  {
    "query": "hra exemption calculator online",
    "demand": 10,
    "covered": true,
@@ -3479,6 +3470,15 @@
    "score": 6.9,
    "from": [
     "markup vs margin"
+   ]
+  },
+  {
+   "query": "msme loan eligibility",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "msme loan"
    ]
   },
   {

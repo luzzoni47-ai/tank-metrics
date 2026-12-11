@@ -2,6 +2,69 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "healthy-binge-7-5-crore-seed-millet-snacks",
+   "title": "A Millet Snack Brand's ₹7.5 Crore Seed, in Numbers",
+   "dek": "A Pune snack brand raised ₹7.5 crore to sell more millet chips and wants ₹100 crore in revenue by 2028. The pack-by-pack maths shows how big a jump that is.",
+   "category": "Small Business",
+   "date": "2026-12-11",
+   "date_display": "December 11, 2026",
+   "source_name": "ET Retail",
+   "source_url": "https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/the-healthy-binge-raises-rs-7-5-crore-in-seed-round-led-by-avacado-llc/136613152",
+   "cta": {
+    "text": "A snack sold in a supermarket, a quick-commerce app and a vending machine keeps a different cut in each channel. Put your pack price and each channel's margin in and see what actually reaches you per unit.",
+    "href": "/distributor-and-retailer-margin",
+    "label": "Open the Distributor & Retailer Margin Calculator"
+   },
+   "related": [
+    {
+     "slug": "valuation-multiple-d2c-brand-india",
+     "title": "Valuation Multiple for a D2C Brand in India"
+    },
+    {
+     "slug": "break-even-point-explained",
+     "title": "How to Calculate Your Break-Even Point"
+    }
+   ],
+   "body_en": [
+    "<p><strong>A Pune snack brand just raised ₹7.5 crore to sell more millet chips.</strong> The Healthy Binge, which makes chips, namkeen, laddoos and cookies from indigenous grains and millets, has raised a seed round led by family office Avacado LLC. The company says it wants to reach ₹100 crore in revenue by 2028. For anyone building a food brand, the interesting part is not the cheque. It is what the brand has to prove between here and that target.</p>",
+    "<p>The Healthy Binge operates under True Agroroots Pvt Ltd and was founded five years ago by brothers Pranav Korke and Karan Korke. It says it has reached more than 60 lakh consumers, with repeat purchase rates above 30%. Those two numbers matter more than the funding headline, because in snacks the second sale is where the money is.</p>",
+    "<h2>What the brand actually sells</h2>",
+    "<p>The portfolio is built around baked millet snacks: chips, namkeen, laddoos and cookies. The next launches aim at the protein shelf: high-protein chips with 10g of protein a serving, protein-rich laddoos with 9g, and a namkeen mix with 13g. New flavours include Korean Sweet Chilli and dosa-inspired chips, jaggery-sweetened millet cookies and fasting-friendly snacks.</p>",
+    "<p>It sells through four channels: direct-to-consumer, e-commerce, quick commerce and institutional sales. Quick commerce is its fastest-growing channel, and the institutional side runs through corporate workplaces and a network of more than 500 vending machines. The company says its products are used at offices including Meta, Google, JPMorgan, Netflix, Deloitte and Amazon.</p>",
+    "<h2>₹100 crore by 2028, in packs and months</h2>",
+    "<p>A revenue target sounds abstract until you turn it into units. ₹100 crore a year is about ₹8.3 crore a month. If the average pack sells for ₹40, that is 2.5 crore packs a year, or roughly 68,000 packs a day. At ₹50 a pack it is 2 crore packs a year. These are illustrative prices, not the company's list price, but they show the scale the target demands.</p>",
+    "<p>Now compare that with 60 lakh consumers reached so far. If each of those consumers bought once, the brand has sold about 60 lakh packs across five years, or roughly 12 lakh a year. Getting to 2 crore to 2.5 crore packs a year is a step up of more than 15 times. A ₹7.5 crore seed round does not buy that on its own; distribution and repeat purchase have to do most of the work.</p>",
+    "<h2>What ₹7.5 crore buys</h2>",
+    "<p>The company has listed five uses for the money: product innovation, marketing, hiring, distribution and manufacturing. Split evenly, that is ₹1.5 crore per bucket. In reality, manufacturing and distribution take the bigger share, because a snack brand cannot grow faster than its factory and its shelf space.</p>",
+    "<p>To put the round in context, the category has seen bigger cheques. Slurrp Farm raised ₹30 crore in February 2026 and Eat Better Co raised ₹17 crore in April 2025. At ₹7.5 crore, The Healthy Binge's round is a modest early-stage bet, not a market-moving one. The investor's stated focus is disciplined, profitable growth and deeper penetration in markets where the brand already sells, rather than expanding everywhere at once.</p>",
+    "<h2>Why the channel mix decides the margin</h2>",
+    "<p>A snack sold in a supermarket, a quick-commerce app and a vending machine is three different businesses. Each channel keeps a cut. A distributor may take 8-10%, a retailer 15-25%, and a quick-commerce platform can take 20-30% plus delivery and ad costs. On a ₹40 pack, a 25% channel cut is ₹10, leaving ₹30 before the cost of the snack itself, packaging, freight and GST. That is why brands push direct sales and office vending: fewer hands on the pack mean more margin per unit.</p>",
+    "<p>This is the real reason the brand is talking about protein and new flavours. A ₹40 millet chip competes with a ₹20 potato chip. The only way to hold a higher price is a clear health claim and a taste that brings people back. A repeat rate above 30% is the number to watch; if it holds as the brand scales, the higher price can survive the channel cuts.</p>",
+    "<h2>What a small food brand should take away</h2>",
+    "<p>First, pick channels by margin, not by glamour. Quick commerce brings volume and discovery, but it also brings commissions and ad spend; balance it with direct and institutional sales where you keep more of each rupee. Second, treat repeat purchase as your main metric, because snacks are bought again or not at all. Third, spend on capacity before you chase a revenue number; an out-of-stock pack is a lost customer. Fourth, use protein and grain claims only if the label backs them, since a health claim that fails a test costs more than the sales it wins.</p>",
+    "<p>The ₹100 crore target is a five-year story told in a one-page press release. The seed round pays for the next two years of work. Whether the brand gets there depends on packs sold, packs bought twice, and the margin left after every channel takes its cut.</p>"
+   ],
+   "body_hinglish": [
+    "<p><strong>Pune ka ek snack brand ab millet chips zyada bechne ke liye ₹7.5 crore utha kar laaya hai.</strong> The Healthy Binge, jo indigenous grains aur millets se chips, namkeen, laddoo aur cookies banata hai, ne Avacado LLC naam ke family office ki lead mein seed round uthaya hai. Company ka kehna hai ki woh 2028 tak ₹100 crore revenue tak pahunchna chahti hai. Jo bhi food brand bana raha hai, uske liye asli baat cheque nahi hai. Asli baat yeh hai ki brand ko is point se us target tak kya sabit karna hai.</p>",
+    "<p>The Healthy Binge True Agroroots Pvt Ltd ke andar chalti hai aur paanch saal pehle bhai Pranav Korke aur Karan Korke ne shuru ki thi. Company kehti hai ki woh 60 lakh se zyada consumers tak pahunch chuki hai, aur repeat purchase rate 30% se upar hai. Yeh do numbers funding headline se zyada maayne rakhte hain, kyunki snacks mein paisa doosri bikri se aata hai.</p>",
+    "<h2>Brand asal mein kya bechta hai</h2>",
+    "<p>Portfolio baked millet snacks ke aas-paas bana hai: chips, namkeen, laddoo aur cookies. Aage aane wale launches protein shelf ko target karte hain: 10g protein wale high-protein chips, 9g protein wale protein-rich laddoo, aur 13g protein wala namkeen mix. Naye flavours mein Korean Sweet Chilli aur dosa-inspired chips, jaggery se meethi millet cookies aur fasting-friendly snacks shamil hain.</p>",
+    "<p>Yeh chaar channels se bechta hai: direct-to-consumer, e-commerce, quick commerce aur institutional sales. Quick commerce iska sabse tez badhne wala channel hai, aur institutional side corporate workplaces aur 500 se zyada vending machines ke network se chalti hai. Company kehti hai ki uske products Meta, Google, JPMorgan, Netflix, Deloitte aur Amazon jaise offices mein use hote hain.</p>",
+    "<h2>2028 tak ₹100 crore, packs aur mahino mein</h2>",
+    "<p>Revenue target tab tak abstract lagta hai jab tak use units mein na todo. Saal ka ₹100 crore matlab mahine ka lagbhag ₹8.3 crore. Agar average pack ₹40 ka bike, to yeh saal ke 2.5 crore packs hai, yani roz lagbhag 68,000 packs. ₹50 ke pack par yeh saal ke 2 crore packs hai. Yeh sirf example prices hain, company ka list price nahi, lekin target ki scale dikha dete hain.</p>",
+    "<p>Ab ise ab tak pahunche 60 lakh consumers se compare kariye. Agar har consumer ne ek baar kharida, to brand ne paanch saal mein lagbhag 60 lakh packs beche, yani saal ke karib 12 lakh. Saal ke 2 se 2.5 crore packs tak jaana 15 guna se zyada ka jump hai. ₹7.5 crore ka seed round akele yeh nahi kharid sakta; kaam zyada distribution aur repeat purchase ko karna hai.</p>",
+    "<h2>₹7.5 crore se kya milta hai</h2>",
+    "<p>Company ne paanch use bataye hain: product innovation, marketing, hiring, distribution aur manufacturing. Barabar baantein to har bucket mein ₹1.5 crore aata hai. Asal mein manufacturing aur distribution bada hissa lete hain, kyunki snack brand apni factory aur shelf space se tez nahi badh sakta.</p>",
+    "<p>Round ko context mein rakhne ke liye, category mein bade cheque aaye hain. Slurrp Farm ne February 2026 mein ₹30 crore aur Eat Better Co ne April 2025 mein ₹17 crore uthaye. ₹7.5 crore par The Healthy Binge ka round ek modest early-stage bet hai, market hilane wala nahi. Investor ka bataya focus disciplined, profitable growth aur unhi markets mein gehrai hai jahan brand pehle se bechta hai, sab jagah ek saath failne ke bajaye.</p>",
+    "<h2>Channel mix hi margin tay karta hai</h2>",
+    "<p>Supermarket, quick-commerce app aur vending machine mein becha snack teen alag businesses hain. Har channel apna cut leta hai. Distributor 8-10% le sakta hai, retailer 15-25%, aur quick-commerce platform 20-30% plus delivery aur ad cost le sakta hai. ₹40 ke pack par 25% channel cut ₹10 hai, matlab snack ki cost, packaging, freight aur GST se pehle ₹30 bachte hain. Isliye brands direct sales aur office vending par zor dete hain: pack par kam haath, per unit zyada margin.</p>",
+    "<p>Yahi asli wajah hai ki brand protein aur naye flavours ki baat kar raha hai. ₹40 ka millet chip ₹20 ke potato chip se compete karta hai. Ooncha price sirf saaf health claim aur aise taste se tikega jo logon ko wapas laaye. 30% se upar ka repeat rate wahi number hai jise dekhna hai; agar scale ke saath yeh tika rahe, to ooncha price channel cuts ke baad bhi bach sakta hai.</p>",
+    "<h2>Chhote food brand ko kya seekhna chahiye</h2>",
+    "<p>Pehla: channels margin se chuniye, glamour se nahi. Quick commerce volume aur discovery deta hai, lekin commission aur ad spend bhi deta hai; ise direct aur institutional sales se balance kariye jahan har rupee ka zyada hissa aapke paas rehta hai. Doosra: repeat purchase ko apna main metric maaniye, kyunki snacks dobara khareede jaate hain ya bilkul nahi. Teesra: revenue number ke peeche bhaagne se pehle capacity par kharch kariye; out-of-stock pack ek khoya customer hai. Chautha: protein aur grain claims tabhi lagaiye jab label unhe back kare, kyunki fail hone wala health claim jeetne wali sale se zyada mehnga padta hai.</p>",
+    "<p>₹100 crore ka target paanch saal ki kahani hai jo ek page ke press release mein likhi gayi hai. Seed round agle do saal ka kaam pay karta hai. Brand wahan pahunchegi ya nahi, yeh packs bechne, do baar bikne, aur har channel ka cut katne ke baad bache margin par depend karta hai.</p>"
+   ]
+  },
+  {
    "slug": "india-trade-deal-week-what-small-exporters-get",
    "title": "India's Trade-Deal Week: What Small Exporters Get",
    "dek": "India could announce trade deals with Canada, the US and the EU between December 11 and 16. Here is what the tariff maths really means for a small exporter.",

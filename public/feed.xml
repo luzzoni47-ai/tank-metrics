@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Thu, 10 Dec 2026 05:33:46 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 01:35:14 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>A Millet Snack Brand&#x27;s ₹7.5 Crore Seed, in Numbers</title>
+    <link>https://tankmetrics.in/news/healthy-binge-7-5-crore-seed-millet-snacks</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/healthy-binge-7-5-crore-seed-millet-snacks</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Small Business</category>
+    <description>A Pune snack brand raised ₹7.5 crore to sell more millet chips and wants ₹100 crore in revenue by 2028. The pack-by-pack maths shows how big a jump that is.</description>
+  </item>
   <item>
     <title>India&#x27;s Trade-Deal Week: What Small Exporters Get</title>
     <link>https://tankmetrics.in/news/india-trade-deal-week-what-small-exporters-get</link>
@@ -238,14 +246,6 @@
     <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Silver jewellery brand Zavya raised ₹22.6 crore at a ₹191.5 crore valuation. Its ₹6 crore of FY25 sales left just ₹54.7 lakh of profit, or under 1% margin.</description>
-  </item>
-  <item>
-    <title>COD and RTO: Where Your Profit Goes</title>
-    <link>https://tankmetrics.in/cod-rto-loss-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/cod-rto-loss-explained</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>RTO and COD returns quietly eat D2C profit. See what one failed delivery really costs, how to price it into every order, and how to cut your RTO rate.</description>
   </item>
 </channel>
 </rss>
