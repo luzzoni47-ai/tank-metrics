@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Sat, 12 Dec 2026 01:35:13 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 03:34:57 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Basil&#x27;s ₹60 Crore Round: ₹2,700 a Family a Year</title>
@@ -14,6 +14,14 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Kids&#x27; brand Basil raised ₹60 crore for lunch boxes and bottles. Its ₹80 crore run-rate works out to about ₹2,700 a year from each of its 3 lakh families.</description>
+  </item>
+  <item>
+    <title>CAC Payback Period: Months to Win It Back</title>
+    <link>https://tankmetrics.in/cac-payback-period-explained</link>
+    <guid isPermaLink="true">https://tankmetrics.in/cac-payback-period-explained</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>CAC payback shows the month a customer repays what you spent winning them. See the formula, worked examples, the target bands and the traps you must avoid.</description>
   </item>
   <item>
     <title>A Millet Snack Brand&#x27;s ₹7.5 Crore Seed, in Numbers</title>
@@ -238,14 +246,6 @@
     <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Vegapay raised $10 Mn to put bank credit lines on UPI QR codes. Here is the arithmetic of what a single credit-paying customer is worth at a shop counter.</description>
-  </item>
-  <item>
-    <title>What a Dark Store Franchise Really Earns</title>
-    <link>https://tankmetrics.in/dark-store-franchise-roi-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/dark-store-franchise-roi-explained</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Dark store franchise maths in rupees: the margin one order really leaves, the fixed costs that run anyway, and the payback a quick-commerce store delivers.</description>
   </item>
 </channel>
 </rss>

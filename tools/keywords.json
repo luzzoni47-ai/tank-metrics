@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-12T01:32:21Z",
+ "generated": "2026-12-12T03:32:09Z",
  "seed_count": 149,
- "suggestion_count": 1046,
+ "suggestion_count": 1045,
  "keywords": [
   {
    "query": "debt equity transaction",
@@ -166,7 +166,7 @@
    ]
   },
   {
-   "query": "cagr calculator finology",
+   "query": "cagr calculator by finology",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -175,7 +175,7 @@
    ]
   },
   {
-   "query": "fd calculator axis bank",
+   "query": "fd calculator icici",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -274,7 +274,7 @@
    ]
   },
   {
-   "query": "fd calculator post office",
+   "query": "fd calculator axis bank",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -400,7 +400,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc bank",
+   "query": "fd calculator post office",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -530,7 +530,7 @@
    ]
   },
   {
-   "query": "fd calculator icici",
+   "query": "fd calculator hdfc bank",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -956,15 +956,6 @@
    ]
   },
   {
-   "query": "compatibility calculator",
-   "demand": 13,
-   "covered": true,
-   "score": 8.97,
-   "from": [
-    "compatibility calculator"
-   ]
-  },
-  {
    "query": "compound interest calculator",
    "demand": 13,
    "covered": true,
@@ -1110,7 +1101,7 @@
    ]
   },
   {
-   "query": "franchise roi calculator",
+   "query": "franchise roi",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1696,6 +1687,15 @@
    ]
   },
   {
+   "query": "compatibility calculator",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "compatibility calculator"
+   ]
+  },
+  {
    "query": "compound interest formula",
    "demand": 12,
    "covered": true,
@@ -1822,7 +1822,7 @@
    ]
   },
   {
-   "query": "franchise roi",
+   "query": "franchise roi calculator",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1867,7 +1867,7 @@
    ]
   },
   {
-   "query": "gst calculator online",
+   "query": "gst calculator india",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2516,7 +2516,7 @@
    ]
   },
   {
-   "query": "gst calculator india",
+   "query": "gst calculator online",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -3026,6 +3026,15 @@
    "score": 7.02,
    "from": [
     "break even ad spend"
+   ]
+  },
+  {
+   "query": "compatibility calculator by date of birth",
+   "demand": 13,
+   "covered": true,
+   "score": 7.02,
+   "from": [
+    "compatibility calculator"
    ]
   },
   {
@@ -3614,15 +3623,6 @@
    "score": 6.9,
    "from": [
     "startup valuation"
-   ]
-  },
-  {
-   "query": "technical co founder equity split",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "co founder equity split"
    ]
   }
  ]

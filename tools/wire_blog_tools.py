@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-cac-payback-period-explained": [
+        ("/cac-payback-period", "CAC Payback Period",
+         "put your own acquisition cost, monthly revenue and margin in to get the payback this post explains"),
+        ("/ltv-cac-ratio", "LTV : CAC Ratio",
+         "read the size of the return beside the month it actually arrives"),
+    ],
     "blog-churn-rate-explained": [
         ("/churn-rate", "Churn Rate",
          "put your own starting customers and lost customers in to get the rate this post explains"),
