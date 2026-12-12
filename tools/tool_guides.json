@@ -678,17 +678,37 @@
    ]
   },
   "ebitdamul": {
-   "formula": "Divide the offer by the operating profit: the tool computes val / ebitda and prints the answer with an x. If a buyer offers 4,50,000 for a business showing 1,80,000 of EBITDA, that is 2.5x. Read it as payback at a flat profit: at 6x the buyer needs six years of the same EBITDA to recover the price. For one deal, the revenue multiple is always the smaller number and the EBITDA multiple the larger, because EBITDA sits below revenue; the ratio between them is the margin.",
+   "what": "The EBITDA Multiple is the test you run on a price for a profitable business: it turns the offer into the number of years of operating profit a buyer is buying. Enter the price as Valuation and the normalised operating profit as EBITDA, and the tool returns the multiple a broker would quote. For an Indian SME that number usually sits between 4x and 8x, so 2.5x reads as a bargain for the buyer and 11x reads as a price the seller has to defend with growth.\n\nEBITDA is the denominator because it strips out the three things that differ between two otherwise identical businesses: how they are financed (interest), where they are registered and structured (tax), and how their assets are depreciated. What it does not strip out is the cash needed to keep the business running. A workshop that must replace machinery every few years can show a healthy 6x EBITDA multiple and still leave the buyer with little after capital expenditure, so read the multiple next to free cash flow before you sign.",
+   "formula": "The tool divides the offer by the operating profit: val / ebitda, printed with an x. An offer of 4,50,000 on 1,80,000 of EBITDA is 2.5x, meaning the buyer pays two and a half years of today's operating profit. At 6x the same business would fetch 10,80,000, and the buyer needs six flat years to get the money back. Compare that with the revenue multiple on the same deal: because revenue is the larger denominator, the revenue multiple is always the lower number, and the gap between the two is the EBITDA margin.",
+   "when": [
+    "A buyer has named a price for a profitable, established business and you want to test it against the 4x-8x range typical of Indian SMEs before you counter.",
+    "You are selling and need an asking price that a lender, broker or acquirer will recognise as normal for your sector and size.",
+    "You are working backwards from the multiple buyers pay to see what operating profit the business must show to justify the price on the table."
+   ],
    "mistakes": [
     "Taking the seller's EBITDA at face value. The number a buyer divides by is normalised: if the owner has stopped drawing a salary, or booked a one-off gain, EBITDA is inflated and the true multiple is higher than the headline once those are put back. Ask for a quality-of-earnings view, not a single year's P&L.",
     "Forgetting that EBITDA is before capital expenditure. A business that spends heavily on equipment or inventory can show a healthy EBITDA multiple and still eat most of that cash before the owner sees it. Compare the multiple against free cash flow, not just EBITDA.",
     "Setting the price from one strong year. A single exceptional twelve months lifts the denominator and makes the business look cheap. Use a trailing or two-to-three-year average - what a buyer will actually underwrite - or the multiple you quote is not the one the deal will close on."
    ],
-   "what": "The EBITDA Multiple prices a business off the operating profit a buyer inherits, not off the sales it rings up. You give it two numbers - the offer as Valuation, and the normalised operating profit as EBITDA - and it tells you how many years of that profit the price represents at a constant run-rate. For an Indian SME deal the answer usually lands between 4x and 8x, so the figure is a quick test of whether an offer is in the market's range or drifting above it.\n\nEBITDA is used because it isolates the trading engine. Interest belongs to the seller's loan, tax depends on how the buyer structures the purchase, and depreciation is a book entry the buyer will restate on the assets they acquire. Strip those out and two identical workshops financed differently look the same, so the multiple compares like with like. What it deliberately ignores is the cash a business must spend to keep running - capital expenditure and working capital - which is why a high EBITDA multiple on an asset-heavy business can flatter it.",
-   "when": [
-    "A buyer has named a price for a profitable, established business and you want to test it against the 4x-8x range typical of Indian SMEs before you counter.",
-    "You are selling and need an asking price that a lender, broker or acquirer will recognise as normal for your sector and size.",
-    "You are working backwards from the multiple buyers pay to see what operating profit the business must show to justify the price on the table."
+   "intro": "Take a buyer's offer of 4,50,000 for a business earning 1,80,000 of EBITDA a year. Put those two numbers in and the tool prices the offer in years of operating profit, the way an acquirer reads it.",
+   "outro": "2.5x is below the 4x-8x most Indian SMEs fetch, so this is a buyer's price, not a seller's. Push the offer to 10,80,000 and the same EBITDA gives 6x - the point where the seller has a case.",
+   "faq": [
+    [
+     "What does the EBITDA Multiple work out?",
+     "How many years of the business's operating profit the asking price represents. Enter the offer as Valuation and normalised EBITDA, and the tool divides one by the other."
+    ],
+    [
+     "What do I need to enter for the EBITDA Multiple?",
+     "Two figures: the price on the table (Valuation) and the operating profit a buyer would inherit (EBITDA), both after normalising the owner's salary and any one-off items."
+    ],
+    [
+     "How is the EBITDA Multiple calculated?",
+     "Valuation divided by EBITDA. 4,50,000 over 1,80,000 gives 2.50x - the same arithmetic a buyer runs in a term sheet."
+    ],
+    [
+     "Should I use the EBITDA multiple or the revenue multiple?",
+     "EBITDA when the business is profitable and the buyer will underwrite earnings; revenue when earnings are being reinvested or are not there yet. On one deal the EBITDA multiple is the larger number, because EBITDA sits below sales."
+    ]
    ]
   },
   "emi": {
@@ -1437,17 +1457,37 @@
    ]
   },
   "revmul": {
-   "formula": "Take the price (val) and divide it by twelve-month sales (rev): the tool prints val / rev with an x. An offer of 4,50,000 on 1,80,000 of annual revenue is 2.5x, meaning the buyer pays two and a half rupees for every rupee of yearly sales. For a profitable company this multiple is always smaller than its EBITDA multiple, because revenue is the larger denominator; the gap between the two multiples is the profit margin, so the pair together tells you both the price and how much of each sales rupee survives.",
+   "what": "The Revenue Multiple is the price-to-sales test: it tells you how many rupees a buyer is paying for each rupee the business sells in a year. Put the price in as Valuation and twelve months of turnover in as Annual Revenue, and it gives the multiple a broker quotes first for early-stage, fast-growing or unprofitable companies. It is the multiple of choice when profit is thin or deliberately reinvested, because sales are hard to argue with - no add-backs, no depreciation policy, no owner-salary adjustment.\n\nThe catch is that turnover says nothing about what survives it. A rupee of annual subscription renewals and a rupee of one-off project work both count the same here, yet buyers pay very differently for them. That is why 3x revenue means little until you put the margin and the growth rate beside it: two firms at 3x can be keeping 30 paise and 5 paise of every sales rupee respectively. Use the multiple to fix the range for the sector, then let margin, retention and growth decide the point inside it.",
+   "formula": "Divide the price by twelve-month sales: val / rev, and the tool prints the answer with an x. A 4,50,000 offer on 1,80,000 of annual revenue is 2.5x, so the buyer pays two and a half rupees for every rupee the business bills in a year. This multiple is always smaller than the EBITDA multiple on the same deal, because revenue is the bigger denominator; a company keeping a 20% EBITDA margin shows an EBITDA multiple five times its revenue multiple, and a 10% margin shows one ten times as large.",
+   "when": [
+    "You have an offer or term sheet and want one number that shows whether the price sits in the normal range for your sector.",
+    "You are comparing two companies and revenue is the only figure available for both - common for early-stage or unprofitable businesses.",
+    "You are setting an asking price and want to work back from the multiple buyers in your category actually pay."
+   ],
    "mistakes": [
     "Blending recurring and one-off sales. Retainer or subscription revenue earns a far higher multiple than project or product sales, so a single blended figure overstates the recurring part and undervalues the rest. Split the two streams before applying any multiple.",
     "Reading a high multiple as good news. 10x revenue on a business keeping 5 paise per rupee is a worse price than 3x on one keeping 30; the multiple is only as good as the margin behind it.",
     "Using the wrong twelve months. Buyers mean trailing or forward twelve months, and in a fast grower those can differ by a third. Fix the period before comparing two offers, or the multiples will not be comparable."
    ],
-   "what": "The Revenue Multiple prices a company off its top line, which is the only figure that holds up when profit is thin, deliberately reinvested, or simply not there yet. Enter the offer as Valuation and twelve months of sales as Annual Revenue, and it returns how many rupees a buyer is paying for each rupee the business sells in a year. It is the first number a broker quotes for early-stage, fast-growing or unprofitable companies, because both inputs are unambiguous - no add-backs, no accounting choices, just sales.\n\nIts weakness is that revenue says nothing about quality. A rupee of recurring subscription income and a rupee of one-off project work are not the same rupee, yet this multiple treats them alike. That is why the figure is only meaningful beside a margin and a growth rate: two firms can both trade at 3x revenue while one keeps 30 paise of every rupee and the other keeps 5. Use the multiple to place the price in a range for the sector, then use margin, retention and growth to decide where inside that range the business belongs.",
-   "when": [
-    "You have an offer or term sheet and want one number that shows whether the price sits in the normal range for your sector.",
-    "You are comparing two companies and revenue is the only figure available for both - common for early-stage or unprofitable businesses.",
-    "You are setting an asking price and want to work back from the multiple buyers in your category actually pay."
+   "intro": "A buyer offers 4,50,000 for a business billing 1,80,000 a year. Enter both figures and the tool shows how much of that price rides on each rupee of sales - the number a broker opens with before profit enters the conversation.",
+   "outro": "2.5x turnover is only a starting range. If the business keeps a 20% EBITDA margin, that same offer is a 12.5x EBITDA multiple, and that is the figure the negotiation will actually turn on.",
+   "faq": [
+    [
+     "What does the Revenue Multiple work out?",
+     "How many rupees of price a buyer is paying for each rupee of annual sales. Enter the offer as Valuation and twelve months of turnover as Annual Revenue."
+    ],
+    [
+     "Which figures does the Revenue Multiple need?",
+     "The price (Valuation) and a clean twelve-month sales figure (Annual Revenue). Pick trailing or forward twelve months and keep the same period across every offer you compare."
+    ],
+    [
+     "How is the Revenue Multiple calculated?",
+     "Valuation divided by annual revenue. 4,50,000 over 1,80,000 gives 2.50x, and the result is only a range-setter until you put the margin beside it."
+    ],
+    [
+     "Why do two companies with the same revenue multiple deserve different prices?",
+     "Because a rupee of recurring subscription income is worth more than a rupee of one-off project work. Retention, margin and growth decide where inside the sector range a business belongs."
+    ]
    ]
   },
   "roas": {

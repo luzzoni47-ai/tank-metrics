@@ -3,11 +3,6 @@
  "pages_with_a_near_duplicate": 0,
  "worst_pairs": [
   {
-   "overlap": 0.047,
-   "a": "/ebitda-multiple",
-   "b": "/revenue-multiple"
-  },
-  {
    "overlap": 0.046,
    "a": "/rent-vs-buy-calculator",
    "b": "/rental-yield-calculator"
@@ -51,17 +46,24 @@
    "overlap": 0.042,
    "a": "/churn-rate",
    "b": "/run-rate"
+  },
+  {
+   "overlap": 0.041,
+   "a": "/churn-rate",
+   "b": "/month-on-month-year-on-year-growth"
+  },
+  {
+   "overlap": 0.041,
+   "a": "/ask-calculator",
+   "b": "/exit-calculator"
+  },
+  {
+   "overlap": 0.041,
+   "a": "/month-on-month-year-on-year-growth",
+   "b": "/percentage-calculator"
   }
  ],
  "worst_pages": [
-  {
-   "page": "/ebitda-multiple",
-   "closest_overlap": 0.047
-  },
-  {
-   "page": "/revenue-multiple",
-   "closest_overlap": 0.047
-  },
   {
    "page": "/rent-vs-buy-calculator",
    "closest_overlap": 0.046
@@ -93,6 +95,22 @@
   {
    "page": "/cpc-to-cpa-converter",
    "closest_overlap": 0.043
+  },
+  {
+   "page": "/landed-cost-calculator",
+   "closest_overlap": 0.043
+  },
+  {
+   "page": "/break-even-point",
+   "closest_overlap": 0.042
+  },
+  {
+   "page": "/contribution-margin",
+   "closest_overlap": 0.042
+  },
+  {
+   "page": "/client-lifetime-value-ltv",
+   "closest_overlap": 0.042
   }
  ],
  "median_overlap": 0.039

@@ -327,10 +327,10 @@
         "v": "2.50x"
       }
     ],
-    "intro": "A realistic Revenue Multiple example, filled in below.",
-    "outro": "Revenue Multiple settles it with Take the price (val) and divide it by twelve-month sales (rev): the tool prints val / rev with an x. Edit any input above.",
-    "hi_intro": "Ek realistic Revenue Multiple example, neeche bhara hua.",
-    "hi_outro": "Revenue Multiple ka formula: Price (val) ko barah mahine ki sales (rev) se divide karo: tool val / rev ko x ke saath dikhata hai. Koi bhi field badlo."
+    "intro": "A buyer offers 4,50,000 for a business billing 1,80,000 a year. Enter both figures and the tool shows how much of that price rides on each rupee of sales - the number a broker opens with before profit enters the conversation.",
+    "outro": "2.5x turnover is only a starting range. If the business keeps a 20% EBITDA margin, that same offer is a 12.5x EBITDA multiple, and that is the figure the negotiation will actually turn on.",
+    "hi_intro": "Buyer 4,50,000 ka offer de raha hai aise business ke liye jo saal me 1,80,000 bill karta hai. Dono figure daalo aur tool dikhayega ki price ka kitna hissa sales ke har rupaye par tika hai - wahi number jo broker profit ki baat se pehle bolta hai.",
+    "hi_outro": "2.5x turnover sirf shuruaati range hai. Agar business 20% EBITDA margin rakhti hai to wahi offer 12.5x EBITDA multiple hai, aur asli negotiation isi figure par ghumegi."
   },
   "ebitdamul": {
     "inputs": {
@@ -343,10 +343,10 @@
         "v": "2.50x"
       }
     ],
-    "intro": "A realistic EBITDA Multiple example, filled in below.",
-    "outro": "EBITDA Multiple settles it with Divide the offer by the operating profit: the tool computes val / ebitda and prints the answer with an x. Edit any input above.",
-    "hi_intro": "Ek realistic EBITDA Multiple example, neeche bhara hua.",
-    "hi_outro": "EBITDA Multiple ka formula: Offer ko operating profit se divide karo: tool val / ebitda nikaal kar jawab x ke saath dikhata hai. Koi bhi field badlo."
+    "intro": "Take a buyer's offer of 4,50,000 for a business earning 1,80,000 of EBITDA a year. Put those two numbers in and the tool prices the offer in years of operating profit, the way an acquirer reads it.",
+    "outro": "2.5x is below the 4x-8x most Indian SMEs fetch, so this is a buyer's price, not a seller's. Push the offer to 10,80,000 and the same EBITDA gives 6x - the point where the seller has a case.",
+    "hi_intro": "Maano buyer 4,50,000 ka offer de raha hai aise business ke liye jo saal me 1,80,000 EBITDA kamata hai. Ye do number daalo aur tool offer ko operating profit ke saalo me price kar dega, jaise acquirer padhta hai.",
+    "hi_outro": "2.5x Indian SMEs ke aam 4x-8x se neeche hai, matlab ye buyer ka price hai, seller ka nahi. Offer ko 10,80,000 karo to wahi EBITDA 6x deta hai - yahi wo point hai jahan seller ka case banta hai."
   },
   "dilution": {
     "inputs": {
