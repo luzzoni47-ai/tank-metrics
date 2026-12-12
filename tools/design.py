@@ -139,7 +139,7 @@ MENU_BTN = ('<button class="menu-btn" id="menuBtn" type="button" '
 # it and it reads as a moving shadow behind "Know Your Numbers." rather than a
 # player sitting on the page.
 VIDEO = ('<video class="hero-shark-video" autoplay muted loop playsinline '
-         'preload="auto" aria-hidden="true">'
+         'preload="metadata" aria-hidden="true">'
          '<source src="/site/shark-hero.mp4" type="video/mp4"></video>')
 
 SHARED_CSS = """
