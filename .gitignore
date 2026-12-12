@@ -38,3 +38,6 @@ products/
 tools/.gsc_client.json
 .gsc_oauth.json
 tools/.gsc_oauth.json
+
+# agent scratch (screenshots, probe output)
+.agent_tmp/
