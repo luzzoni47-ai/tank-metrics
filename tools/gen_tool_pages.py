@@ -289,6 +289,14 @@ LANG_TOGGLE = (
     '<span class="lang-toggle-label">Hinglish</span></button>'
 )
 
+BYLINE = (
+    '<div style="font-size:13px;color:#64748b;margin:0 0 16px;line-height:1.5">'
+    'Written and reviewed by <a href="/about" style="color:inherit;text-decoration:underline">'
+    'Mk Aamir</a>, founder of Tank Metrics. Formulas follow standard accounting and '
+    'financial definitions &mdash; see <a href="/about" style="color:inherit;'
+    'text-decoration:underline">how we check the numbers</a>.</div>'
+)
+
 LANG_SCRIPT = """<script>(function(){
   var b=document.getElementById("langToggle");
   if(!b)return;
@@ -453,6 +461,8 @@ def page(c: dict, prev: dict, nxt: dict, slugs: dict[str, str],
         "description": re.sub(r"\s+", " ", c["desc"]).strip(),
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"},
         "isPartOf": {"@type": "WebSite", "name": "Tank Metrics", "url": BASE},
+        "author": {"@type": "Person", "name": "Mk Aamir", "url": f"{BASE}/about"},
+        "publisher": {"@type": "Organization", "name": "Tank Metrics", "url": BASE},
     }
     bc_ld = {
         "@context": "https://schema.org",
@@ -485,6 +495,7 @@ def page(c: dict, prev: dict, nxt: dict, slugs: dict[str, str],
 <div class="main" style="max-width:1280px;margin:0 auto">
 <div class="page-hero"><div class="tag">🧮 {cat['name']}</div><h1>{c['name']}</h1><p>{c['desc']}</p></div>
 <div class="page-wrap">
+{BYLINE}
 <div class="card" style="--accent:{accent}"><div class="card-title"><h2>{c['name']}</h2><button class="clear-btn" id="clearBtn" type="button">Clear</button></div><div class="inputs">{fields}</div><div class="readout" id="out"></div></div>
 <div class="tool-meta">{LANG_TOGGLE}</div>
 <div class="post-lang" data-lang="en">
