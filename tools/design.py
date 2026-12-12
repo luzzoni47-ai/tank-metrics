@@ -232,8 +232,34 @@ html.nav-open,html.nav-open body{overflow:hidden}
 .cat-link:hover{text-decoration:underline}
 .cat-arrow{pointer-events:none}
 
-/* ---- the crawler catalogue: every tool named and linked, hidden from view ---- */
-.seo-catalogue{display:none}
+/* ---- the full catalogue: every calculator, visible at the foot of the page.
+   It used to be display:none for crawlers only; Google treats hidden text as a
+   policy risk, so it now shows as a normal A–Z index under the grid. ---- */
+.seo-catalogue{display:block;max-width:1100px;margin:64px auto 0;padding:0 20px 48px;color:#1b1b1b}
+.seo-catalogue>h2{font:800 clamp(22px,3vw,30px)/1.2 'Plus Jakarta Sans',system-ui,sans-serif;margin:0 0 10px}
+.seo-catalogue>p{max-width:820px;margin:0 0 30px;color:#555;font-size:16px;line-height:1.6}
+.seo-cat{margin:0 0 28px}
+.seo-cat>h2{font:700 18px/1.3 'Plus Jakarta Sans',system-ui,sans-serif;margin:0 0 12px}
+.seo-cat>h2 a{color:inherit;text-decoration:none}
+.seo-cat>h2 a:hover{text-decoration:underline}
+.seo-cat ul{list-style:none;margin:0;padding:0;columns:2;column-gap:36px}
+.seo-cat li{break-inside:avoid;margin:0 0 12px}
+.seo-cat li h3{font:600 15px/1.35 Inter,system-ui,sans-serif;margin:0}
+.seo-cat li h3 a{color:#0b57d0;text-decoration:none}
+.seo-cat li h3 a:hover{text-decoration:underline}
+.seo-cat li p{margin:2px 0 0;font-size:13px;line-height:1.45;color:#666}
+[data-theme="dark"] .seo-catalogue{color:#eaeaea}
+[data-theme="dark"] .seo-catalogue>p,[data-theme="dark"] .seo-cat li p{color:#a6a6a6}
+[data-theme="dark"] .seo-cat li h3 a{color:#8ab4f8}
+@media(max-width:720px){.seo-cat ul{columns:1}}
+
+/* ---- editorial intro that sits above the catalogue ---- */
+.tm-editorial{max-width:900px;margin:64px auto 8px;padding:0 20px;color:#1b1b1b}
+.tm-editorial h2{font:800 clamp(22px,3vw,30px)/1.2 'Plus Jakarta Sans',system-ui,sans-serif;margin:0 0 14px}
+.tm-editorial h3{font:700 18px/1.3 'Plus Jakarta Sans',system-ui,sans-serif;margin:26px 0 8px}
+.tm-editorial p{margin:0 0 14px;font-size:16px;line-height:1.65;color:#333}
+[data-theme="dark"] .tm-editorial{color:#eaeaea}
+[data-theme="dark"] .tm-editorial p{color:#c9c9c9}
 
 /* ---- the shark clip sits under the aurora, behind the hero copy ---- */
 .hero .hero-shark-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;

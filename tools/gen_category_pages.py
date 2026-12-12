@@ -97,6 +97,85 @@ def desc_for(cat: dict, n: int) -> str:
             f"you type ever leaves the page.")[:158]
 
 
+# A second, category-specific paragraph. Written out per category so the hub
+# pages are not near-copies of each other (a shared boilerplate block was making
+# them ~45% similar, which reads as low-value to an AdSense reviewer).
+MORE = {
+    "everyday": "Most everyday money questions are simple arithmetic wrapped in a "
+                "decision: prepay the loan or keep the EMI, take the 20% off or the "
+                "free gift, split the bill three ways or four. The calculators here "
+                "answer the number first, then show what it does to a monthly budget, "
+                "so the choice is made on the figure rather than the headline.",
+    "profit": "Margin is where a fast-growing business quietly gets into trouble. "
+              "Revenue can double while profit falls if the gross margin slips or "
+              "discounts eat the contribution. These tools separate gross, operating "
+              "and net margin, then show the break-even point and the return on "
+              "capital, so you can see which line is actually leaking money.",
+    "val": "Valuation is a negotiation dressed up as a number. These calculators show "
+           "the range a founder can defend: revenue and EBITDA multiples, the value "
+           "implied by a Shark's offer, and what a cheque really costs in equity once "
+           "dilution and a cap table are applied. Use them to prepare a number you can "
+           "explain, not one you hope nobody questions.",
+    "cust": "Unit economics answers one question: does each customer make the business "
+            "money? CAC, LTV, payback period and churn are simple on their own, but "
+            "together they show whether growth is funding itself or just buying "
+            "revenue. These calculators put the four numbers side by side so a weak "
+            "ratio shows up before the next ad budget does.",
+    "growth": "Growth and cash are not the same thing. A business can grow forty per "
+              "cent a year and still run out of money, because growth is paid for "
+              "before it is collected. Run rate, CAGR, burn, runway and the "
+              "break-even point belong together; these tools let you move one and see "
+              "how many months of cash the change buys or costs.",
+    "pricing": "Price is the fastest lever a small business has, and the easiest to "
+               "get wrong. These calculators work backwards from the margin you want, "
+               "then layer on GST, landed cost, marketplace commission and the cost of "
+               "a return, so the price on the label is the price that survives the "
+               "journey to the customer.",
+    "ops": "People are usually the biggest line item in a small business, and the "
+           "easiest to underestimate. A salary is not the cost of a hire: add "
+           "statutory contributions, benefits and the time before the person is "
+           "productive, and the real monthly cost can be a fifth higher than the "
+           "number on the offer letter. These tools separate cost-to-company from "
+           "take-home pay, turn a monthly salary into a defensible freelancer day "
+           "rate that covers holidays and unbilled time, and show how many months a "
+           "new hire or a new store takes to pay back what it cost to set up.",
+    "investor": "Investors think in multiples and returns, not in revenue. A business "
+                "that looks large on sales can still be a poor investment if the money "
+                "took too long to come back or the market is smaller than the pitch "
+                "claims. These calculators show the view from the other side of the "
+                "table: how many times the money multiplied, the yearly return once "
+                "time is counted, and how large the addressable market really is before "
+                "a growth story is believed. Use them to sanity-check a term sheet or "
+                "to understand why a deal was priced the way it was.",
+    "bonus": "A pitch invites questions, and the Shark Tank Pitch Check is built to "
+             "ask them before an investor does. Enter the offer, the equity and the "
+             "royalty, and see which parts of the deal a panel is likely to push back "
+             "on, so the answer is ready before the question arrives. The page also "
+             "explains how royalty deals differ from straight equity, why a low "
+             "valuation can still be a good deal, and which numbers founders most "
+             "often get wrong when they are standing in front of the sharks.",
+    "agency": "Agencies are judged on two numbers that rarely sit together: return on "
+              "ad spend and how much of a person's day is billable. These calculators "
+              "cover ad spend and CPC, the cost of winning a client, delivery margin "
+              "and utilisation, so a profitable retainer is not mistaken for a busy "
+              "one.",
+    "realestate": "Property maths in India has its own vocabulary: carpet area, stamp "
+                  "duty, registration, brokerage and yield. These tools turn a listing "
+                  "price into the real cost of buying, compare a home loan against "
+                  "rent, and estimate what a property actually returns once the "
+                  "charges are added in.",
+    "taxwealth": "Take-home pay is not the same as CTC, and the gap is where most "
+                 "salary decisions go wrong. These calculators compare the old and new "
+                 "tax regimes, estimate EPF and gratuity, and project how a SIP, PPF "
+                 "or NPS contribution compounds over the years you actually hold it.",
+    "dailyfun": "Not every calculator has to be serious. This toolkit covers the "
+                "questions that come up in daily life, from your exact age and the "
+                "days between two dates to splitting a bill and the lighter "
+                "compatibility and zodiac tools, with the same clear explanation as "
+                "the business calculators.",
+}
+
+
 def faqs(cat: dict, tools: list[dict]) -> list[tuple[str, str]]:
     """Questions that are specific to this category, so no two share prose."""
     name = cat["name"]
@@ -188,6 +267,22 @@ def build_page(cat: dict) -> str:
     n = len(tools)
     count_line = f"{n} calculator in this toolkit" if n == 1 else f"{n} calculators in this toolkit"
 
+    names = [c["name"] for c in tools]
+    if len(names) == 1:
+        names_sentence = names[0]
+    elif len(names) == 2:
+        names_sentence = f"{names[0]} and {names[1]}"
+    else:
+        names_sentence = ", ".join(names[:-1]) + f" and {names[-1]}"
+    howto = (
+        f'<h2>How to use the {html.escape(cat["name"], quote=False)} calculators</h2>'
+        f'<p>Pick the calculator that matches the question you are asking, enter your own '
+        f'figures, and read the result alongside the worked example under it. This toolkit '
+        f'covers {html.escape(names_sentence, quote=False)}. Nothing you type is sent '
+        f'anywhere &mdash; every calculation runs inside your browser.</p>'
+        f'<p>{html.escape(MORE.get(cat["id"], ""), quote=False)}</p>'
+    )
+
     collection_ld = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
@@ -246,6 +341,7 @@ def build_page(cat: dict) -> str:
 <div class="page-wrap">
 <h2>{count_line}</h2>
 <div class="cat-tools">{cards}</div>
+{howto}
 <h2>Frequently asked questions</h2>
 {faq_html}
 {sibling_html(cat)}

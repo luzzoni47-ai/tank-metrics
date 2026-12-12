@@ -160,6 +160,23 @@ CATALOGUE_INTRO = (
     "runway, EMI and loans, pricing, tax, real estate and everyday money. Every "
     "tool runs in your browser: no sign-up, no data leaves your device.")
 
+# Visible editorial copy above the catalogue. A home page that is only a grid
+# of tools reads as low-value to an AdSense reviewer, so this says what the site
+# is, who writes it and how the numbers are checked.
+EDITORIAL = """
+<section class="tm-editorial" aria-labelledby="tm-editorial-title">
+  <h2 id="tm-editorial-title">A free, no-sign-up money toolkit for India</h2>
+  <p>Tank Metrics is a free library of business and everyday-money calculators built for people in India &mdash; first-time founders, small business owners, students and anyone who wants a straight answer in rupees and crores instead of dollars and a spreadsheet.</p>
+  <p>Every calculator does one job: you enter a few numbers, and you get a clear result plus a plain-English explanation of what it means and what to do next. There is no login, no paywall and no data collection &mdash; the maths runs inside your browser, so the numbers you type never leave your device.</p>
+  <h3>How our calculators work</h3>
+  <p>Each tool is written around the formula it uses, with a worked example in Indian lakhs and crores and a short list of the common mistakes that change the answer. Where a number depends on Indian rules &mdash; income-tax slabs, GST, stamp duty or EMI &mdash; the page uses the current Indian figures rather than a converted US template.</p>
+  <h3>Who writes Tank Metrics</h3>
+  <p>Tank Metrics is written and maintained by Mk Aamir, a founder and financial-modelling practitioner based in Bangalore. The aim is simple: make business maths clear enough that a first-time founder can make a confident decision in a couple of minutes.</p>
+  <h3>How we keep the numbers right</h3>
+  <p>Formulas are checked against standard financial definitions, every worked example is recalculated before it is published, and pages are reviewed when Indian tax or regulatory figures change. The tools are built for learning and quick estimates &mdash; for a large financial decision, always confirm with a qualified accountant or advisor.</p>
+</section>
+"""
+
 def design_body() -> str:
     t = TEMPLATE.read_text(encoding="utf-8")
     body = t[t.index("<body>") + len("<body>"):t.rindex("</body>")]
@@ -452,7 +469,14 @@ def assemble() -> str:
 
     body = re.sub(r"<footer>.*?</footer>", FOOTER.read_text(encoding="utf-8"),
                   body, count=1, flags=re.S)
-    body = body.rstrip() + "\n" + build_catalogue() + "\n"
+    # The editorial intro and the full A–Z catalogue go ABOVE the footer, so
+    # the page ends on real content and links, not a hidden block after it.
+    extra = EDITORIAL + "\n" + build_catalogue()
+    idx = body.rfind("<footer")
+    if idx != -1:
+        body = body[:idx] + extra + "\n" + body[idx:]
+    else:
+        body = body.rstrip() + "\n" + extra + "\n"
 
     return ('<!DOCTYPE html><html lang="en"><head>' + head + "</head><body>"
             + body + scripts() + "</body></html>\n")
