@@ -43,7 +43,7 @@ const retiredRedirects = Object.entries(retired).flatMap(([from, to]) => [
  * served from whichever advertiser CDN wins the auction. */
 const csp = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com https://*.googletagservices.com https://adservice.google.com https://*.google.com https://fundingchoicesmessages.google.com",
+  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com https://*.googletagservices.com https://adservice.google.com https://*.adtrafficquality.google https://*.google.com https://fundingchoicesmessages.google.com",
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' https://fonts.gstatic.com",
   "img-src 'self' data: https:",
