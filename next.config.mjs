@@ -49,7 +49,7 @@ const csp = [
   "img-src 'self' data: https:",
   // script.google.com is the contact form's Apps Script endpoint; it
   // answers from script.googleusercontent.com after the redirect.
-  "connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://script.google.com https://script.googleusercontent.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com https://adservice.google.com https://*.google.com https://fundingchoicesmessages.google.com",
+  "connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://script.google.com https://script.googleusercontent.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com https://adservice.google.com https://*.adtrafficquality.google https://*.google.com https://fundingchoicesmessages.google.com",
   // Ad units and the consent message render inside third-party iframes.
   "frame-src https://*.doubleclick.net https://*.googlesyndication.com https://*.googleadservices.com https://*.googletagservices.com https://*.google.com https://fundingchoicesmessages.google.com",
   // The PWA needs to load its manifest and its service worker.
