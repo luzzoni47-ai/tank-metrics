@@ -721,6 +721,12 @@ footer::before{
   .facts-badge{display:none}
   .fact p{font-size:14.5px}
 }
+@media(max-width:560px){
+  .logo{flex:none}
+  .nav-inner{gap:8px;padding:0 12px}
+  .logo-text{font-size:15px}
+  .nav-cta{padding:7px 11px !important;font-size:11px !important;margin-left:4px !important;white-space:nowrap}
+}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .reveal,.reveal-stagger>*{opacity:1;transform:none}
