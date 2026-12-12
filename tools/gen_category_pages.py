@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "public" / "site"
 DATA = json.loads((Path(__file__).parent / "calcs.json").read_text(encoding="utf-8"))
 sys.path.insert(0, str(ROOT / "tools"))
-from gen_tool_pages import build_slugs  # noqa: E402
+from gen_tool_pages import build_slugs, BYLINE  # noqa: E402
 from siteconfig import BASE  # noqa: E402
 
 SLUGS = build_slugs(DATA["calcs"])
@@ -339,6 +339,7 @@ def build_page(cat: dict) -> str:
 <div class="main" style="max-width:1280px;margin:0 auto">
 <div class="page-hero"><div class="tag">{html.escape(cat['name'], quote=False)}</div><h1>{html.escape(cat['name'], quote=False)}</h1><p class="cat-intro">{html.escape(BLURBS.get(cat['id'], ''), quote=False)}</p></div>
 <div class="page-wrap">
+{BYLINE}
 <h2>{count_line}</h2>
 <div class="cat-tools">{cards}</div>
 {howto}
