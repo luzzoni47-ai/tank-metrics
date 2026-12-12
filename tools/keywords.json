@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-11T01:31:51Z",
+ "generated": "2026-12-12T01:32:21Z",
  "seed_count": 149,
- "suggestion_count": 1053,
+ "suggestion_count": 1046,
  "keywords": [
   {
    "query": "debt equity transaction",
@@ -58,16 +58,7 @@
    ]
   },
   {
-   "query": "msme loan apply",
-   "demand": 11,
-   "covered": false,
-   "score": 20.24,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
-   "query": "cagr calculator finology",
+   "query": "cagr calculator excel",
    "demand": 10,
    "covered": false,
    "score": 18.4,
@@ -94,12 +85,30 @@
    ]
   },
   {
+   "query": "marketplace fees kya hoti hai",
+   "demand": 10,
+   "covered": false,
+   "score": 18.4,
+   "from": [
+    "marketplace fees"
+   ]
+  },
+  {
    "query": "mcdonald's franchise roi",
    "demand": 10,
    "covered": false,
    "score": 18.4,
    "from": [
     "franchise roi"
+   ]
+  },
+  {
+   "query": "msme loan apply",
+   "demand": 10,
+   "covered": false,
+   "score": 18.4,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -130,15 +139,6 @@
    ]
   },
   {
-   "query": "startup valuation report",
-   "demand": 10,
-   "covered": false,
-   "score": 18.4,
-   "from": [
-    "startup valuation"
-   ]
-  },
-  {
    "query": "zepto dark store franchise roi",
    "demand": 10,
    "covered": false,
@@ -166,7 +166,7 @@
    ]
   },
   {
-   "query": "cagr calculator excel",
+   "query": "cagr calculator finology",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -175,7 +175,7 @@
    ]
   },
   {
-   "query": "fd calculator icici",
+   "query": "fd calculator axis bank",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -199,24 +199,6 @@
    "score": 16.56,
    "from": [
     "landed cost"
-   ]
-  },
-  {
-   "query": "marketplace fees kya hoti hai",
-   "demand": 9,
-   "covered": false,
-   "score": 16.56,
-   "from": [
-    "marketplace fees"
-   ]
-  },
-  {
-   "query": "msme loan kya hota hai",
-   "demand": 9,
-   "covered": false,
-   "score": 16.56,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -247,7 +229,7 @@
    ]
   },
   {
-   "query": "startup valuation course",
+   "query": "startup valuation report",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -310,6 +292,24 @@
    ]
   },
   {
+   "query": "msme loan kya hota hai",
+   "demand": 8,
+   "covered": false,
+   "score": 14.72,
+   "from": [
+    "msme loan"
+   ]
+  },
+  {
+   "query": "roas calculator trendtrack",
+   "demand": 8,
+   "covered": false,
+   "score": 14.72,
+   "from": [
+    "roas calculator"
+   ]
+  },
+  {
    "query": "share market calculator nifty 50",
    "demand": 8,
    "covered": false,
@@ -328,7 +328,7 @@
    ]
   },
   {
-   "query": "startup valuation pdf",
+   "query": "startup valuation course",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -400,7 +400,7 @@
    ]
   },
   {
-   "query": "fd calculator axis bank",
+   "query": "fd calculator hdfc bank",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -418,21 +418,12 @@
    ]
   },
   {
-   "query": "marketplace fees facebook",
+   "query": "landed cost in odoo",
    "demand": 7,
    "covered": false,
    "score": 12.88,
    "from": [
-    "marketplace fees"
-   ]
-  },
-  {
-   "query": "msme loan apply online",
-   "demand": 7,
-   "covered": false,
-   "score": 12.88,
-   "from": [
-    "msme loan"
+    "landed cost"
    ]
   },
   {
@@ -442,15 +433,6 @@
    "score": 12.88,
    "from": [
     "rental yield"
-   ]
-  },
-  {
-   "query": "roas calculator dropshipping",
-   "demand": 7,
-   "covered": false,
-   "score": 12.88,
-   "from": [
-    "roas calculator"
    ]
   },
   {
@@ -481,7 +463,7 @@
    ]
   },
   {
-   "query": "startup valuation ranking",
+   "query": "startup valuation pdf",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -548,7 +530,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc bank",
+   "query": "fd calculator icici",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -604,30 +586,21 @@
    ]
   },
   {
-   "query": "landed cost in odoo",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "landed cost"
-   ]
-  },
-  {
-   "query": "marketplace fees roblox",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "marketplace fees"
-   ]
-  },
-  {
-   "query": "msme loan for women",
+   "query": "msme loan apply online",
    "demand": 6,
    "covered": false,
    "score": 11.04,
    "from": [
     "msme loan"
+   ]
+  },
+  {
+   "query": "property valuation bangalore",
+   "demand": 6,
+   "covered": false,
+   "score": 11.04,
+   "from": [
+    "property valuation"
    ]
   },
   {
@@ -660,21 +633,21 @@
    ]
   },
   {
+   "query": "roas calculator dropshipping",
+   "demand": 6,
+   "covered": false,
+   "score": 11.04,
+   "from": [
+    "roas calculator"
+   ]
+  },
+  {
    "query": "roi (return on investment)in french",
    "demand": 6,
    "covered": false,
    "score": 11.04,
    "from": [
     "return on investment roi"
-   ]
-  },
-  {
-   "query": "salary take home chart",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "salary take home"
    ]
   },
   {
@@ -685,6 +658,15 @@
    "from": [
     "stamp duty",
     "stamp duty calculator"
+   ]
+  },
+  {
+   "query": "startup valuation ranking",
+   "demand": 6,
+   "covered": false,
+   "score": 11.04,
+   "from": [
+    "startup valuation"
    ]
   },
   {
@@ -737,6 +719,15 @@
    ]
   },
   {
+   "query": "customer acquisition cost meaning in tamil",
+   "demand": 7,
+   "covered": false,
+   "score": 10.08,
+   "from": [
+    "customer acquisition cost"
+   ]
+  },
+  {
    "query": "customer acquisition cost cac meaning",
    "demand": 14,
    "covered": true,
@@ -776,15 +767,6 @@
    ]
   },
   {
-   "query": "cagr calculator cleartax",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "cagr calculator"
-   ]
-  },
-  {
    "query": "freelance hourly rate for marketing",
    "demand": 5,
    "covered": false,
@@ -812,12 +794,12 @@
    ]
   },
   {
-   "query": "marketplace fees depop",
+   "query": "msme loan for women",
    "demand": 5,
    "covered": false,
    "score": 9.2,
    "from": [
-    "marketplace fees"
+    "msme loan"
    ]
   },
   {
@@ -854,15 +836,6 @@
    "score": 9.2,
    "from": [
     "startup valuation"
-   ]
-  },
-  {
-   "query": "target roas calculator",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "roas calculator"
    ]
   },
   {
@@ -992,7 +965,7 @@
    ]
   },
   {
-   "query": "compound interest formula",
+   "query": "compound interest calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1444,15 +1417,6 @@
    ]
   },
   {
-   "query": "return on capital employed formula",
-   "demand": 13,
-   "covered": true,
-   "score": 8.97,
-   "from": [
-    "return on capital employed"
-   ]
-  },
-  {
    "query": "return on investment roi",
    "demand": 13,
    "covered": true,
@@ -1597,15 +1561,6 @@
    ]
   },
   {
-   "query": "customer acquisition cost meaning in tamil",
-   "demand": 6,
-   "covered": false,
-   "score": 8.64,
-   "from": [
-    "customer acquisition cost"
-   ]
-  },
-  {
    "query": "average order value aov formula",
    "demand": 12,
    "covered": true,
@@ -1741,7 +1696,7 @@
    ]
   },
   {
-   "query": "compound interest calculator",
+   "query": "compound interest formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2083,24 +2038,6 @@
    ]
   },
   {
-   "query": "pre money post money",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "pre money post money"
-   ]
-  },
-  {
-   "query": "property roi calculator india",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "property roi calculator"
-   ]
-  },
-  {
    "query": "recurring deposit formula",
    "demand": 12,
    "covered": true,
@@ -2125,6 +2062,15 @@
    "score": 8.28,
    "from": [
     "rental yield"
+   ]
+  },
+  {
+   "query": "return on capital employed formula",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "return on capital employed"
    ]
   },
   {
@@ -2215,15 +2161,6 @@
    "score": 8.28,
    "from": [
     "simple interest"
-   ]
-  },
-  {
-   "query": "sip calculator sbi",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "sip calculator"
    ]
   },
   {
@@ -2453,7 +2390,7 @@
    ]
   },
   {
-   "query": "dilution calculator molarity",
+   "query": "dilution calculator graphpad",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2498,7 +2435,7 @@
    ]
   },
   {
-   "query": "ebitda multiple for valuation",
+   "query": "ebitda multiple meaning",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2552,7 +2489,7 @@
    ]
   },
   {
-   "query": "gratuity calculator for private employees",
+   "query": "gratuity calculator formula",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2678,7 +2615,7 @@
    ]
   },
   {
-   "query": "markup vs margin formula",
+   "query": "markup vs margin difference",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2702,6 +2639,15 @@
    "score": 7.59,
    "from": [
     "savings goal planner"
+   ]
+  },
+  {
+   "query": "msme loan scheme",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -2756,6 +2702,24 @@
    "score": 7.59,
    "from": [
     "ppf calculator"
+   ]
+  },
+  {
+   "query": "pre money post money",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "pre money post money"
+   ]
+  },
+  {
+   "query": "property roi calculator south africa",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "property roi calculator"
    ]
   },
   {
@@ -2867,6 +2831,15 @@
    ]
   },
   {
+   "query": "sip calculator sbi",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "sip calculator"
+   ]
+  },
+  {
    "query": "stamp duty calculator nsdl",
    "demand": 11,
    "covered": true,
@@ -2930,16 +2903,16 @@
    ]
   },
   {
-   "query": "break even roas calculator dropshipping",
+   "query": "cagr calculator cleartax",
    "demand": 4,
    "covered": false,
    "score": 7.36,
    "from": [
-    "roas calculator"
+    "cagr calculator"
    ]
   },
   {
-   "query": "customer acquisition cost adalah",
+   "query": "customer acquisition cost in hindi",
    "demand": 4,
    "covered": false,
    "score": 7.36,
@@ -2975,30 +2948,12 @@
    ]
   },
   {
-   "query": "landed cost in odoo 19",
+   "query": "landed cost voucher",
    "demand": 4,
    "covered": false,
    "score": 7.36,
    "from": [
     "landed cost"
-   ]
-  },
-  {
-   "query": "marketplace fees uber",
-   "demand": 4,
-   "covered": false,
-   "score": 7.36,
-   "from": [
-    "marketplace fees"
-   ]
-  },
-  {
-   "query": "property valuation bangalore",
-   "demand": 4,
-   "covered": false,
-   "score": 7.36,
-   "from": [
-    "property valuation"
    ]
   },
   {
@@ -3020,12 +2975,21 @@
    ]
   },
   {
-   "query": "startup valuation website",
+   "query": "startup valuation methods duke university",
    "demand": 4,
    "covered": false,
    "score": 7.36,
    "from": [
     "startup valuation"
+   ]
+  },
+  {
+   "query": "target roas calculator",
+   "demand": 4,
+   "covered": false,
+   "score": 7.36,
+   "from": [
+    "roas calculator"
    ]
   },
   {
@@ -3117,15 +3081,6 @@
    "score": 6.9,
    "from": [
     "age calculator"
-   ]
-  },
-  {
-   "query": "arr vs recurring revenue",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "arpu mrr and arr"
    ]
   },
   {
@@ -3266,7 +3221,7 @@
    ]
   },
   {
-   "query": "dilution calculator graphpad",
+   "query": "dilution calculator molarity",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3311,7 +3266,7 @@
    ]
   },
   {
-   "query": "ebitda multiple meaning",
+   "query": "ebitda multiple by industry",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3347,7 +3302,7 @@
    ]
   },
   {
-   "query": "gratuity calculator formula",
+   "query": "gratuity calculator online",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3464,21 +3419,12 @@
    ]
   },
   {
-   "query": "markup vs margin difference",
+   "query": "markup vs margin formula",
    "demand": 10,
    "covered": true,
    "score": 6.9,
    "from": [
     "markup vs margin"
-   ]
-  },
-  {
-   "query": "msme loan eligibility",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -3536,12 +3482,21 @@
    ]
   },
   {
-   "query": "property roi calculator south africa",
+   "query": "property roi calculator malaysia",
    "demand": 10,
    "covered": true,
    "score": 6.9,
    "from": [
     "property roi calculator"
+   ]
+  },
+  {
+   "query": "recurring revenue vs arr",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "arpu mrr and arr"
    ]
   },
   {
@@ -3623,6 +3578,51 @@
    "score": 6.9,
    "from": [
     "savings goal"
+   ]
+  },
+  {
+   "query": "share market calculator sip",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "market share calculator"
+   ]
+  },
+  {
+   "query": "sip calculator with step up",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "sip calculator"
+   ]
+  },
+  {
+   "query": "stamp duty calculator gujarat",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "stamp duty calculator"
+   ]
+  },
+  {
+   "query": "startup valuation services",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "startup valuation"
+   ]
+  },
+  {
+   "query": "technical co founder equity split",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "co founder equity split"
    ]
   }
  ]

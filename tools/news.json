@@ -2,6 +2,65 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "basil-60-crore-series-a-2700-per-family-a-year",
+   "title": "Basil's ₹60 Crore Round: ₹2,700 a Family a Year",
+   "dek": "Kids' brand Basil raised ₹60 crore for lunch boxes and bottles. Its ₹80 crore run-rate works out to about ₹2,700 a year from each of its 3 lakh families.",
+   "category": "Small Business",
+   "date": "2026-12-12",
+   "date_display": "December 12, 2026",
+   "source_name": "YourStory",
+   "source_url": "https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures",
+   "cta": {
+    "text": "Investors judge a brand on its annual run-rate, not last year's sales. Put one month's revenue in and see the year it implies, then compare that with the ₹80 crore figure here.",
+    "href": "/run-rate",
+    "label": "Open the Run Rate Calculator"
+   },
+   "related": [
+    {
+     "slug": "valuation-multiple-d2c-brand-india",
+     "title": "Valuation Multiple for D2C Brand in India"
+    },
+    {
+     "slug": "ltv-cac-ratio-explained",
+     "title": "LTV:CAC Ratio Explained: The 3:1 Rule"
+    }
+   ],
+   "body_en": [
+    "<h2>What Basil actually sells</h2>",
+    "<p>Basil is a Bengaluru kids' lifestyle brand that began in February 2024 with a stainless steel lunch box. It now sells insulated jars, water bottles and bags for school-age children, designed in-house and made by contract manufacturers in India, China and South-East Asia. The founders, Harini Rajagopalan and Mahesh Muraleedharan, worked at Amazon, Flipkart and Uber before starting the company. The brand holds five industrial design patents and has more than twenty pending.</p>",
+    "<p>Most of the money comes through its own website, Amazon, Flipkart and quick-commerce apps such as Blinkit and Swiggy Instamart. Offline retail is about 10% of the business, across Delhi NCR, West Mumbai, Surat, Ahmedabad and Bengaluru. That mix matters: an online order carries a delivery and marketplace cost, while a shop shelf carries a distributor margin.</p>",
+    "<h2>The ₹80 crore run-rate, split by family</h2>",
+    "<p>The company says it grew five times between FY25 and FY26 and reached an annual revenue run-rate of ₹80 crore, serving more than three lakh families. A run-rate takes a recent period and stretches it across a year; it is a pace, not last year's audited sales.</p>",
+    "<p>Do the division and the average family becomes clear. ₹80 crore a year across 3 lakh families is about ₹2,700 per family per year. If sales grew five times to reach ₹80 crore, the year before was roughly ₹16 crore. And when Basil raised its pre-Series A in February 2026, it reported a ₹36 crore run-rate from 1.5 lakh families, about ₹2,400 per family. The per-family figure has barely moved. The growth came from adding families, not from making each one spend much more.</p>",
+    "<h2>₹60 crore now, ₹81.4 crore in total</h2>",
+    "<p>This round is ₹60 crore, led by Vertex Ventures SEA & India, with existing investor Prime Venture Partners joining. It takes total capital raised to ₹81.4 crore. Set that against the ₹80 crore run-rate and the two numbers are almost equal: roughly one rupee of capital raised for every rupee of annual revenue.</p>",
+    "<p>That is possible because the model is asset-light. Basil does not own factories. It designs the products, holds the patents and pays manufacturers to make them. Capital goes into inventory and marketing rather than plants, which is why a relatively small raise can support a fairly large run-rate.</p>",
+    "<h2>The ₹200 crore target, in multiples</h2>",
+    "<p>Basil says it is targeting ₹200 crore in annual run-rate by the end of FY27. From ₹80 crore, that is 2.5 times in about a year, a steeper climb than the doubling that adding families alone would give.</p>",
+    "<p>Its own estimate puts the kids' essentials market at over ₹70,000 crore. ₹80 crore is a little over one-tenth of one percent of that, so the room is large but the share is tiny. Offline is the smaller part today: 10% of ₹80 crore is ₹8 crore, against about ₹72 crore online. If the plan is to grow shelf presence, offline has to grow faster than the rest.</p>",
+    "<h2>What a shop or a founder should take away</h2>",
+    "<p>Three numbers are worth copying into your own notebook. First, revenue per customer per year: ₹80 crore divided by 3 lakh families is about ₹2,700, and that tells you more than total sales. Second, how you grew: more customers or a bigger basket? Basil did it with more customers. Third, capital against revenue: ₹81.4 crore raised for ₹80 crore of annual sales is close to one-to-one, a mark of a business that does not need a factory to grow.</p>",
+    "<p>If you run a shop, the same arithmetic works at your scale. Take your monthly sales, multiply by twelve to see the year you are on pace for, and divide by the number of regular customers to see what each one is really worth. A brand can raise ₹60 crore on those numbers; a shop can decide whether to chase new customers or sell more to the ones it already has.</p>"
+   ],
+   "body_hinglish": [
+    "<h2>Basil asal mein kya bechta hai</h2>",
+    "<p>Basil ek Bengaluru-based kids' lifestyle brand hai jo February 2024 mein stainless steel lunch box se shuru hua. Aaj yeh insulated jars, water bottles aur school-going bachchon ke bags bechta hai. Design ghar mein hota hai aur manufacturing contract factories karti hain, India, China aur South-East Asia mein. Founders Harini Rajagopalan aur Mahesh Muraleedharan pehle Amazon, Flipkart aur Uber mein kaam kar chuke hain. Brand ke paas paanch industrial design patents hain aur bees se zyada pending hain.</p>",
+    "<p>Zyada paisa apni website, Amazon, Flipkart aur Blinkit, Swiggy Instamart jaise quick-commerce apps se aata hai. Offline retail business ka kareeb 10% hai, Delhi NCR, West Mumbai, Surat, Ahmedabad aur Bengaluru mein. Yeh mix maayne rakhta hai: online order par delivery aur marketplace ka kharcha hota hai, dukaan ki shelf par distributor ka margin.</p>",
+    "<h2>₹80 crore run-rate, family ke hisaab se</h2>",
+    "<p>Company kehti hai ki FY25 se FY26 ke beech sales paanch guna badhi aur annual revenue run-rate ₹80 crore ho gaya, teen lakh se zyada families tak pahunch kar. Run-rate ka matlab hai recent period ko poore saal tak badha kar dekhna; yeh pichhle saal ki audited sales nahi, balki current speed hai.</p>",
+    "<p>Divide karke dekho to average family saaf dikhti hai. Saal ka ₹80 crore teen lakh families par baant do to har family par lagbhag ₹2,700 aata hai. Agar sales paanch guna badh kar ₹80 crore hui, to pichhla saal kareeb ₹16 crore tha. Aur jab February 2026 mein pre-Series A hua, tab company ne ₹36 crore run-rate aur 1.5 lakh families batayi thi, har family par kareeb ₹2,400. Per-family number lagbhag wahi hai. Growth nayi families jodne se aayi, har family ka kharcha badhne se nahi.</p>",
+    "<h2>Ab ₹60 crore, total ₹81.4 crore</h2>",
+    "<p>Yeh round ₹60 crore ka hai, jise Vertex Ventures SEA & India ne lead kiya, aur purana investor Prime Venture Partners bhi juda. Isse total capital ₹81.4 crore ho gaya. Ise ₹80 crore run-rate ke saamne rakho to dono numbers lagbhag barabar hain: har ek rupee annual revenue par kareeb ek rupee capital uthaya gaya.</p>",
+    "<p>Yeh isliye mumkin hai kyunki model asset-light hai. Basil apni factories nahi chalata. Woh product design karta hai, patents rakhta hai aur manufacturers ko banane ke liye pay karta hai. Capital plants mein nahi, inventory aur marketing mein jaata hai, isi wajah se chhota raise bhi kaafi bada run-rate sambhal leta hai.</p>",
+    "<h2>₹200 crore ka target, multiples mein</h2>",
+    "<p>Basil ka kehna hai ki FY27 ke end tak ₹200 crore annual run-rate ka target hai. ₹80 crore se yeh kareeb ek saal mein 2.5 guna hai, sirf families jodne se milne wale double se zyada mushkil.</p>",
+    "<p>Company ke apne estimate mein kids' essentials ka market ₹70,000 crore se zyada hai. ₹80 crore usme sirf ek-tenth of one percent se thoda zyada hai, matlab jagah badi hai par hissa abhi bahut chhota. Offline aaj chhota hissa hai: ₹80 crore ka 10% matlab ₹8 crore, jabki online kareeb ₹72 crore. Agar plan shelf presence badhane ka hai, to offline ko baaki business se tez badhna hoga.</p>",
+    "<h2>Dukaan ya founder ke liye seekh</h2>",
+    "<p>Teen numbers apni diary mein likh lo. Pehla, har customer se saal ka revenue: ₹80 crore ko 3 lakh families se baant do to kareeb ₹2,700 milta hai, aur yeh total sales se zyada batata hai. Doosra, growth kaise hui: naye customers se ya bade basket se? Basil ne naye customers se kiya. Teesra, capital versus revenue: ₹80 crore sales par ₹81.4 crore raise karna lagbhag one-to-one hai, jo dikhata hai ki business ko badhne ke liye factory ki zaroorat nahi.</p>",
+    "<p>Agar aap dukaan chalate hain, wahi ganit aapke scale par kaam karta hai. Apni mahine ki sales lo, usse barah se guna karke saal ka pace dekho, aur regular customers ki ginti se baant kar dekho ki har customer asal mein kitna deta hai. Ek brand in numbers par ₹60 crore utha sakta hai; ek dukaan decide kar sakti hai ki naye customers laaye ya puranon ko zyada beche.</p>"
+   ]
+  },
+  {
    "slug": "healthy-binge-7-5-crore-seed-millet-snacks",
    "title": "A Millet Snack Brand's ₹7.5 Crore Seed, in Numbers",
    "dek": "A Pune snack brand raised ₹7.5 crore to sell more millet chips and wants ₹100 crore in revenue by 2028. The pack-by-pack maths shows how big a jump that is.",
