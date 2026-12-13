@@ -2,6 +2,67 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "curefoods-125-crore-debt-round-interest-maths",
+   "title": "Curefoods' ₹125 Crore Debt Round: The Interest Maths",
+   "dek": "Curefoods borrowed ₹125 crore from BlackSoil while it still loses money. Here is what the yearly interest bill looks like, and why debt beat selling shares.",
+   "category": "Funding",
+   "date": "2026-12-13",
+   "date_display": "December 13, 2026",
+   "source_name": "StartupTalky",
+   "source_url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-8-december-2026",
+   "cta": {
+    "text": "A deal can be part debt and part equity, and the two cost you in different ways. Put the loan amount, the rate and the equity cheque into one place and see what each rupee of funding really costs.",
+    "href": "/debt-equity-deal",
+    "label": "Open the Debt + Equity Deal Calculator"
+   },
+   "related": [
+    {
+     "slug": "debt-vs-equity-cost",
+     "title": "Why Debt Is Cheaper Than Equity"
+    },
+    {
+     "slug": "dscr-explained",
+     "title": "DSCR Explained: The Ratio Banks Check First"
+    }
+   ],
+   "body_en": [
+    "<p><strong>Curefoods has borrowed ₹125 crore from BlackSoil Capital.</strong> The Bengaluru company runs cloud kitchens and quick-service restaurants under EatFit, CakeZone, Nomad Pizza, Sharief Bhai and Krispy Kreme. It said the money will fund working capital and new Krispy Kreme outlets at airports, multiplexes and theatres. This is debt, not equity: no new shares were sold, and the lender has to be repaid with interest on a fixed schedule.</p>",
+    "<p>It is the second time the two have done this. BlackSoil lent the company ₹56.4 crore in March 2025. Add the two and Curefoods has taken about ₹180 crore from the same lender in under two years.</p>",
+    "<h2>The arithmetic: ₹125 crore against ₹900 crore of sales</h2>",
+    "<p>The FY26 numbers make the loan easier to read. Operating revenue was ₹916.2 crore, up 23% from the year before. Round it to ₹900 crore. On that base, the new ₹125 crore is about ₹14 of every ₹100 the business bills in a year, or roughly seven weeks of sales.</p>",
+    "<p>The company's net loss was ₹192.2 crore. On ₹900 crore of sales that is a loss of about ₹21 for every ₹100 it bills. Its operating loss before interest, tax and depreciation, or EBITDA, was ₹69.3 crore, narrower than ₹86 crore a year earlier, but still about ₹8 lost on every ₹100 of sales.</p>",
+    "<p>That is the part that matters. A lender is not buying a story about 2030. It is lending against cash flow. At the EBITDA line Curefoods still spends more than it earns, so the interest on this loan cannot come out of this year's operations. It has to come from cash already on the balance sheet, from the loan itself, or from the improvement the company has promised.</p>",
+    "<h2>What the interest costs</h2>",
+    "<p>The rate on the BlackSoil facility is not public, so use a round number to see the size of the bill. At 14% a year, ₹125 crore costs ₹17.5 crore in interest, about ₹18 crore, which is ₹1.5 crore a month. At 12% the bill is ₹15 crore a year. Either way it is a fixed number that arrives whether sales rise or fall.</p>",
+    "<p>Compare that with equity. If the same ₹125 crore had come from an investor at a round ₹2,500 crore valuation, the company would have given away 5% of itself. At ₹1,250 crore, 10%. Debt costs ₹18 crore a year and then ends. Equity costs a slice of every future rupee and never ends.</p>",
+    "<p>That trade-off is why loss-making companies still borrow. Debt is cheaper and does not dilute ownership, but it must be paid in cash on a fixed date. Equity is patient and expensive in ownership. Curefoods has chosen the cheaper money with the harder deadline, which works only if the cash comes back before the deadline does.</p>",
+    "<h2>Why working capital is a debt job</h2>",
+    "<p>Working capital is the money tied up in stock, supplier bills and unpaid customer invoices. It moves in a circle: you buy stock, sell it, collect the cash and start again. Because the money comes back, a loan repaid out of that same cycle fits well, and it is cheaper than giving away shares for cash you will recover in a few weeks.</p>",
+    "<p>A new Krispy Kreme counter is a different kind of spend. Fitting out a store at an airport or a multiplex is a fixed cost that takes years to earn back, while rent and staff are due every month whether the counter is busy or not. Borrowing short-term money for a long-term build is the classic mistake, because the interest falls due before the store matures.</p>",
+    "<h2>What it means for your own shop</h2>",
+    "<p>Run three tests before you sign a working-capital loan. First, match the term to the cycle. If your stock turns over in 45 days, a 12-month loan is comfortable; the same 12-month loan for a new kitchen is not. Second, work out the interest cover. If the loan costs ₹100 a year in interest, you want at least ₹150 of operating profit to pay it, which is 1.5 times. Below 1.25 times, stop and rethink. Third, ask what the money buys. Debt that funds stock you will sell in weeks pays for itself. Debt that funds losses only buys time, and time has a price.</p>",
+    "<p>Curefoods is not a shop, but the sums are the ones you do at your own counter: ₹14 borrowed for every ₹100 of yearly sales, ₹21 lost on every ₹100 billed, and an interest bill that lands every month.</p>"
+   ],
+   "body_hinglish": [
+    "<p><strong>Curefoods ne BlackSoil Capital se ₹125 crore udhaar liye hain.</strong> Bengaluru ki yeh company EatFit, CakeZone, Nomad Pizza, Sharief Bhai aur Krispy Kreme ke naam se cloud kitchen aur quick-service restaurants chalati hai. Company ne kaha ki paisa working capital aur airports, multiplexes aur theatres mein naye Krispy Kreme outlets ke liye use hoga. Yeh debt hai, equity nahi: koi naya share nahi becha gaya, aur lender ko tay schedule par interest ke saath paisa wapas karna hai.</p>",
+    "<p>Yeh dono ke beech doosra aisa deal hai. BlackSoil ne March 2025 mein company ko ₹56.4 crore diye the. Dono jodne par Curefoods ne do saal se kam samay mein ek hi lender se lagbhag ₹180 crore liye hain.</p>",
+    "<h2>Hisaab: ₹900 crore ki sales par ₹125 crore</h2>",
+    "<p>FY26 ke numbers se loan samajhna aasan hota hai. Operating revenue ₹916.2 crore thi, pichhle saal se 23% zyada. Ise ₹900 crore maan lijiye. Is base par naya ₹125 crore saal ki har ₹100 billing mein lagbhag ₹14 hai, yani kareeb saat hafte ki sales.</p>",
+    "<p>Company ka net loss ₹192.2 crore tha. ₹900 crore sales par yeh har ₹100 billing par lagbhag ₹21 ka loss hai. Interest, tax aur depreciation se pehle ka operating loss, yani EBITDA, ₹69.3 crore tha, pichhle saal ke ₹86 crore se kam, lekin phir bhi har ₹100 sales par lagbhag ₹8 ka loss.</p>",
+    "<p>Asli baat yahi hai. Lender 2030 ki kahani nahi kharidta. Woh cash flow par paisa deta hai. EBITDA par Curefoods aaj bhi kamati se zyada kharch karti hai, isliye is loan ka interest is saal ke operations se nahi aayega. Woh balance sheet par rakhe cash se, khud loan se, ya company ke waade ki improvement se aayega.</p>",
+    "<h2>Interest ka kharcha kitna hai</h2>",
+    "<p>BlackSoil facility ka rate public nahi hai, isliye bill ka size dekhne ke liye round number le lijiye. 14% saalana par ₹125 crore ka interest ₹17.5 crore banta hai, lagbhag ₹18 crore, yani ₹1.5 crore mahina. 12% par bill ₹15 crore saalana hai. Dono soorat mein yeh fixed number hai jo sales badhein ya girein, aata rahega.</p>",
+    "<p>Ise equity se compare kariye. Agar wahi ₹125 crore kisi investor se round ₹2,500 crore valuation par aata, to company apna 5% de deti. ₹1,250 crore par 10%. Debt saal ka ₹18 crore leta hai aur phir khatam ho jata hai. Equity aage ke har rupee ka hissa leti hai aur kabhi khatam nahi hoti.</p>",
+    "<p>Isi trade-off ki wajah se loss wali companies bhi udhaar leti hain. Debt sasti hai aur ownership kam nahi karti, lekin tay date par cash mein chukani padti hai. Equity sabra karti hai aur ownership mein mehngi padti hai. Curefoods ne sasta paisa chuna hai jiski deadline sakht hai, aur yeh tabhi chalega jab cash deadline se pehle wapas aaye.</p>",
+    "<h2>Working capital debt ka kaam kyun hai</h2>",
+    "<p>Working capital woh paisa hai jo stock, supplier bills aur customers ke unpaid invoices mein phansa hota hai. Yeh ghoomta hai: stock kharido, becho, cash collect karo, phir shuru karo. Kyunki paisa wapas aata hai, usi cycle se chukaya jaane wala loan achha fit baithta hai, aur kuch hafton mein wapas aane wale cash ke liye shares bechne se sasta padta hai.</p>",
+    "<p>Naya Krispy Kreme counter doosre tarah ka kharcha hai. Airport ya multiplex mein store set karna fixed cost hai jo saalon mein wapas aata hai, jabki kiraya aur staff har mahine due hain, counter busy ho ya na ho. Lambe kaam ke liye chhota loan lena classic galti hai, kyunki interest store ke mature hone se pehle hi due ho jata hai.</p>",
+    "<h2>Aapki dukaan ke liye iska matlab</h2>",
+    "<p>Working-capital loan sign karne se pehle teen test kariye. Pehla: term ko cycle se match kariye. Agar stock 45 din mein turn hota hai, 12 mahine ka loan theek hai; wahi loan naye kitchen ke liye theek nahi. Doosra: interest cover nikaliye. Agar loan ka interest saal ka ₹100 hai, to uske liye kam se kam ₹150 operating profit chahiye, yani 1.5 guna. 1.25 guna se neeche ruk kar dobara sochiye. Teesra: poochhiye paisa kya kharid raha hai. Jo debt hafton mein bikne wala stock fund karti hai, woh khud ko chuka leti hai. Jo debt loss fund karti hai, woh sirf waqt kharidti hai, aur waqt ka daam hota hai.</p>",
+    "<p>Curefoods dukaan nahi hai, lekin hisaab wahi hai jo aap apne counter par karte hain: saal ki har ₹100 sales par ₹14 udhaar, har ₹100 billing par ₹21 loss, aur har mahine aane wala interest ka bill.</p>"
+   ]
+  },
+  {
    "slug": "basil-60-crore-series-a-2700-per-family-a-year",
    "title": "Basil's ₹60 Crore Round: ₹2,700 a Family a Year",
    "dek": "Kids' brand Basil raised ₹60 crore for lunch boxes and bottles. Its ₹80 crore run-rate works out to about ₹2,700 a year from each of its 3 lakh families.",

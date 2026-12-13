@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-12T03:32:09Z",
+ "generated": "2026-12-13T01:32:23Z",
  "seed_count": 149,
- "suggestion_count": 1045,
+ "suggestion_count": 1046,
  "keywords": [
   {
    "query": "debt equity transaction",
@@ -166,6 +166,15 @@
    ]
   },
   {
+   "query": "burn rate in project management",
+   "demand": 9,
+   "covered": false,
+   "score": 16.56,
+   "from": [
+    "burn rate"
+   ]
+  },
+  {
    "query": "cagr calculator by finology",
    "demand": 9,
    "covered": false,
@@ -175,7 +184,7 @@
    ]
   },
   {
-   "query": "fd calculator icici",
+   "query": "fd calculator axis bank",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -256,15 +265,6 @@
    ]
   },
   {
-   "query": "burn rate in project management",
-   "demand": 8,
-   "covered": false,
-   "score": 14.72,
-   "from": [
-    "burn rate"
-   ]
-  },
-  {
    "query": "cagr calculator lumpsum",
    "demand": 8,
    "covered": false,
@@ -274,7 +274,7 @@
    ]
   },
   {
-   "query": "fd calculator axis bank",
+   "query": "fd calculator post office",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -391,6 +391,15 @@
    ]
   },
   {
+   "query": "distributor margin in amul milk",
+   "demand": 7,
+   "covered": false,
+   "score": 12.88,
+   "from": [
+    "distributor margin"
+   ]
+  },
+  {
    "query": "ebitda meaning in hindi",
    "demand": 7,
    "covered": false,
@@ -400,7 +409,7 @@
    ]
   },
   {
-   "query": "fd calculator post office",
+   "query": "fd calculator hdfc bank",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -511,15 +520,6 @@
    ]
   },
   {
-   "query": "distributor margin in amul milk",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "distributor margin"
-   ]
-  },
-  {
    "query": "employee utilization rate",
    "demand": 16,
    "covered": true,
@@ -530,7 +530,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc bank",
+   "query": "fd calculator icici",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -583,6 +583,15 @@
    "from": [
     "landed cost",
     "landed cost calculator"
+   ]
+  },
+  {
+   "query": "landed cost in d365",
+   "demand": 6,
+   "covered": false,
+   "score": 11.04,
+   "from": [
+    "landed cost"
    ]
   },
   {
@@ -767,6 +776,15 @@
    ]
   },
   {
+   "query": "distributor margin calculation excel",
+   "demand": 5,
+   "covered": false,
+   "score": 9.2,
+   "from": [
+    "distributor margin"
+   ]
+  },
+  {
    "query": "freelance hourly rate for marketing",
    "demand": 5,
    "covered": false,
@@ -782,15 +800,6 @@
    "score": 9.2,
    "from": [
     "gross margin"
-   ]
-  },
-  {
-   "query": "landed cost in d365",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "landed cost"
    ]
   },
   {
@@ -953,6 +962,15 @@
    "score": 8.97,
    "from": [
     "co founder equity split"
+   ]
+  },
+  {
+   "query": "compatibility calculator",
+   "demand": 13,
+   "covered": true,
+   "score": 8.97,
+   "from": [
+    "compatibility calculator"
    ]
   },
   {
@@ -1687,15 +1705,6 @@
    ]
   },
   {
-   "query": "compatibility calculator",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "compatibility calculator"
-   ]
-  },
-  {
    "query": "compound interest formula",
    "demand": 12,
    "covered": true,
@@ -1867,7 +1876,7 @@
    ]
   },
   {
-   "query": "gst calculator india",
+   "query": "gst calculator online",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2489,7 +2498,7 @@
    ]
   },
   {
-   "query": "gratuity calculator formula",
+   "query": "gratuity calculator for private employees",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2516,7 +2525,7 @@
    ]
   },
   {
-   "query": "gst calculator online",
+   "query": "gst calculator india",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -3029,15 +3038,6 @@
    ]
   },
   {
-   "query": "compatibility calculator by date of birth",
-   "demand": 13,
-   "covered": true,
-   "score": 7.02,
-   "from": [
-    "compatibility calculator"
-   ]
-  },
-  {
    "query": "customer acquisition cost cac and lifetime value ltv",
    "demand": 13,
    "covered": true,
@@ -3311,7 +3311,7 @@
    ]
   },
   {
-   "query": "gratuity calculator online",
+   "query": "gratuity calculator formula",
    "demand": 10,
    "covered": true,
    "score": 6.9,
