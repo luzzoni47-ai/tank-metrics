@@ -220,6 +220,12 @@ MAP: dict[str, list[tuple[str, str, str]]] = {
         ("/working-capital", "Working Capital",
          "see how much cash your stock and unpaid invoices leave you to run on"),
     ],
+    "blog-msme-loan-application": [
+        ("/loan-emi-calculator", "Loan EMI Calculator",
+         "turn the amount, rate and tenure you are applying for into the monthly instalment"),
+        ("/working-capital", "Working Capital",
+         "see how much cash the business needs to run while the loan is being repaid"),
+    ],
     "blog-revenue-per-employee-explained": [
         ("/employee-cost-ctc-calculator", "Employee Cost (CTC)",
          "see what each person on the team really costs the business"),

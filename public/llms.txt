@@ -172,6 +172,7 @@ Every page below is a working calculator with a worked example, a formula and th
 - [Marketplace Fees Explained for Sellers](https://tankmetrics.in/marketplace-fees-explained)
 - [Markup vs Margin: Why ₹8,000 Earns 50%](https://tankmetrics.in/markup-vs-margin-explained)
 - [Monthly Burn Calculator for Founders](https://tankmetrics.in/monthly-burn-calculator)
+- [How to Apply for an MSME Loan in India](https://tankmetrics.in/msme-loan-application)
 - [MSME Loan Eligibility: What Banks Check](https://tankmetrics.in/msme-loan-eligibility)
 - [Mutual Fund Exit Load Explained](https://tankmetrics.in/mutual-fund-exit-load-explained)
 - [Old vs New Tax Regime: Which Costs You Less?](https://tankmetrics.in/old-vs-new-tax-regime)

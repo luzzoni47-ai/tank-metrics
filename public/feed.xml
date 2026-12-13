@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Sun, 13 Dec 2026 01:34:21 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 03:34:45 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Curefoods&#x27; ₹125 Crore Debt Round: The Interest Maths</title>
@@ -14,6 +14,14 @@
     <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     <category>Funding</category>
     <description>Curefoods borrowed ₹125 crore from BlackSoil while it still loses money. Here is what the yearly interest bill looks like, and why debt beat selling shares.</description>
+  </item>
+  <item>
+    <title>How to Apply for an MSME Loan in India</title>
+    <link>https://tankmetrics.in/msme-loan-application</link>
+    <guid isPermaLink="true">https://tankmetrics.in/msme-loan-application</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>The MSME loan application, step by step: the Udyam certificate, the documents lenders ask for, where to apply, the fees, and what the loan really costs.</description>
   </item>
   <item>
     <title>Basil&#x27;s ₹60 Crore Round: ₹2,700 a Family a Year</title>
@@ -238,14 +246,6 @@
     <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Meesho paid ₹186.71 crore for Kirana Club and took its stake to 93%. Here is the maths of a 41-lakh-shop network, and what it means at your own counter.</description>
-  </item>
-  <item>
-    <title>How Much Working Capital Your Shop Needs</title>
-    <link>https://tankmetrics.in/working-capital-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/working-capital-explained</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Working capital is the money a shop keeps in motion. See how to work out how much your own shop needs, and how big a credit limit to arrange for it safely.</description>
   </item>
 </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T01:32:23Z",
+ "generated": "2026-12-13T03:32:08Z",
  "seed_count": 149,
  "suggestion_count": 1046,
  "keywords": [
@@ -2588,6 +2588,15 @@
    ]
   },
   {
+   "query": "love calculator name test",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "love calculator"
+   ]
+  },
+  {
    "query": "ltv cac ratio benchmark",
    "demand": 11,
    "covered": true,
@@ -3084,7 +3093,7 @@
    ]
   },
   {
-   "query": "age calculator by year",
+   "query": "age calculator app",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3392,7 +3401,7 @@
    ]
   },
   {
-   "query": "love calculator name test",
+   "query": "love calculator by me",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3614,15 +3623,6 @@
    "score": 6.9,
    "from": [
     "stamp duty calculator"
-   ]
-  },
-  {
-   "query": "startup valuation services",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "startup valuation"
    ]
   }
  ]
