@@ -99,7 +99,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T17:31:42Z",
-   "overlap": null,
+   "overlap": 0.065,
    "canonical_ok": true
   },
   {
@@ -339,7 +339,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-29T10:00:13Z",
-   "overlap": 0.047,
+   "overlap": null,
    "canonical_ok": true
   },
   {
@@ -351,7 +351,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T04:15:42Z",
-   "overlap": 0.047,
+   "overlap": null,
    "canonical_ok": true
   },
   {
@@ -459,7 +459,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T11:05:20Z",
-   "overlap": null,
+   "overlap": 0.065,
    "canonical_ok": true
   },
   {
@@ -483,7 +483,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T09:21:14Z",
-   "overlap": null,
+   "overlap": 0.065,
    "canonical_ok": true
   },
   {
@@ -531,7 +531,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T11:18:39Z",
-   "overlap": null,
+   "overlap": 0.065,
    "canonical_ok": true
   },
   {
@@ -543,7 +543,7 @@
    "cause": "Google has never seen this URL - it is new, or nothing indexed links to it.",
    "action": "Add 2-3 internal links from already-indexed pages, re-submit the sitemap, and Request Indexing for it in the GSC UI.",
    "last_crawl": null,
-   "overlap": null,
+   "overlap": 0.065,
    "canonical_ok": true
   },
   {
@@ -555,7 +555,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T00:32:13Z",
-   "overlap": null,
+   "overlap": 0.066,
    "canonical_ok": true
   },
   {
@@ -591,7 +591,7 @@
    "cause": "Google has never seen this URL - it is new, or nothing indexed links to it.",
    "action": "Add 2-3 internal links from already-indexed pages, re-submit the sitemap, and Request Indexing for it in the GSC UI.",
    "last_crawl": null,
-   "overlap": 0.042,
+   "overlap": null,
    "canonical_ok": true
   },
   {
@@ -675,7 +675,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-23T22:00:19Z",
-   "overlap": 0.043,
+   "overlap": null,
    "canonical_ok": true
   },
   {
@@ -831,7 +831,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-26T15:12:05Z",
-   "overlap": 0.043,
+   "overlap": 0.066,
    "canonical_ok": true
   },
   {
@@ -903,7 +903,7 @@
    "cause": "Google knows the URL but has not crawled it - crawl budget is going to the near-duplicate cluster instead.",
    "action": "Give the page unique per-tool copy, link it from indexed pages, then re-submit the sitemap.",
    "last_crawl": null,
-   "overlap": 0.044,
+   "overlap": 0.066,
    "canonical_ok": true
   },
   {
@@ -915,7 +915,7 @@
    "cause": "Google knows the URL but has not crawled it - crawl budget is going to the near-duplicate cluster instead.",
    "action": "Give the page unique per-tool copy, link it from indexed pages, then re-submit the sitemap.",
    "last_crawl": null,
-   "overlap": 0.044,
+   "overlap": 0.066,
    "canonical_ok": true
   },
   {
@@ -951,7 +951,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-25T11:38:48Z",
-   "overlap": 0.046,
+   "overlap": 0.067,
    "canonical_ok": true
   },
   {
@@ -963,7 +963,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-25T21:23:29Z",
-   "overlap": 0.046,
+   "overlap": 0.067,
    "canonical_ok": true
   },
   {
@@ -987,7 +987,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-25T15:01:44Z",
-   "overlap": 0.043,
+   "overlap": 0.066,
    "canonical_ok": true
   },
   {
@@ -1083,7 +1083,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-25T10:52:04Z",
-   "overlap": 0.043,
+   "overlap": null,
    "canonical_ok": true
   },
   {
@@ -1107,7 +1107,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-25T05:09:47Z",
-   "overlap": 0.043,
+   "overlap": null,
    "canonical_ok": true
   },
   {

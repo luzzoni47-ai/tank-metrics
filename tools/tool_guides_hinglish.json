@@ -1283,31 +1283,67 @@
    ]
   },
   "rentalyield": {
-   "what": "Rental Yield Calculator property ke rent ko uski cost ka annual percentage bana deta hai. Monthly rent ko 12 se guna karke saal ka rent nikalo, usko purchase price se divide karo aur 100 se guna karo. 50,00,000 ka ghar 20,000 monthly rent par saal ka 2,40,000 kamata hai, matlab gross yield 4.8%. Yeh percentage hi kaam ki cheez hai: do alag price wali properties ko ek hi scale par laata hai, aur property ko FD ya bond se compare karne deta hai.",
-   "formula": "Annual rent = monthly rent x 12. Gross rental yield = annual rent / property price x 100. Tool base me purchase price leta hai, isliye rent same rehne par bhi price badhne se yield girta hai. Yeh gross yield hai: maintenance, property tax aur khaali pade hafte isme se nahi ghate, isliye asli net yield hamesha kam hota hai.",
+   "what": "Rental Yield Calculator property ke rent ko uski purchase cost ka ek saalana percentage bana deta hai. Monthly rent aur purchase price daalo; tool rent ko 12 se guna karke saal ka rent nikalta hai aur usko price se divide karke gross yield deta hai. 50,00,000 ke flat par 20,000 monthly rent saal ka 2,40,000 hai, matlab 4.8% gross yield.\n\nPercentage hi kaam ki cheez hai: chhote aur bade flat, ya property aur fixed deposit, sab ek hi scale par aa jaate hain, isliye seedha compare kar sakte ho. Yeh gross yield hai — rent maintenance, property tax, society charges aur khaali hafton se pehle ginta hai — isliye isko ceiling samjho, apna final return nahi. Net number ke liye annual rent se yeh kharcha pehle ghatao.",
+   "formula": "Annual rent = monthly rent x 12. Gross rental yield = annual rent / property price x 100. Tool base me purchase price leta hai, isliye rent same rehne par bhi price badhne se yield girta hai; non-zero property price daalne tak em dash dikhta hai.",
    "when": [
-    "Jab aap do flats, alag price par, ek hi scale se compare kar rahe ho.",
-    "Jab aap dekhna chahte ho ki itne paise par rental FD se better hai ya nahi.",
-    "Jab aap dekhna chahte ho ki rent thoda kam hone par yield kitna badalta hai."
+    "Jab aap do flats, alag price par, ek hi yardstick se compare kar rahe ho.",
+    "Jab aap dekhna chahte ho ki property ka rent usi paise par fixed deposit ya bond se better hai ya nahi.",
+    "Jab aap dekhna chahte ho ki rent ya purchase price thoda badalne par yield kitna hilta hai."
    ],
    "mistakes": [
-    "Gross yield ko apna final return samajhna — maintenance aur vacancy pehle ghate hain.",
-    "Rent ko property price ke bajaye loan amount se divide karna.",
-    "Furnished flat ka yield bare shell se compare karna, price adjust kiye bina."
+    "Gross yield ko haath me aaya paisa samajhna — maintenance, property tax aur khaali hafte pehle ghate hain, isliye net yield hamesha kam hota hai.",
+    "Rent ko property price ke bajaye loan amount se divide karna, jo yield ko badha-chadha kar dikhata hai.",
+    "Furnished flat ka yield bare shell se compare karna, furniture aur fittings ka price adjust kiye bina."
+   ],
+   "faq": [
+    [
+     "Rental yield gross hai ya net?",
+     "Tool gross yield dikhata hai: annual rent divided by purchase price. Maintenance, property tax, society charges aur vacancy isme se nahi ghate, isliye aapka net yield kam hoga."
+    ],
+    [
+     "India me theek rental yield kitna maana jaata hai?",
+     "Zyaadatar Indian cities me residential property ka gross yield low single digits me hota hai; commercial property aksar zyada deta hai. Number ko fixed deposit ya bond se compare karo, kisi ek rule of thumb se nahi."
+    ],
+    [
+     "Purchase price use karun ya loan amount?",
+     "Poora purchase price use karo. Sirf loan amount se divide karne par yield badh jaata hai, kyunki down payment bhi aapka hi paisa hai."
+    ],
+    [
+     "Price badhne par yield kam kyun hota hai?",
+     "Rent same rehta hai jabki base bada ho jaata hai, isliye wahi annual rent badi price ka chhota percentage ban jaata hai. Isi wajah se ek jaisa rent hone par bhi do flats ka yield alag dikhta hai."
+    ]
    ]
   },
   "rentbuy": {
-   "what": "Rent vs Buy ek tay saal ke rent ko usi ghar ko khareedne ki cost se milata hai, loan ke bina. Rent side simple hai: monthly rent ko 12 se, phir compare karne wale saalon se guna karo. Buy side me home price plus ek baar ka upfront cost aata hai — stamp duty, registration, brokerage, shifting ka kharcha, jo wapas nahi aata. Tool home loan model nahi karta, isliye yeh chhota sawaal dekhta hai ki cash dene par kaunsi side chhoti padti hai.",
-   "formula": "Total rent = monthly rent x 12 x years compared. Buy cost before loan = home price + upfront buy costs. Tool dono dikhata hai aur jo chhota ho usko lower cost kehta hai. EMI aur interest jaan-boojh kar chhod diye jaate hain, isliye buy figure day-one ka cash hai, poora holding cost nahi.",
+   "what": "Rent vs Buy Calculator ek hi chhota sawaal hal karta hai: jo saal aap daalte ho, us dauran rent dekar jo paisa jaata hai, woh usi ghar ko khareedne ke cash se chhota hai ya bada? Aap monthly rent, kitne saal, ghar ki price aur ek baar ka upfront kharcha — stamp duty, registration, brokerage aur shifting — daalte ho. Tool rent ko 12 se aur saalon se guna karta hai, buy side par price aur upfront jodta hai, aur batata hai kaunsa number kam hai.\n\nYeh sirf cash comparison tak rukta hai. Koi home loan model nahi hota, isliye buy figure day-one par jaane wala cash hai, bees saal ki EMI nahi. Cash purchase ke liye, ya down-payment ka faisla alag se dekhne ke liye yeh sahi tool hai. Poora ownership cost — interest, maintenance, tax aur resale — chahiye to yeh us hisaab ka pehla half hai, poora nahi.",
+   "formula": "Total rent = monthly rent x 12 x years compared. Buy cost before loan = home price + upfront buy costs. Tool dono total compare karta hai aur chhote ko lower cost kehta hai; jab tak rent aur buy dono non-zero na hon, verdict ki jagah em dash dikhta hai. EMI ya interest buy side me nahi aata, isliye result day-one cash hai, lifetime cost nahi.",
    "when": [
-    "Jab aap rent par ho aur cash se khareedne ka break-even dekhna chahte ho.",
-    "Jab aapko purchase ka one-time cost chahiye, loan se alag.",
-    "Jab aap kisi ko samjha rahe ho ki kam rent bhi paanch saal me haar sakta hai."
+    "Jab aap cash se, ya lagbhag cash se, khareed rahe ho aur tay saalon ka seedha rent-vs-buy number chahiye.",
+    "Jab aap purchase ka one-time cash dekhna chahte ho, baad me li jaane wale loan se alag.",
+    "Jab aap kisi ko dikha rahe ho ki paanch saal me kam monthly rent bhi purchase se aage nikal sakta hai."
    ],
    "mistakes": [
-    "Buy figure ko poora ownership cost samajhna — loan interest usme nahi hai.",
-    "Paanch saal ka rent total ek ghar ki price se compare karna jise aap bees saal rakhoge.",
-    "Bhool jaana ki stamp duty aur registration upfront number me hain, price me nahi."
+    "Buy Cost Before Loan ko poora ownership cost samajhna — holding period ka loan interest usme nahi hai.",
+    "Paanch saal ka rent total us ghar se compare karna jo aap asal me pandrah-bees saal rakhoge.",
+    "Stamp duty, registration aur brokerage ko Upfront Buy Costs se chhod dena, phir hairan hona ki buying sasti lag rahi hai."
+   ],
+   "faq": [
+    [
+     "Kya Rent vs Buy Calculator home loan ko count karta hai?",
+     "Nahi. Yeh sirf total rent ko home price plus upfront cost se compare karta hai. EMI aur interest jaan-boojh kar bahar hain, isliye buy figure day-one cash hai, financed purchase ka poora cost nahi."
+    ],
+    [
+     "Upfront Buy Costs me kya-kya aata hai?",
+     "Jo ek baar do aur wapas na mile: stamp duty, registration, brokerage, legal fees aur shifting bill. Home price alag field me rakho taaki dono double-count na hon."
+    ],
+    [
+     "Result Rent kyun dikha raha hai jab Buy jeetna chahiye tha?",
+     "Chhote horizon par rent total aksar poori purchase price plus upfront se kam hota hai. Years Comparing badhao aur dekho rent total kahan jaake buy cash ko cross karta hai."
+    ],
+    [
+     "Kya yeh EMI calculator jaisa hai?",
+     "Nahi. EMI calculator loan ko samay par failata hai aur interest jodta hai; yeh loan chhod kar seedha out-of-pocket cash compare karta hai. Finance kar rahe ho to dono use karo."
+    ]
    ]
   },
   "retention": {

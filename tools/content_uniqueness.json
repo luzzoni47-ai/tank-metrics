@@ -3,115 +3,115 @@
  "pages_with_a_near_duplicate": 0,
  "worst_pairs": [
   {
-   "overlap": 0.046,
-   "a": "/rent-vs-buy-calculator",
-   "b": "/rental-yield-calculator"
-  },
-  {
-   "overlap": 0.044,
-   "a": "/churn-rate",
-   "b": "/employee-utilization-rate"
-  },
-  {
-   "overlap": 0.043,
-   "a": "/ppf-calculator",
-   "b": "/rd-recurring-deposit-calculator"
-  },
-  {
-   "overlap": 0.043,
-   "a": "/brokerage-agent-commission",
-   "b": "/cpc-to-cpa-converter"
-  },
-  {
-   "overlap": 0.043,
-   "a": "/landed-cost-calculator",
-   "b": "/rent-vs-buy-calculator"
-  },
-  {
-   "overlap": 0.042,
-   "a": "/break-even-point",
-   "b": "/contribution-margin"
-  },
-  {
-   "overlap": 0.042,
-   "a": "/client-lifetime-value-ltv",
-   "b": "/customer-lifetime-value-ltv"
-  },
-  {
-   "overlap": 0.042,
-   "a": "/net-profit-margin",
-   "b": "/operating-margin"
-  },
-  {
-   "overlap": 0.042,
-   "a": "/churn-rate",
-   "b": "/run-rate"
-  },
-  {
-   "overlap": 0.041,
+   "overlap": 0.066,
    "a": "/churn-rate",
    "b": "/month-on-month-year-on-year-growth"
   },
   {
-   "overlap": 0.041,
-   "a": "/ask-calculator",
-   "b": "/exit-calculator"
+   "overlap": 0.066,
+   "a": "/churn-rate",
+   "b": "/employee-utilization-rate"
   },
   {
-   "overlap": 0.041,
+   "overlap": 0.066,
+   "a": "/brokerage-agent-commission",
+   "b": "/cpc-to-cpa-converter"
+  },
+  {
+   "overlap": 0.065,
    "a": "/month-on-month-year-on-year-growth",
    "b": "/percentage-calculator"
+  },
+  {
+   "overlap": 0.065,
+   "a": "/arpu-mrr-and-arr",
+   "b": "/month-on-month-year-on-year-growth"
+  },
+  {
+   "overlap": 0.065,
+   "a": "/churn-rate",
+   "b": "/run-rate"
+  },
+  {
+   "overlap": 0.065,
+   "a": "/average-order-value-aov",
+   "b": "/month-on-month-year-on-year-growth"
+  },
+  {
+   "overlap": 0.065,
+   "a": "/ltv-cac-ratio",
+   "b": "/month-on-month-year-on-year-growth"
+  },
+  {
+   "overlap": 0.065,
+   "a": "/baby-name-number-calculator",
+   "b": "/bmi-calculator"
+  },
+  {
+   "overlap": 0.064,
+   "a": "/arpu-mrr-and-arr",
+   "b": "/average-order-value-aov"
+  },
+  {
+   "overlap": 0.064,
+   "a": "/days-between-two-dates",
+   "b": "/month-on-month-year-on-year-growth"
+  },
+  {
+   "overlap": 0.064,
+   "a": "/ask-calculator",
+   "b": "/month-on-month-year-on-year-growth"
   }
  ],
  "worst_pages": [
   {
-   "page": "/rent-vs-buy-calculator",
-   "closest_overlap": 0.046
-  },
-  {
-   "page": "/rental-yield-calculator",
-   "closest_overlap": 0.046
-  },
-  {
    "page": "/churn-rate",
-   "closest_overlap": 0.044
+   "closest_overlap": 0.066
+  },
+  {
+   "page": "/month-on-month-year-on-year-growth",
+   "closest_overlap": 0.066
   },
   {
    "page": "/employee-utilization-rate",
-   "closest_overlap": 0.044
-  },
-  {
-   "page": "/ppf-calculator",
-   "closest_overlap": 0.043
-  },
-  {
-   "page": "/rd-recurring-deposit-calculator",
-   "closest_overlap": 0.043
+   "closest_overlap": 0.066
   },
   {
    "page": "/brokerage-agent-commission",
-   "closest_overlap": 0.043
+   "closest_overlap": 0.066
   },
   {
    "page": "/cpc-to-cpa-converter",
-   "closest_overlap": 0.043
+   "closest_overlap": 0.066
   },
   {
-   "page": "/landed-cost-calculator",
-   "closest_overlap": 0.043
+   "page": "/percentage-calculator",
+   "closest_overlap": 0.065
   },
   {
-   "page": "/break-even-point",
-   "closest_overlap": 0.042
+   "page": "/arpu-mrr-and-arr",
+   "closest_overlap": 0.065
   },
   {
-   "page": "/contribution-margin",
-   "closest_overlap": 0.042
+   "page": "/run-rate",
+   "closest_overlap": 0.065
   },
   {
-   "page": "/client-lifetime-value-ltv",
-   "closest_overlap": 0.042
+   "page": "/average-order-value-aov",
+   "closest_overlap": 0.065
+  },
+  {
+   "page": "/ltv-cac-ratio",
+   "closest_overlap": 0.065
+  },
+  {
+   "page": "/baby-name-number-calculator",
+   "closest_overlap": 0.065
+  },
+  {
+   "page": "/bmi-calculator",
+   "closest_overlap": 0.065
   }
  ],
- "median_overlap": 0.039
+ "median_overlap": 0.059
 }

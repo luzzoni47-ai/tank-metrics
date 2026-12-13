@@ -1415,31 +1415,67 @@
    ]
   },
   "rentalyield": {
-   "what": "Rental Yield Calculator turns the rent a property earns into an annual percentage of what it cost. Multiply the monthly rent by twelve to get the yearly rent, divide that by the purchase price and multiply by 100. A home bought for 50,00,000 that rents for 20,000 a month earns 2,40,000 a year, which is a gross yield of 4.8%. The percentage is the point: it puts two properties of different prices on one scale, and it lets you compare property with a fixed deposit or a bond on the same footing.",
-   "formula": "Annual rent = monthly rent x 12. Gross rental yield = annual rent / property price x 100. The tool uses the purchase price as the base, so the yield falls as the price rises even if the rent holds. This is a gross yield: it does not subtract maintenance, property tax, or the weeks the flat sits empty, so the true net yield is always lower.",
+   "what": "Rental Yield Calculator converts the rent a property brings in into a single annual percentage of what it cost to buy. Enter the monthly rent and the purchase price; the tool multiplies the rent by twelve to get the yearly rent and divides that by the price to give the gross yield. A flat that rents for 20,000 a month against a 50,00,000 price earns 2,40,000 a year, a 4.8% gross yield.\n\nThe percentage is the point: it puts a small flat and a large one, or a property and a fixed deposit, on the same scale so you can compare them directly. This is a gross yield — it counts rent before maintenance, property tax, society charges and the weeks the flat sits empty — so treat it as the ceiling, not the return you keep. For a net number, subtract those costs from the annual rent before dividing.",
+   "formula": "Annual rent = monthly rent x 12. Gross rental yield = annual rent / property price x 100. The tool uses the purchase price as the base, so the yield falls as the price rises even when the rent holds; it shows an em dash until a non-zero property price is entered.",
    "when": [
-    "You are comparing two flats at different prices and want a common yardstick.",
-    "You are checking whether a rental beats a fixed deposit on the same money.",
-    "You want to see how a small drop in rent moves the yield."
+    "You are comparing two flats at different prices and want one yardstick for both.",
+    "You want to check whether a property's rent beats a fixed deposit or a bond on the same money.",
+    "You want to see how sensitive the yield is to a small change in rent or in the purchase price."
    ],
    "mistakes": [
-    "Reading the gross yield as the return you keep — maintenance and vacancy come out of it first.",
-    "Dividing the rent by the loan amount instead of the property price.",
-    "Comparing a yield on a fully furnished flat with one on a bare shell without adjusting the price."
+    "Reading the gross yield as money in hand — maintenance, property tax and vacant weeks come out first, so the net yield is always lower.",
+    "Dividing the rent by the loan amount instead of the property price, which flatters the yield.",
+    "Comparing a furnished flat's yield with a bare shell without adjusting the price for the furniture and fittings."
+   ],
+   "faq": [
+    [
+     "Is rental yield gross or net?",
+     "The tool shows gross yield: annual rent divided by the purchase price. It does not subtract maintenance, property tax, society charges or vacancy, so your net yield will be lower."
+    ],
+    [
+     "What is a reasonable rental yield in India?",
+     "Residential property in most Indian cities yields in the low single digits gross; commercial property usually runs higher. Compare the number with a fixed deposit or bond rather than against one rule of thumb."
+    ],
+    [
+     "Should I use the purchase price or the loan amount?",
+     "Use the full purchase price. Dividing by only the loan amount inflates the yield, because the down payment is still money you have put in."
+    ],
+    [
+     "Why does a higher price lower the yield?",
+     "The rent stays the same while the base grows, so the same annual rent becomes a smaller percentage of a bigger price. That is why two flats with identical rent can show very different yields."
+    ]
    ]
   },
   "rentbuy": {
-   "what": "Rent vs Buy weighs the rent you would pay over a set number of years against what buying the same home costs before any loan. The rent side is the monthly rent multiplied by twelve and then by the years you are comparing. The buy side is the home price plus the one-time upfront costs — stamp duty, registration, brokerage, the moving-in expenses that never come back. The tool does not model a home loan, so it answers the narrower question of which side is smaller when you are paying cash or setting the loan aside for the moment.",
-   "formula": "Total rent = monthly rent x 12 x years compared. Buy cost before loan = home price + upfront buy costs. The tool shows both and names the smaller one as the lower cost. It deliberately leaves out the EMI and the interest, so the buy figure is the cash you commit on day one and not the total you pay over the holding period.",
+   "what": "Rent vs Buy Calculator answers one narrow question: over the years you name, is the rent you would pay smaller or larger than the cash you put into buying the same home? You enter the monthly rent, the number of years, the home price and the one-time upfront costs — stamp duty, registration, brokerage and the shifting bill. The tool multiplies rent by twelve and by the years, adds price and upfront on the buy side, and tells you which number is lower.\n\nIt deliberately stops at the cash comparison. No home loan is modelled, so the buy figure is what leaves your account on day one, not the EMI you would pay for twenty years. That makes it the right tool for a cash purchase, or for isolating the down-payment decision before you bring a lender into the picture. If you need the full owning cost — interest, maintenance, tax and resale — this is the first half of that sum, not the whole of it.",
+   "formula": "Total rent = monthly rent x 12 x years compared. Buy cost before loan = home price + upfront buy costs. The tool compares the two totals and labels the smaller one the lower cost; it shows an em dash instead of a verdict until both a rent figure and a buy figure are non-zero. No EMI or interest enters the buy side, so the result is the day-one cash, not the lifetime cost.",
    "when": [
-    "You are renting and want to see the break-even against buying with cash.",
-    "You want the one-time cost of a purchase, separate from the loan.",
-    "You are explaining to someone why a lower rent can still lose over five years."
+    "You are paying cash, or nearly so, and want a straight rent-versus-buy number for a fixed number of years.",
+    "You want the one-time cash a purchase demands, kept separate from the loan you might take later.",
+    "You are showing someone how a low monthly rent can still add up past a purchase over five years."
    ],
    "mistakes": [
-    "Reading the buy figure as the full cost of owning — the loan interest is not in it.",
-    "Comparing a five-year rent total with a buy price for a home you would hold for twenty years.",
-    "Forgetting that stamp duty and registration sit inside the upfront number, not in the price."
+    "Treating Buy Cost Before Loan as the full price of owning — the loan interest over the holding period is not in it.",
+    "Putting a five-year rent total next to a home you would actually keep for fifteen or twenty years.",
+    "Leaving stamp duty, registration and brokerage out of Upfront Buy Costs, then wondering why buying looks cheap."
+   ],
+   "faq": [
+    [
+     "Does the Rent vs Buy Calculator include the home loan?",
+     "No. It compares total rent against home price plus upfront costs only. EMI and interest are left out on purpose, so the buy figure is the day-one cash, not the full cost of a financed purchase."
+    ],
+    [
+     "What goes into Upfront Buy Costs?",
+     "Everything you pay once and never recover: stamp duty, registration, brokerage, legal fees and the shifting bill. Keep the home price in its own field so the two are not counted twice."
+    ],
+    [
+     "Why does the result say Rent when I expected Buy to win?",
+     "Over a short horizon the rent total is often smaller than the entire purchase price plus upfront costs. Raise Years Comparing to see where the rent total catches up to and passes the buy cash."
+    ],
+    [
+     "Is this the same as an EMI calculator?",
+     "No. An EMI calculator spreads a loan over time and adds interest; this one ignores the loan and compares cash out of pocket. Use both if you are financing the purchase."
+    ]
    ]
   },
   "retention": {
