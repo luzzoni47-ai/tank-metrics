@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-personal-loan-roi": [
+        ("/loan-emi-calculator", "Loan EMI Calculator",
+         "turn a flat quote and a reducing quote into the monthly instalment each one really charges"),
+        ("/return-on-investment-roi", "Return on Investment (ROI)",
+         "put the interest and the fees together to get the annualised return a loan costs you"),
+    ],
     "blog-cac-payback-period-explained": [
         ("/cac-payback-period", "CAC Payback Period",
          "put your own acquisition cost, monthly revenue and margin in to get the payback this post explains"),

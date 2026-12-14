@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Mon, 14 Dec 2026 01:33:15 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 03:35:08 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>ZFunds&#x27; ₹50 Crore Round: ₹15 Lakh Per Adviser</title>
@@ -14,6 +14,14 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <category>Funding</category>
     <description>ZFunds raised ₹50 crore to put 20,000 independent wealth managers on one platform. Its ₹3,000 crore of assets works out to about ₹15 lakh for each of them.</description>
+  </item>
+  <item>
+    <title>Personal Loan ROI: What the EMI Hides</title>
+    <link>https://tankmetrics.in/personal-loan-roi</link>
+    <guid isPermaLink="true">https://tankmetrics.in/personal-loan-roi</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>A 10% flat loan really costs about 20% a year. See how the EMI hides the real rate, what a processing fee adds, and how to compare two loan offers fairly.</description>
   </item>
   <item>
     <title>Curefoods&#x27; ₹125 Crore Debt Round: The Interest Maths</title>
@@ -238,14 +246,6 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     <category>Startups</category>
     <description>Google put ₹10 crore into Bengaluru&#x27;s Rigi for a 1.43% stake, pricing the startup near ₹670 crore. The maths behind a valuation, and what it means for owners.</description>
-  </item>
-  <item>
-    <title>Old vs New Tax Regime: Which Costs You Less?</title>
-    <link>https://tankmetrics.in/old-vs-new-tax-regime</link>
-    <guid isPermaLink="true">https://tankmetrics.in/old-vs-new-tax-regime</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Compare India&#x27;s old and new tax regimes with three worked examples. See the slabs, the deductions you lose, and where the choice flips for a shop or startup.</description>
   </item>
 </channel>
 </rss>
