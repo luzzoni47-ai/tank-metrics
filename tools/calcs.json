@@ -1632,7 +1632,8 @@
           "u": "hours"
         }
       ],
-      "compute": "function(e){var t=val(e,\"billable\"),a=val(e,\"available\");return{rows:[{l:\"Utilization Rate\",v:a?pct(t/a*100):\"—\"}]}}"
+      "compute": "function(e){var t=val(e,\"billable\"),a=val(e,\"available\");return{rows:[{l:\"Utilization Rate\",v:a?pct(t/a*100):\"—\"}]}}",
+      "seo_desc": "Utilization rate is the share of your team's paid hours that actually reached an invoice, and what the unbilled quarter really costs a services agency."
     },
     {
       "id": "churn",
@@ -1652,7 +1653,8 @@
           "u": ""
         }
       ],
-      "compute": "function(e){var t=val(e,\"lost\"),a=val(e,\"start\");return{rows:[{l:\"Churn Rate\",v:a?pct(t/a*100):\"—\"}]}}"
+      "compute": "function(e){var t=val(e,\"lost\"),a=val(e,\"start\");return{rows:[{l:\"Churn Rate\",v:a?pct(t/a*100):\"—\"}]}}",
+      "seo_desc": "Churn rate is the share of retainer clients you lost against the ones you started with, and why 5% a month quietly costs almost half the book in a year."
     },
     {
       "id": "propertyvalue",

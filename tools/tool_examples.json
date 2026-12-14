@@ -1277,29 +1277,29 @@
   },
   "utilization": {
     "inputs": {
-      "Billable Hours": "12 hours",
-      "Available Hours": "12 hours"
+      "Billable Hours": "480 hours",
+      "Available Hours": "640 hours"
     },
     "rows": [
       {
         "l": "Utilization Rate",
-        "v": "100.0%"
+        "v": "75.0%"
       }
     ],
     "intro": "A realistic Employee Utilization Rate example, filled in below.",
-    "outro": "Employee Utilization Rate settles it with Utilization rate = billable hours / available hours x 100. Edit any input above.",
+    "outro": "Employee Utilization Rate settles it with Utilization rate = Billable Hours ÷ Available Hours × 100. Edit any input above.",
     "hi_intro": "Ek realistic Employee Utilization Rate example, neeche bhara hua.",
-    "hi_outro": "Employee Utilization Rate ka formula: Utilization rate = billable ghante / available ghante x 100. Koi bhi field badlo."
+    "hi_outro": "Employee Utilization Rate ka formula: Utilization rate = Billable Hours ÷ Available Hours × 100. Koi bhi field badlo."
   },
   "churn": {
     "inputs": {
-      "Clients Lost": "12",
-      "Clients at Start": "12"
+      "Clients Lost": "6",
+      "Clients at Start": "120"
     },
     "rows": [
       {
         "l": "Churn Rate",
-        "v": "100.0%"
+        "v": "5.0%"
       }
     ],
     "intro": "A realistic Churn Rate example, filled in below.",

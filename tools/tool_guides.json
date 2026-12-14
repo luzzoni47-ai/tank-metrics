@@ -410,17 +410,36 @@
    ]
   },
   "churn": {
-   "what": "Churn rate is the percentage of clients or customers you lose in a period, and it is the number that quietly decides whether a business grows or runs to stand still. Losing 5% of clients a month does not sound serious until you realise it means losing almost half of them in a year. Churn also caps your growth: if you lose 8 clients a month and win 8, you are working hard to stay exactly where you are.",
-   "formula": "Churn Rate % = Clients Lost ÷ Clients at Start × 100. Losing 6 of 120 clients is 5% monthly churn. Annualised, roughly 46% of the base is gone in a year. To actually grow by 10 clients a month you must win 16, because 6 are leaving. Reducing churn from 5% to 3% is often worth more than doubling new sales, and it is cheaper, because the clients are already yours.",
-   "when": [
-    "You are reviewing client retention and want the honest monthly figure.",
-    "You are setting a sales target and need to know how much of it churn will eat.",
-    "You are deciding whether to invest in retention or acquisition."
-   ],
+   "what": "Churn rate is the share of the clients you opened the period with that left before it closed, and this calculator takes exactly two numbers to get it: how many left, and how many you had at the start. The denominator is the opening count on purpose. Measure against the closing count and a good month of new business hides the losses; measure against the average and the figure stops matching the count your team actually works from. One base, used every month, is what makes January and October comparable.\n\nFor an Indian agency on retainers the number arrives in a cluster. Retainers renew on a fixed date, so exits bunch up at the start of a month, and this rate is what tells you whether that was a bad month or a trend. Win eight retainers and lose six and the business has grown by two, not eight. That is the whole reason this page exists: the win count feels like progress, the churn rate says how much of it survives.",
+   "formula": "Churn Rate % = Clients Lost ÷ Clients at Start × 100. Start the month with 120 retainer clients, lose 6, and churn is 6 ÷ 120 × 100 = 5%. The compounding is the part people underestimate: at 5% a month, 0.95 multiplied by itself twelve times leaves roughly 54% of the original book after a year, so about 46% of those clients are gone. That turns the monthly win target into arithmetic rather than ambition - to add 4 clients a month at 5% churn on 120, you need 10 wins, because 6 of them only replace the exits. Drop churn from 5% to 3% and the same sales effort produces more net growth than doubling the win rate, because the base you keep is already paying.",
    "mistakes": [
-    "Measuring churn yearly and missing that the monthly figure compounds.",
-    "Counting a client as retained because the contract exists, even though they have stopped using the service.",
-    "Reporting revenue churn when the question was customer churn - one large client leaving moves the two very differently."
+    "Using the closing client count as the denominator. If the book grew, that quietly understates the loss rate and makes a leaky month look healthy.",
+    "Treating a retainer as retained because the invoice went out, when the client has paused delivery or moved the work in-house.",
+    "Quoting client churn when the question was revenue churn. One large account leaving is 1% of a 100-client book and can be 30% of the revenue.",
+    "Dividing quarterly churn by three to get a monthly figure. Churn compounds, it does not divide, so the annual loss ends up understated."
+   ],
+   "when": [
+    "A retainer client has just given notice and you want the month's honest loss rate before the review call.",
+    "You are setting the new-business target and need to know how many wins churn will eat before the count actually moves.",
+    "Two quarters look different and you want a like-for-like rate instead of a raw count of exits."
+   ],
+   "faq": [
+    [
+     "Should the denominator be the clients I started with or the ones I ended with?",
+     "Started with. The closing count shrinks when clients leave, so dividing by it inflates the percentage in a bad month and hides losses in a good one. The opening count is the only base that stays fixed whatever happened during the period, which is what makes month-to-month comparison honest."
+    ],
+    [
+     "What is a normal monthly churn rate for an Indian agency?",
+     "On retainer clients, 3% to 5% a month is common and 2% is strong. Above 6% the book has to be replaced faster than most sales teams can sell, and the annual arithmetic is harsh: 6% a month leaves about half the clients after eleven months."
+    ],
+    [
+     "Does a client who pauses a retainer count as churn?",
+     "Yes, if the work has stopped. A paused retainer still on the books is a client you cannot bill, cannot plan capacity around, and cannot count on renewing. Count the exit when delivery stops and note it as paused; waiting for the formal cancellation date hides the loss for a whole quarter."
+    ],
+    [
+     "How do I turn monthly churn into an annual figure?",
+     "Compound it, do not multiply by twelve. 5% a month is 0.95 to the power 12, which leaves about 54% of the book, so roughly 46% is lost over the year. Multiplying 5% by 12 gives 60%, which overstates the loss and understates how long a client really stays."
+    ]
    ]
   },
   "clientltv": {
@@ -1755,17 +1774,36 @@
    "outro": "The SOM is the number to defend. Anyone can claim a large TAM; the SOM is where you say how you actually get in."
   },
   "utilization": {
-   "what": "Utilization rate is the share of your team's paid hours that actually goes to billable client work, and for an agency it is the number the whole payroll hangs on. If you bill 1,200 hours against the 1,600 hours your team was paid to be available, utilization is 75%, and the other 25% - internal meetings, admin, pitching, training - is real cost you carry but can never invoice. This calculator divides billable hours by the available hours you paid for and returns that percentage, so you can see how much of the payroll is actually earning.",
-   "formula": "Utilization rate = billable hours / available hours x 100. Available hours is what you paid the team for: number of people x hours per week x weeks in the period. Bill 1,200 hours out of 1,600 available and the rate is 1,200 / 1,600 x 100 = 75%. The tool returns that percentage and nothing else. Track it per person and per month rather than once a year, because one person pinned at 95% every month is a resignation waiting to happen, not a star performer.",
-   "when": [
-    "You are pricing a retainer and need to know how many billable hours it must cover to pay for the team behind it.",
-    "A month felt full but the profit was thin and you want to see how much of the payroll was actually invoiced.",
-    "You are deciding whether to hire, because current utilization shows whether the existing team has spare capacity."
-   ],
+   "what": "Utilization rate is the share of the hours you paid for that reached an invoice, and this calculator gets it from two numbers: billable hours and available hours. Available hours is payroll, not the calendar - people multiplied by paid hours a week, multiplied by weeks in the period, with paid leave already inside it. Bill 480 hours of the 640 you paid four people for and utilization is 75%, which means a quarter of the wage bill went to work no client was charged for.\n\nThe gap is not laziness. It is internal review, pitching, training, onboarding a new hire, and the bench between projects - all of it necessary and none of it billable. What the number tells you is whether the retainer you quoted can carry the team behind it. An agency at 60% is not underperforming, it is quoting retainers that assume 85%, and that is the leak.",
+   "formula": "Utilization rate = Billable Hours ÷ Available Hours × 100. Four people paid for 40 hours across 4 weeks is 640 available hours; bill 480 of them and the rate is 480 ÷ 640 × 100 = 75%. The tool returns that percentage and nothing else - it will not price the retainer, because the rate only means something next to your cost per hour. At 75% utilization, every billable hour has to carry about a third more than the raw wage to cover the unbilled quarter. Track it per person and per month: a team average of 70% can hide one person pinned at 95% and another sitting at 40%.",
    "mistakes": [
-    "Counting every hour worked as billable. Internal meetings, admin and pitching are hours you paid for but cannot invoice.",
-    "Chasing 100% utilization. Somewhere near 70-80% is healthy; a team pinned at 95% burns out and churns.",
-    "Taking available hours from a 40-hour week when your team actually works 45. The denominator is what you paid for, not what the calendar says."
+    "Entering hours actually worked instead of hours paid for. The denominator is the wage bill, so a 45-hour week on a 40-hour contract understates utilization.",
+    "Reading 100% as the target. At full utilization nobody is pitching, and the pipeline empties two months later - most services teams are healthiest between 65% and 80%.",
+    "Averaging the whole team into one figure. The average hides the bench and the burnout at the same time, and the two need opposite fixes.",
+    "Leaving paid leave out of available hours. You paid for the leave, so it belongs in the denominator, not as a note below the line."
+   ],
+   "when": [
+    "You are pricing a monthly retainer and need to know how many billable hours it must carry to cover the team behind it.",
+    "A month felt full but the profit was thin, and you want to see how much payroll went unbilled.",
+    "You are deciding on the next hire and need to know whether the existing team has real spare capacity or is already at its ceiling."
+   ],
+   "faq": [
+    [
+     "Are available hours the same as working hours?",
+     "No. Available hours are the hours you paid for, taken from the contract and the payroll, not the hours the office was open. Someone on a 40-hour week who works 45 still has 40 available hours; the extra five are an unpaid cost, not extra capacity to bill."
+    ],
+    [
+     "What utilization rate should an Indian agency aim for?",
+     "65% to 80% billable is healthy for a services team once pitching, admin and training are counted honestly. Below 60% the retainer pricing is usually wrong. Above 85% sustained, you are borrowing from next quarter's pipeline."
+    ],
+    [
+     "Does paid leave count in available hours?",
+     "Yes, because you paid for it. Leave inside the period belongs in the denominator, which is why a month with two holidays and a week of leave shows lower utilization even when the same work got done."
+    ],
+    [
+     "Why does 100% utilization not mean maximum profit?",
+     "Because nothing is being sold and nothing is being trained. A team at 100% has no time to pitch the work that starts in eight weeks, and the drop that follows costs more than the extra hours gained. Profit peaks below full utilization, not at it."
+    ]
    ]
   },
   "wc": {

@@ -108,6 +108,11 @@ OVERRIDES: dict[str, dict[str, str]] = {
     "ccc": {"inv": "600000", "cogs": "3650000", "recv": "900000",
             "rev": "7300000", "pay": "300000", "purch": "3650000"},
     "wc": {"ca": "900000", "cl": "600000"},
+    # The generic "clients"/"hours" rule made both examples 12 and 12, so the
+    # pages shipped a 100% churn and a 100% utilization - the copy quotes 5% and
+    # 75%, so the examples have to agree with it.
+    "churn": {"lost": "6", "start": "120"},
+    "utilization": {"billable": "480", "available": "640"},
 }
 
 

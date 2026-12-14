@@ -4,16 +4,6 @@
  "worst_pairs": [
   {
    "overlap": 0.066,
-   "a": "/churn-rate",
-   "b": "/month-on-month-year-on-year-growth"
-  },
-  {
-   "overlap": 0.066,
-   "a": "/churn-rate",
-   "b": "/employee-utilization-rate"
-  },
-  {
-   "overlap": 0.066,
    "a": "/brokerage-agent-commission",
    "b": "/cpc-to-cpa-converter"
   },
@@ -29,11 +19,6 @@
   },
   {
    "overlap": 0.065,
-   "a": "/churn-rate",
-   "b": "/run-rate"
-  },
-  {
-   "overlap": 0.065,
    "a": "/average-order-value-aov",
    "b": "/month-on-month-year-on-year-growth"
   },
@@ -41,41 +26,9 @@
    "overlap": 0.065,
    "a": "/ltv-cac-ratio",
    "b": "/month-on-month-year-on-year-growth"
-  },
-  {
-   "overlap": 0.065,
-   "a": "/baby-name-number-calculator",
-   "b": "/bmi-calculator"
-  },
-  {
-   "overlap": 0.064,
-   "a": "/arpu-mrr-and-arr",
-   "b": "/average-order-value-aov"
-  },
-  {
-   "overlap": 0.064,
-   "a": "/days-between-two-dates",
-   "b": "/month-on-month-year-on-year-growth"
-  },
-  {
-   "overlap": 0.064,
-   "a": "/ask-calculator",
-   "b": "/month-on-month-year-on-year-growth"
   }
  ],
  "worst_pages": [
-  {
-   "page": "/churn-rate",
-   "closest_overlap": 0.066
-  },
-  {
-   "page": "/month-on-month-year-on-year-growth",
-   "closest_overlap": 0.066
-  },
-  {
-   "page": "/employee-utilization-rate",
-   "closest_overlap": 0.066
-  },
   {
    "page": "/brokerage-agent-commission",
    "closest_overlap": 0.066
@@ -85,33 +38,17 @@
    "closest_overlap": 0.066
   },
   {
+   "page": "/month-on-month-year-on-year-growth",
+   "closest_overlap": 0.065
+  },
+  {
    "page": "/percentage-calculator",
    "closest_overlap": 0.065
   },
   {
    "page": "/arpu-mrr-and-arr",
    "closest_overlap": 0.065
-  },
-  {
-   "page": "/run-rate",
-   "closest_overlap": 0.065
-  },
-  {
-   "page": "/average-order-value-aov",
-   "closest_overlap": 0.065
-  },
-  {
-   "page": "/ltv-cac-ratio",
-   "closest_overlap": 0.065
-  },
-  {
-   "page": "/baby-name-number-calculator",
-   "closest_overlap": 0.065
-  },
-  {
-   "page": "/bmi-calculator",
-   "closest_overlap": 0.065
   }
  ],
- "median_overlap": 0.059
+ "median_overlap": 0.058
 }
