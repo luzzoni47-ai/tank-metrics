@@ -2,6 +2,71 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "zfunds-50-crore-series-a-15-lakh-per-wealth-manager",
+   "title": "ZFunds' ₹50 Crore Round: ₹15 Lakh Per Adviser",
+   "dek": "ZFunds raised ₹50 crore to put 20,000 independent wealth managers on one platform. Its ₹3,000 crore of assets works out to about ₹15 lakh for each of them.",
+   "category": "Funding",
+   "date": "2026-12-14",
+   "date_display": "December 14, 2026",
+   "source_name": "YourStory",
+   "source_url": "https://yourstory.com/2026/12/zfunds-raises-rs-50-crore-led-by-elevation-capital",
+   "cta": {
+    "text": "A platform that grows four times in two years is compounding at 100% a year. Put the start and end values in and see the rate that connects them.",
+    "href": "/cagr-compound-annual-growth-rate",
+    "label": "Open the CAGR Calculator"
+   },
+   "related": [
+    {
+     "slug": "cagr-explained",
+     "title": "CAGR: Compound Annual Growth Rate Explained"
+    },
+    {
+     "slug": "mutual-fund-exit-load-explained",
+     "title": "Mutual Fund Exit Load Explained"
+    }
+   ],
+   "body_en": [
+    "<h2>What ZFunds actually does</h2>",
+    "<p>ZFunds is a Gurugram wealth platform founded in 2019 by Manish Kothari and Vidhi Tuteja. It does not sell funds to you directly. It gives independent wealth managers the plumbing: mutual funds, bonds, fixed deposits, US stocks, GIFT City funds, PMS, AIFs and loans against mutual funds, plus an AI tool called ZIVA and a training programme called ZLearn.</p>",
+    "<p>The company says more than 20,000 wealth managers use the platform, and together they serve over 2 lakh investors. That is the whole business in two numbers: many small advisers, many small accounts.</p>",
+    "<h2>₹3,000 crore, divided by 20,000 advisers</h2>",
+    "<p>ZFunds says assets on its platform have grown four times since its last round in December 2024, to more than ₹3,000 crore. Divide that by 20,000 wealth managers and each adviser is handling about ₹15 lakh on average. Divide it by 2 lakh investors and the average account is about ₹1.5 lakh.</p>",
+    "<p>Put the two together and the model is clear. A typical adviser on this platform is not managing a crore. He or she is managing ₹15 lakh across roughly 10 clients. That is a real business, but a thin one, and it explains why the company keeps talking about software and training rather than about big clients.</p>",
+    "<h2>Four times in two years is a 100% CAGR</h2>",
+    "<p>Growth of four times over about two years means doubling every year, which is a compound annual growth rate of 100%. If the platform held ₹750 crore in December 2024 and ₹3,000 crore today, the arithmetic is exactly that: 750 × 2 = 1,500, and 1,500 × 2 = 3,000.</p>",
+    "<p>That is the kind of curve venture investors pay for, and it is why the new cheque came from an existing investor rather than a new one. It is also fragile. A 100% CAGR cannot continue for long. Halve the growth rate to 50% a year and doubling the ₹3,000 crore takes a little under two years instead of one.</p>",
+    "<h2>₹50 crore now, ₹75 crore in total</h2>",
+    "<p>The Series A is ₹50 crore, led by Elevation Capital, which also led the ₹25 crore seed round in December 2024. Yashish Dahiya, chairman and group chief executive of PB Fintech, also put in money. Total disclosed funding is now ₹75 crore, so the new cheque is twice everything the company had raised before.</p>",
+    "<p>The money goes into three things: ZIVA, the AI tool; ZLearn, the training side; and two new product lines, insurance and a PMS platform for independent fund managers. The company also says it has been contribution-margin positive since June 2026, which means each extra rupee of revenue covers its own variable cost. It is not the same thing as profit.</p>",
+    "<h2>Why the partners took shares, not cash</h2>",
+    "<p>Some of ZFunds' top wealth managers were allowed into the round and are now shareholders. For the company that is cheaper than paying a bigger commission, because equity costs nothing today. For the adviser it is a bet: a share of a company that may be worth a lot later, instead of a little more cash this month.</p>",
+    "<p>Think of it as a distributor being paid in the business he distributes. If a wealth manager's trail income is 1% a year, ₹15 lakh of assets pays ₹15,000 a year, or ₹1,250 a month. A small equity stake is the only way that number can grow faster than the assets do.</p>",
+    "<h2>What it means for you</h2>",
+    "<p>If you run a small business and keep your surplus in mutual funds, the trend here is in your favour. More independent advisers, competing on the same platform, means advice reaching smaller accounts than the big wealth firms used to serve. Ask what you are paying: a 1% trail on ₹10 lakh is ₹10,000 a year, and a direct plan can cut most of that.</p>",
+    "<p>If you are building a distribution business of your own, the lesson is in the division. Twenty thousand advisers sharing ₹3,000 crore is a small average book. The winners will be the ones who use software to serve more clients per rupee of cost, not the ones with the richest single client.</p>"
+   ],
+   "body_hinglish": [
+    "<h2>ZFunds asal mein kya karta hai</h2>",
+    "<p>ZFunds ek Gurugram-based wealth platform hai jo 2019 mein Manish Kothari aur Vidhi Tuteja ne shuru kiya. Yeh aapko seedha fund nahi bechta. Yeh independent wealth managers ko poora setup deta hai: mutual funds, bonds, fixed deposits, US stocks, GIFT City funds, PMS, AIF aur mutual fund ke against loan, saath mein ZIVA naam ka AI tool aur ZLearn naam ka training programme.</p>",
+    "<p>Company kehti hai ki 20,000 se zyada wealth managers is platform ko use karte hain, aur mil kar woh 2 lakh se zyada investors ko serve karte hain. Do numbers mein poora business yahi hai: bahut se chhote advisers, bahut se chhote accounts.</p>",
+    "<h2>₹3,000 crore, 20,000 advisers se divide</h2>",
+    "<p>ZFunds kehti hai ki December 2024 ke pichhle round se platform ke assets chaar guna badh kar ₹3,000 crore se upar ho gaye hain. Ise 20,000 wealth managers se divide karo to har adviser ke paas average ₹15 lakh aata hai. Ise 2 lakh investors se divide karo to average account kareeb ₹1.5 lakh ka hai.</p>",
+    "<p>Dono ko saath rakho to model saaf ho jata hai. Is platform ka aam adviser ek crore nahi sambhal raha. Woh kareeb 10 clients ke ₹15 lakh sambhal raha hai. Yeh asli business hai, lekin patla hai, aur isi wajah se company bade clients ki jagah software aur training ki baat karti hai.</p>",
+    "<h2>Do saal mein chaar guna matlab 100% CAGR</h2>",
+    "<p>Do saal mein chaar guna badhna matlab har saal double hona, yani 100% compound annual growth rate. Agar platform ke paas December 2024 mein ₹750 crore the aur aaj ₹3,000 crore hain, to ganit bilkul yahi hai: 750 × 2 = 1,500, aur 1,500 × 2 = 3,000.</p>",
+    "<p>Yahi curve venture investors ko pasand aata hai, aur isi wajah se naya cheque purane investor se aaya, naye se nahi. Yeh nazuk bhi hai. 100% CAGR zyada din nahi chal sakta. Growth ko aadha karke 50% saalana kar do to ₹3,000 crore ko double hone mein ek saal ki jagah do saal se thoda kam lagta hai.</p>",
+    "<h2>Ab ₹50 crore, kul ₹75 crore</h2>",
+    "<p>Series A ₹50 crore ka hai, jiski lead Elevation Capital ne ki, jisne December 2024 mein ₹25 crore ka seed round bhi lead kiya tha. PB Fintech ke chairman aur group chief executive Yashish Dahiya ne bhi paisa lagaya. Kul batayi gayi funding ab ₹75 crore hai, yani naya cheque company ki pichhli saari funding se do guna hai.</p>",
+    "<p>Paisa teen cheezon mein ja raha hai: ZIVA, AI tool; ZLearn, training side; aur do nayi product lines, insurance aur independent fund managers ke liye PMS platform. Company yeh bhi kehti hai ki June 2026 se woh contribution-margin positive hai, matlab revenue ka har extra rupaya apna variable cost nikal leta hai. Yeh profit ke barabar nahi hai.</p>",
+    "<h2>Partners ne cash ki jagah shares kyun liye</h2>",
+    "<p>ZFunds ke kuch top wealth managers ko round mein andar aane diya gaya aur woh ab shareholders hain. Company ke liye yeh badi commission dene se sasta hai, kyunki equity ka aaj koi kharcha nahi. Adviser ke liye yeh ek bet hai: aisi company ka hissa jo aage bahut valuable ho sakti hai, is mahine thoda zyada cash lene ke bajaye.</p>",
+    "<p>Ise aise samjho ki distributor ko usi business mein hissa mil raha hai jo woh bechta hai. Agar wealth manager ki trail income 1% saalana hai to ₹15 lakh ke assets par ₹15,000 saal mein, yani ₹1,250 mahine mein bante hain. Chhota equity stake hi woh cheez hai jo is number ko assets se tez badha sakta hai.</p>",
+    "<h2>Aapke liye iska kya matlab hai</h2>",
+    "<p>Agar aap chhota business chalate hain aur surplus mutual funds mein rakhte hain, to yahan trend aapke favour mein hai. Zyada independent advisers, ek hi platform par compete karte hue, matlab bade wealth firms se chhote accounts tak advice pahunch rahi hai. Poochho ki aap kya de rahe hain: ₹10 lakh par 1% trail ₹10,000 saalana hai, aur direct plan isme se zyada hissa bacha deta hai.</p>",
+    "<p>Agar aap apna distribution business bana rahe hain, to sabak division mein hai. Bees hazaar advisers ₹3,000 crore baant rahe hain, yani average book chhoti hai. Jeetne wale woh honge jo software se har rupaye cost par zyada clients serve karte hain, woh nahi jinke paas sabse ameer ek client hai.</p>"
+   ]
+  },
+  {
    "slug": "curefoods-125-crore-debt-round-interest-maths",
    "title": "Curefoods' ₹125 Crore Debt Round: The Interest Maths",
    "dek": "Curefoods borrowed ₹125 crore from BlackSoil while it still loses money. Here is what the yearly interest bill looks like, and why debt beat selling shares.",

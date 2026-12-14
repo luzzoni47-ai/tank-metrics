@@ -261,6 +261,7 @@ Every page below is a working calculator with a worked example, a formula and th
 - [UPI MDR Is Deferred to After Diwali: What a Shop Will Actually](https://tankmetrics.in/upi-mdr-deferred-after-diwali-what-shops-pay)
 - [Credit Line on UPI: What a $10 Mn Round Means for Shops](https://tankmetrics.in/vegapay-10-million-credit-line-on-upi-what-shops-get)
 - [Zavya raises ₹22.6 crore at 32 times its sales](https://tankmetrics.in/zavya-22-6-crore-round-32-times-sales-thin-margin)
+- [ZFunds' ₹50 Crore Round: ₹15 Lakh Per Adviser](https://tankmetrics.in/zfunds-50-crore-series-a-15-lakh-per-wealth-manager)
 
 ## About this file
 Generated from tools/url-map.json, the source of truth for every clean URL, so no link here is a redirect. Regenerate with tools/gen_llms.py.
