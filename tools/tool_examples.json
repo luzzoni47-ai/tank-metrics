@@ -1170,19 +1170,19 @@
   },
   "cpcpa": {
     "inputs": {
-      "Cost Per Click": "450000 ₹",
-      "Conversion Rate": "18 %"
+      "Cost Per Click": "20 ₹",
+      "Conversion Rate": "4 %"
     },
     "rows": [
       {
         "l": "CPA",
-        "v": "₹25,00,000.00"
+        "v": "₹500.00"
       }
     ],
-    "intro": "A realistic CPC to CPA Converter example, filled in below.",
-    "outro": "CPC to CPA Converter settles it with CPA = CPC ÷ Conversion Rate. Edit any input above.",
-    "hi_intro": "Ek realistic CPC to CPA Converter example, neeche bhara hua.",
-    "hi_outro": "CPC to CPA Converter ka formula: CPA = CPC ÷ Conversion Rate. Koi bhi field badlo."
+    "intro": "₹20 a click at a 4% conversion rate, a normal paid-search campaign for a mid-priced product.",
+    "outro": "Drop the conversion rate to 2% and the same click costs ₹1,000 a customer; the ad did not change, the landing page did.",
+    "hi_intro": "₹20 per click, 4% conversion rate — ek normal paid-search campaign.",
+    "hi_outro": "Conversion 2% kar do toh wahi click ₹1,000 ka customer; ad nahi badla, landing page badla."
   },
   "breakevenad": {
     "inputs": {
@@ -1417,19 +1417,19 @@
   },
   "brokerage": {
     "inputs": {
-      "Transaction Amount": "450000 ₹",
-      "Commission Rate": "18 %"
+      "Transaction Amount": "5000000 ₹",
+      "Commission Rate": "1 %"
     },
     "rows": [
       {
         "l": "Brokerage",
-        "v": "₹81,000.00"
+        "v": "₹50,000.00"
       }
     ],
-    "intro": "A realistic Brokerage / Agent Commission example, filled in below.",
-    "outro": "Brokerage / Agent Commission settles it with Brokerage = Transaction Amount × Commission Rate. Edit any input above.",
-    "hi_intro": "Ek realistic Brokerage / Agent Commission example, neeche bhara hua.",
-    "hi_outro": "Brokerage / Agent Commission ka formula: Brokerage = Transaction Amount × Commission Rate. Koi bhi field badlo."
+    "intro": "A ₹50,00,000 flat at the 1% rate a metro agent typically quotes.",
+    "outro": "Change the rate to 2% and the same flat pays ₹1,00,000 — the whole negotiation, sitting in one field.",
+    "hi_intro": "₹50,00,000 ka flat, metro agent ka usual 1% rate.",
+    "hi_outro": "Rate 2% kar do toh wahi flat ₹1,00,000 dega — poora negotiation ek field mein."
   },
   "propertyroi": {
     "inputs": {
@@ -1721,7 +1721,7 @@
     "rows": [
       {
         "l": "Exact Age",
-        "v": "31 years, 5 months"
+        "v": "31 years, 6 months"
       }
     ],
     "intro": "A realistic Age Calculator example, filled in below.",

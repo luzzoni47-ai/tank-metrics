@@ -3,11 +3,6 @@
  "pages_with_a_near_duplicate": 0,
  "worst_pairs": [
   {
-   "overlap": 0.066,
-   "a": "/brokerage-agent-commission",
-   "b": "/cpc-to-cpa-converter"
-  },
-  {
    "overlap": 0.065,
    "a": "/month-on-month-year-on-year-growth",
    "b": "/percentage-calculator"
@@ -26,17 +21,14 @@
    "overlap": 0.065,
    "a": "/ltv-cac-ratio",
    "b": "/month-on-month-year-on-year-growth"
+  },
+  {
+   "overlap": 0.065,
+   "a": "/baby-name-number-calculator",
+   "b": "/bmi-calculator"
   }
  ],
  "worst_pages": [
-  {
-   "page": "/brokerage-agent-commission",
-   "closest_overlap": 0.066
-  },
-  {
-   "page": "/cpc-to-cpa-converter",
-   "closest_overlap": 0.066
-  },
   {
    "page": "/month-on-month-year-on-year-growth",
    "closest_overlap": 0.065
@@ -48,7 +40,15 @@
   {
    "page": "/arpu-mrr-and-arr",
    "closest_overlap": 0.065
+  },
+  {
+   "page": "/average-order-value-aov",
+   "closest_overlap": 0.065
+  },
+  {
+   "page": "/ltv-cac-ratio",
+   "closest_overlap": 0.065
   }
  ],
- "median_overlap": 0.058
+ "median_overlap": 0.057
 }

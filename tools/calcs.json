@@ -1496,7 +1496,8 @@
           "u": "%"
         }
       ],
-      "compute": "function(e){var t=val(e,\"cpc\"),a=val(e,\"rate\");return{rows:[{l:\"CPA\",v:a?inr2(t/(a/100)):\"—\"}]}}"
+      "compute": "function(e){var t=val(e,\"cpc\"),a=val(e,\"rate\");return{rows:[{l:\"CPA\",v:a?inr2(t/(a/100)):\"—\"}]}}",
+      "seo_desc": "Convert CPC to CPA: enter your cost per click and conversion rate to see what a customer really costs, and the highest bid that your target CPA allows."
     },
     {
       "id": "breakevenad",

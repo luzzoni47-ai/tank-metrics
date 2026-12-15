@@ -113,6 +113,12 @@ OVERRIDES: dict[str, dict[str, str]] = {
     # 75%, so the examples have to agree with it.
     "churn": {"lost": "6", "start": "120"},
     "utilization": {"billable": "480", "available": "640"},
+    # The generic rules gave brokerage an 18% commission on ₹4.5 lakh (₹81,000 -
+    # no agent charges 18%) and gave CPC-to-CPA a ₹4.5 lakh click at 18%, which
+    # returns a ₹25 lakh customer. Both pages quoted the copy's own figures, so
+    # the example had to agree: 1% on a ₹50 lakh flat, ₹20 a click at 4%.
+    "brokerage": {"amount": "5000000", "rate": "1"},
+    "cpcpa": {"cpc": "20", "rate": "4"},
 }
 
 
