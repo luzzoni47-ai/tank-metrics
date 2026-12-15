@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T03:32:08Z",
+ "generated": "2026-12-15T01:33:21Z",
  "seed_count": 149,
  "suggestion_count": 1046,
  "keywords": [
@@ -175,7 +175,7 @@
    ]
   },
   {
-   "query": "fd calculator axis bank",
+   "query": "fd calculator icici",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -265,7 +265,7 @@
    ]
   },
   {
-   "query": "fd calculator post office",
+   "query": "fd calculator axis bank",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -400,7 +400,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc bank",
+   "query": "fd calculator post office",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -433,15 +433,6 @@
    "score": 12.88,
    "from": [
     "rental yield"
-   ]
-  },
-  {
-   "query": "roi calculator for personal loan",
-   "demand": 7,
-   "covered": false,
-   "score": 12.88,
-   "from": [
-    "roi calculator"
    ]
   },
   {
@@ -521,7 +512,7 @@
    ]
   },
   {
-   "query": "fd calculator icici",
+   "query": "fd calculator hdfc bank",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -956,7 +947,7 @@
    ]
   },
   {
-   "query": "compound interest formula",
+   "query": "compound interest calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1128,7 +1119,7 @@
    ]
   },
   {
-   "query": "gross margin formula",
+   "query": "gross margin",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1408,6 +1399,15 @@
    ]
   },
   {
+   "query": "rental yield",
+   "demand": 13,
+   "covered": true,
+   "score": 8.97,
+   "from": [
+    "rental yield"
+   ]
+  },
+  {
    "query": "return on investment roi",
    "demand": 13,
    "covered": true,
@@ -1453,7 +1453,7 @@
    ]
   },
   {
-   "query": "run rate",
+   "query": "run rate calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1687,7 +1687,7 @@
    ]
   },
   {
-   "query": "compound interest calculator",
+   "query": "compound interest formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1849,7 +1849,7 @@
    ]
   },
   {
-   "query": "gross margin",
+   "query": "gross margin formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2047,7 +2047,7 @@
    ]
   },
   {
-   "query": "rental yield",
+   "query": "rental yield formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2119,7 +2119,7 @@
    ]
   },
   {
-   "query": "run rate calculator",
+   "query": "run rate",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2237,7 +2237,7 @@
    ]
   },
   {
-   "query": "age calculator online",
+   "query": "age calculator by year",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2480,7 +2480,7 @@
    ]
   },
   {
-   "query": "gratuity calculator for private employees",
+   "query": "gratuity calculator formula",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2567,15 +2567,6 @@
    "score": 7.59,
    "from": [
     "loan emi calculator"
-   ]
-  },
-  {
-   "query": "love calculator name test",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "love calculator"
    ]
   },
   {
@@ -2747,15 +2738,6 @@
    "score": 7.59,
    "from": [
     "rental yield calculator"
-   ]
-  },
-  {
-   "query": "rental yield formula",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "rental yield"
    ]
   },
   {
@@ -3075,15 +3057,6 @@
    ]
   },
   {
-   "query": "age calculator by year",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "age calculator"
-   ]
-  },
-  {
    "query": "bid ask calculator",
    "demand": 10,
    "covered": true,
@@ -3302,7 +3275,7 @@
    ]
   },
   {
-   "query": "gratuity calculator formula",
+   "query": "gratuity calculator for private employees",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3383,7 +3356,7 @@
    ]
   },
   {
-   "query": "love calculator by me",
+   "query": "love calculator name test",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3464,7 +3437,7 @@
    ]
   },
   {
-   "query": "percentage calculator money",
+   "query": "percentage calculator online",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3623,6 +3596,33 @@
    "score": 6.9,
    "from": [
     "startup valuation"
+   ]
+  },
+  {
+   "query": "technical co founder equity split",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "co founder equity split"
+   ]
+  },
+  {
+   "query": "wacc calculator nepal",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "wacc calculator"
+   ]
+  },
+  {
+   "query": "working capital loan interest rate",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "working capital loan"
    ]
   }
  ]
