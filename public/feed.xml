@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Tue, 15 Dec 2026 01:36:25 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 03:36:17 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>India&#x27;s Trade Gap Triples: What Importers Pay Now</title>
@@ -14,6 +14,14 @@
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>India&#x27;s November imports hit $113.02 billion while exports rose 10.22% to $79.48 billion. The trade gap tripled in a year. Here is what that costs a shop.</description>
+  </item>
+  <item>
+    <title>Gratuity: The Debt You Build Every Month</title>
+    <link>https://tankmetrics.in/gratuity-explained</link>
+    <guid isPermaLink="true">https://tankmetrics.in/gratuity-explained</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>Gratuity is 4.81% of basic plus DA you owe every employee after five years. See the 15/26 formula, the five-year rule, and what to set aside every month.</description>
   </item>
   <item>
     <title>ZFunds&#x27; ₹50 Crore Round: ₹15 Lakh Per Adviser</title>
@@ -238,14 +246,6 @@
     <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Finnable raised ₹405 crore to lend to borrowers that banks often skip. The round shows where the interest really goes, and what your EMI is paying for.</description>
-  </item>
-  <item>
-    <title>Break-Even ROAS: What Your Ads Must Clear</title>
-    <link>https://tankmetrics.in/break-even-roas-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/break-even-roas-explained</guid>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Break-even ROAS is the return your ads must earn before you keep one rupee. See the per-order maths, with RTO and COD in it, worked out in plain numbers.</description>
   </item>
 </channel>
 </rss>

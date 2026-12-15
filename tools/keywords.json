@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T01:33:21Z",
+ "generated": "2026-12-15T03:32:52Z",
  "seed_count": 149,
  "suggestion_count": 1046,
  "keywords": [
@@ -1552,6 +1552,15 @@
    ]
   },
   {
+   "query": "age calculator online",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "age calculator"
+   ]
+  },
+  {
    "query": "average order value aov formula",
    "demand": 12,
    "covered": true,
@@ -1858,7 +1867,7 @@
    ]
   },
   {
-   "query": "gst calculator india",
+   "query": "gst calculator online",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2507,7 +2516,7 @@
    ]
   },
   {
-   "query": "gst calculator online",
+   "query": "gst calculator india",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -3275,7 +3284,7 @@
    ]
   },
   {
-   "query": "gratuity calculator for private employees",
+   "query": "gratuity calculator online",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3437,7 +3446,7 @@
    ]
   },
   {
-   "query": "percentage calculator online",
+   "query": "percentage calculator money",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3614,15 +3623,6 @@
    "score": 6.9,
    "from": [
     "wacc calculator"
-   ]
-  },
-  {
-   "query": "working capital loan interest rate",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "working capital loan"
    ]
   }
  ]
