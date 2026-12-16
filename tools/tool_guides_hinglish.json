@@ -1094,17 +1094,17 @@
       ]
     },
     "momyoy": {
-      "what": "Month-on-month is mahine ko pichhle mahine se compare karta hai. Year-on-year is mahine ko pichhle saal ke usi mahine se. Lagbhag har Indian business ke liye YoY imaandaar number hai, kyunki Diwali, monsoon aur school calendar demand ko itna hilate hain ki MoM zyada tar festival naapta hai, business nahi. Calculator dono deta hai, aur dono ka gap hi seasonality hai.",
-      "formula": "MoM % = (This Month - Last Month) / Last Month x 100. YoY % = (This Month - Same Month Last Year) / Same Month Last Year x 100.",
+      "what": "Ye calculator har mahine ke end par ek hi sawaal tay karta hai: business actually badha ya calendar ne badhaya? Aap do monthly total dete ho - prev pichhle mahine ka number, curr is mahine ka - aur tool ek Growth percentage deta hai, month-on-month rate. Jawab unit-free hai, isliye revenue, orders, active customers ya GMV sab par same chalta hai, par sirf tab jab dono mahine ek hi cheez count karte hon: net revenue wale mahine ko gross revenue wale mahine se compare karna growth rate nahi, definition badalna hai.\n\nNumber chhota hai, interpretation hi poora kaam hai. Tool 15% ya usse zyada ko green dikhata hai - ye investors ka early-stage convention hai, kisi dukaan, distributor ya service firm ke baare mein kuch nahi kehta. Aur wahi +8% April mein kuch aur October mein kuch aur matlab rakhta hai, kyunki Diwali, monsoon, school year aur shaadi season Indian demand ko zyadatar businesses se zyada hilate hain. Isliye imaandaar monthly read jodi mein hota hai: MoM batata hai is mahine kya hua, year-on-year - wahi hisaab par prev pichhle saal ka same mahina - batata hai woh asli tha ya nahi. Dono ke beech ka gap hi seasonality hai, aur ek baar woh pata chal jaye toh August mein panic aur November mein celebration dono band.",
+      "formula": "Growth % = (curr - prev) / prev x 100. prev ₹4,20,000 aur curr ₹4,80,000 par tool deta hai (4,80,000 - 4,20,000) / 4,20,000 x 100 = +14.3%, jo 15% green line se thoda neeche hai. Target set karne ke liye equation ulta chalao: agle mahine 15% badhna hai toh curr = prev x 1.15 = ₹4,83,000 chahiye. YoY ke liye prev pichhle saal ka same mahina rakho, toh October 2026 October 2025 se compare hota hai aur festive effect cancel ho jaata hai. prev zero chhodne par tool 0% deta hai, infinity nahi - launch mahine ka koi rate nahi hota, isliye series pehle poore mahine se shuru karo.",
       "when": [
-        "Ek mahina kharab lagta hai aur jaanna hai ki seasonality hai ya asli decline.",
-        "Investor ko present karna hai aur festive distortion ke bina growth dikhani hai.",
-        "Agle quarter ka target set kar rahe ho aur seasonal baseline chahiye."
+        "Month-end review, jab revenue figure hil gaya ho aur decide karna ho ki seasonality hai ya asli badlav jis par action lena chahiye.",
+        "Investor update ya board note ke liye growth number chahiye jo 'ye sirf Diwali hai na?' sawaal ke saamne tik jaye, isliye MoM aur YoY saath quote karte ho.",
+        "Agle mahine ka target set kar rahe ho aur percentage nahi, rupee figure chahiye: prev x (1 + target) wahi number deta hai jise team chase kar sakti hai."
       ],
       "mistakes": [
-        "Festive mahine ki MoM growth ko trend bata dena. October hamesha September se upar hota hai.",
-        "31 din ke mahine ko 28 din wale se bina days normalise kiye compare karna.",
-        "Ek saal se chhote business par YoY lagana - compare karne ke liye kuch hai hi nahi."
+        "Tool mein adhura mahina daal dena. curr month-to-date aur prev poora mahina ho toh result woh collapse dikhata hai jo hua hi nahi; mahina poora hone ka wait karo ya same din compare karo.",
+        "31 din ke mahine ko 28 din wale se compare karke difference ko growth keh dena. Pehle normalise karo - mahine ke dinon se divide - jab calendar hi ekmatra badlav ho.",
+        "Festive mahine ki MoM ko trend maan lena. October vs September lagbhag har Indian retail, food aur gifting business ko accha dikhata hai, aur ek saal baad wahi number girawat jaisa lagega jabki woh sirf normal par wapas aana hai."
       ]
     },
     "mrpreverse": {
@@ -1208,17 +1208,17 @@
       ]
     },
     "percent": {
-      "what": "Percentage calculator us sabse aam money sawaal ka jawab deta hai: is number ka X% kitna hai, aur agar result itna hai toh woh kitne percent hai? Har discount, har tax rate, har growth figure aur har margin andar se percentage hi hai, isliye poori site isi tool par khadi hai. Jaal ye hai ki percentages jodte nahi jaise log sochte hain - 20% badhne ke baad 20% gire toh aap wahi nahi rehte, 4% neeche rehte ho.",
-      "formula": "Number ka percentage = Number × Percentage ÷ 100. ₹2,400 par 15% discount ₹360 hai, toh aap ₹2,040 dete ho. Ulta: agar 15% off ke baad ₹2,040 diye, toh original 2,040 ÷ 0.85 = ₹2,400 hai. Aur do numbers ke beech badlav = (New − Old) ÷ Old × 100, isse pata chalta hai ki woh 'bada' rise actually bada hai ya nahi.",
+      "what": "Percentage calculator us money sawaal ka jawab deta hai jo lagbhag har doosre sawaal ke neeche baitha hai: ye rate mujhe rupees mein kitna padta hai? pct woh rate hai jo aapko bataya gaya - discount, GST slab, commission, brokerage, interest - aur num woh amount jis par lagta hai, isliye doosra field rupees mein hai, khali number nahi. Tool dono ko multiply karke Result amount deta hai, wahi version jo aap bill, invoice ya marketplace payout se mila sakte ho.\n\nKaam ka aadha hissa jo log chuk jaate hain woh ulta hai: final figure aur rate pata hai, aur base chahiye jis par hisaab hua tha. Ghatane ki jagah divide karna hi poora trick hai, aur GST-inclusive price, post-TDS salary ya post-commission payout wahin galat hota hai. Percentages jodte bhi nahi hain jaise intuition sochti hai, kyunki base hilta rehta hai: 20% upar aur phir 20% neeche aapko shuru se 4% neeche chhodta hai, aur naye base par naapa gaya rate purane base wale rate ke barabar nahi hota. Ye do baatein pakad lo toh hisaab imaandaar rehta hai.",
+      "formula": "Result = num x pct / 100. Toh ₹4,500 ka 18% = 4,500 x 18 / 100 = ₹810, yahi us invoice ki GST line hai. Ulta divide karke: agar ₹810 18% tax hai, toh base jis par lagaya gaya woh 810 / 0.18 = ₹4,500. Inclusive total se GST nikalne ke liye 1 + rate se divide karo - ₹5,900 ki 18% inclusive bill ka base 5,900 / 1.18 = ₹5,000 aur tax ₹900. Do amounts ke beech badlav = (New - Old) / Old x 100, aur price par discount = num x (1 - pct / 100).",
       "when": [
-        "Bill par discount ya tax check kar rahe ho.",
-        "Jaanna hai koi number kitne percent badha ya ghata.",
-        "Margin ya kisi total ka hissa nikaal rahe ho."
+        "Bill pay karne se pehle check kar rahe ho - tagged price par discount, GST line, service charge, ya platform ne kitna commission rakha.",
+        "Koi rate abstract mein bataya gaya hai - 1.5% per month, 0.4% brokerage, 22% marketplace fee - aur haan bolne se pehle rupee figure chahiye.",
+        "Final number se peeche jaana hai: TDS ke baad salary, GST se pehle price, platform ke cut se pehle sale value."
       ],
       "mistakes": [
-        "Percentages ko simple numbers ki tarah jodna-ghatana. Ye compound hote hain, aur order maayne rakhta hai.",
-        "Naye number se rise nikaalna purane se nahi. Base badalne se jawab badal jaata hai.",
-        "Percentage points aur per cent ko same samajh lena. 4% se 6% jaana 2 percentage point ka rise hai par 50% ka increase."
+        "Final amount se percentage ghatakar reverse karna. ₹5,900 se 18% ghatane par ₹4,838 aata hai, par pre-GST base ₹5,000 hai - tax chhote base par laga tha, isliye usse divide karna hota hai, ghatana nahi.",
+        "Percentages ko simple numbers ki tarah jodna. Do successive 10% rise 21% bante hain, 20% nahi, aur 10% upar phir 10% neeche aapko shuru ke 99% par chhodta hai.",
+        "Badlav naye number se naapna. ₹4,500 se ₹5,400 = +20%, par wahi jodi ulti padho toh -16.7%; galat base chunne se asli gain fake loss ban jaata hai."
       ]
     },
     "pitchscore": {

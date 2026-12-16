@@ -1187,17 +1187,17 @@
       ]
     },
     "momyoy": {
-      "what": "Month-on-month compares this month with last month. Year-on-year compares this month with the same month a year ago. For almost every Indian business the YoY number is the honest one, because Diwali, the monsoon and the school calendar move demand so much that a MoM comparison mostly measures the festival, not the business. The calculator gives both, and the gap between them is the seasonality.",
-      "formula": "MoM % = (This Month - Last Month) / Last Month x 100. YoY % = (This Month - Same Month Last Year) / Same Month Last Year x 100.",
+      "what": "This calculator settles one question at the end of every month: did the business actually grow, or did the calendar do the growing? You give it two monthly totals - prev is last month's number, curr is this month's - and it returns a single Growth percentage, the month-on-month rate. Because the answer is unit-free it works the same for revenue, orders, active customers or GMV, but only if both months count the same thing: a month of net revenue compared with a month of gross revenue is not a growth rate, it is a definition change wearing one.\n\nThe number is small and the interpretation is the whole job. The tool paints anything at or above 15% green, which is the convention investors use for early-stage companies and says nothing about a shop, a distributor or a service firm. And the same +8% means opposite things in April and in October, because Diwali, the monsoon, the school year and the wedding season move Indian demand more than most businesses move themselves. That is why the honest monthly read is the pair: MoM tells you what happened this month, year-on-year - the same arithmetic with prev set to the same month last year - tells you whether it was real. The gap between the two numbers is the seasonality, and once you know it you can stop panicking in August and stop celebrating in November.",
+      "formula": "Growth % = (curr - prev) / prev x 100. With prev ₹4,20,000 and curr ₹4,80,000 the tool returns (4,80,000 - 4,20,000) / 4,20,000 x 100 = +14.3%, which sits just under the 15% green threshold. Run the same equation backwards to set a target: to grow 15% next month you need curr = prev x 1.15 = ₹4,83,000. For YoY, keep prev as the same month last year, so October 2026 is measured against October 2025 and the festive effect cancels out. If prev is left at zero the tool returns 0%, not infinity - a launch month has no rate to report, so start the series at the first full month.",
       "when": [
-        "A month looks bad and you want to know whether it is seasonality or a real decline.",
-        "You are presenting to an investor and need to show growth without the festive distortion.",
-        "You are setting next quarter's target and want a seasonal baseline to build on."
+        "Month-end review, when the revenue figure has moved and you need to decide whether that is seasonality or a real change worth acting on.",
+        "An investor update or a board note needs a growth number that survives the question 'is that just Diwali?', so you quote MoM and YoY side by side.",
+        "You are setting next month's target and want the rupee figure to aim at, not a percentage: prev x (1 + target) gives the number the team can actually chase."
       ],
       "mistakes": [
-        "Reporting MoM growth in a festive month as if it were a trend. October always beats September.",
-        "Comparing a 31-day month with a 28-day month without normalising for days.",
-        "Using YoY on a business that is less than a year old - there is nothing to compare against yet."
+        "Feeding the tool a part-month. If curr is month-to-date and prev is a full month, the result reads as a collapse that never happened; wait for the month to close or compare like-for-like days.",
+        "Comparing a 31-day month with a 28-day month and calling the difference growth. Normalise first - divide by days in the month - when the calendar is the only thing that changed.",
+        "Treating MoM in a festive month as a trend. October over September flatters almost every Indian retail, food and gifting business, and the same number a year later will look like a fall when it is only a return to normal."
       ]
     },
     "mrpreverse": {
@@ -1341,17 +1341,17 @@
       ]
     },
     "percent": {
-      "what": "A percentage calculator answers the single most common money question: what is X% of this number, and if the result is this, what percentage is that? Every discount, every tax rate, every growth figure and every margin is a percentage underneath, so this is the tool the rest of the site is built on. The trap is that percentages do not add up the way people expect - a 20% rise followed by a 20% fall does not leave you where you started, it leaves you 4% down.",
-      "formula": "Percentage of a number = Number × Percentage ÷ 100. A 15% discount on ₹2,400 is ₹360 off, so you pay ₹2,040. Reverse it: if ₹2,040 is what you paid after 15% off, the original is 2,040 ÷ 0.85 = ₹2,400. And the change between two numbers is (New − Old) ÷ Old × 100, which is how you check whether that 'huge' rise is actually big.",
+      "what": "The percentage calculator answers the money question that sits underneath almost every other one: what does this rate actually cost me in rupees? pct is the rate you were quoted - a discount, a GST slab, a commission, a brokerage, an interest rate - and num is the amount it applies to, which is why the second field is in rupees and not a bare number. The tool multiplies the two and returns the Result as an amount, which is the version you can check against a bill, an invoice or a marketplace payout.\n\nThe half of the job that catches people is the reverse: you know the final figure and the rate and you need the base it was worked out on. Dividing instead of subtracting is the whole trick, and it is where a GST-inclusive price, a post-TDS salary or a post-commission payout goes wrong. Percentages also refuse to add up the way the intuition expects, because they are applied to a base that moves: a 20% rise followed by a 20% fall leaves you 4% below where you began, and a rate measured on the new base is not the same rate measured on the old one. Hold those two ideas and the arithmetic stays honest.",
+      "formula": "Result = num x pct / 100. So 18% of ₹4,500 is 4,500 x 18 / 100 = ₹810, which is the GST line on that invoice. Reverse it by dividing: if ₹810 is the 18% tax, the base it was charged on is 810 / 0.18 = ₹4,500. To strip GST out of an inclusive total, divide by 1 + the rate - a ₹5,900 inclusive bill at 18% has a base of 5,900 / 1.18 = ₹5,000 and tax of ₹900. The change between two amounts is (New - Old) / Old x 100, and a discount off a price is num x (1 - pct / 100).",
       "when": [
-        "You are checking a discount or a tax amount on a bill.",
-        "You want to know by what percentage a number went up or down.",
-        "You are working out a margin or a share of a total."
+        "You are checking a bill before paying it - the discount on a tagged price, the GST line, the service charge, the commission a platform kept.",
+        "A rate has been quoted to you in the abstract - 1.5% a month, 0.4% brokerage, 22% marketplace fee - and you want the rupee figure before you agree to it.",
+        "You are working backwards from a final number: the salary after TDS, the price before GST, the sale value before the platform's cut."
       ],
       "mistakes": [
-        "Adding and subtracting percentages as if they were plain numbers. They compound, and the order matters.",
-        "Calculating a rise from the new number instead of the old one. The base changes the answer.",
-        "Treating percentage points and per cent as the same thing. Going from 4% to 6% is a 2 percentage point rise but a 50% increase."
+        "Reversing a percentage by subtracting it from the final amount. Taking 18% off ₹5,900 gives ₹4,838, but the pre-GST base is ₹5,000 - the tax was charged on the smaller base, so it has to be divided out, not deducted.",
+        "Adding percentages as if they were plain numbers. Two successive 10% rises compound to 21%, not 20%, and a 10% rise followed by a 10% fall lands at 99% of where you started.",
+        "Measuring a change from the new number. ₹4,500 rising to ₹5,400 is +20%, but the same pair read backwards is -16.7%; picking the wrong base turns a real gain into a fake loss."
       ]
     },
     "pitchscore": {
