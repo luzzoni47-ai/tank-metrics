@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-debt-equity-deal-pricing": [
+        ("/debt-equity-deal", "Debt + Equity Deal",
+         "split one mixed cheque into its debt and equity halves and see the stake the equity half buys"),
+        ("/pre-money-and-post-money-valuation", "Pre-Money & Post-Money Valuation",
+         "work out the post-money the equity half is priced against before you accept a percentage"),
+    ],
     "blog-gratuity-explained": [
         ("/gratuity-calculator", "Gratuity Calculator",
          "put an employee's basic plus DA and completed years in to get the 15/26 amount this post explains"),

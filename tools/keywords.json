@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:32:19Z",
+ "generated": "2026-12-16T03:32:11Z",
  "seed_count": 149,
  "suggestion_count": 1046,
  "keywords": [
@@ -202,6 +202,15 @@
    ]
   },
   {
+   "query": "msme loan kya hota hai",
+   "demand": 9,
+   "covered": false,
+   "score": 16.56,
+   "from": [
+    "msme loan"
+   ]
+  },
+  {
    "query": "property valuation report",
    "demand": 9,
    "covered": false,
@@ -280,15 +289,6 @@
    "score": 14.72,
    "from": [
     "income tax calculator"
-   ]
-  },
-  {
-   "query": "msme loan kya hota hai",
-   "demand": 8,
-   "covered": false,
-   "score": 14.72,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -577,6 +577,15 @@
    ]
   },
   {
+   "query": "msme loan for women",
+   "demand": 6,
+   "covered": false,
+   "score": 11.04,
+   "from": [
+    "msme loan"
+   ]
+  },
+  {
    "query": "property valuation bangalore",
    "demand": 6,
    "covered": false,
@@ -773,15 +782,6 @@
    "score": 9.2,
    "from": [
     "gross margin"
-   ]
-  },
-  {
-   "query": "msme loan for women",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -2047,6 +2047,15 @@
    ]
   },
   {
+   "query": "rental yield formula",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "rental yield"
+   ]
+  },
+  {
    "query": "return on capital employed formula",
    "demand": 12,
    "covered": true,
@@ -2471,7 +2480,7 @@
    ]
   },
   {
-   "query": "gratuity calculator for private employees",
+   "query": "gratuity calculator online",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2729,15 +2738,6 @@
    "score": 7.59,
    "from": [
     "rental yield calculator"
-   ]
-  },
-  {
-   "query": "rental yield formula",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "rental yield"
    ]
   },
   {
@@ -3057,7 +3057,7 @@
    ]
   },
   {
-   "query": "age calculator app",
+   "query": "age calculator by year",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3410,7 +3410,7 @@
    ]
   },
   {
-   "query": "msme loan scheme",
+   "query": "msme loan eligibility",
    "demand": 10,
    "covered": true,
    "score": 6.9,

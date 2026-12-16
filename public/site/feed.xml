@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Wed, 16 Dec 2026 01:34:55 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 03:35:23 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>MSME Payment Forums Change: What a Late Bill Costs</title>
@@ -14,6 +14,14 @@
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>From 15 December, every state MSME payment forum must have three to five members, including a lawyer. Here is what a late invoice is worth at 18.75% a year.</description>
+  </item>
+  <item>
+    <title>Debt Plus Equity in One Deal: How to Price</title>
+    <link>https://tankmetrics.in/debt-equity-deal-pricing</link>
+    <guid isPermaLink="true">https://tankmetrics.in/debt-equity-deal-pricing</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>A mixed funding deal puts a loan and equity in one cheque. How the equity part gets priced, what the debt really costs in cash, and when to refuse the deal.</description>
   </item>
   <item>
     <title>India&#x27;s Trade Gap Triples: What Importers Pay Now</title>
@@ -238,14 +246,6 @@
     <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>From 1 December 2026, a compliant taxpayer&#x27;s GST cancellation is processed by the portal itself, with no officer order and no monthly turnover limit at all.</description>
-  </item>
-  <item>
-    <title>Low-Investment Business Ideas in India</title>
-    <link>https://tankmetrics.in/low-investment-business-ideas-india</link>
-    <guid isPermaLink="true">https://tankmetrics.in/low-investment-business-ideas-india</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Three low-investment business ideas for India — tiffin, reselling, repairs — with the unit maths that decides each one: cost, profit per sale, break-even.</description>
   </item>
 </channel>
 </rss>
