@@ -2,6 +2,69 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "msme-payment-forums-new-rules-what-a-late-bill-costs",
+   "title": "MSME Payment Forums Change: What a Late Bill Costs",
+   "dek": "From 15 December, every state MSME payment forum must have three to five members, including a lawyer. Here is what a late invoice is worth at 18.75% a year.",
+   "category": "Small Business",
+   "date": "2026-12-16",
+   "date_display": "December 16, 2026",
+   "source_name": "TaxGuru",
+   "source_url": "https://taxguru.in/corporate-law/msme-amendment-act-2026-sections-effective-15-october-15-december.html",
+   "cta": {
+    "text": "Delayed-payment interest on an MSME invoice is compounded every month, not once a year, so a small rate builds faster than it looks. Put your own amount, rate and months in and see what the wait is actually costing you.",
+    "href": "/compound-interest",
+    "label": "Open the Compound Interest Calculator"
+   },
+   "related": [
+    {
+     "slug": "working-capital-explained",
+     "title": "How Much Working Capital Your Shop Needs"
+    },
+    {
+     "slug": "why-profitable-shop-runs-out-of-cash",
+     "title": "Why a Profitable Shop Still Runs Out of Cash"
+    }
+   ],
+   "body_en": [
+    "<p>From 15 December 2026, the state forum that a small supplier uses to chase an unpaid buyer has to be built to a new rule. Every Micro and Small Enterprises Facilitation Council must now have three to five members: a chairperson who is at least of Joint Director rank, one or more representatives of micro or small enterprise associations, and at least one member from the field of law.</p>",
+    "<p>The change comes from Section 12 of the MSMED (Amendment) Act, 2026, which replaces Section 21 of the 2006 Act. The government brought most of the amendment into force on 15 October 2026 and held this one section back until 15 December, so a supplier who filed a reference in October was still dealing with the old composition.</p>",
+    "<h2>Why this forum matters more than the rule looks</h2>",
+    "<p>The Facilitation Council is the forum a supplier turns to when a buyer simply does not pay. A reference is filed under Section 18 of the MSMED Act, the Council tries conciliation first, and if that fails the dispute goes to arbitration. An award that the buyer does not challenge can then be recovered like arrears of land revenue, through the Collector of the district where the buyer's property sits. For a shop with one large customer, this is usually the only realistic way to collect without a full civil suit.</p>",
+    "<p>So the composition rule is not cosmetic. A legal member and an industry representative sit in the room where the settlement is negotiated. What the rule does not change is the clock, and the clock is where the money is.</p>",
+    "<h2>The 45-day rule has not moved</h2>",
+    "<p>Section 15 says a buyer must pay on the date written into the agreement, and that written period cannot exceed 45 days from acceptance of the goods or services. With no written agreement, the limit is 15 days. Section 16 then fixes the interest for the delay: three times the bank rate notified by the RBI, compounded with monthly rests.</p>",
+    "<p>The Bank Rate rose to 6.25% on 4 December 2026, when the RBI lifted the repo rate by 50 basis points to 6%. Three times 6.25% is 18.75% a year, which is 1.5625% a month on the unpaid amount.</p>",
+    "<h2>The maths on a ₹1,00,000 invoice</h2>",
+    "<p>Take a supplier who ships ₹1,00,000 of goods on a 45-day credit term and is paid three months late. At 1.5625% a month, ₹1,00,000 becomes about ₹1,04,800 in three months, so the interest alone is roughly ₹4,800. On a ₹10,00,000 order the same three-month delay adds about ₹48,000, and every extra month adds interest on the interest as well.</p>",
+    "<p>Put another way, the unpaid bill earns the supplier about ₹50 a day for every ₹1,00,000 stuck with the buyer. A bank cash credit line at 10% would cost ₹2,500 on the same amount for the same three months, so the statutory interest is nearly twice the cost of borrowing the money yourself. And under Section 43B(h) of the Income-tax Act, the buyer cannot claim the purchase as an expense until it is actually paid, while the interest it owes is not deductible at all.</p>",
+    "<h2>What did not change on 15 December</h2>",
+    "<p>The faster dispute machinery is still not in force. Sections 8 to 10 of the Amendment Act, which would set a 90-day mediation window, a 30-day trigger for arbitration and a 90-day deadline for the award, have no commencement date under the October notification. A supplier filing today should expect the old pace, not the promised one.</p>",
+    "<p>What did start on 15 October 2026 is the rest of the package: states may set up more Councils than before, covered public sector buyers must report MSME invoices settled through TReDS, and penalties apply where the disclosure rules are broken.</p>",
+    "<h2>What it means for your shop</h2>",
+    "<p>Register on Udyam if you have not already, because the delayed-payment protection only covers micro and small enterprises registered there for manufacturing or services. Traders holding NIC codes 45, 46 and 47 are outside these provisions, which is the gap most shop owners discover too late.</p>",
+    "<p>Keep the purchase order, the invoice, the delivery proof and every reminder in one file, because the 45 days are counted from acceptance, not from your reminder. New references are filed through the MSME ODR portal rather than the old Samadhaan route, and you can claim the principal and the interest together. If you are the buyer, treat a 45-day MSME bill as a deadline with a penalty attached, not as cheap credit from a smaller supplier.</p>"
+   ],
+   "body_hinglish": [
+    "<p>15 December 2026 se us state forum ka structure badal gaya hai jahan chhota supplier apne unpaid buyer ke khilaf case le jata hai. Har Micro and Small Enterprises Facilitation Council mein ab teen se paanch members hone chahiye: ek chairperson jo kam se kam Joint Director rank ka ho, micro ya small enterprise associations ke ek ya zyada representative, aur kam se kam ek member law field se.</p>",
+    "<p>Yeh change MSMED (Amendment) Act, 2026 ki Section 12 se aaya hai, jo 2006 Act ki Section 21 ko replace karti hai. Government ne amendment ka zyada hissa 15 October 2026 se lagu kiya tha aur sirf is section ko 15 December tak roka tha, isliye October mein file karne wale supplier ko abhi bhi purani composition hi mil rahi thi.</p>",
+    "<h2>Yeh forum rule se zyada kyun matter karta hai</h2>",
+    "<p>Facilitation Council wahi jagah hai jahan supplier jaata hai jab buyer paisa hi nahi deta. MSMED Act ki Section 18 ke under reference file hota hai, Council pehle conciliation karati hai, aur woh fail hone par mamla arbitration mein jata hai. Jo award buyer challenge nahi karta, woh land revenue arrears ki tarah recover ho sakta hai, us district ke Collector ke through jahan buyer ki property hai. Ek bade customer wale shop ke liye civil suit ke bina paisa wasool karne ka yeh hi practical rasta hai.</p>",
+    "<p>Isliye composition rule dikhne mein chhota hai par matter karta hai. Ek legal member aur ek industry representative us room mein baithte hain jahan settlement hota hai. Jo cheez is rule ne nahi badli woh ghadi hai, aur paisa ghadi mein hi hai.</p>",
+    "<h2>45 din ka rule waisa hi hai</h2>",
+    "<p>Section 15 kehta hai buyer ko agreement ki date par pay karna hai, aur likhit period goods ya services accept hone se 45 din se zyada nahi ho sakta. Likhit agreement na ho to limit 15 din hai. Phir Section 16 delay ka interest fix karta hai: RBI ke bank rate ka teen guna, monthly rests par compound.</p>",
+    "<p>4 December 2026 ko Bank Rate badh kar 6.25% ho gaya, jab RBI ne repo rate 50 basis points badha kar 6% kiya. 6.25% ka teen guna 18.75% saalana hai, yani unpaid amount par 1.5625% har mahine.</p>",
+    "<h2>₹1,00,000 ke invoice par hisaab</h2>",
+    "<p>Maan lijiye supplier ₹1,00,000 ka maal 45 din ke credit term par bhejta hai aur payment teen mahine late hota hai. 1.5625% mahina par ₹1,00,000 teen mahine mein lagbhag ₹1,04,800 ban jata hai, yani interest alone kareeb ₹4,800. ₹10,00,000 ke order par wahi teen mahine lagbhag ₹48,000 jod dete hain, aur har agla mahina interest par bhi interest lagata hai.</p>",
+    "<p>Doosre tarah se dekhein to har ₹1,00,000 ke unpaid bill par supplier ko roz lagbhag ₹50 milta hai. Bank cash credit 10% par usi amount aur usi teen mahine ka ₹2,500 hota hai, yani statutory interest khud paisa udhaar lene ki cost se lagbhag double hai. Aur Income-tax Act ki Section 43B(h) ke tahat buyer purchase ko expense tab tak nahi dikha sakta jab tak payment actual na ho, aur jo interest usne dena hai woh bilkul deductible nahi hai.</p>",
+    "<h2>15 December ko kya nahi badla</h2>",
+    "<p>Tez dispute machinery abhi lagu nahi hui. Amendment Act ki Sections 8 se 10, jo 90 din ki mediation, arbitration ke liye 30 din ka trigger aur award ke liye 90 din ki deadline laati hain, ke liye October notification mein koi commencement date nahi hai. Aaj file karne wale supplier ko purani raftaar hi milegi, promise ki hui nahi.</p>",
+    "<p>15 October 2026 se package ka baaki hissa lagu hua tha: states pehle se zyada Councils bana sakte hain, covered public sector buyers ko TReDS se settle hui MSME invoices report karni hongi, aur disclosure rules todne par penalty lagti hai.</p>",
+    "<h2>Aapki dukaan ke liye iska matlab</h2>",
+    "<p>Agar Udyam par registration nahi hai to karwa lein, kyunki delayed-payment protection sirf wahan registered micro aur small enterprises ko milta hai, woh bhi manufacturing ya services mein. NIC code 45, 46 aur 47 wale traders in provisions se bahar hain, aur yahi gap zyadatar dukaandaar der se samajhte hain.</p>",
+    "<p>Purchase order, invoice, delivery proof aur har reminder ek file mein rakhein, kyunki 45 din acceptance se gine jaate hain, aapke reminder se nahi. Naye reference MSME ODR portal se file hote hain, purane Samadhaan route se nahi, aur principal ke saath interest bhi claim kar sakte hain. Agar aap buyer hain to 45 din wale MSME bill ko penalty wali deadline samjhein, chhote supplier se sasta loan nahi.</p>"
+   ]
+  },
+  {
    "slug": "india-november-trade-gap-triples-what-importers-pay",
    "title": "India's Trade Gap Triples: What Importers Pay Now",
    "dek": "India's November imports hit $113.02 billion while exports rose 10.22% to $79.48 billion. The trade gap tripled in a year. Here is what that costs a shop.",

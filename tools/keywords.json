@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T03:32:52Z",
+ "generated": "2026-12-16T01:32:19Z",
  "seed_count": 149,
  "suggestion_count": 1046,
  "keywords": [
@@ -1552,15 +1552,6 @@
    ]
   },
   {
-   "query": "age calculator online",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "age calculator"
-   ]
-  },
-  {
    "query": "average order value aov formula",
    "demand": 12,
    "covered": true,
@@ -2056,15 +2047,6 @@
    ]
   },
   {
-   "query": "rental yield formula",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "rental yield"
-   ]
-  },
-  {
    "query": "return on capital employed formula",
    "demand": 12,
    "covered": true,
@@ -2246,7 +2228,7 @@
    ]
   },
   {
-   "query": "age calculator by year",
+   "query": "age calculator online",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2489,7 +2471,7 @@
    ]
   },
   {
-   "query": "gratuity calculator formula",
+   "query": "gratuity calculator for private employees",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2642,7 +2624,7 @@
    ]
   },
   {
-   "query": "msme loan scheme",
+   "query": "msme loan apply",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2747,6 +2729,15 @@
    "score": 7.59,
    "from": [
     "rental yield calculator"
+   ]
+  },
+  {
+   "query": "rental yield formula",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "rental yield"
    ]
   },
   {
@@ -3066,6 +3057,15 @@
    ]
   },
   {
+   "query": "age calculator app",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "age calculator"
+   ]
+  },
+  {
    "query": "bid ask calculator",
    "demand": 10,
    "covered": true,
@@ -3284,7 +3284,7 @@
    ]
   },
   {
-   "query": "gratuity calculator online",
+   "query": "gratuity calculator formula",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3410,7 +3410,7 @@
    ]
   },
   {
-   "query": "msme loan apply",
+   "query": "msme loan scheme",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3446,7 +3446,7 @@
    ]
   },
   {
-   "query": "percentage calculator money",
+   "query": "percentage calculator online",
    "demand": 10,
    "covered": true,
    "score": 6.9,

@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Tue, 15 Dec 2026 05:34:57 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 01:34:55 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>MSME Payment Forums Change: What a Late Bill Costs</title>
+    <link>https://tankmetrics.in/news/msme-payment-forums-new-rules-what-a-late-bill-costs</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/msme-payment-forums-new-rules-what-a-late-bill-costs</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Small Business</category>
+    <description>From 15 December, every state MSME payment forum must have three to five members, including a lawyer. Here is what a late invoice is worth at 18.75% a year.</description>
+  </item>
   <item>
     <title>India&#x27;s Trade Gap Triples: What Importers Pay Now</title>
     <link>https://tankmetrics.in/news/india-november-trade-gap-triples-what-importers-pay</link>
@@ -238,14 +246,6 @@
     <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Three low-investment business ideas for India — tiffin, reselling, repairs — with the unit maths that decides each one: cost, profit per sale, break-even.</description>
-  </item>
-  <item>
-    <title>Finnable&#x27;s ₹405 Crore Round: Where Your EMI Actually Goes</title>
-    <link>https://tankmetrics.in/news/finnable-405-crore-round-where-your-emi-goes</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/finnable-405-crore-round-where-your-emi-goes</guid>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>Finnable raised ₹405 crore to lend to borrowers that banks often skip. The round shows where the interest really goes, and what your EMI is paying for.</description>
   </item>
 </channel>
 </rss>
