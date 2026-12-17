@@ -1,5 +1,5 @@
 {
- "version": "81649e552973",
+ "version": "bf2e35b2c0c1",
  "paths": [
   "/",
   "/blog",
@@ -181,6 +181,7 @@
   "/ltv-cac-ratio-explained",
   "/marketplace-fees-explained",
   "/markup-vs-margin-explained",
+  "/moic-vs-irr-explained",
   "/monthly-burn-calculator",
   "/msme-loan-application",
   "/msme-loan-eligibility",

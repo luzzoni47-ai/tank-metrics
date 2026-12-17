@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-moic-vs-irr-explained": [
+        ("/moic-and-irr", "MOIC & IRR",
+         "put your invested and returned amounts in to get the multiple and the yearly rate this post explains"),
+        ("/exit-calculator", "Exit Calculator",
+         "work out what your own stake actually pays on the day the company is sold"),
+    ],
     "blog-debt-equity-deal-pricing": [
         ("/debt-equity-deal", "Debt + Equity Deal",
          "split one mixed cheque into its debt and equity halves and see the stake the equity half buys"),

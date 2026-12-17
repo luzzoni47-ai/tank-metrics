@@ -173,6 +173,7 @@ Every page below is a working calculator with a worked example, a formula and th
 - [LTV:CAC Ratio Explained: The 3:1 Rule](https://tankmetrics.in/ltv-cac-ratio-explained)
 - [Marketplace Fees Explained for Sellers](https://tankmetrics.in/marketplace-fees-explained)
 - [Markup vs Margin: Why ₹8,000 Earns 50%](https://tankmetrics.in/markup-vs-margin-explained)
+- [MOIC vs IRR: What Your Investor Means](https://tankmetrics.in/moic-vs-irr-explained)
 - [Monthly Burn Calculator for Founders](https://tankmetrics.in/monthly-burn-calculator)
 - [How to Apply for an MSME Loan in India](https://tankmetrics.in/msme-loan-application)
 - [MSME Loan Eligibility: What Banks Check](https://tankmetrics.in/msme-loan-eligibility)

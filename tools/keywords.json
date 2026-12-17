@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T01:32:32Z",
+ "generated": "2026-12-17T03:31:52Z",
  "seed_count": 149,
  "suggestion_count": 1046,
  "keywords": [
@@ -193,6 +193,15 @@
    ]
   },
   {
+   "query": "msme loan kya hota hai",
+   "demand": 9,
+   "covered": false,
+   "score": 16.56,
+   "from": [
+    "msme loan"
+   ]
+  },
+  {
    "query": "property valuation report",
    "demand": 9,
    "covered": false,
@@ -280,15 +289,6 @@
    "score": 14.72,
    "from": [
     "landed cost"
-   ]
-  },
-  {
-   "query": "msme loan kya hota hai",
-   "demand": 8,
-   "covered": false,
-   "score": 14.72,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -577,6 +577,15 @@
    ]
   },
   {
+   "query": "msme loan for women",
+   "demand": 6,
+   "covered": false,
+   "score": 11.04,
+   "from": [
+    "msme loan"
+   ]
+  },
+  {
    "query": "property valuation bangalore",
    "demand": 6,
    "covered": false,
@@ -782,15 +791,6 @@
    "score": 9.2,
    "from": [
     "gross margin"
-   ]
-  },
-  {
-   "query": "msme loan for women",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -1597,7 +1597,7 @@
    ]
   },
   {
-   "query": "break even point formula",
+   "query": "break even point meaning",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1858,7 +1858,7 @@
    ]
   },
   {
-   "query": "gst calculator india",
+   "query": "gst calculator online",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1885,7 +1885,7 @@
    ]
   },
   {
-   "query": "inventory turnover ratio formula",
+   "query": "inventory turnover ratio meaning",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2273,7 +2273,7 @@
    ]
   },
   {
-   "query": "break even point meaning",
+   "query": "break even point formula",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2480,7 +2480,7 @@
    ]
   },
   {
-   "query": "gratuity calculator for private employees",
+   "query": "gratuity calculator formula",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2507,7 +2507,7 @@
    ]
   },
   {
-   "query": "gst calculator online",
+   "query": "gst calculator india",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2540,15 +2540,6 @@
    "score": 7.59,
    "from": [
     "implied valuation"
-   ]
-  },
-  {
-   "query": "inventory turnover ratio meaning",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "inventory turnover ratio"
    ]
   },
   {
@@ -2633,7 +2624,7 @@
    ]
   },
   {
-   "query": "msme loan scheme",
+   "query": "msme loan apply",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -3266,7 +3257,7 @@
    ]
   },
   {
-   "query": "epf calculator with current balance",
+   "query": "epf calculator on salary",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3293,7 +3284,7 @@
    ]
   },
   {
-   "query": "gratuity calculator formula",
+   "query": "gratuity calculator online",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3353,6 +3344,15 @@
    "score": 6.9,
    "from": [
     "income tax calculator"
+   ]
+  },
+  {
+   "query": "inventory turnover ratio in days",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "inventory turnover ratio"
    ]
   },
   {
@@ -3419,7 +3419,7 @@
    ]
   },
   {
-   "query": "msme loan apply",
+   "query": "msme loan eligibility",
    "demand": 10,
    "covered": true,
    "score": 6.9,
