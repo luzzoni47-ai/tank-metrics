@@ -2,6 +2,69 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "skillmatics-600-crore-round-2-7-percent-margin",
+   "title": "Skillmatics Raises ₹600 Crore on a 2.7% Margin",
+   "dek": "A Mumbai toy brand raised ₹600 crore while keeping just ₹2.70 of every ₹100 it sells. Here is the arithmetic, and what a thin margin costs a small shop.",
+   "category": "Small Business",
+   "date": "2026-12-17",
+   "date_display": "December 17, 2026",
+   "source_name": "StartupTalky",
+   "source_url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-14-december-2026",
+   "cta": {
+    "text": "Skillmatics keeps about ₹2.70 of every ₹100 it sells. Put your own sales, costs and profit into the calculator and see the net margin your shop actually runs on.",
+    "href": "/net-profit-margin",
+    "label": "Open the Net Profit Margin Calculator"
+   },
+   "related": [
+    {
+     "slug": "gross-vs-net-margin-calculator",
+     "title": "Gross vs Net Margin Calculator India"
+    },
+    {
+     "slug": "markup-vs-margin-explained",
+     "title": "Markup vs Margin Explained"
+    }
+   ],
+   "body_en": [
+    "<p><strong>A Mumbai toy brand just raised ₹600 crore while keeping about ₹2.70 of every ₹100 it sells.</strong> Skillmatics, which makes screen-free learning games, activity kits and craft products for children, raised the round led by Premji Invest, with existing investors Asiana Fund and Sofina also taking part. The deal mixes fresh money coming into the company with a sale of shares by existing shareholders, so not every rupee of the ₹600 crore lands in the business.</p>",
+    "<p>The company was founded in 2016 by Dhvanil Sheth and Devanshi Kejriwal and sells mainly online in the US, India and the UK. In FY26 it reported operating revenue of ₹659 crore and a profit of ₹17.57 crore. Those two numbers together are the real story. A brand big enough to raise ₹600 crore still ends the year with a thin slice of what it sells, and that is the part a shop owner can learn from.</p>",
+    "<h2>₹600 crore next to ₹659 crore of sales</h2>",
+    "<p>Start with the size of the cheque against the size of the business. ₹600 crore is about 91% of one full year of revenue. Put another way, the round is roughly 34 years of the profit the company reported for FY26. That is not a criticism of the deal. Investors are buying what the brand can become, not what it earned last year.</p>",
+    "<p>But it tells you how funding works. The money is a bet on future sales, and it has to be spent on inventory, people, advertising and shelf space before any of it shows up as profit. Nobody writes a cheque like that for the year that has already gone.</p>",
+    "<h2>The ₹2.70 left from every ₹100</h2>",
+    "<p>₹17.57 crore of profit on ₹659 crore of revenue is a net margin of about 2.7%. For every ₹100 a customer spends on the brand's products, about ₹2.70 is left after everything the company pays for: the product itself, packaging, marketplace commission, advertising, salaries and tax.</p>",
+    "<p>Scale that down to a shop. If your shop bills ₹10 lakh in a month and runs at a 2.7% net margin, you keep about ₹27,000. Over a year that is roughly ₹3.2 lakh. Now compare that with what one month of rent, salaries and electricity costs. At this margin the business works hard for a small remainder, and one bad month of stock or one large discount can wipe it out.</p>",
+    "<h2>Why a 2.7% margin is fragile</h2>",
+    "<p>Low margins make small price changes very expensive. Take the same ₹659 crore of sales. Cut prices by 1% and revenue falls by about ₹6.6 crore while most costs stay exactly where they were. Against a profit of ₹17.57 crore, that single percentage point of price takes away roughly 37% of the year's profit. Give a 5% discount and the profit is gone several times over.</p>",
+    "<p>This is why brands that raise large rounds still watch discounting closely, and why marketplace fees matter so much. On a ₹1,000 toy sold through an online marketplace, a 20% commission is ₹200. If the product costs ₹400 to make and ship, the brand is left with ₹400 before advertising, salaries and returns. A few percentage points of commission, or a slightly higher return rate, decides whether that order makes money at all.</p>",
+    "<h2>What the ₹600 crore is actually for</h2>",
+    "<p>Read the round as a plan, not a prize. Fresh capital usually goes into more inventory for the selling season, more advertising to win new customers in the US and UK, and more products. The secondary part, where existing shareholders sell some of their shares, moves money between investors and does not strengthen the company's bank balance at all.</p>",
+    "<p>For a small business the lesson is in that split. Money that comes in as equity is not revenue and it is not profit. It buys time. The test of the next two years is whether ₹659 crore of sales becomes a much larger number at a better margin, or a larger number at the same thin 2.7%.</p>",
+    "<h2>What a shop owner should do this month</h2>",
+    "<p>Work out your own net margin before you decide anything else. Take last month's sales, subtract every cost including rent, salaries, electricity, packaging, commissions, delivery losses and your own drawings, and divide what is left by the sales. If the answer is around 2.7%, you are running at the same margin as a funded toy brand, and you have no room for a casual discount.</p>",
+    "<p>Then test one number. At a 2.7% margin, a 1% price cut costs you about 37% of your profit, so a 1% price rise adds roughly the same in the other direction. Most shop owners never run that sum. The ones who do usually find that a small, careful price change is worth more than a month of extra sales effort.</p>"
+   ],
+   "body_hinglish": [
+    "<p><strong>Mumbai ka ek toy brand ₹600 crore utha kar laaya hai, aur woh apni har ₹100 ki bikri mein sirf ₹2.70 rakhta hai.</strong> Skillmatics screen-free learning games, activity kits aur bachchon ke craft products banata hai. Round Premji Invest ki lead mein aaya, aur purane investors Asiana Fund aur Sofina bhi shamil hue. Deal mein company mein naya paisa aana aur purane shareholders ka apna hissa bechna, dono shamil hain, isliye ₹600 crore ka har rupaya business ke andar nahi jaata.</p>",
+    "<p>Company 2016 mein Dhvanil Sheth aur Devanshi Kejriwal ne shuru ki thi aur zyada bikri US, India aur UK mein online hoti hai. FY26 mein company ne ₹659 crore ki operating revenue aur ₹17.57 crore ka profit report kiya. Yeh do numbers mil kar asli kahani hain. Itna bada brand, jo ₹600 crore utha sakta hai, saal ke end mein apni bikri ka patla sa hissa hi bacha pata hai. Yahi baat dukaan chalane wale ke liye kaam ki hai.</p>",
+    "<h2>₹600 crore, aur saamne ₹659 crore ki sales</h2>",
+    "<p>Pehle cheque ka size business ke size se compare karo. ₹600 crore poori ek saal ki revenue ka lagbhag 91% hai. Doosre tarah se dekho to yeh round FY26 ke profit ke karib 34 saal ke barabar hai. Yeh deal ki aalochana nahi hai. Investor woh khareed rahe hain jo brand ban sakta hai, woh nahi jo usne pichle saal kamaya.</p>",
+    "<p>Lekin isse funding ka tareeqa samajh aata hai. Paisa aage ki bikri par ek bet hai, aur usse inventory, log, advertising aur shelf space par kharch karna padta hai, tab ja kar profit dikhta hai. Guzre hue saal ke liye koi itna bada cheque nahi likhta.</p>",
+    "<h2>Har ₹100 mein se ₹2.70 bachta hai</h2>",
+    "<p>₹659 crore revenue par ₹17.57 crore profit ka matlab hai net margin karib 2.7%. Customer brand ke products par jo ₹100 kharch karta hai, usme se har cheez dene ke baad karib ₹2.70 bachta hai: product, packaging, marketplace commission, advertising, salary aur tax.</p>",
+    "<p>Ise dukaan ke scale par le aao. Agar aapki dukaan mahine mein ₹10 lakh ki bikri karti hai aur net margin 2.7% hai, to aapke paas karib ₹27,000 bachte hain. Saal bhar mein yeh karib ₹3.2 lakh hota hai. Ab isko ek mahine ke rent, salary aur bijli ke kharch se compare karo. Is margin par business bahut mehnat karke thoda sa bachaata hai, aur stock ka ek kharab mahina ya ek bada discount use khatam kar sakta hai.</p>",
+    "<h2>2.7% margin kyun kamzor hota hai</h2>",
+    "<p>Kam margin par price ki chhoti si badlav bahut mehngi padti hai. Wahi ₹659 crore ki sales lo. Price 1% kam karo to revenue karib ₹6.6 crore kam ho jaati hai, jabki zyadatar kharch wahin ke wahin rehte hain. ₹17.57 crore ke profit ke saamne price ka yeh ek percent saal ka karib 37% profit le jaata hai. 5% discount do to profit kai guna zyada gayab ho jaata hai.</p>",
+    "<p>Isi liye bade round uthane wale brands bhi discount par nigaah rakhte hain, aur marketplace fees itni maayne rakhti hain. Online marketplace par ₹1,000 ka toy bika, 20% commission ₹200 hua. Agar product banane aur bhejne mein ₹400 lagte hain, to brand ke paas advertising, salary aur returns se pehle ₹400 bachte hain. Commission ke kuch percent, ya return rate thoda sa zyada, yeh tay karte hain ki order par paisa banta bhi hai ya nahi.</p>",
+    "<h2>₹600 crore asal mein kis kaam ka hai</h2>",
+    "<p>Round ko plan samjho, inaam nahi. Naya capital aam taur par selling season ke liye zyada inventory, US aur UK mein naye customers ke liye zyada advertising, aur naye products par jaata hai. Secondary part, jismein purane shareholders apne kuch shares bechte hain, paisa investors ke beech ghumata hai aur company ke bank balance ko mazboot nahi karta.</p>",
+    "<p>Chhote business ke liye sabak isi split mein hai. Equity ke roop mein aaya paisa revenue nahi hota aur profit nahi hota. Woh waqt kharidta hai. Agle do saal ka test yeh hai ki ₹659 crore ki sales behtar margin par kaafi badi banti hai, ya wahi patle 2.7% par sirf badi banti hai.</p>",
+    "<h2>Dukaan wale ko is mahine kya karna chahiye</h2>",
+    "<p>Kuch bhi tay karne se pehle apna net margin nikaalo. Pichle mahine ki sales lo, usme se har kharch ghatao - rent, salary, bijli, packaging, commission, delivery loss aur apna nikalna bhi - aur jo bache use sales se divide karo. Agar jawab 2.7% ke aas-paas hai, to aap ek funded toy brand jaisi margin par chal rahe hain, aur aapke paas aise hi discount ki jagah nahi hai.</p>",
+    "<p>Phir ek number test karo. 2.7% margin par 1% price kam karne se aapka karib 37% profit jaata hai, to 1% price badhane se utna hi doosri taraf judta hai. Zyadatar dukaan wale yeh hisaab kabhi nahi lagate. Jo lagate hain, unhe aam taur par pata chalta hai ki ek chhota, soch samajh kar kiya price change mahine bhar ki extra sales mehnat se zyada kaam ka hai.</p>"
+   ]
+  },
+  {
    "slug": "msme-payment-forums-new-rules-what-a-late-bill-costs",
    "title": "MSME Payment Forums Change: What a Late Bill Costs",
    "dek": "From 15 December, every state MSME payment forum must have three to five members, including a lawyer. Here is what a late invoice is worth at 18.75% a year.",

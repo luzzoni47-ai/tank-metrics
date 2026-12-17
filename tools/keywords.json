@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T03:32:11Z",
+ "generated": "2026-12-17T01:32:32Z",
  "seed_count": 149,
  "suggestion_count": 1046,
  "keywords": [
@@ -13,7 +13,7 @@
    ]
   },
   {
-   "query": "fd calculator sbi",
+   "query": "fd calculator hdfc",
    "demand": 12,
    "covered": false,
    "score": 22.08,
@@ -40,7 +40,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc",
+   "query": "fd calculator sbi",
    "demand": 11,
    "covered": false,
    "score": 20.24,
@@ -193,24 +193,6 @@
    ]
   },
   {
-   "query": "landed cost meaning in hindi",
-   "demand": 9,
-   "covered": false,
-   "score": 16.56,
-   "from": [
-    "landed cost"
-   ]
-  },
-  {
-   "query": "msme loan kya hota hai",
-   "demand": 9,
-   "covered": false,
-   "score": 16.56,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
    "query": "property valuation report",
    "demand": 9,
    "covered": false,
@@ -289,6 +271,24 @@
    "score": 14.72,
    "from": [
     "income tax calculator"
+   ]
+  },
+  {
+   "query": "landed cost meaning in hindi",
+   "demand": 8,
+   "covered": false,
+   "score": 14.72,
+   "from": [
+    "landed cost"
+   ]
+  },
+  {
+   "query": "msme loan kya hota hai",
+   "demand": 8,
+   "covered": false,
+   "score": 14.72,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -454,7 +454,7 @@
    ]
   },
   {
-   "query": "startup valuation pdf",
+   "query": "startup valuation model",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -577,15 +577,6 @@
    ]
   },
   {
-   "query": "msme loan for women",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
    "query": "property valuation bangalore",
    "demand": 6,
    "covered": false,
@@ -652,7 +643,7 @@
    ]
   },
   {
-   "query": "startup valuation ranking",
+   "query": "startup valuation pdf",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -758,6 +749,15 @@
    ]
   },
   {
+   "query": "customer acquisition cost in hindi",
+   "demand": 5,
+   "covered": false,
+   "score": 9.2,
+   "from": [
+    "customer acquisition cost"
+   ]
+  },
+  {
    "query": "distributor margin calculation excel",
    "demand": 5,
    "covered": false,
@@ -782,6 +782,15 @@
    "score": 9.2,
    "from": [
     "gross margin"
+   ]
+  },
+  {
+   "query": "msme loan for women",
+   "demand": 5,
+   "covered": false,
+   "score": 9.2,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -812,7 +821,7 @@
    ]
   },
   {
-   "query": "startup valuation model",
+   "query": "startup valuation ranking",
    "demand": 5,
    "covered": false,
    "score": 9.2,
@@ -1119,7 +1128,7 @@
    ]
   },
   {
-   "query": "gross margin",
+   "query": "gross margin formula",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1399,15 +1408,6 @@
    ]
   },
   {
-   "query": "rental yield",
-   "demand": 13,
-   "covered": true,
-   "score": 8.97,
-   "from": [
-    "rental yield"
-   ]
-  },
-  {
    "query": "return on investment roi",
    "demand": 13,
    "covered": true,
@@ -1453,7 +1453,7 @@
    ]
   },
   {
-   "query": "run rate calculator",
+   "query": "run rate",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1849,7 +1849,7 @@
    ]
   },
   {
-   "query": "gross margin formula",
+   "query": "gross margin",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1858,7 +1858,7 @@
    ]
   },
   {
-   "query": "gst calculator online",
+   "query": "gst calculator india",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2047,7 +2047,7 @@
    ]
   },
   {
-   "query": "rental yield formula",
+   "query": "rental yield",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2065,7 +2065,7 @@
    ]
   },
   {
-   "query": "return on investment roi formula",
+   "query": "return on investment roi meaning",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2119,7 +2119,7 @@
    ]
   },
   {
-   "query": "run rate",
+   "query": "run rate calculator",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2480,7 +2480,7 @@
    ]
   },
   {
-   "query": "gratuity calculator online",
+   "query": "gratuity calculator for private employees",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2507,7 +2507,7 @@
    ]
   },
   {
-   "query": "gst calculator india",
+   "query": "gst calculator online",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2633,7 +2633,7 @@
    ]
   },
   {
-   "query": "msme loan apply",
+   "query": "msme loan scheme",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2741,7 +2741,16 @@
    ]
   },
   {
-   "query": "return on investment roi meaning",
+   "query": "rental yield formula",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "rental yield"
+   ]
+  },
+  {
+   "query": "return on investment roi formula",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2783,6 +2792,15 @@
    "score": 7.59,
    "from": [
     "roi calculator"
+   ]
+  },
+  {
+   "query": "run rate meaning",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "run rate"
    ]
   },
   {
@@ -2891,15 +2909,6 @@
    "score": 7.36,
    "from": [
     "cagr calculator"
-   ]
-  },
-  {
-   "query": "customer acquisition cost in hindi",
-   "demand": 4,
-   "covered": false,
-   "score": 7.36,
-   "from": [
-    "customer acquisition cost"
    ]
   },
   {
@@ -3057,7 +3066,7 @@
    ]
   },
   {
-   "query": "age calculator by year",
+   "query": "age calculator app",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3257,7 +3266,7 @@
    ]
   },
   {
-   "query": "epf calculator on salary",
+   "query": "epf calculator with current balance",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3410,7 +3419,7 @@
    ]
   },
   {
-   "query": "msme loan eligibility",
+   "query": "msme loan apply",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3446,7 +3455,7 @@
    ]
   },
   {
-   "query": "percentage calculator online",
+   "query": "percentage calculator money",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3491,7 +3500,7 @@
    ]
   },
   {
-   "query": "rental yield calculator bangalore",
+   "query": "rental yield calculator mumbai",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3545,30 +3554,12 @@
    ]
   },
   {
-   "query": "run rate meaning",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "run rate"
-   ]
-  },
-  {
    "query": "salary take home",
    "demand": 10,
    "covered": true,
    "score": 6.9,
    "from": [
     "salary take home"
-   ]
-  },
-  {
-   "query": "savings goal calculator no interest",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "savings goal"
    ]
   },
   {
@@ -3623,6 +3614,15 @@
    "score": 6.9,
    "from": [
     "wacc calculator"
+   ]
+  },
+  {
+   "query": "working capital loan interest rate",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "working capital loan"
    ]
   }
  ]
