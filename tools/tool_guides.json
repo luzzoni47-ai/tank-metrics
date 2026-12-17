@@ -269,31 +269,67 @@
       ]
     },
     "babyname": {
-      "what": "A baby name number calculator turns the letters of a name into a number using the same letter-values used in numerology, and shows what that number is traditionally associated with. Many Indian families look at this when choosing a name, alongside the rashi and the nakshatra. It is a tradition rather than a science, and Tank Metrics presents it that way - useful as one input among several, not as a rule.",
-      "formula": "Each letter is given a value from 1 to 9 in the Chaldean or Pythagorean system, the values are added, and the digits are reduced until a single digit from 1 to 9 remains - unless the total is 11, 22 or 33, which are kept as they are. The name 'Aarav' becomes 1 + 1 + 2 + 1 + 6 = 11, which is one of the master numbers and is not reduced further.",
+      "what": "The baby name number calculator settles one small question inside a much bigger one: of two spellings of a name the family already likes, which one lands on the digit the household's tradition is looking for? Type the name exactly as it will be written and the page returns a single number from 1 to 9. It does not choose the name, rank it against other names, or say anything about the child; it turns letters into arithmetic so two spellings can be compared on the same footing.\n\nThe arithmetic is worth knowing, because it is not the table most numerology sites use. Each letter is replaced by its position in the English alphabet - A is 1, R is 18, V is 22 - the positions are added, and the digits of that total are added again until one digit is left. Aarav gives 1 + 1 + 18 + 1 + 22 = 43, then 4 + 3 = 7. A Chaldean table would give a different figure for the same name, and a Pythagorean table that keeps 11, 22 and 33 as master numbers would stop reducing earlier. This tool always reduces to 1-9, so it is consistent with itself and not necessarily with the pandit's sheet.",
+      "formula": "Name Number = the digits of the letter-position total, added repeatedly until a single digit from 1 to 9 remains. Letters take their alphabet position (A=1, B=2 ... I=9, J=10 ... R=18, S=19 ... Z=26); spaces, hyphens and any other character are dropped, and case is ignored. Aarav: 1 + 1 + 18 + 1 + 22 = 43, and 4 + 3 = 7. Aaravv: 1 + 1 + 18 + 1 + 22 + 22 = 65, then 6 + 5 = 11, then 1 + 1 = 2 - the 11 is reduced too, not kept as a master number.",
       "when": [
-        "You are choosing between two name spellings and want to compare their numbers.",
-        "You are curious what number a name reduces to.",
-        "You want a traditional input alongside the rashi and nakshatra."
+        "Two spellings of the same shortlisted name are on the table and you want each one's digit before the family meeting.",
+        "A relative's numerology table has already given a number and you want to see what the letter-position method says for the same name.",
+        "You are deciding whether the surname belongs in the name that gets counted, and want to see how far the extra letters move the total."
       ],
       "mistakes": [
-        "Treating the number as a hard rule for choosing a name. It is a tradition, not a requirement.",
-        "Getting different answers by spelling the name differently, and not realising the spelling is what changed the number.",
-        "Ignoring the rashi and the family's own preferences because of the number alone."
+        "Expecting 11, 22 or 33 to be preserved. This tool reduces every total to a single digit, so a name that adds to 11 shows 2.",
+        "Comparing its number with a Chaldean calculator's. Chaldean values are not alphabet positions - R is 2 there and 18 here - so the same name gives two different digits.",
+        "Counting a nickname for one spelling and the full name for the other. Every letter typed is added, so Aarav (7) and Aarav Kumar (8) are not a like-for-like comparison."
+      ],
+      "faq": [
+        [
+          "How does this calculator turn a name into a number?",
+          "Each letter is swapped for its position in the alphabet, from A = 1 to Z = 26, the positions are added, and the digits of the total are added again until a single digit remains. Anything that is not a letter is dropped and case is ignored, so 'Aarav' and 'aarav' both return 7."
+        ],
+        [
+          "Why does Aarav come out as 7 when my numerology table says 11?",
+          "Because this tool adds letter positions and always reduces: A + A + R + A + V = 1 + 1 + 18 + 1 + 22 = 43, and 4 + 3 = 7. A table that keeps 11, 22 and 33 as master numbers, or that uses Chaldean letter values, prints a different figure for the same spelling."
+        ],
+        [
+          "Does changing the spelling change the number?",
+          "Yes, and that is what the tool is for. Each added letter contributes its position before the reduction, so Aarav (43, then 7) and Aaravv (65, then 11, then 2) land on different digits."
+        ],
+        [
+          "Should I include the surname?",
+          "Only if the family will use it in the naming. Every letter typed is counted, so Aarav returns 7 and Aarav Kumar returns 8; pick one form and use it for both spellings you compare."
+        ]
       ]
     },
     "bmi": {
-      "what": "A BMI calculator estimates body mass index from height and weight, giving a rough indication of whether an adult is underweight, in the normal range, overweight or obese. It is a screening tool, not a diagnosis: it does not distinguish muscle from fat, and it is not designed for children, pregnant women, or very muscular people. In India the healthy range is adjusted downwards, because the risk of diabetes and heart disease rises at a lower BMI than it does in Western populations.",
-      "formula": "BMI = Weight in kilograms ÷ (Height in metres)². Someone weighing 70 kg at 1.70 m: 70 ÷ (1.70 × 1.70) = 70 ÷ 2.89 = 24.2. The standard WHO ranges are under 18.5 underweight, 18.5 to 24.9 normal, 25 to 29.9 overweight and 30 plus obese. For Indians, health authorities often treat 23 as the upper end of normal, so a BMI of 24.2 is a caution rather than a clean bill of health.",
+      "what": "The BMI calculator answers a narrow question that comes up at every annual check-up: for my height, is this weight inside the band Indian guidance calls safe, and if not, how many kilos away from it am I? It takes weight in kilograms and height in centimetres and returns body mass index with the band it falls into. It is a screening number, not a verdict: it cannot tell muscle from fat, and it is not built for children, pregnant women or people who train heavily.\n\nThe part worth reading twice is the label. The tool prints the World Health Organization bands - under 18.5 underweight, 18.5 to 24.9 healthy, 25 to 29.9 overweight, 30 and above obese - because those are the standard ones. Indian health guidance sets the healthy ceiling lower, at about 23, because diabetes and heart risk climb at a lower BMI in Indian adults. So a 24.2 shows 'Healthy range' here while an Indian physician would treat the same reading as a warning. Take the number from the tool and apply the Indian ceiling yourself.",
+      "formula": "BMI = Weight in kilograms / (Height in metres) squared. The height field takes centimetres, so divide by 100 first: 175 cm becomes 1.75 m and the divisor is 1.75 x 1.75 = 3.0625. At 70 kg that gives 70 / 3.0625 = 22.9. One BMI point at this height is 3.0625 kg, so the Indian ceiling of 23 sits at about 70.4 kg and a reading of 24.2 means roughly 4 kg above it.",
       "when": [
-        "You want a quick general indication of where your weight sits for your height.",
-        "You are tracking a change over time rather than reading a single number.",
-        "You want to know the Indian-adjusted range, which is lower than the WHO one."
+        "You have just weighed yourself and want the number against the Indian ceiling of 23, not the WHO 25 the label uses.",
+        "You are tracking the same arithmetic over months and do not want a new app changing the bands under you.",
+        "You want to know how many kilos separate your current weight from the top of the healthy band at your height."
       ],
       "mistakes": [
-        "Treating BMI as a diagnosis. It is a screening estimate and misses muscle, bone density and body composition.",
-        "Using the WHO range for an Indian adult, where the healthy ceiling is lower.",
-        "Applying it to children or pregnant women, for whom BMI is not the right measure at all."
+        "Reading 'Healthy range' as the Indian cut-off. The label uses WHO's 25; Indian guidance flags 23 and above, so 24.2 is not a clean bill of health.",
+        "Typing height in metres or feet. The field is centimetres - 1.75 in it divides by 0.000306 and returns a meaningless figure; enter 175.",
+        "Using it for a child, a pregnancy or a heavily muscled athlete. There is no age or sex field, so the adult WHO bands are applied unchanged."
+      ],
+      "faq": [
+        [
+          "Which bands do the labels use?",
+          "The WHO bands, from the same arithmetic: under 18.5 Underweight, 18.5 to 24.9 Healthy range, 25 to 29.9 Overweight, 30 and above Obesity. Indian guidance puts the healthy ceiling at about 23, so a 24.2 reads Healthy range here while an Indian doctor would treat it as a caution."
+        ],
+        [
+          "Which unit does the height field take?",
+          "Centimetres. A height of 1.75 metres goes in as 175; typing 1.75 makes the divisor 0.000306 and returns a nonsense BMI."
+        ],
+        [
+          "How many kilos is one BMI point?",
+          "It depends on height. At 175 cm the divisor is 3.0625, so one BMI point is about 3.06 kg. Dropping from 24.2 to 22.9 therefore means losing roughly 4 kg."
+        ],
+        [
+          "Can it be used for a child or during pregnancy?",
+          "No. The tool has no age or sex field and applies the adult WHO bands unchanged, so it is not a valid measure under 18 or in pregnancy."
+        ]
       ]
     },
     "breakeven": {

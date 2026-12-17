@@ -269,31 +269,31 @@
       ]
     },
     "babyname": {
-      "what": "Baby name number calculator naam ke letters ko numerology ke letter-values se ek number mein badalta hai, aur dikhata hai ki woh number parampara mein kisse juda hai. Bahut Indian families naam chunte waqt ise dekhti hain, rashi aur nakshatra ke saath. Yeh parampara hai, science nahi, aur Tank Metrics ise wahi kehta hai - kai inputs mein se ek, rule nahi.",
-      "formula": "Har letter ko Chaldean ya Pythagorean system mein 1 se 9 ka value milta hai, values jodi jaati hain, aur digits ghataakar 1 se 9 ka single digit banaya jaata hai - jab tak total 11, 22 ya 33 na ho, jinhe waise hi rakha jaata hai. 'Aarav' 1 + 1 + 2 + 1 + 6 = 11 banta hai, jo master number hai aur aage nahi ghatta.",
+      "what": "Baby name number calculator ek chhoti si baat tay karta hai bade faisle ke andar: parivaar ko jo naam pasand hai uski do spellings mein se kaunsi unki parampara ke number par aati hai? Naam waise likhein jaise likha jayega, aur page 1 se 9 ka ek number dikhata hai. Yeh naam chunta nahi, doosre naamon se compare nahi karta, bachche ke baare mein kuch kehta nahi - bas letters ko ganit mein badal deta hai taaki dono spellings ek hi tarazu par toli ja sakein.\n\nGanit jaanne layak hai, kyunki yeh zyadatar numerology sites ki table nahi hai. Har letter ko English alphabet mein uski jagah milti hai - A = 1, R = 18, V = 22 - jagah jodi jaati hain, aur total ke digits tab tak jode jaate hain jab tak ek digit na bache. Aarav ka 1 + 1 + 18 + 1 + 22 = 43, phir 4 + 3 = 7. Chaldean table isi naam ka doosra number degi, aur 11, 22, 33 ko master number maanne wali table pehle ruk jayegi. Yeh tool hamesha 1-9 tak ghatata hai, isliye apne aap se consistent hai, pandit ki sheet se zaroori nahi.",
+      "formula": "Name Number = letter-position total ke digits ko baar baar jodkar 1 se 9 ka ek digit. Letter ki alphabet position (A=1 ... I=9, J=10 ... R=18, S=19 ... Z=26); space, hyphen aur baaki characters hata diye jaate hain, case se farq nahi padta. Aarav: 1 + 1 + 18 + 1 + 22 = 43, 4 + 3 = 7. Aaravv: 1 + 1 + 18 + 1 + 22 + 22 = 65, 6 + 5 = 11, 1 + 1 = 2 - yahan 11 bhi ghata, master number nahi bacha.",
       "when": [
-        "Do naam spellings ke beech choose kar rahe ho aur unke numbers compare karne hain.",
-        "Jaanna hai ki koi naam kis number par aata hai.",
-        "Rashi aur nakshatra ke saath ek paramparik input chahiye."
+        "Ek hi shortlisted naam ki do spellings saamne hain aur family meeting se pehle dono ka digit chahiye.",
+        "Rishtedaar ki numerology table ne number bata diya hai aur usi naam par letter-position method kya kehta hai, yeh dekhna hai.",
+        "Surname naam mein count hoga ya nahi yeh tay karna hai, aur dekhna hai ki extra letters total ko kitna hilate hain."
       ],
       "mistakes": [
-        "Number ko naam chunne ka sakht rule maan lena. Yeh parampara hai, requirement nahi.",
-        "Naam ki spelling badalne se alag jawab aata hai, aur ye na samajhna ki spelling ne number badla.",
-        "Sirf number ki wajah se rashi aur parivaar ki apni pasand ignore kar dena."
+        "11, 22 ya 33 bachne ki umeed rakhna. Yeh tool har total ko ek digit tak ghatata hai, isliye 11 wala naam 2 dikhata hai.",
+        "Iske number ko Chaldean calculator se milana. Chaldean values alphabet position nahi hain - R wahan 2 hai aur yahan 18 - isliye ek hi naam do alag digit deta hai.",
+        "Ek spelling ke liye nickname aur doosri ke liye poora naam ginna. Jo bhi type hua woh judta hai, isliye Aarav (7) aur Aarav Kumar (8) barabar comparison nahi hain."
       ]
     },
     "bmi": {
-      "what": "BMI calculator height aur weight se body mass index estimate karta hai, jo rough idea deta hai ki adult underweight, normal range, overweight ya obese hai. Yeh screening tool hai, diagnosis nahi: ye muscle aur fat mein farq nahi karta, aur bachchon, pregnant mahilaon ya bahut muscular logon ke liye banaya hi nahi gaya. India mein healthy range neeche hai, kyunki diabetes aur heart disease ka risk yahan Western populations se kam BMI par badhta hai.",
-      "formula": "BMI = Weight kilogram mein ÷ (Height metres mein)². 70 kg aur 1.70 m: 70 ÷ (1.70 × 1.70) = 70 ÷ 2.89 = 24.2. WHO ranges: 18.5 se kam underweight, 18.5 se 24.9 normal, 25 se 29.9 overweight aur 30 se upar obese. Indians ke liye health authorities aksar 23 ko normal ki upper limit maante hain, isliye 24.2 BMI saavdhani hai, saaf bill of health nahi.",
+      "what": "BMI calculator ek chhoti si baat ka jawab deta hai jo har saal ke check-up mein aati hai: meri height ke liye yeh weight us band ke andar hai jise Indian guidance safe kehta hai, aur agar nahi to usse kitne kilo door hoon? Yeh weight kilogram mein aur height centimetre mein leta hai aur body mass index ke saath uska band deta hai. Yeh screening number hai, faisla nahi: muscle aur fat mein farq nahi kar sakta, aur bachchon, pregnant mahilaon ya bahut training karne walon ke liye bana nahi hai.\n\nDo baar padhne layak hissa label hai. Tool WHO ke bands dikhata hai - 18.5 se kam underweight, 18.5 se 24.9 healthy, 25 se 29.9 overweight, 30 aur upar obese - kyunki wahi standard hain. Indian guidance healthy ceiling lagbhag 23 rakhti hai, kyunki Indian adults mein diabetes aur heart ka risk kam BMI par badhta hai. Isliye 24.2 yahan 'Healthy range' dikhata hai, jabki Indian doctor usi reading ko chetavni kahenge. Number tool se lein, Indian ceiling khud lagayein.",
+      "formula": "BMI = Weight kilogram mein / (Height metres mein) squared. Height field centimetre leta hai, isliye pehle 100 se divide karein: 175 cm ka 1.75 m, divisor 1.75 x 1.75 = 3.0625. 70 kg par 70 / 3.0625 = 22.9. Is height par ek BMI point 3.0625 kg hai, isliye Indian ceiling 23 lagbhag 70.4 kg par hai aur 24.2 ka matlab usse kareeb 4 kg upar.",
       "when": [
-        "Quick general idea chahiye ki aapka weight aapki height ke liye kahaan hai.",
-        "Ek number ki jagah waqt ke saath badlav track kar rahe ho.",
-        "Indian-adjusted range jaanna hai, jo WHO se neeche hai."
+        "Abhi weight naapa hai aur number WHO ke 25 ki jagah Indian ceiling 23 ke saamne dekhna hai.",
+        "Mahino tak wahi ganit track kar rahe hain aur nahi chahte ki naya app bands badal de.",
+        "Jaanna hai ki aapki height par healthy band ke top se aapka weight kitne kilo door hai."
       ],
       "mistakes": [
-        "BMI ko diagnosis maan lena. Yeh screening estimate hai aur muscle, bone density aur body composition miss karta hai.",
-        "Indian adult ke liye WHO range use karna, jahan healthy ceiling neeche hai.",
-        "Ise bachchon ya pregnant mahilaon par lagana, jinke liye BMI sahi measure hi nahi hai."
+        "'Healthy range' ko Indian cut-off samajh lena. Label WHO ka 25 use karta hai; Indian guidance 23 aur upar ko flag karti hai, isliye 24.2 saaf bill of health nahi.",
+        "Height metres ya feet mein type karna. Field centimetre hai - 1.75 daalne par divisor 0.000306 ho jaata hai aur bekaar number aata hai; 175 likhein.",
+        "Bachche, pregnancy ya heavy muscle wale athlete par use karna. Age ya sex ka field nahi hai, isliye adult WHO bands waise hi lag jaate hain."
       ]
     },
     "breakeven": {

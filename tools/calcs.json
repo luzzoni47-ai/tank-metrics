@@ -2215,7 +2215,8 @@
           "type": "text"
         }
       ],
-      "compute": "function(e){for(var t=(e.name||\"\").replace(/[^a-z]/gi,\"\").toLowerCase(),a=0,n=0;n<t.length;n++)a+=t.charCodeAt(n)-96;for(;a>9;)a=String(a).split(\"\").reduce(function(e,t){return e+Number(t)},0);return{rows:[{l:\"Name Number\",v:a||\"—\"}]}}"
+      "compute": "function(e){for(var t=(e.name||\"\").replace(/[^a-z]/gi,\"\").toLowerCase(),a=0,n=0;n<t.length;n++)a+=t.charCodeAt(n)-96;for(;a>9;)a=String(a).split(\"\").reduce(function(e,t){return e+Number(t)},0);return{rows:[{l:\"Name Number\",v:a||\"—\"}]}}",
+      "seo_desc": "A name number from the letters of a baby name: Aarav adds to 43, then 7. Compare two spellings and see why a Chaldean table gives a different final digit."
     },
     {
       "id": "luckynumber",
@@ -2290,7 +2291,8 @@
           "u": "cm"
         }
       ],
-      "compute": "function(e){var t=val(e,\"weight\"),a=val(e,\"height\")/100,n=a?t/(a*a):0;return{rows:[{l:\"BMI\",v:n?num(n,1):\"—\"},{l:\"Category\",v:n<18.5?\"Underweight\":n<25?\"Healthy range\":n<30?\"Overweight\":n?\"Obesity\":\"—\"}]}}"
+      "compute": "function(e){var t=val(e,\"weight\"),a=val(e,\"height\")/100,n=a?t/(a*a):0;return{rows:[{l:\"BMI\",v:n?num(n,1):\"—\"},{l:\"Category\",v:n<18.5?\"Underweight\":n<25?\"Healthy range\":n<30?\"Overweight\":n?\"Obesity\":\"—\"}]}}",
+      "seo_desc": "BMI from height and weight, with the WHO band and where Indian guidance draws the line at 23. 70 kg at 175 cm is 22.9; see what one BMI point weighs in kilos."
     },
     {
       "id": "pitchscore",
