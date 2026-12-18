@@ -227,17 +227,35 @@
       ]
     },
     "aov": {
-      "what": "Average Order Value is the typical amount a customer spends in one order. Divide total revenue by the number of orders in the same period and you have it. ₹1,00,000 across 200 orders is an AOV of ₹500. It looks like a simple average, but it drives two things: how much you can spend to acquire a customer, and how much a small nudge - a bundle, a free-shipping threshold, an upsell - is worth. Raising AOV lifts profit without spending a rupee more on ads, which makes it one of the cheapest levers a D2C brand has.",
-      "formula": "AOV = Total Revenue ÷ Total Orders. Use the same period for both numbers: ₹1,00,000 of revenue from 200 orders is ₹500 per order. Compare it month to month, because a rising AOV means bundles and upsells are working, while a falling one usually means discounts are eating the basket.",
+      "what": "Average Order Value settles the question every D2C or retail operator hits once ad costs bite: what is one order worth, and how much can I pay to get one? You give it Total Revenue and Total Orders for the same period and it returns the single number that sits underneath CAC, ROAS and every free-shipping threshold you have ever argued about. Eight lakh of revenue across 2,000 orders is ₹400 an order, which is what makes a ₹250 acquisition cost affordable and a ₹600 one not, without changing anything else about the business.\n\nIt is one division, and that is the point: AOV is the growth lever that raises profit without buying a single extra customer. A ₹400 basket that becomes ₹480 through a bundle or a free-shipping threshold is a fifth more revenue on the same traffic and the same ad budget. The trap is comparing AOV across months without reading the order count beside it. A falling AOV with a rising order count is usually a healthy wave of first orders, while a rising AOV with a falling order count is usually a discount or a delivery charge that pushed people away.",
+      "formula": "AOV = Total Revenue / Total Orders, both taken from the same period. Eight lakh of revenue across 2,000 orders is ₹400 an order. Use net revenue - after discounts, returns and GST - or the figure will not match the ad spend you are judging it against. To test a lever, re-run with the basket you expect: 2,000 orders at ₹480 is ₹9,60,000, and the extra ₹1,60,000 is what the bundle is worth before you count what running it costs. Compare like periods: a 31-day month against a 30-day one moves the order count on its own.",
       "when": [
-        "You are setting a free-shipping or bundle threshold and want a baseline.",
-        "You are measuring whether an upsell or cross-sell actually moved the basket.",
-        "You are comparing AOV across channels before deciding where to spend."
+        "You are setting a free-shipping or bundle threshold and need to know where the current basket already sits.",
+        "You are fixing a CAC ceiling and need the revenue per order before deciding what a customer can cost.",
+        "A discount or an upsell ran last month and you want to know whether the basket moved or only the volume did."
       ],
       "mistakes": [
-        "Mixing periods - last month's revenue over this month's orders.",
-        "Letting a few very large orders skew the average without checking the median.",
-        "Confusing AOV with LTV; one order is not a customer's whole relationship."
+        "Dividing gross revenue, with GST and customer-paid shipping still in it, which makes a ₹400 basket read as ₹500 exactly when you are using the number to plan ad spend.",
+        "Leaving cancelled and returned orders in Total Orders, so an order that came back still counts and the basket looks smaller than what actually stayed sold.",
+        "Comparing AOV across channels or months without holding the order mix constant - a month weighted with first orders from a discount campaign will always show a lower AOV, and that is not a decline."
+      ],
+      "faq": [
+        [
+          "Should shipping and GST be part of Total Revenue for AOV?",
+          "No. Use the value of goods actually sold, net of GST, discounts and returns. Shipping the customer pays is a pass-through cost, and leaving it in makes a ₹400 basket read as ₹470 on the day you decide how much to spend acquiring one."
+        ],
+        [
+          "Does a higher AOV always mean a better business?",
+          "Not on its own. Read the order count beside it: 1,000 orders at ₹600 is less revenue than 2,000 at ₹400. AOV is a lever on revenue, not a target, and the number that pays the bills is AOV multiplied by orders."
+        ],
+        [
+          "How is AOV different from revenue per customer?",
+          "AOV is per order, so a buyer who orders twice counts twice. Revenue per customer divides by unique buyers, which is why it is always higher; AOV is the one that tells you what a bundle or a free-shipping threshold is actually worth."
+        ],
+        [
+          "Over what period should AOV be measured?",
+          "One calendar month, matched to the ad spend you are judging it against. Weekly AOV swings with paydays and weekends, and a quarter hides the campaign you just ran; if you compare two months, make sure both had the same number of selling days."
+        ]
       ]
     },
     "areabreakdown": {
@@ -1728,17 +1746,35 @@
       ]
     },
     "saas": {
-      "what": "ARPU, MRR and ARR are the three numbers every subscription or app business is judged on. MRR is the recurring revenue you can expect every month, ARR is the same annualised, and ARPU is the average revenue per user. Investors look at these before almost anything else, because recurring revenue is far more valuable than one-off sales - it can be forecast, and it compounds as customers stay.",
-      "formula": "MRR = Total Monthly Revenue from subscriptions. ARR = MRR × 12. ARPU = MRR ÷ Active Users. ₹8,00,000 of monthly subscription revenue is ₹96,00,000 ARR. With 2,000 active users the ARPU is ₹400 a month. Two things move these numbers: new customers raise MRR, and churn lowers it. A business growing MRR while losing 8% of customers a month is filling a leaking bucket.",
+      "what": "This calculator settles the question a subscription business has to answer before it quotes any growth number: what is recurring, and what was a one-off? You enter Total Monthly Revenue - only the money that will come again next month, not setup fees, project work or GST collected - and Active Users, and it splits that into the three figures an investor, a lender or a board will ask for: ARPU, MRR and ARR. Each one answers a different question. MRR says how big the business is this month. ARR says what a year looks like if nothing changes. ARPU says whether each user is worth the cost of acquiring and serving them.\n\nIt is the tool for the week before a raise or a monthly review, not for bookkeeping. Indian app and SaaS businesses get caught here constantly: a month that reads nine lakh because it included two lakh of one-time implementation is not a crore-scale ARR, it is the smaller number, and the difference is the valuation multiple a term sheet is built on. Because ARPU divides MRR by active users, the same revenue against a different user count tells you whether growth came from more customers or from existing customers paying more - two very different stories to tell.",
+      "formula": "MRR = Total Monthly Revenue, counting only subscription money that recurs next month. ARR = MRR x 12. ARPU = MRR / Active Users. Enter ₹6,00,000 a month with 1,500 active users: MRR is ₹6,00,000, ARR is ₹72,00,000 and ARPU is ₹400. Keep the revenue and drop the users to 1,000 and ARPU rises to ₹600 while MRR and ARR do not move at all - which is why a pricing change shows up in ARPU and a customer change shows up in MRR. Strip GST, one-time setup fees and refunds out of Total Monthly Revenue before you start, or all three outputs overstate the business by the same proportion.",
       "when": [
-        "You are raising money and need to state MRR and ARR correctly.",
-        "You are comparing two pricing plans and want to see which raises ARPU.",
-        "You are tracking whether growth is real or just offsetting churn."
+        "You are filling in a fundraising deck and need MRR and ARR that will survive diligence, not the best month you ever had.",
+        "You have just changed pricing and want to see the ARPU move separately from the customer count.",
+        "A board or a lender asks whether growth came from new users or from existing users paying more."
       ],
       "mistakes": [
-        "Counting one-off setup fees or annual prepayments as MRR. Only recurring revenue belongs in it.",
-        "Reporting ARR from a single good month instead of the current run rate.",
-        "Watching ARPU without watching churn. Higher ARPU with high churn still shrinks the business."
+        "Counting one-time setup, implementation or hardware fees inside Total Monthly Revenue, which inflates MRR, ARR and ARPU together and makes a project business look like a subscription one.",
+        "Using sign-ups or downloads as Active Users instead of users who paid this month, which halves ARPU and hides whether the paying base is actually growing.",
+        "Quoting ARR from the best month of the year, a festive or renewal month, as though it were the run rate, when ARR is only meaningful if the month you multiplied was typical."
+      ],
+      "faq": [
+        [
+          "Should GST be included in Total Monthly Revenue?",
+          "No. GST is collected for the government, not earned, so including it inflates MRR, ARR and ARPU by the tax rate on every Indian subscription. Enter the amount net of GST, and net of any discount or refund given in the same month."
+        ],
+        [
+          "Is ARR just this month's MRR multiplied by twelve?",
+          "Yes, and that is exactly why it misleads. The multiplication assumes the month repeats for a year. An annual plan paid up front, or a festive spike, is not a run rate - divide annual contracts by twelve first, then multiply."
+        ],
+        [
+          "What counts as an active user here?",
+          "A user who paid in the month you are measuring. Trials, free-tier sign-ups and dormant accounts belong in a separate number, because counting them lowers ARPU and hides whether the paying base is growing."
+        ],
+        [
+          "Why do ARPU, MRR and ARR disagree with my P&L?",
+          "The P&L is accrual accounting over a period and carries one-off revenue; these three carry recurring revenue only. Remove one-time and non-subscription lines from Total Monthly Revenue, and a gap that survives is usually deferred annual revenue recognised monthly in the books."
+        ]
       ]
     },
     "savegoal": {

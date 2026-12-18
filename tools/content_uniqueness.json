@@ -3,11 +3,6 @@
  "pages_with_a_near_duplicate": 0,
  "worst_pairs": [
   {
-   "overlap": 0.064,
-   "a": "/arpu-mrr-and-arr",
-   "b": "/average-order-value-aov"
-  },
-  {
    "overlap": 0.063,
    "a": "/ask-calculator",
    "b": "/exit-calculator"
@@ -16,21 +11,26 @@
    "overlap": 0.063,
    "a": "/royalty-deal",
    "b": "/run-rate"
+  },
+  {
+   "overlap": 0.062,
+   "a": "/cap-table-and-esop-pool",
+   "b": "/days-between-two-dates"
   }
  ],
  "worst_pages": [
   {
-   "page": "/arpu-mrr-and-arr",
-   "closest_overlap": 0.064
-  },
-  {
-   "page": "/average-order-value-aov",
-   "closest_overlap": 0.064
-  },
-  {
    "page": "/ask-calculator",
+   "closest_overlap": 0.063
+  },
+  {
+   "page": "/exit-calculator",
+   "closest_overlap": 0.063
+  },
+  {
+   "page": "/royalty-deal",
    "closest_overlap": 0.063
   }
  ],
- "median_overlap": 0.057
+ "median_overlap": 0.056
 }

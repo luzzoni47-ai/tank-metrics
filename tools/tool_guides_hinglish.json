@@ -227,17 +227,17 @@
       ]
     },
     "aov": {
-      "what": "Average Order Value batati hai ki customer ek order me aam taur pe kitna kharch karta hai. Ek hi period ki total revenue ko orders ki ginti se divide karo. ₹1,00,000 ke 200 orders pe AOV ₹500 hai. Ye simple average lagta hai, par do cheezein chalata hai: customer jeetne pe kitna kharch kar sakte ho, aur ek chhota nudge - bundle, free-shipping threshold, upsell - kitne ka hai. AOV badhaana bina ek rupya extra ads pe kharch kiye profit badhata hai, isliye D2C brand ke liye ye sabse sasta lever hai.",
-      "formula": "AOV = Total Revenue ÷ Total Orders. Dono numbers ek hi period ke lo: ₹1,00,000 revenue 200 orders se matlab ₹500 per order. Mahine-dar-mahine compare karo, kyunki badhta AOV batata hai bundles aur upsells kaam kar rahe hain, aur girta AOV batata hai discounts basket kha rahe hain.",
+      "what": "Average Order Value woh sawaal settle karta hai jo har D2C ya retail operator ke saamne aata hai jab ad ka kharch mehnga lagne lagta hai: ek order kitne ka hai, aur ek order laane ke liye kitna kharch kar sakta hoon? Aap ek hi period ka Total Revenue aur Total Orders daalte ho aur tool woh ek number deta hai jiske neeche CAC, ROAS aur har free-shipping threshold tay hota hai. ₹8 lakh revenue aur 2,000 orders matlab ₹400 per order - isi se pata chalta hai ki ₹250 ka acquisition cost afford ho jaata hai aur ₹600 ka nahi, baaki business me kuch badle bina.\n\nGanit ek hi division hai, aur yahi baat hai: AOV woh growth lever hai jo ek bhi extra customer khareede bina profit badha deta hai. ₹400 ka basket bundle ya free-shipping threshold se ₹480 ho jaaye to wahi traffic aur wahi ad budget par paanchva hissa zyada revenue aata hai. Trap yeh hai ki AOV ko mahine se mahine compare karte waqt order count nahi dekha jaata. AOV gir raha ho aur order count badh raha ho to woh aksar naye customers ki healthy lehar hoti hai, aur AOV badh raha ho par order count gir raha ho to woh aksar discount ya delivery charge hi logon ko door karta hai.",
+      "formula": "AOV = Total Revenue / Total Orders, dono ek hi period ke. ₹8 lakh revenue aur 2,000 orders matlab ₹400 per order. Net revenue lo - discount, return aur GST nikaal kar - warna number us ad kharch se match nahi karega jiske saamne tum use rakh rahe ho. Koi lever test karna ho to naye basket ke saath dobara chalao: 2,000 orders ₹480 par ₹9,60,000 hote hain, aur extra ₹1,60,000 woh hai jo bundle chalane ke kharch se pehle worth hai. Period bhi barabar lo: 31 din ka mahina 30 din ke saamne order count apne aap badal deta hai.",
       "when": [
-        "Free-shipping ya bundle threshold set kar rahe ho aur baseline chahiye.",
-        "Upsell ya cross-sell ne basket hilaya ya nahi, ye naap rahe ho.",
-        "Channels ke AOV compare kar rahe ho, spend decide karne se pehle."
+        "Free-shipping ya bundle threshold tay kar rahe ho aur jaanna hai ki abhi ka basket kahan khada hai.",
+        "CAC ceiling fix kar rahe ho aur customer par kitna kharch kar sakte ho, usse pehle revenue per order chahiye.",
+        "Pichle mahine discount ya upsell chala tha aur dekhna hai ki basket hila ya sirf volume hila."
       ],
       "mistakes": [
-        "Periods mix karna - pichle mahine ki revenue is mahine ke orders pe.",
-        "Kuch bahut bade orders ko average ko skew karne dena, median check kiye bina.",
-        "AOV ko LTV samajh lena; ek order poori rishtedaari nahi hoti."
+        "Gross revenue se divide karna jisme GST aur customer ke diye shipping ka paisa abhi bhi hai, jisse ₹400 ka basket ₹500 dikhta hai - theek us waqt jab number ad kharch plan karne ke liye use ho raha hai.",
+        "Cancel aur return hue orders Total Orders me chhod dena, jisse wapas aaya order bhi ginne me aata hai aur basket us se chhota dikhta hai jo asal me bika.",
+        "Channel ya mahine ke beech AOV compare karte waqt order mix same na rakhna - discount campaign ke naye orders wale mahine me AOV hamesha kam dikhega, aur woh girawat nahi hai."
       ]
     },
     "areabreakdown": {
@@ -1487,17 +1487,17 @@
       ]
     },
     "saas": {
-      "what": "ARPU, MRR aur ARR woh teen numbers hain jin par har subscription ya app business judge hota hai. MRR woh recurring revenue hai jo aap har mahine expect kar sakte ho, ARR wahi saalana bana hua, aur ARPU average revenue per user. Investors inhe lagbhag sabse pehle dekhte hain, kyunki recurring revenue one-off sales se kaafi zyada keemti hoti hai - isse forecast kiya ja sakta hai, aur customers rukne se ye compound hoti hai.",
-      "formula": "MRR = subscriptions se total monthly revenue. ARR = MRR × 12. ARPU = MRR ÷ Active Users. ₹8,00,000 monthly subscription revenue = ₹96,00,000 ARR. 2,000 active users ke saath ARPU ₹400 mahina. Do cheezein inhe hilati hain: naye customers MRR badhate hain, aur churn isse ghatata hai. Jo business MRR badha raha hai par har mahine 8% customers kho raha hai, woh chhedi hui balti bhar raha hai.",
+      "what": "Ye calculator woh sawaal settle karta hai jo har subscription business ko koi bhi growth number batane se pehle dena padta hai: kaunsa paisa recurring hai aur kaunsa ek hi baar ka? Aap Total Monthly Revenue daalte ho - sirf woh paisa jo agle mahine phir aayega, setup fee, project ka kaam ya GST nahi - aur Active Users, aur tool teen number nikaal deta hai: ARPU, MRR aur ARR. Teenon ka sawaal alag hai. MRR batata hai is mahine business kitna bada hai. ARR batata hai saal bhar aisa hi chala to kya hoga. ARPU batata hai ek user ko laane aur serve karne ke kharche ke layak woh kitna deta hai.\n\nYeh tool fundraising ya monthly review se ek hafta pehle kaam aata hai, bookkeeping ke liye nahi. India me sabse aam galti yahi hoti hai: jo mahina nau lakh dikhta hai kyunki usme do lakh one-time implementation ka tha, woh crore-scale ARR nahi hai, woh chhota number hai - aur yahi antar term sheet ke valuation multiple ko badal deta hai. ARPU MRR ko active users se baant kar nikalta hai, isliye wahi revenue kam users par batata hai ki growth naye customers se aayi ya purane customers ne zyada diya - investor ko ye do bilkul alag kahaniyan hain.",
+      "formula": "MRR = Total Monthly Revenue, sirf woh subscription paisa jo agle mahine phir aayega. ARR = MRR x 12. ARPU = MRR / Active Users. ₹6,00,000 mahina aur 1,500 active users daalo: MRR ₹6,00,000, ARR ₹72,00,000 aur ARPU ₹400. Revenue wahi rakho aur users 1,000 kar do to ARPU ₹600 ho jaata hai jabki MRR aur ARR hilte bhi nahi - isliye pricing ka badlav ARPU me dikhta hai aur customer ka badlav MRR me. Shuru karne se pehle GST, one-time setup fee aur refund Total Monthly Revenue se nikaal do, warna teenon output usi hisaab se business ko bada dikhayenge.",
       "when": [
-        "Paisa raise kar rahe ho aur MRR aur ARR sahi batana hai.",
-        "Do pricing plans compare kar rahe ho aur dekhna hai kaunsa ARPU badhata hai.",
-        "Track kar rahe ho ki growth asli hai ya sirf churn bhar rahi hai."
+        "Fundraising deck bhar rahe ho aur aisa MRR aur ARR chahiye jo diligence me tik jaaye, ab tak ka sabse accha mahina nahi.",
+        "Pricing abhi badli hai aur ARPU ka movement customer count se alag dekhna hai.",
+        "Board ya lender pooch raha hai ki growth naye users se aayi hai ya purane users zyada de rahe hain."
       ],
       "mistakes": [
-        "One-off setup fees ya annual prepayments ko MRR ginna. Isme sirf recurring revenue aati hai.",
-        "Ek achhe mahine se ARR batana, current run rate se nahi.",
-        "ARPU dekhna par churn nahi. Zyada ARPU aur zyada churn ke saath business phir bhi sikud jaata hai."
+        "Total Monthly Revenue me one-time setup, implementation ya hardware ka paisa daal dena, jisse MRR, ARR aur ARPU teenon saath inflate ho jaate hain aur project business subscription jaisa dikhne lagta hai.",
+        "Active Users me sign-ups ya downloads ginna, is mahine paisa dene wale users nahi - ARPU aadha ho jaata hai aur ye chhup jaata hai ki paying base badh raha hai ya nahi.",
+        "Saal ke sabse acche mahine, festive ya renewal month, se ARR bata dena jaise woh run rate ho, jabki ARR tabhi matlab rakhta hai jab jis mahine ko 12 se guna kiya woh typical ho."
       ]
     },
     "savegoal": {
