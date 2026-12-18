@@ -158,6 +158,7 @@ Every page below is a working calculator with a worked example, a formula and th
 - [Grocery Store Profit Margin: What You Keep](https://tankmetrics.in/grocery-store-profit-margin)
 - [Gross Margin: What Each Sale Really Keeps](https://tankmetrics.in/gross-margin-explained)
 - [Gross vs Net Margin Calculator India](https://tankmetrics.in/gross-vs-net-margin-calculator)
+- [GST Composition Scheme: 1% Tax, Explained](https://tankmetrics.in/gst-composition-scheme-explained)
 - [Input Tax Credit: Why You Get GST Back](https://tankmetrics.in/gst-input-tax-credit-explained)
 - [Hardware Shop Profit Margin: What You Keep](https://tankmetrics.in/hardware-shop-profit-margin)
 - [How Much Equity to Give for 1 Crore? Calculator](https://tankmetrics.in/how-much-equity-to-give-for-1-crore)

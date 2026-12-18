@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-gst-composition-scheme-explained": [
+        ("/gst-calculator", "GST Calculator",
+         "see the CGST and SGST a normal invoice carries on the same turnover, which is what the flat rate replaces"),
+        ("/mrp-reverse-calculator", "MRP Reverse",
+         "take the GST out of a printed MRP when you pay the tax from your own margin instead of adding it on top"),
+    ],
     "blog-moic-vs-irr-explained": [
         ("/moic-and-irr", "MOIC & IRR",
          "put your invested and returned amounts in to get the multiple and the yearly rate this post explains"),
