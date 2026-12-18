@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Thu, 17 Dec 2026 05:35:01 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 01:35:17 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>India-EU FTA Signed: What the Duty Cuts Are Worth</title>
+    <link>https://tankmetrics.in/news/india-eu-fta-signed-what-the-duty-cuts-are-worth</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/india-eu-fta-signed-what-the-duty-cuts-are-worth</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Small Business</category>
+    <description>India and the EU signed their free trade deal on December 16. Here is the duty on each product line, what a ₹10 lakh shipment saves, and when it starts.</description>
+  </item>
   <item>
     <title>Skillmatics Raises ₹600 Crore on a 2.7% Margin</title>
     <link>https://tankmetrics.in/news/skillmatics-600-crore-round-2-7-percent-margin</link>
@@ -238,14 +246,6 @@
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Average order value is net sales divided by orders. See the formula, a worked example in rupees, and four ways to raise AOV without spending more on ads.</description>
-  </item>
-  <item>
-    <title>Rocket Shuts Down: A 2-Month Runway, In Numbers</title>
-    <link>https://tankmetrics.in/news/rocket-shuts-down-500-mn-round-collapse-runway</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/rocket-shuts-down-500-mn-round-collapse-runway</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Startups</category>
-    <description>Rocket raised $15 Mn, sought $500 Mn, and now closes on December 31 with a couple of months of runway. The ARR gap and the runway sum, in plain numbers.</description>
   </item>
 </channel>
 </rss>

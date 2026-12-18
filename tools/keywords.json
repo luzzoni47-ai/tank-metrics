@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T03:31:52Z",
+ "generated": "2026-12-18T01:32:05Z",
  "seed_count": 149,
- "suggestion_count": 1046,
+ "suggestion_count": 1044,
  "keywords": [
   {
    "query": "debt equity transaction",
@@ -49,16 +49,7 @@
    ]
   },
   {
-   "query": "income tax calculator fy 2025-26",
-   "demand": 11,
-   "covered": false,
-   "score": 20.24,
-   "from": [
-    "income tax calculator"
-   ]
-  },
-  {
-   "query": "cagr calculator excel",
+   "query": "cagr calculator by finology",
    "demand": 10,
    "covered": false,
    "score": 18.4,
@@ -82,6 +73,15 @@
    "score": 18.4,
    "from": [
     "freelancer hourly rate"
+   ]
+  },
+  {
+   "query": "income tax calculator fy 2025-26",
+   "demand": 10,
+   "covered": false,
+   "score": 18.4,
+   "from": [
+    "income tax calculator"
    ]
   },
   {
@@ -166,7 +166,7 @@
    ]
   },
   {
-   "query": "cagr calculator by finology",
+   "query": "cagr calculator excel",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -175,7 +175,7 @@
    ]
   },
   {
-   "query": "fd calculator icici",
+   "query": "fd calculator axis bank",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -193,12 +193,12 @@
    ]
   },
   {
-   "query": "msme loan kya hota hai",
+   "query": "landed cost meaning in hindi",
    "demand": 9,
    "covered": false,
    "score": 16.56,
    "from": [
-    "msme loan"
+    "landed cost"
    ]
   },
   {
@@ -265,7 +265,7 @@
    ]
   },
   {
-   "query": "fd calculator axis bank",
+   "query": "fd calculator post office",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -280,15 +280,6 @@
    "score": 14.72,
    "from": [
     "income tax calculator"
-   ]
-  },
-  {
-   "query": "landed cost meaning in hindi",
-   "demand": 8,
-   "covered": false,
-   "score": 14.72,
-   "from": [
-    "landed cost"
    ]
   },
   {
@@ -400,7 +391,7 @@
    ]
   },
   {
-   "query": "fd calculator post office",
+   "query": "fd calculator hdfc bank",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -427,12 +418,30 @@
    ]
   },
   {
+   "query": "msme loan kya hota hai",
+   "demand": 7,
+   "covered": false,
+   "score": 12.88,
+   "from": [
+    "msme loan"
+   ]
+  },
+  {
    "query": "rental yield in dubai",
    "demand": 7,
    "covered": false,
    "score": 12.88,
    "from": [
     "rental yield"
+   ]
+  },
+  {
+   "query": "roas calculator dropshipping",
+   "demand": 7,
+   "covered": false,
+   "score": 12.88,
+   "from": [
+    "roas calculator"
    ]
   },
   {
@@ -512,7 +521,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc bank",
+   "query": "fd calculator icici",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -577,15 +586,6 @@
    ]
   },
   {
-   "query": "msme loan for women",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
    "query": "property valuation bangalore",
    "demand": 6,
    "covered": false,
@@ -621,15 +621,6 @@
    "score": 11.04,
    "from": [
     "rental yield"
-   ]
-  },
-  {
-   "query": "roas calculator dropshipping",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "roas calculator"
    ]
   },
   {
@@ -710,15 +701,6 @@
    ]
   },
   {
-   "query": "customer acquisition cost meaning in tamil",
-   "demand": 7,
-   "covered": false,
-   "score": 10.08,
-   "from": [
-    "customer acquisition cost"
-   ]
-  },
-  {
    "query": "customer acquisition cost cac meaning",
    "demand": 14,
    "covered": true,
@@ -758,12 +740,12 @@
    ]
   },
   {
-   "query": "customer acquisition cost in hindi",
+   "query": "cagr calculator cleartax",
    "demand": 5,
    "covered": false,
    "score": 9.2,
    "from": [
-    "customer acquisition cost"
+    "cagr calculator"
    ]
   },
   {
@@ -791,6 +773,15 @@
    "score": 9.2,
    "from": [
     "gross margin"
+   ]
+  },
+  {
+   "query": "msme loan for women",
+   "demand": 5,
+   "covered": false,
+   "score": 9.2,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -827,6 +818,15 @@
    "score": 9.2,
    "from": [
     "startup valuation"
+   ]
+  },
+  {
+   "query": "target roas calculator",
+   "demand": 5,
+   "covered": false,
+   "score": 9.2,
+   "from": [
+    "roas calculator"
    ]
   },
   {
@@ -1128,7 +1128,7 @@
    ]
   },
   {
-   "query": "gross margin formula",
+   "query": "gross margin",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1552,6 +1552,15 @@
    ]
   },
   {
+   "query": "customer acquisition cost meaning in tamil",
+   "demand": 6,
+   "covered": false,
+   "score": 8.64,
+   "from": [
+    "customer acquisition cost"
+   ]
+  },
+  {
    "query": "average order value aov formula",
    "demand": 12,
    "covered": true,
@@ -1597,7 +1606,7 @@
    ]
   },
   {
-   "query": "break even point meaning",
+   "query": "break even point formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1849,7 +1858,7 @@
    ]
   },
   {
-   "query": "gross margin",
+   "query": "gross margin formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1885,7 +1894,7 @@
    ]
   },
   {
-   "query": "inventory turnover ratio meaning",
+   "query": "inventory turnover ratio formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2029,6 +2038,15 @@
    ]
   },
   {
+   "query": "pre money post money",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "pre money post money"
+   ]
+  },
+  {
    "query": "recurring deposit formula",
    "demand": 12,
    "covered": true,
@@ -2065,7 +2083,7 @@
    ]
   },
   {
-   "query": "return on investment roi meaning",
+   "query": "return on investment roi formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2273,7 +2291,7 @@
    ]
   },
   {
-   "query": "break even point formula",
+   "query": "break even point meaning",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2381,7 +2399,7 @@
    ]
   },
   {
-   "query": "dilution calculator graphpad",
+   "query": "dilution calculator molarity",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2390,7 +2408,7 @@
    ]
   },
   {
-   "query": "distributor margin calculator",
+   "query": "distributor margin in fmcg",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2543,6 +2561,24 @@
    ]
   },
   {
+   "query": "income tax calculator new regime",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "income tax calculator"
+   ]
+  },
+  {
+   "query": "inventory turnover ratio meaning",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "inventory turnover ratio"
+   ]
+  },
+  {
    "query": "landed cost formula",
    "demand": 11,
    "covered": true,
@@ -2597,7 +2633,7 @@
    ]
   },
   {
-   "query": "markup vs margin difference",
+   "query": "markup vs margin formula",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2624,7 +2660,7 @@
    ]
   },
   {
-   "query": "msme loan apply",
+   "query": "msme loan scheme",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2687,7 +2723,7 @@
    ]
   },
   {
-   "query": "pre money post money",
+   "query": "pre money post money calculator",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2741,7 +2777,7 @@
    ]
   },
   {
-   "query": "return on investment roi formula",
+   "query": "return on investment roi meaning",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2783,15 +2819,6 @@
    "score": 7.59,
    "from": [
     "roi calculator"
-   ]
-  },
-  {
-   "query": "run rate meaning",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "run rate"
    ]
   },
   {
@@ -2894,12 +2921,21 @@
    ]
   },
   {
-   "query": "cagr calculator cleartax",
+   "query": "break even roas calculator dropshipping",
    "demand": 4,
    "covered": false,
    "score": 7.36,
    "from": [
-    "cagr calculator"
+    "roas calculator"
+   ]
+  },
+  {
+   "query": "customer acquisition cost in hindi",
+   "demand": 4,
+   "covered": false,
+   "score": 7.36,
+   "from": [
+    "customer acquisition cost"
    ]
   },
   {
@@ -2930,7 +2966,7 @@
    ]
   },
   {
-   "query": "landed cost voucher",
+   "query": "landed cost in odoo 19",
    "demand": 4,
    "covered": false,
    "score": 7.36,
@@ -2963,15 +2999,6 @@
    "score": 7.36,
    "from": [
     "startup valuation"
-   ]
-  },
-  {
-   "query": "target roas calculator",
-   "demand": 4,
-   "covered": false,
-   "score": 7.36,
-   "from": [
-    "roas calculator"
    ]
   },
   {
@@ -3063,6 +3090,15 @@
    "score": 6.9,
    "from": [
     "age calculator"
+   ]
+  },
+  {
+   "query": "arr vs recurring revenue",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "arpu mrr and arr"
    ]
   },
   {
@@ -3203,7 +3239,7 @@
    ]
   },
   {
-   "query": "dilution calculator molarity",
+   "query": "dilution calculator graphpad",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3212,7 +3248,7 @@
    ]
   },
   {
-   "query": "distributor margin in fmcg",
+   "query": "distributor margin calculator",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3257,7 +3293,7 @@
    ]
   },
   {
-   "query": "epf calculator on salary",
+   "query": "epf calculator with current balance",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3284,7 +3320,7 @@
    ]
   },
   {
-   "query": "gratuity calculator online",
+   "query": "gratuity calculator for private employees",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3335,24 +3371,6 @@
    "score": 6.9,
    "from": [
     "implied valuation"
-   ]
-  },
-  {
-   "query": "income tax calculator new regime",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "income tax calculator"
-   ]
-  },
-  {
-   "query": "inventory turnover ratio in days",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "inventory turnover ratio"
    ]
   },
   {
@@ -3410,7 +3428,7 @@
    ]
   },
   {
-   "query": "markup vs margin formula",
+   "query": "markup vs margin difference",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3419,7 +3437,7 @@
    ]
   },
   {
-   "query": "msme loan eligibility",
+   "query": "msme loan apply",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3455,7 +3473,7 @@
    ]
   },
   {
-   "query": "percentage calculator money",
+   "query": "percentage calculator online",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3473,30 +3491,12 @@
    ]
   },
   {
-   "query": "pre money post money calculator",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "pre money post money"
-   ]
-  },
-  {
    "query": "property roi calculator malaysia",
    "demand": 10,
    "covered": true,
    "score": 6.9,
    "from": [
     "property roi calculator"
-   ]
-  },
-  {
-   "query": "recurring revenue vs arr",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "arpu mrr and arr"
    ]
   },
   {
@@ -3536,7 +3536,7 @@
    ]
   },
   {
-   "query": "roi calculator formula",
+   "query": "roi calculator online",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3545,12 +3545,12 @@
    ]
   },
   {
-   "query": "royalty deal in business",
+   "query": "run rate meaning",
    "demand": 10,
    "covered": true,
    "score": 6.9,
    "from": [
-    "royalty deal"
+    "run rate"
    ]
   },
   {
