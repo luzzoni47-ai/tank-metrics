@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T01:32:40Z",
+ "generated": "2026-12-19T03:31:50Z",
  "seed_count": 149,
  "suggestion_count": 1044,
  "keywords": [
@@ -2255,6 +2255,15 @@
    ]
   },
   {
+   "query": "age calculator online",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "age calculator"
+   ]
+  },
+  {
    "query": "ask numerology calculator",
    "demand": 11,
    "covered": true,
@@ -3075,15 +3084,6 @@
    ]
   },
   {
-   "query": "age calculator by year",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "age calculator"
-   ]
-  },
-  {
    "query": "arr vs recurring revenue",
    "demand": 10,
    "covered": true,
@@ -3311,7 +3311,7 @@
    ]
   },
   {
-   "query": "gratuity calculator online",
+   "query": "gratuity calculator formula",
    "demand": 10,
    "covered": true,
    "score": 6.9,

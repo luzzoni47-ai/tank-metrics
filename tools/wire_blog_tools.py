@@ -178,6 +178,12 @@ MAP: dict[str, list[tuple[str, str, str]]] = {
         ("/cagr-compound-annual-growth-rate", "CAGR Calculator",
          "compare the yearly return of funds held for different lengths of time"),
     ],
+    "blog-property-valuation-certificate": [
+        ("/property-valuation-calculator", "Property Valuation Calculator",
+         "estimate the flat yourself before the valuer visits, so you know what the certificate should land near"),
+        ("/stamp-duty-calculator", "Stamp Duty Calculator",
+         "see the government's ready reckoner floor and the stamp duty it carries, which is not the value a lender uses"),
+    ],
     "blog-property-valuation-explained": [
         ("/property-valuation-calculator", "Property Valuation Calculator",
          "multiply your own carpet area by the going rate per square foot to get the value this post explains"),
