@@ -119,6 +119,11 @@ OVERRIDES: dict[str, dict[str, str]] = {
     # the example had to agree: 1% on a ₹50 lakh flat, ₹20 a click at 4%.
     "brokerage": {"amount": "5000000", "rate": "1"},
     "cpcpa": {"cpc": "20", "rate": "4"},
+    # The generic rupee ladder gave the ask a ₹4.5 lakh cheque against a ₹1.8
+    # lakh valuation - a 250% equity offer - and the exit an ₹81,000 payout that
+    # disagreed with the guide's own ₹4.5 crore example. Both now match the copy.
+    "ask": {"need": "4500000", "yourval": "18000000"},
+    "exitcalc": {"eq": "18", "exitval": "45000000"},
 }
 
 

@@ -366,19 +366,19 @@
   },
   "ask": {
     "inputs": {
-      "Amount Needed": "450000 ₹",
-      "Your Believed Valuation": "180000 ₹"
+      "Amount Needed": "4500000 ₹",
+      "Your Believed Valuation": "18000000 ₹"
     },
     "rows": [
       {
         "l": "Equity to Offer",
-        "v": "250.0%"
+        "v": "25.0%"
       }
     ],
-    "intro": "A realistic Ask Calculator example, filled in below.",
-    "outro": "Ask Calculator settles it with Equity to Offer = Amount Needed ÷ Valuation × 100. Edit any input above.",
-    "hi_intro": "Ek realistic Ask Calculator example, neeche bhara hua.",
-    "hi_outro": "Ask Calculator ka formula: Equity to Offer = Amount Needed ÷ Valuation × 100. Koi bhi field badlo."
+    "intro": "A ₹45 lakh cheque priced against a ₹1.8 crore valuation - the founder's own numbers, filled in below.",
+    "outro": "The result is what that cheque costs at that valuation: Amount Needed ÷ Your Believed Valuation × 100. Change the valuation and the stake moves, not the cheque.",
+    "hi_intro": "₹1.8 crore valuation par ₹45 lakh ka cheque - founder ke apne number, neeche bhare hue.",
+    "hi_outro": "Result batata hai us cheque ka cost us valuation par: Amount Needed ÷ Your Believed Valuation × 100. Valuation badlo toh hissa badalta hai, cheque nahi."
   },
   "debteq": {
     "inputs": {
@@ -562,9 +562,9 @@
       }
     ],
     "intro": "A realistic Average Order Value (AOV) example, filled in below.",
-    "outro": "Average Order Value (AOV) settles it with AOV = Total Revenue ÷ Total Orders. Edit any input above.",
+    "outro": "Average Order Value (AOV) settles it with AOV = Total Revenue / Total Orders, both taken from the same period. Edit any input above.",
     "hi_intro": "Ek realistic Average Order Value (AOV) example, neeche bhara hua.",
-    "hi_outro": "Average Order Value (AOV) ka formula: AOV = Total Revenue ÷ Total Orders. Koi bhi field badlo."
+    "hi_outro": "Average Order Value (AOV) ka formula: AOV = Total Revenue / Total Orders, dono ek hi period ke. Koi bhi field badlo."
   },
   "retention": {
     "inputs": {
@@ -653,9 +653,9 @@
       }
     ],
     "intro": "A realistic ARPU, MRR & ARR example, filled in below.",
-    "outro": "ARPU, MRR & ARR settles it with MRR = Total Monthly Revenue from subscriptions. Edit any input above.",
+    "outro": "ARPU, MRR & ARR settles it with MRR = Total Monthly Revenue, counting only subscription money that recurs next month. Edit any input above.",
     "hi_intro": "Ek realistic ARPU, MRR & ARR example, neeche bhara hua.",
-    "hi_outro": "ARPU, MRR & ARR ka formula: MRR = subscriptions se total monthly revenue. Koi bhi field badlo."
+    "hi_outro": "ARPU, MRR & ARR ka formula: MRR = Total Monthly Revenue, sirf woh subscription paisa jo agle mahine phir aayega. Koi bhi field badlo."
   },
   "runrate": {
     "inputs": {
@@ -1086,18 +1086,18 @@
   "exitcalc": {
     "inputs": {
       "Your Equity": "18 %",
-      "Exit Valuation": "450000 ₹"
+      "Exit Valuation": "45000000 ₹"
     },
     "rows": [
       {
         "l": "Your Payout",
-        "v": "₹81,000"
+        "v": "₹81,00,000"
       }
     ],
-    "intro": "A realistic Exit Calculator example, filled in below.",
-    "outro": "Exit Calculator settles it with Payout = Exit Valuation × Your Equity %. Edit any input above.",
-    "hi_intro": "Ek realistic Exit Calculator example, neeche bhara hua.",
-    "hi_outro": "Exit Calculator ka formula: Payout = Exit Valuation × Your Equity %. Koi bhi field badlo."
+    "intro": "An 18% stake in a ₹4.5 crore sale - the founder's own numbers, filled in below.",
+    "outro": "Payout = Exit Valuation × Your Equity % ÷ 100, before preference, pool and tax. Change the sale price and the payout moves with it.",
+    "hi_intro": "₹4.5 crore ki sale mein 18% hissa - founder ke apne number, neeche bhare hue.",
+    "hi_outro": "Payout = Exit Valuation × Your Equity % ÷ 100, preference, pool aur tax se pehle. Sale price badlo toh payout bhi badalta hai."
   },
   "tam": {
     "inputs": {
@@ -1802,9 +1802,9 @@
       }
     ],
     "intro": "A realistic Baby Name Number Calculator example, filled in below.",
-    "outro": "Baby Name Number Calculator settles it with Each letter is given a value from 1 to 9 in the Chaldean or Pythagorean system, the values are added, and the digits are reduced until a single digit from 1 to 9 remains - unless the total is 11, 22 or 33, which are kept as they are. Edit any input above.",
+    "outro": "Baby Name Number Calculator settles it with Name Number = the digits of the letter-position total, added repeatedly until a single digit from 1 to 9 remains. Edit any input above.",
     "hi_intro": "Ek realistic Baby Name Number Calculator example, neeche bhara hua.",
-    "hi_outro": "Baby Name Number Calculator ka formula: Har letter ko Chaldean ya Pythagorean system mein 1 se 9 ka value milta hai, values jodi jaati hain, aur digits ghataakar 1 se 9 ka single digit banaya jaata hai - jab tak total 11, 22 ya 33 na ho, jinhe waise hi rakha jaata hai. Koi bhi field badlo."
+    "hi_outro": "Baby Name Number Calculator ka formula: Name Number = letter-position total ke digits ko baar baar jodkar 1 se 9 ka ek digit. Koi bhi field badlo."
   },
   "luckynumber": {
     "inputs": {
@@ -1869,9 +1869,9 @@
       }
     ],
     "intro": "A realistic BMI Calculator example, filled in below.",
-    "outro": "BMI Calculator settles it with BMI = Weight in kilograms ÷ (Height in metres)². Edit any input above.",
+    "outro": "BMI Calculator settles it with BMI = Weight in kilograms / (Height in metres) squared. Edit any input above.",
     "hi_intro": "Ek realistic BMI Calculator example, neeche bhara hua.",
-    "hi_outro": "BMI Calculator ka formula: BMI = Weight kilogram mein ÷ (Height metres mein)². Koi bhi field badlo."
+    "hi_outro": "BMI Calculator ka formula: BMI = Weight kilogram mein / (Height metres mein) squared. Koi bhi field badlo."
   },
   "pitchscore": {
     "inputs": {

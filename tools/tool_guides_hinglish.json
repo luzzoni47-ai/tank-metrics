@@ -255,18 +255,20 @@
       ]
     },
     "ask": {
-      "what": "Ask Calculator wo sawaal ka jawab deta hai jo har founder pitch se pehle sochta hai: mujhe itna paisa chahiye, toh kitni equity lagegi? Jitna paisa chahiye aur jo valuation aap business ki maante ho, daaliye - kitna hissa dena padega, ye dikh jaata hai. ₹1.8 crore valuation pe ₹45 lakh maang rahe ho toh company ka chauthai hissa de rahe ho. Number saaf-saaf batata hai, aur yahi iska maksad hai - investor ke saamne khade hone se pehle founder ko sochna padta hai ki paisa hissa dene layak hai ya nahi.",
-      "formula": "Equity to Offer = Amount Needed ÷ Valuation × 100. ₹45 lakh chahiye aur valuation ₹1.8 crore hai toh ₹45,00,000 ÷ ₹1,80,00,000 × 100 = 25%. Valuation badhaao toh wahi paisa kam equity me aata hai; ghataao toh zyada hissa dena padta hai. Formula trade-off ko saaf kar deta hai, isliye ask andaaza nahi, decision ban jaata hai.",
+      "what": "Ask Calculator sirf ek cheez ka daam lagata hai: jo cheque aap chahte ho, uske saamne jo valuation aap claim kar rahe ho. Amount Needed aur Your Believed Valuation daalo, aur pata chal jaata hai us paise ke badle company ka kitna hissa jaayega. ₹1.8 crore valuation par ₹45 lakh maangna matlab company ka chauthai hissa; wahi ₹45 lakh ₹90 lakh valuation par aadha hissa ban jaata hai. Yahi decision tay hota hai - cheque kitna bada ho sakta hai ki hissa dena raise na lage, sale jaisa lage.\n\nYe valuation tool nahi hai. Aapki valuation ko claim maankar dikhata hai ki us claim ki keemat ownership mein kitni hai, taaki meeting mein aap apna number bina ghabrahat ke defend kar sako. Investor valuation kam lagaye toh wahi paisa zyada equity maangega - aur ye page wahi baat baatcheet se pehle dikha deta hai.",
+      "formula": "Equity to Offer = Amount Needed ÷ Your Believed Valuation × 100. ₹45,00,000 ÷ ₹1,80,00,000 × 100 = 25%, matlab ₹1.8 crore valuation par ₹45 lakh ka cheque company ka chauthai kharidta hai. Cheque badhe toh hissa badhta hai, valuation badhe toh hissa ghatta hai: usi ₹1.8 crore par ₹60 lakh maango toh 33%; ₹45 lakh hi rakho par valuation ₹1.35 crore ho jaaye toh wahi paisa 25% ki jagah 33% ka padta hai. Cheque ko valuation se ek baar divide karo, room mein defend karne ka number mil gaya.",
       "when": [
-        "Pitch se pehle tay kar rahe ho ki kitna raise karna hai.",
-        "Bada cheque asli me kitni equity me padta hai, ye dekhna hai.",
-        "High price pe chhota round aur low price pe bada round, dono compare kar rahe ho."
+        "Deck ke liye raise amount tay kar rahe ho aur apni valuation par uska equity cost dekhna hai.",
+        "Investor bada cheque de raha hai aur jawab dene se pehle extra hissa ka daam nikaalna hai.",
+        "Do offer compare kar rahe ho - usi valuation par zyada paisa, ya usi paise par zyada valuation."
       ],
       "mistakes": [
-        "Pehle amount chunna aur valuation baad me, jisse plan se zyada hissa chala jaata hai.",
-        "Alag-alag deals ki equity compare karna bina unke peeche ki valuation dekhe.",
-        "Ye bhoolna ki ye sirf pehla round hai; aage ka har round isse aur dilute karta hai."
-      ]
+        "Result ko fair price maan lena. Ye sirf aapki valuation claim ka cost hai; investor valuation kam lagaye toh usi cheque ke zyada equity maangega.",
+        "Pre-money aur post-money mila dena. ₹1.8 crore pre-money ho toh ₹45 lakh cheque ke baad post-money ₹2.25 crore hota hai aur hissa 20% rehta hai, 25% nahi.",
+        "Aage ka hisaab bhoolna. Closing par bana ESOP pool aur har agla round is percentage ko dilute karta hai, isliye jo hissa sign kiya wahi exit tak nahi rehta."
+      ],
+      "hi_intro": "₹1.8 crore valuation par ₹45 lakh ka cheque - founder ke apne number, neeche bhare hue.",
+      "hi_outro": "Result batata hai us cheque ka cost us valuation par: Amount Needed ÷ Your Believed Valuation × 100. Valuation badlo toh hissa badalta hai, cheque nahi."
     },
     "babyname": {
       "what": "Baby name number calculator ek chhoti si baat tay karta hai bade faisle ke andar: parivaar ko jo naam pasand hai uski do spellings mein se kaunsi unki parampara ke number par aati hai? Naam waise likhein jaise likha jayega, aur page 1 se 9 ka ek number dikhata hai. Yeh naam chunta nahi, doosre naamon se compare nahi karta, bachche ke baare mein kuch kehta nahi - bas letters ko ganit mein badal deta hai taaki dono spellings ek hi tarazu par toli ja sakein.\n\nGanit jaanne layak hai, kyunki yeh zyadatar numerology sites ki table nahi hai. Har letter ko English alphabet mein uski jagah milti hai - A = 1, R = 18, V = 22 - jagah jodi jaati hain, aur total ke digits tab tak jode jaate hain jab tak ek digit na bache. Aarav ka 1 + 1 + 18 + 1 + 22 = 43, phir 4 + 3 = 7. Chaldean table isi naam ka doosra number degi, aur 11, 22, 33 ko master number maanne wali table pehle ruk jayegi. Yeh tool hamesha 1-9 tak ghatata hai, isliye apne aap se consistent hai, pandit ki sheet se zaroori nahi.",
@@ -764,18 +766,20 @@
       ]
     },
     "exitcalc": {
-      "what": "Exit calculator dikhata hai ki company bikne par founder ya angel investor ke haath actually kitna aata hai. News mein jo headline number hota hai woh company ka price hai; jo aapke bank account tak pahunchta hai woh uska aapka equity percentage hai, aur dono bilkul alag hain. Agar aapki ₹4.5 crore ki company mein 18% hai, toh payout ₹81 lakh hai - ₹4.5 crore nahi. Founders saalon valuation par bahas karte hain aur cap table par waqt nahi dete, jabki wahi document us din yeh number tay karta hai.",
-      "formula": "Payout = Exit Valuation × Your Equity %. ₹25 crore ki sale mein 12% hissa ₹3 crore deta hai. Wahi 12% ₹4.5 crore ki sale mein ₹54 lakh. Asli deals mein do cheezein chup-chaap isse kam karti hain: sale se thoda pehle banaya gaya ESOP pool, aur liquidation preference, jisme investors founders se pehle apna paisa le lete hain. Down-round sale mein preference founder ka payout poora kha sakti hai, chahe equity percentage kagaz par theek dikhe.",
+      "what": "Exit calculator sale ke headline ko us number mein badalta hai jo aapke bank account tak pahunchta hai. Aap apna stake aur company ka sale price daalte ho, aur gross payout milta hai - sale price guna aapka percentage, bas itna. ₹4.5 crore ki sale mein 18% hissa ₹81 lakh deta hai, ₹4.5 crore nahi. Decision yahi tay hota hai - table par rakha offer abhi haan bolne layak hai, ya behtar price ya agle round ka intezaar karein.\n\nYe jaan-boojh kar gross figure hai. Asli deal mein liquidation preference, closing par bana ESOP pool, kabhi na milne wala earnout aur gain par tax kat ta hai - ye chaar cheezein healthy dikhne wale payout ko kaafi chhota kar sakti hain. Is page se wahi ganit karo jo room mein defend kar sako, phir cap table se dekho ki asal mein kya katega.",
+      "formula": "Payout = Exit Valuation × Your Equity % ÷ 100. ₹4,50,00,000 × 18 ÷ 100 = ₹81,00,000, matlab ₹4.5 crore ki sale mein 18% hissa ₹81 lakh deta hai. Us price par har ek percentage point ₹4.5 lakh ka hai, aur aadhi valuation par sale aadha payout deti hai - dono number multiply hote hain. Hissa 25% kar do toh wahi ₹4.5 crore ki sale ₹1.12 crore deti hai.",
       "when": [
-        "Acquisition offer aaya hai aur jawab dene se pehle apna number chahiye.",
-        "Aur raise karna hai ya abhi bechna hai - dono raaste kitna dete hain ye dekhna hai.",
-        "Angel investor ho aur diye hue exit par apne stake ka return nikaalna hai."
+        "Acquisition term sheet aa gaya hai aur buyer ko jawab dene se pehle apna payout chahiye.",
+        "Abhi bechna hai ya agla round uthana hai - dono raaste kitna dete hain, ye dekhna hai.",
+        "Angel investor ho aur jo exit price baat ho raha hai us par apne stake ka return nikaalna hai."
       ],
       "mistakes": [
-        "Company ka sale price apna payout maan lena. Sirf aapka equity percentage aapka hai.",
-        "Liquidation preference bhool jaana - ye investors ko pehle milti hai aur chhoti sale mein founders ko kuch nahi bach sakta.",
-        "Aaj se exit tak ki dilution ignore karna - har future round aaj ka percentage chhota kar deta hai."
-      ]
+        "Sale price ko apna payout maan lena. Sirf aapka percentage aapka hai, aur dono number mein badi doori hoti hai.",
+        "Aaj ki shareholding use karna. Jo percentage chalta hai woh exit ke din fully diluted hota hai, option pool aur agle rounds ke baad.",
+        "Liquidation preference bhoolna. Investors pehle apna paisa lete hain, isliye jis sale mein unka lagaya paisa na nikle, founders ko kuch nahi mil sakta chahe equity split theek dikhe."
+      ],
+      "hi_intro": "₹4.5 crore ki sale mein 18% hissa - founder ke apne number, neeche bhare hue.",
+      "hi_outro": "Payout = Exit Valuation × Your Equity % ÷ 100, preference, pool aur tax se pehle. Sale price badlo toh payout bhi badalta hai."
     },
     "fd": {
       "what": "Fixed deposit hi wo product hai jahan advertised rate lagbhag kabhi aapka asli return nahi hota, aur FD calculator yahi farak dikhata hai. Teen cheezein number badalti hain: interest compound hota hai ya nahi, kitni baar hota hai, aur tax kitna kaat leta hai. ₹1,00,000 7% par paanch saal me simple interest par ₹35,000 deta hai, quarterly compound par ₹41,478 - jo zyada banks karte hain - aur 30% slab me TDS limit cross hone par is interest ka lagbhag ₹29,000 bachta hai.\n\nYe tool jo decision tay karta hai wo ye hai ki lump sum zyada samay ke liye lock karna hai ya nahi, aur jawab headline rate par nahi, post-tax maturity par tika hai. 5 saal ki FD 7% par aur 3 saal ki FD 7% par board par ek jaisi lagti hain; paanch saal me lambi tabhi jeetti hai jab aap 3 saal wali ko maturity par reinvest karo, aur calculator compounded figure dikhata hai taaki is reinvestment risk se compare kar sako. Ye ₹40,000 saalana interest ka mark bhi saamne rakhta hai, kyunki usse cross karte hi high-slab taxpayer ka asli return lagbhag 30% gir jaata hai.",
@@ -1105,7 +1109,8 @@
         "Tool mein adhura mahina daal dena. curr month-to-date aur prev poora mahina ho toh result woh collapse dikhata hai jo hua hi nahi; mahina poora hone ka wait karo ya same din compare karo.",
         "31 din ke mahine ko 28 din wale se compare karke difference ko growth keh dena. Pehle normalise karo - mahine ke dinon se divide - jab calendar hi ekmatra badlav ho.",
         "Festive mahine ki MoM ko trend maan lena. October vs September lagbhag har Indian retail, food aur gifting business ko accha dikhata hai, aur ek saal baad wahi number girawat jaisa lagega jabki woh sirf normal par wapas aana hai."
-      ]
+      ],
+      "hi_outro": "Month-on-Month / Year-on-Year Growth ka formula: MoM % = (This Month - Last Month) / Last Month x 100. Koi bhi field badlo."
     },
     "mrpreverse": {
       "what": "MRP reverse calculator pack par chhapi price se shuru karke ulta nikalta hai ki manufacturer ke roop mein aapko actually kitna milta hai. Yeh direction Indian founders ko sabse zyada chahiye, kyunki market MRP aapse bahut pehle tay kar deta hai - competitor ki ₹499 ki bottle wahi price hai jiske saath aapka product baithna hai. Usse retailer ka cut aur distributor ka cut ghatao, jo bachta hai woh aapka landing price hai. Agar woh number aapki cost se neeche hai, toh kitni bhi volume isse theek nahi karegi.",
@@ -1219,7 +1224,8 @@
         "Final amount se percentage ghatakar reverse karna. ₹5,900 se 18% ghatane par ₹4,838 aata hai, par pre-GST base ₹5,000 hai - tax chhote base par laga tha, isliye usse divide karna hota hai, ghatana nahi.",
         "Percentages ko simple numbers ki tarah jodna. Do successive 10% rise 21% bante hain, 20% nahi, aur 10% upar phir 10% neeche aapko shuru ke 99% par chhodta hai.",
         "Badlav naye number se naapna. ₹4,500 se ₹5,400 = +20%, par wahi jodi ulti padho toh -16.7%; galat base chunne se asli gain fake loss ban jaata hai."
-      ]
+      ],
+      "hi_outro": "Percentage Calculator ka formula: Number ka percentage = Number × Percentage ÷ 100. Koi bhi field badlo."
     },
     "pitchscore": {
       "what": "Shark Tank pitch check aapke numbers ko un sawaalon par chalata hai jo sharks actually poochte hain, aur batata hai kaunse sawaalon par aapko grilling milegi. Shark Tank India par jaanch-paraakh kaafi consistent hai: aapki valuation kya hai aur kyun, revenue aur margins kya hain, customer paane mein kitna lagta hai, aur kitne mahine ka cash bacha hai? Jis pitch ke paas in chaaron ke saaf jawab hain, woh room mein tik jaati hai.",

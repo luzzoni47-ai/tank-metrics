@@ -273,18 +273,38 @@
       ]
     },
     "ask": {
-      "what": "The Ask Calculator answers the question every founder has before a pitch: I need this much money, so how much equity will it cost me? Enter the amount you need and the valuation you believe the business is worth, and it shows the stake you would have to hand over. Ask for ₹45 lakh against a ₹1.8 crore valuation and you are offering a quarter of the company. The number is blunt, and that is the point - it forces a founder to ask whether the money is worth the slice before standing in front of an investor.",
-      "formula": "Equity to Offer = Amount Needed ÷ Valuation × 100. If you need ₹45 lakh and your valuation is ₹1.8 crore, that is ₹45,00,000 ÷ ₹1,80,00,000 × 100 = 25%. Raise the valuation and the same money costs less equity; lower it and you give away more. The formula makes the trade-off explicit, so the ask becomes a decision rather than a guess.",
+      "what": "The Ask Calculator prices one thing: the cheque you need against the valuation you are claiming. You type the amount you want to raise and the valuation you believe the business supports, and it returns the share of the company that money buys. ₹45 lakh against ₹1.8 crore is a quarter of the company; the same ₹45 lakh against ₹90 lakh is half of it. That is the decision it settles - how big the cheque can be before the stake you hand over stops feeling like a raise and starts feeling like a sale.\n\nIt is not a valuation tool. It takes your valuation as a claim and shows what that claim costs you in ownership, so you can walk into the meeting knowing the number you are about to defend. If an investor values the business lower, they will ask for more equity for the same money, and this page is how you see that before the conversation rather than during it.",
+      "formula": "Equity to Offer = Amount Needed ÷ Your Believed Valuation × 100. ₹45,00,000 ÷ ₹1,80,00,000 × 100 = 25%, so a ₹45 lakh cheque at a ₹1.8 crore valuation buys a quarter of the company. The stake is linear in the cheque and inverse in the valuation: raise ₹60 lakh at the same ₹1.8 crore and it costs 33%; keep ₹45 lakh but cut the valuation to ₹1.35 crore and the same money costs 33% instead of 25%. Divide the cheque by the valuation once and you have the figure you will be asked to justify in the room.",
       "when": [
-        "You are fixing how much to raise before a pitch.",
-        "You want to see what a bigger cheque really costs in equity.",
-        "You are comparing a small round at a high price against a large round at a low one."
+        "You are fixing the raise amount for a deck and want to see what it costs in equity at your own valuation.",
+        "An investor offers a larger cheque and you want the extra slice priced before you answer.",
+        "You are comparing two offers - more money at the same valuation, or the same money at a higher valuation."
       ],
       "mistakes": [
-        "Choosing the amount you want first and the valuation second, which usually means giving away more than planned.",
-        "Comparing equity offered across deals without comparing the valuations behind them.",
-        "Forgetting that this equity is only the first round; every later round dilutes it further."
-      ]
+        "Reading the result as a fair price. It is only the cost of your own valuation claim; an investor who values the business lower will want more equity for the same cheque.",
+        "Mixing pre-money and post-money. If ₹1.8 crore is the pre-money figure, a ₹45 lakh cheque makes the post-money ₹2.25 crore and the stake 20%, not 25%.",
+        "Ignoring what comes after. The option pool created at closing and every later round dilute this percentage, so the stake you sign is rarely the stake you still hold at exit."
+      ],
+      "faq": [
+        [
+          "Is the equity this shows the stake an investor will actually take?",
+          "No. It prices your cheque against your own valuation. An investor who values the business lower will ask for more equity for the same money, so run the number again at their valuation before you agree to a term sheet."
+        ],
+        [
+          "Should I enter the pre-money or the post-money valuation?",
+          "Enter post-money - what the company is worth once the cheque has landed. If you only know pre-money, add the amount you are raising first: ₹1.8 crore pre-money plus a ₹45 lakh cheque is ₹2.25 crore post-money, and the same cheque then buys 20%, not 25%."
+        ],
+        [
+          "Why does a bigger cheque cost more equity?",
+          "At a fixed valuation the stake is linear in the amount, so doubling the cheque doubles the percentage. Only a higher valuation makes each rupee cheaper in equity terms, which is why founders argue about valuation rather than about cheque size."
+        ],
+        [
+          "Does this include the ESOP pool or later rounds?",
+          "No. It is the stake at this round only. An option pool created at closing and every subsequent round dilute it, so the cap table - not this figure - is the document that says what you own on the day the company sells."
+        ]
+      ],
+      "intro": "A ₹45 lakh cheque priced against a ₹1.8 crore valuation - the founder's own numbers, filled in below.",
+      "outro": "The result is what that cheque costs at that valuation: Amount Needed ÷ Your Believed Valuation × 100. Change the valuation and the stake moves, not the cheque."
     },
     "babyname": {
       "what": "The baby name number calculator settles one small question inside a much bigger one: of two spellings of a name the family already likes, which one lands on the digit the household's tradition is looking for? Type the name exactly as it will be written and the page returns a single number from 1 to 9. It does not choose the name, rank it against other names, or say anything about the child; it turns letters into arithmetic so two spellings can be compared on the same footing.\n\nThe arithmetic is worth knowing, because it is not the table most numerology sites use. Each letter is replaced by its position in the English alphabet - A is 1, R is 18, V is 22 - the positions are added, and the digits of that total are added again until one digit is left. Aarav gives 1 + 1 + 18 + 1 + 22 = 43, then 4 + 3 = 7. A Chaldean table would give a different figure for the same name, and a Pythagorean table that keeps 11, 22 and 33 as master numbers would stop reducing earlier. This tool always reduces to 1-9, so it is consistent with itself and not necessarily with the pandit's sheet.",
@@ -873,18 +893,38 @@
       ]
     },
     "exitcalc": {
-      "what": "An exit calculator shows what a founder or an angel investor actually walks away with when a company is sold. The headline number in the news is the company's price; the number that reaches your bank account is your equity percentage of it, and the two are very different. If you own 18% of a company that sells for ₹4.5 crore, your payout is ₹81 lakh - not ₹4.5 crore. Founders spend years arguing about valuation and almost no time on the cap table, which is the document that decides this number on the day it matters.",
-      "formula": "Payout = Exit Valuation × Your Equity %. A 12% stake in a ₹25 crore sale pays ₹3 crore. The same 12% in a ₹4.5 crore sale pays ₹54 lakh. Two things quietly reduce it in real deals: an ESOP pool created just before the sale, and liquidation preference, where investors take their money back before founders see anything. In a down-round sale, the preference can wipe a founder's payout to zero even though the equity percentage still looks healthy on paper.",
+      "what": "The Exit Calculator converts a sale headline into the number that reaches your bank account. You enter the stake you own and the price the company is being sold for, and it returns your gross payout - the sale price multiplied by your percentage, nothing more. An 18% stake in a ₹4.5 crore sale pays ₹81 lakh, not ₹4.5 crore. The decision it settles is whether the offer on the table is worth saying yes to now, against holding for a better price or another round.\n\nIt is deliberately a gross figure. A real deal subtracts liquidation preference, an option pool created at closing, any earnout that never vests and the tax on the gain, and those four items can turn a healthy-looking payout into a much smaller cheque. Use this page for the arithmetic you can defend in the room, then read the cap table for what actually comes off it.",
+      "formula": "Payout = Exit Valuation × Your Equity % ÷ 100. ₹4,50,00,000 × 18 ÷ 100 = ₹81,00,000, so an 18% stake in a ₹4.5 crore sale pays ₹81 lakh. Each percentage point is worth ₹4.5 lakh at that price, and a sale at half the valuation pays half as much - the two numbers multiply. Raise the stake to 25% and the same ₹4.5 crore sale pays ₹1.12 crore.",
       "when": [
-        "An acquisition offer has arrived and you want your own number before you reply.",
-        "You are deciding whether to raise more or sell now, and need to know what each path pays.",
-        "You are an angel investor working out what your stake returns at a given exit."
+        "An acquisition term sheet has arrived and you want your own payout before you answer the buyer.",
+        "You are weighing a sale now against raising another round, and need to know what each path pays you.",
+        "You are an angel investor checking what a stake returns at the exit price being discussed."
       ],
       "mistakes": [
-        "Reading the company's sale price as your payout. Only your equity percentage is yours.",
-        "Forgetting liquidation preference, which is paid to investors first and can leave founders with nothing in a modest sale.",
-        "Ignoring dilution between now and the exit - every future round shrinks the percentage you are using today."
-      ]
+        "Reading the sale price as your payout. Only your percentage of it is yours, and the two numbers differ by an order of magnitude.",
+        "Using today's shareholding. The percentage that counts is the fully diluted one at exit, after the option pool and any later rounds.",
+        "Forgetting liquidation preference. Investors take their money back first, so in a sale below what they put in, founders can receive nothing while the equity split still looks healthy."
+      ],
+      "faq": [
+        [
+          "Is my payout simply my equity percentage of the sale price?",
+          "Yes, before deductions. Payout is equity % × exit valuation, which is what this page returns. Liquidation preference, an option pool created at closing, an earnout and tax all come off that gross figure in a real deal."
+        ],
+        [
+          "What is liquidation preference and why does it matter here?",
+          "It is the investors' right to take their money back before founders share in the proceeds. In a sale below what they invested, a 1x preference can pay them in full and leave founders with zero even though the equity split still looks healthy."
+        ],
+        [
+          "Should I use my current shareholding or the fully diluted number?",
+          "Use the fully diluted percentage at the exit - after the option pool and any later rounds. Today's register is usually higher than what you will actually own on the day the company sells."
+        ],
+        [
+          "Does the calculator deduct tax?",
+          "No. The payout is gross. Capital gains tax on unlisted shares, advisory fees and any escrow holdback are separate costs and can take a meaningful bite out of the figure, so treat it as the top line, not the money in hand."
+        ]
+      ],
+      "intro": "An 18% stake in a ₹4.5 crore sale - the founder's own numbers, filled in below.",
+      "outro": "Payout = Exit Valuation × Your Equity % ÷ 100, before preference, pool and tax. Change the sale price and the payout moves with it."
     },
     "fd": {
       "what": "A fixed deposit is the one product where the advertised rate is almost never the rate you earn, and this calculator exists to show the gap. Three things move the number: whether the interest compounds, how often, and what the tax takes. ₹1,00,000 at 7% for five years pays ₹35,000 if the bank paid simple interest, ₹41,478 if it compounds quarterly — which is what most banks actually do — and roughly ₹29,000 of that interest survives if you are in the 30% slab and the interest crosses the TDS threshold.\n\nThe decision the tool settles is whether to lock a lump sum for longer, and the answer turns on the post-tax maturity, not the headline rate. A 5-year FD at 7% and a 3-year FD at 7% look identical on the rate board; over five years the longer one wins only if you actually reinvest the 3-year at maturity, and the calculator shows the compounded figure so you can weigh that against the reinvestment risk. It also keeps the ₹40,000-a-year interest mark in view, because crossing it changes the effective return by about 30% for a high-slab taxpayer.",
@@ -1252,7 +1292,8 @@
         "Feeding the tool a part-month. If curr is month-to-date and prev is a full month, the result reads as a collapse that never happened; wait for the month to close or compare like-for-like days.",
         "Comparing a 31-day month with a 28-day month and calling the difference growth. Normalise first - divide by days in the month - when the calendar is the only thing that changed.",
         "Treating MoM in a festive month as a trend. October over September flatters almost every Indian retail, food and gifting business, and the same number a year later will look like a fall when it is only a return to normal."
-      ]
+      ],
+      "outro": "Month-on-Month / Year-on-Year Growth settles it with MoM % = (This Month - Last Month) / Last Month x 100. Edit any input above."
     },
     "mrpreverse": {
       "what": "An MRP reverse calculator starts from the printed price on the pack and works backwards to find what you as the manufacturer actually receive. This is the direction Indian founders need most, because the market sets the MRP long before you do - your competitor's ₹499 bottle is the price your product has to sit next to. From there you subtract the retailer's cut and the distributor's cut, and what is left is your landing price. If that number is below your cost, no amount of sales volume fixes it.",
@@ -1406,7 +1447,8 @@
         "Reversing a percentage by subtracting it from the final amount. Taking 18% off ₹5,900 gives ₹4,838, but the pre-GST base is ₹5,000 - the tax was charged on the smaller base, so it has to be divided out, not deducted.",
         "Adding percentages as if they were plain numbers. Two successive 10% rises compound to 21%, not 20%, and a 10% rise followed by a 10% fall lands at 99% of where you started.",
         "Measuring a change from the new number. ₹4,500 rising to ₹5,400 is +20%, but the same pair read backwards is -16.7%; picking the wrong base turns a real gain into a fake loss."
-      ]
+      ],
+      "outro": "Percentage Calculator settles it with Percentage of a number = Number × Percentage ÷ 100. Edit any input above."
     },
     "pitchscore": {
       "what": "A Shark Tank pitch check runs your numbers against the questions the sharks actually ask, and tells you which ones are likely to get you grilled. On Shark Tank India the interrogation is remarkably consistent: what is your valuation and why, what are your revenue and margins, what does it cost to get a customer, and how many months of cash do you have left? A pitch that has clean answers to those four is a pitch that survives the room.",
