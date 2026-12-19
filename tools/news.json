@@ -2,6 +2,71 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "blume-2400-crore-fund-v-what-a-cheque-buys",
+   "title": "Blume's ₹2,400 Crore Fund V: What One Cheque Buys",
+   "dek": "Blume closed its fifth fund at ₹2,400 crore and will spread it across 30-35 startups. Here is what a $2-6 million cheque really costs a founder in equity.",
+   "category": "Funding",
+   "date": "2026-12-19",
+   "date_display": "December 19, 2026",
+   "source_name": "Moneycontrol",
+   "source_url": "https://www.moneycontrol.com/news/business/startup/blume-ventures-announces-final-close-of-fifth-fund-at-rs-2-400-crore-14106570.html",
+   "cta": {
+    "text": "A funding round is priced in equity, not rupees. Put your round size and pre-money valuation in and see exactly what percentage you hand over.",
+    "href": "/dilution-calculator",
+    "label": "Open the Dilution Calculator"
+   },
+   "related": [
+    {
+     "slug": "pre-money-post-money-valuation-india",
+     "title": "Pre Money vs Post Money Valuation India Explained"
+    },
+    {
+     "slug": "dilution-calculator-founders",
+     "title": "Dilution Calculator for Founders - How Much You Lose?"
+    }
+   ],
+   "body_en": [
+    "<p>Blume Ventures said on 18 December that its fifth flagship fund has closed at ₹2,400 crore, which the firm puts at about $260 million. The Mumbai-based early-stage investor will write first cheques of $2-6 million into 30 to 35 companies, mostly in deeptech, AI, consumer and small business, and fintech.</p>",
+    "<p>A fund close is not a payday for anyone. It is a promise: the money is committed by investors, drawn down over years, and handed out one company at a time. For a founder, the useful question is not how big the fund is. It is how much of it can land in your bank account, and what that money costs you in equity.</p>",
+    "<h2>Where the ₹2,400 crore actually goes</h2>",
+    "<p>Moneycontrol reported that about $100 million of the fund is earmarked for first cheques, with the rest held for follow-on rounds. In plain terms, less than two-fifths of the fund starts a company; about three-fifths keeps an existing bet alive.</p>",
+    "<p>Spread ₹2,400 crore over 30 to 35 companies and the average works out to roughly ₹70 crore to ₹80 crore of Fund V money per company. Not all of that arrives at once, and not all of it arrives at the same price. The first cheque is $2-6 million; the rest is paid later, usually at a higher valuation.</p>",
+    "<p>The fund is concentrated on the investor side too. More than 98% of the corpus came from 25 investors, which averages out to about ₹94 crore each. The government's Research, Development and Innovation Fund is one of them, contributing around $35 million, or roughly one dollar in seven. The rest came from development finance institutions, sovereign funds, corporates, family offices, banks and insurers; about 70-75% of the money is international.</p>",
+    "<h2>A bigger rupee number, a smaller dollar fund</h2>",
+    "<p>Fund V is $260 million. Fund IV, raised earlier, was $290 million. So the new fund is about $30 million, or one-tenth, smaller in the currency its investors actually measure it in, even though the rupee headline reads larger than the last one.</p>",
+    "<p>The firm had a first close of $175 million in October 2025 and kept the fund open to accommodate the RDI Fund's allocation, which arrived in October 2026. Blume's managing partner told Mint the firm had stopped fundraising in March and did not want to return to the market, and that without the government allocation the fund would have closed smaller.</p>",
+    "<p>It has been investing from Fund V for about 18 months already, into companies such as Mave Health and Confido Health. So the close is a milestone, not a starting gun: a founder pitching today is competing for the part of the fund that is still unspent.</p>",
+    "<h2>What a cheque costs you in equity</h2>",
+    "<p>Take a round of ₹20 crore at a pre-money valuation of ₹80 crore. The post-money value is ₹100 crore, so the new money owns 20% and the founders keep 80%. Raise the same ₹20 crore at a pre-money of ₹180 crore and the cheque buys 10%, leaving 90% with the founders. The cheque is the same size both times. What changes is the price of it.</p>",
+    "<p>This is why the cheque range matters more than the fund size. A fund that writes $2-6 million first cheques needs a business that can usefully spend that amount in about two years and then show enough progress to justify a much higher price at the next round.</p>",
+    "<p>The follow-on reserve cuts both ways. A ₹30 crore follow-on at three times your entry valuation buys a third of the stake that ₹30 crore bought at entry. For the fund, that is a good trade. For a founder, it means the second cheque is not a rescue; it is a purchase at a new price.</p>",
+    "<p>Blume says deeptech will be 25-30% of the portfolio, spanning advanced manufacturing, EVs, robotics, aerospace and life sciences. Its portfolio includes BatterySmart, Cashify, Spinny, IDfy, Classplus and Purplle, and it expects public listings from several of them in 2027 and 2028.</p>",
+    "<h2>What it means for your business</h2>",
+    "<p>If you are raising, work backwards from the cheque. A fund that writes $2-6 million first cheques is not the right conversation for a ₹50 lakh requirement, and a ₹200 crore round is not the right conversation either. Match the ask to the fund's cheque, then check whether it has dry powder left in the current vintage.</p>",
+    "<p>If you are not raising, the arithmetic still applies. Every rupee of outside money buys a slice of the business at a price you agree today. The fund's ₹2,400 crore is somebody else's money being priced one company at a time, and the founders who do best are the ones who know what percentage they are selling before they sign.</p>"
+   ],
+   "body_hinglish": [
+    "<p>Blume Ventures ne 18 December ko bataya ki uska paanchva flagship fund ₹2,400 crore par close ho gaya hai, jo firm ke hisaab se lagbhag $260 million hai. Mumbai ki yeh early-stage investor 30 se 35 companies mein $2-6 million ke first cheque likhegi, zyadatar deeptech, AI, consumer aur small business, aur fintech mein.</p>",
+    "<p>Fund close kisi ke liye payday nahi hota. Yeh ek vaada hai: paisa investors ne commit kiya hai, saalon mein draw hota hai, aur ek-ek company ko diya jaata hai. Founder ke liye asli sawaal fund kitna bada hai, yeh nahi. Sawaal yeh hai ki usme se kitna aapke bank account tak pahunch sakta hai, aur us paise ki keemat equity mein kitni hai.</p>",
+    "<h2>₹2,400 crore jaata kahan hai</h2>",
+    "<p>Moneycontrol ke mutabik fund ka lagbhag $100 million first cheques ke liye rakha gaya hai, baaki follow-on rounds ke liye. Seedhi baat: fund ka do-panchai se kam hissa nayi company shuru karta hai, aur teen-panchai ke aas-paas pehle se chal rahi bet ko zinda rakhta hai.</p>",
+    "<p>₹2,400 crore ko 30 se 35 companies par baantein to average lagbhag ₹70 crore se ₹80 crore per company banta hai. Poora paisa ek saath nahi aata, aur poora ek hi price par nahi aata. Pehla cheque $2-6 million ka hota hai; baaki baad mein, aam taur par zyada valuation par.</p>",
+    "<p>Investor side par bhi fund concentrated hai. 98% se zyada corpus sirf 25 investors se aaya, yani average lagbhag ₹94 crore per investor. Inme sarkar ka Research, Development and Innovation Fund bhi hai, lagbhag $35 million ke saath, yani har saat dollar mein se ek. Baaki paisa development finance institutions, sovereign funds, corporates, family offices, banks aur insurers se aaya; lagbhag 70-75% paisa international hai.</p>",
+    "<h2>Rupee mein bada, dollar mein chhota fund</h2>",
+    "<p>Fund V $260 million ka hai. Pehle aaya Fund IV $290 million ka tha. Yani naya fund us currency mein lagbhag $30 million, ya das percent, chhota hai jisme investors ise naapte hain, chahe rupee ka headline pichle se bada dikhe.</p>",
+    "<p>October 2025 mein $175 million ka first close hua tha, aur fund ko RDI Fund ke allocation ke liye khula rakha gaya, jo October 2026 mein aaya. Blume ke managing partner ne Mint ko bataya ki firm ne March mein fundraising band kar di thi aur market wapas nahi jaana chahti thi; government allocation ke bina fund chhota close hota.</p>",
+    "<p>Firm pichle lagbhag 18 mahine se Fund V se invest kar rahi hai, Mave Health aur Confido Health jaise startups mein. Matlab close ek milestone hai, shuruat ki gun nahi: aaj pitch karne wala founder fund ke us hisse ke liye compete kar raha hai jo abhi kharch nahi hua.</p>",
+    "<h2>Cheque aapki equity mein kitna leta hai</h2>",
+    "<p>Maan lijiye ₹20 crore ka round ₹80 crore pre-money par. Post-money ₹100 crore banta hai, to naya paisa 20% ka malik hota hai aur founders ke paas 80% rehta hai. Wahi ₹20 crore agar ₹180 crore pre-money par aaye to cheque 10% kharidta hai, founders ke paas 90% bachta hai. Cheque dono baar ek hi size ka hai. Badalta sirf uski keemat hai.</p>",
+    "<p>Isi wajah se cheque range fund size se zyada matter karti hai. $2-6 million ke first cheque likhne wala fund aisi business dhoondta hai jo itna paisa do saal mein theek se kharch kar sake aur agle round par kaafi ooncha price justify kar sake.</p>",
+    "<p>Follow-on reserve dono taraf kaam karta hai. Aapki entry valuation se teen guna zyada par ₹30 crore ka follow-on, entry par ₹30 crore se mili stake ka sirf ek-tihai kharidta hai. Fund ke liye yeh achha trade hai. Founder ke liye iska matlab hai ki doosra cheque bachav nahi, naye price par kharidari hai.</p>",
+    "<p>Blume kehti hai ki deeptech portfolio ka 25-30% hoga, jisme advanced manufacturing, EV, robotics, aerospace aur life sciences aate hain. Portfolio mein BatterySmart, Cashify, Spinny, IDfy, Classplus aur Purplle hain, aur firm 2027 aur 2028 mein inme se kai ke public listing ki umeed rakhti hai.</p>",
+    "<h2>Aapke business ke liye iska matlab</h2>",
+    "<p>Agar aap raise kar rahe hain to cheque se ulta hisaab kijiye. $2-6 million ka first cheque likhne wala fund ₹50 lakh ki zaroorat ke liye sahi baat nahi hai, aur ₹200 crore ka round bhi sahi baat nahi. Apni ask ko fund ke cheque se match kijiye, phir dekhiye ki current vintage mein dry powder bacha hai ya nahi.</p>",
+    "<p>Agar aap raise nahi kar rahe, tab bhi hisaab wahi hai. Bahar ka har rupee business ka ek tukda aaj tay kiye price par kharidta hai. Fund ka ₹2,400 crore kisi aur ka paisa hai jo ek-ek company par price hota hai, aur sabse achha woh founders karte hain jo sign karne se pehle jaante hain ki kitna percentage bech rahe hain.</p>"
+   ]
+  },
+  {
    "slug": "india-eu-fta-signed-what-the-duty-cuts-are-worth",
    "title": "India-EU FTA Signed: What the Duty Cuts Are Worth",
    "dek": "India and the EU signed their free trade deal on December 16. Here is the duty on each product line, what a ₹10 lakh shipment saves, and when it starts.",

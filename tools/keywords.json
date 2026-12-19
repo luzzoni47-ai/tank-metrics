@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T03:31:45Z",
+ "generated": "2026-12-19T01:32:40Z",
  "seed_count": 149,
  "suggestion_count": 1044,
  "keywords": [
@@ -175,7 +175,7 @@
    ]
   },
   {
-   "query": "fd calculator axis bank",
+   "query": "fd calculator icici",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -265,7 +265,7 @@
    ]
   },
   {
-   "query": "fd calculator post office",
+   "query": "fd calculator axis bank",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -391,7 +391,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc bank",
+   "query": "fd calculator post office",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -521,7 +521,7 @@
    ]
   },
   {
-   "query": "fd calculator icici",
+   "query": "fd calculator hdfc bank",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -956,7 +956,7 @@
    ]
   },
   {
-   "query": "compound interest calculator",
+   "query": "compound interest formula",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1200,7 +1200,7 @@
    ]
   },
   {
-   "query": "landed cost meaning",
+   "query": "landed cost",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1453,7 +1453,7 @@
    ]
   },
   {
-   "query": "run rate",
+   "query": "run rate calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1696,7 +1696,7 @@
    ]
   },
   {
-   "query": "compound interest formula",
+   "query": "compound interest calculator",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1795,7 +1795,7 @@
    ]
   },
   {
-   "query": "epf calculator with existing balance",
+   "query": "epf calculator online",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1903,21 +1903,21 @@
    ]
   },
   {
-   "query": "landed cost",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "landed cost"
-   ]
-  },
-  {
    "query": "landed cost calculator india",
    "demand": 12,
    "covered": true,
    "score": 8.28,
    "from": [
     "landed cost calculator"
+   ]
+  },
+  {
+   "query": "landed cost meaning",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "landed cost"
    ]
   },
   {
@@ -2137,7 +2137,7 @@
    ]
   },
   {
-   "query": "run rate calculator",
+   "query": "run rate",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2252,15 +2252,6 @@
    "from": [
     "property valuation",
     "property valuation calculator"
-   ]
-  },
-  {
-   "query": "age calculator online",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "age calculator"
    ]
   },
   {
@@ -2471,7 +2462,7 @@
    ]
   },
   {
-   "query": "epf calculator with current balance",
+   "query": "epf calculator with existing balance",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2498,7 +2489,7 @@
    ]
   },
   {
-   "query": "gratuity calculator formula",
+   "query": "gratuity calculator for private employees",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2660,7 +2651,7 @@
    ]
   },
   {
-   "query": "msme loan scheme",
+   "query": "msme loan apply",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2819,15 +2810,6 @@
    "score": 7.59,
    "from": [
     "roi calculator"
-   ]
-  },
-  {
-   "query": "run rate meaning",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "run rate"
    ]
   },
   {
@@ -3093,7 +3075,7 @@
    ]
   },
   {
-   "query": "age calculator app",
+   "query": "age calculator by year",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3302,6 +3284,15 @@
    ]
   },
   {
+   "query": "epf calculator on salary",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "epf calculator"
+   ]
+  },
+  {
    "query": "fd calculator monthly interest",
    "demand": 10,
    "covered": true,
@@ -3320,7 +3311,7 @@
    ]
   },
   {
-   "query": "gratuity calculator for private employees",
+   "query": "gratuity calculator online",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3437,7 +3428,7 @@
    ]
   },
   {
-   "query": "msme loan apply",
+   "query": "msme loan scheme",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3545,6 +3536,15 @@
    ]
   },
   {
+   "query": "run rate meaning",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "run rate"
+   ]
+  },
+  {
    "query": "salary take home",
    "demand": 10,
    "covered": true,
@@ -3617,12 +3617,12 @@
    ]
   },
   {
-   "query": "zodiac sign calculator tamil",
+   "query": "working capital turnover ratio",
    "demand": 10,
    "covered": true,
    "score": 6.9,
    "from": [
-    "zodiac sign calculator"
+    "working capital"
    ]
   }
  ]
