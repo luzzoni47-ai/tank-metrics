@@ -51,16 +51,6 @@
    "overlap": 0.061,
    "a": "/property-roi-calculator",
    "b": "/property-valuation-calculator"
-  },
-  {
-   "overlap": 0.061,
-   "a": "/down-payment-calculator",
-   "b": "/employee-cost-ctc-calculator"
-  },
-  {
-   "overlap": 0.061,
-   "a": "/burn-rate-and-runway",
-   "b": "/days-between-two-dates"
   }
  ],
  "worst_pages": [
@@ -102,14 +92,6 @@
   },
   {
    "page": "/landed-cost-calculator",
-   "closest_overlap": 0.061
-  },
-  {
-   "page": "/net-profit-margin",
-   "closest_overlap": 0.061
-  },
-  {
-   "page": "/operating-margin",
    "closest_overlap": 0.061
   }
  ],
