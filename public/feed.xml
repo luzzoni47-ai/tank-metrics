@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Sun, 20 Dec 2026 01:38:31 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 03:35:53 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Atomberg Lists at 31%: What One Lot Really Made</title>
@@ -14,6 +14,14 @@
     <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     <category>Funding</category>
     <description>Atomberg opened at ₹166 against a ₹127 issue price on 18 December. Only ₹425 crore of the ₹1,329 crore issue reached the company. The maths, in plain numbers.</description>
+  </item>
+  <item>
+    <title>How to Split Equity Between Co-Founders</title>
+    <link>https://tankmetrics.in/cofounder-equity-split</link>
+    <guid isPermaLink="true">https://tankmetrics.in/cofounder-equity-split</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>Two founders, one cap table: score time, cash and clients, agree the split, then add vesting so a co-founder who leaves early keeps only what they earned.</description>
   </item>
   <item>
     <title>Blume&#x27;s ₹2,400 Crore Fund V: What One Cheque Buys</title>
@@ -238,14 +246,6 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <category>Startups</category>
     <description>The ICRIER and Prosus study tracked a decade of Indian tech startups. Only 6% make a profit, and the way the money is counted changes the story for a shop.</description>
-  </item>
-  <item>
-    <title>CPM vs CPC: The Real Cost of a Click</title>
-    <link>https://tankmetrics.in/cpm-vs-cpc-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/cpm-vs-cpc-explained</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>CPM prices a thousand ad impressions and CPC prices one click. See how the two connect, why a cheap click can cost more, and which number to watch first.</description>
   </item>
 </channel>
 </rss>

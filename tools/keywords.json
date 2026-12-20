@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T01:32:30Z",
+ "generated": "2026-12-20T03:32:29Z",
  "seed_count": 149,
  "suggestion_count": 1044,
  "keywords": [
@@ -1020,7 +1020,7 @@
    ]
   },
   {
-   "query": "down payment calculator",
+   "query": "down payment calculator car",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1224,15 +1224,6 @@
    "score": 8.97,
    "from": [
     "ltv cac ratio"
-   ]
-  },
-  {
-   "query": "lucky number calculator",
-   "demand": 13,
-   "covered": true,
-   "score": 8.97,
-   "from": [
-    "lucky number calculator"
    ]
   },
   {
@@ -1552,7 +1543,7 @@
    ]
   },
   {
-   "query": "age calculator by year",
+   "query": "age calculator online",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1750,7 +1741,7 @@
    ]
   },
   {
-   "query": "down payment calculator car",
+   "query": "down payment calculator for bike",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1894,7 +1885,7 @@
    ]
   },
   {
-   "query": "inventory turnover ratio meaning",
+   "query": "inventory turnover ratio formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1945,6 +1936,15 @@
    "score": 8.28,
    "from": [
     "ltv cac ratio"
+   ]
+  },
+  {
+   "query": "lucky number calculator in tamil",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "lucky number calculator"
    ]
   },
   {
@@ -2255,6 +2255,15 @@
    ]
   },
   {
+   "query": "age calculator by year",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "age calculator"
+   ]
+  },
+  {
    "query": "ask numerology calculator",
    "demand": 11,
    "covered": true,
@@ -2408,7 +2417,7 @@
    ]
   },
   {
-   "query": "down payment calculator for bike",
+   "query": "down payment calculator for mobile",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2561,6 +2570,15 @@
    ]
   },
   {
+   "query": "inventory turnover ratio meaning",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "inventory turnover ratio"
+   ]
+  },
+  {
    "query": "landed cost formula",
    "demand": 11,
    "covered": true,
@@ -2588,7 +2606,7 @@
    ]
   },
   {
-   "query": "lucky number calculator in tamil",
+   "query": "lucky number calculator numerology",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2642,7 +2660,7 @@
    ]
   },
   {
-   "query": "msme loan scheme",
+   "query": "msme loan apply",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -3048,6 +3066,15 @@
    ]
   },
   {
+   "query": "lucky number calculator by date of birth",
+   "demand": 13,
+   "covered": true,
+   "score": 7.02,
+   "from": [
+    "lucky number calculator"
+   ]
+  },
+  {
    "query": "pre money and post money valuation",
    "demand": 13,
    "covered": true,
@@ -3063,15 +3090,6 @@
    "score": 7.02,
    "from": [
     "runway"
-   ]
-  },
-  {
-   "query": "age calculator by dob",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "age calculator"
    ]
   },
   {
@@ -3239,7 +3257,7 @@
    ]
   },
   {
-   "query": "down payment calculator for mobile",
+   "query": "down payment calculator india",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3356,15 +3374,6 @@
    ]
   },
   {
-   "query": "inventory turnover ratio in days",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "inventory turnover ratio"
-   ]
-  },
-  {
    "query": "landed cost calculator royal mail",
    "demand": 10,
    "covered": true,
@@ -3401,7 +3410,7 @@
    ]
   },
   {
-   "query": "lucky number calculator numerology",
+   "query": "lucky number calculator by name",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3428,7 +3437,7 @@
    ]
   },
   {
-   "query": "msme loan apply",
+   "query": "msme loan scheme",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3614,15 +3623,6 @@
    "score": 6.9,
    "from": [
     "wacc calculator"
-   ]
-  },
-  {
-   "query": "working capital loan interest rate",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "working capital loan"
    ]
   }
  ]

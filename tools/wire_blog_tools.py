@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-cofounder-equity-split": [
+        ("/co-founder-equity-split", "Co-founder Equity Split",
+         "score each founder's time, cash and clients out of 100 and see the percentage that follows"),
+        ("/cap-table-and-esop-pool", "Cap Table & ESOP Pool",
+         "put the agreed split on a cap table beside the pool you carved out before dividing"),
+    ],
     "blog-gst-composition-scheme-explained": [
         ("/gst-calculator", "GST Calculator",
          "see the CGST and SGST a normal invoice carries on the same turnover, which is what the flat rate replaces"),
