@@ -3,11 +3,6 @@
  "pages_with_a_near_duplicate": 0,
  "worst_pairs": [
   {
-   "overlap": 0.063,
-   "a": "/royalty-deal",
-   "b": "/run-rate"
-  },
-  {
    "overlap": 0.062,
    "a": "/cap-table-and-esop-pool",
    "b": "/days-between-two-dates"
@@ -26,42 +21,9 @@
    "overlap": 0.061,
    "a": "/built-up-area-vs-carpet-area",
    "b": "/down-payment-calculator"
-  },
-  {
-   "overlap": 0.061,
-   "a": "/employee-cost-ctc-calculator",
-   "b": "/landed-cost-calculator"
-  },
-  {
-   "overlap": 0.061,
-   "a": "/net-profit-margin",
-   "b": "/operating-margin"
-  },
-  {
-   "overlap": 0.061,
-   "a": "/cpc-cpl-cpa-and-conversion-rate",
-   "b": "/cpm-to-cpc-converter"
-  },
-  {
-   "overlap": 0.061,
-   "a": "/burn-rate-and-runway",
-   "b": "/ltv-cac-ratio"
-  },
-  {
-   "overlap": 0.061,
-   "a": "/property-roi-calculator",
-   "b": "/property-valuation-calculator"
   }
  ],
  "worst_pages": [
-  {
-   "page": "/royalty-deal",
-   "closest_overlap": 0.063
-  },
-  {
-   "page": "/run-rate",
-   "closest_overlap": 0.063
-  },
   {
    "page": "/cap-table-and-esop-pool",
    "closest_overlap": 0.062
@@ -75,25 +37,9 @@
    "closest_overlap": 0.062
   },
   {
-   "page": "/down-payment-calculator",
+   "page": "/royalty-deal",
    "closest_overlap": 0.062
-  },
-  {
-   "page": "/stamp-duty-calculator",
-   "closest_overlap": 0.062
-  },
-  {
-   "page": "/built-up-area-vs-carpet-area",
-   "closest_overlap": 0.061
-  },
-  {
-   "page": "/employee-cost-ctc-calculator",
-   "closest_overlap": 0.061
-  },
-  {
-   "page": "/landed-cost-calculator",
-   "closest_overlap": 0.061
   }
  ],
- "median_overlap": 0.056
+ "median_overlap": 0.055
 }
