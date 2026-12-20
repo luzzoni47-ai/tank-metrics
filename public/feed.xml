@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Sat, 19 Dec 2026 05:34:24 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 01:38:31 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Atomberg Lists at 31%: What One Lot Really Made</title>
+    <link>https://tankmetrics.in/news/atomberg-ipo-lists-31-percent-what-15000-made</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/atomberg-ipo-lists-31-percent-what-15000-made</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Funding</category>
+    <description>Atomberg opened at ₹166 against a ₹127 issue price on 18 December. Only ₹425 crore of the ₹1,329 crore issue reached the company. The maths, in plain numbers.</description>
+  </item>
   <item>
     <title>Blume&#x27;s ₹2,400 Crore Fund V: What One Cheque Buys</title>
     <link>https://tankmetrics.in/news/blume-2400-crore-fund-v-what-a-cheque-buys</link>
@@ -238,14 +246,6 @@
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>CPM prices a thousand ad impressions and CPC prices one click. See how the two connect, why a cheap click can cost more, and which number to watch first.</description>
-  </item>
-  <item>
-    <title>Govt Paid 78% of Soket AI&#x27;s $27M Round, Mostly in GPUs</title>
-    <link>https://tankmetrics.in/news/soket-ai-27-million-seed-round-government-gpu-subsidy</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/soket-ai-27-million-seed-round-government-gpu-subsidy</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Funding</category>
-    <description>The Centre put $21 million into Soket AI&#x27;s $27 million seed round, nearly 78% of it. Most of that money is GPU time rather than cash. Here is the arithmetic.</description>
   </item>
 </channel>
 </rss>

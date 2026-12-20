@@ -2,6 +2,57 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "atomberg-ipo-lists-31-percent-what-15000-made",
+   "title": "Atomberg Lists at 31%: What One Lot Really Made",
+   "dek": "Atomberg opened at ₹166 against a ₹127 issue price on 18 December. Only ₹425 crore of the ₹1,329 crore issue reached the company. The maths, in plain numbers.",
+   "category": "Funding",
+   "date": "2026-12-20",
+   "date_display": "December 20, 2026",
+   "source_name": "Zee Business",
+   "source_url": "https://www.zeebiz.com/market-news/news-atomberg-technologies-makes-strong-stock-market-debut-lists-at-30-premium-407287",
+   "cta": {
+    "text": "A listing gain is just a return on the money you put in. Enter the profit and the amount you paid to see the ROI, the same way you would for any other spend.",
+    "href": "/return-on-investment-roi",
+    "label": "Open the ROI Calculator"
+   },
+   "related": [
+    {
+     "slug": "revenue-multiple-calculator-india",
+     "title": "Revenue Multiple Calculator India"
+    },
+    {
+     "slug": "valuation-multiple-d2c-brand-india",
+     "title": "Valuation Multiple for D2C Brand in India"
+    }
+   ],
+   "body_en": [
+    "<p>Atomberg Technologies, the Mumbai company known for energy-saving BLDC ceiling fans, listed on the BSE and NSE on 18 December. The shares opened at ₹166 on the NSE and ₹164.90 on the BSE against an issue price of ₹127, a gain of about 31% on the first trade. Through the afternoon the stock traded near ₹174, roughly 37% above the price at which investors had applied.</p>",
+    "<h2>The issue was oversubscribed 132 times</h2>",
+    "<p>The ₹1,329 crore IPO, open from 11 to 15 December, was subscribed 132.55 times overall. Institutions bid for 143 times their portion, non-institutional investors for 146 times, and retail investors for 82 times. That last number is the one that decides whether you got shares: for every share set aside for retail bidders, 82 were asked for.</p>",
+    "<h2>What one ₹15,000 application came back with</h2>",
+    "<p>One lot was 118 shares, which cost ₹14,986 at the upper band, and retail investors could bid for up to 13 lots, about ₹1.95 lakh. At the listing price of ₹166 that one lot was worth ₹19,588: a gain of ₹4,602, or 30.7%, before brokerage and taxes. Scale it up and the arithmetic is identical, because the gain is a percentage, not a fixed sum. Every ₹1,00,000 put in at ₹127 was worth about ₹1,30,700 at the open. The catch sits on the other side of 82 times. Most applications were allotted nothing, and the money that was blocked came back days later having earned nothing at all.</p>",
+    "<h2>Only ₹425 crore of the ₹1,329 crore reached the company</h2>",
+    "<p>An IPO is two sales in one envelope, and only one of them pays the business. Atomberg issued ₹425 crore of new shares, and that is the money the company keeps. The other ₹904.57 crore, about 68% of the issue, was an offer for sale: existing shareholders sold their own shares and kept the cash. A91 Emerging Fund sold about ₹442 crore worth and V-Sciences, a Temasek vehicle, about ₹156 crore. So the headline is a ₹1,329 crore IPO, but the business was handed ₹425 crore to spend.</p>",
+    "<h2>A ₹7,000 crore valuation on a ₹149 crore loss</h2>",
+    "<p>At the top of the price band Atomberg was valued at nearly ₹7,000 crore. In FY26 it sold ₹1,293.77 crore of fans and appliances, up about 35% from ₹959.51 crore, and lost ₹148.88 crore. That is roughly ₹11 to ₹12 of loss on every ₹100 of sales, and a wider loss than the ₹117.41 crore of FY25. Operating cash flow was negative ₹218.98 crore, so the growth was being paid for with cash the business did not generate. The first half of FY27 shows a ₹15.90 crore profit, but that figure includes ₹93.04 crore of one-time income; take it out and the half year is still a loss. At ₹7,000 crore the company was priced at about 5.4 times its yearly sales.</p>",
+    "<h2>What this means for a shop or a founder</h2>",
+    "<p>If you sell appliances, the number that matters is where the money went. The company got ₹425 crore of new capital, and it already bills ₹456 crore a year online, about a third of revenue. A brand with fresh cash and a fast-growing online book competes harder for the same customer, and a dealer's margin does not widen because the share price rose. If you are building a company, the 5.4 times sales is the lesson worth carrying. A business with ₹1 crore of yearly sales is worth about ₹5.4 crore at that multiple, but only while it grows 35% a year and only because buyers believe the growth continues; the same ₹1 crore business that is shrinking is worth far less. And if you applied for the listing gain, be clear about what you bought: a bet on a 31% first-day jump, not a share of a company that is making money yet.</p>"
+   ],
+   "body_hinglish": [
+    "<p>Atomberg Technologies, Mumbai ki woh company jo energy bachane wale BLDC ceiling fans ke liye jaani jaati hai, 18 December ko BSE aur NSE par list hui. Shares ne NSE par ₹166 aur BSE par ₹164.90 par shuruaat ki, jabki issue price ₹127 tha, yani pehli trade mein lagbhag 31% ka gain. Din ke aage stock ₹174 ke aas-paas chal raha tha, apply karne walon ke price se karib 37% upar.</p>",
+    "<h2>Issue 132 guna oversubscribed tha</h2>",
+    "<p>11 se 15 December tak khula ₹1,329 crore ka IPO overall 132.55 guna bhara. Institutions ne apne hisse ke 143 guna bid kiya, non-institutional investors ne 146 guna, aur retail investors ne 82 guna. Yahi aakhri number tay karta hai ki aapko share mila ya nahi: retail ke liye rakhe gaye har ek share ke liye 82 share ki demand thi.</p>",
+    "<h2>Ek ₹15,000 ke application ko kya mila</h2>",
+    "<p>Ek lot 118 shares ka tha, jo upper band par ₹14,986 ka tha, aur retail investors 13 lot tak, yani lagbhag ₹1.95 lakh tak bid kar sakte the. ₹166 ke listing price par woh ek lot ₹19,588 ka tha: ₹4,602 ka gain, yani 30.7%, brokerage aur tax se pehle. Bada scale karein to ganit bilkul wahi hai, kyunki gain percentage hai, koi fixed rashi nahi. ₹127 par lagaya har ₹1,00,000 open par lagbhag ₹1,30,700 ka tha. Lekin 82 guna ka doosra pehlu bhi hai. Zyadatar applications ko kuch bhi allot nahi hua, aur block hua paisa kuch din baad wapas aaya, bina kuch kamaye.</p>",
+    "<h2>₹1,329 crore mein se sirf ₹425 crore company ko mila</h2>",
+    "<p>IPO ek lifafe mein do bikri hai, aur business ko paisa sirf ek se milta hai. Atomberg ne ₹425 crore ke naye shares jaari kiye, aur wahi paisa company ke paas rehta hai. Baaki ₹904.57 crore, yani issue ka karib 68%, offer for sale tha: purane shareholders ne apne shares beche aur paisa rakha. A91 Emerging Fund ne karib ₹442 crore aur V-Sciences, Temasek ki company, ne karib ₹156 crore ke shares beche. Yani headline ₹1,329 crore ka IPO hai, lekin business ke haath mein kharch karne ko ₹425 crore aaye.</p>",
+    "<h2>₹149 crore loss par ₹7,000 crore ka valuation</h2>",
+    "<p>Price band ke top par Atomberg ki value lagbhag ₹7,000 crore thi. FY26 mein usne ₹1,293.77 crore ke fans aur appliances beche, jo ₹959.51 crore se karib 35% zyada hai, aur ₹148.88 crore ka loss kiya. Yani har ₹100 ki bikri par karib ₹11 se ₹12 ka loss, aur FY25 ke ₹117.41 crore se bhi bada loss. Operating cash flow minus ₹218.98 crore tha, yani growth us paise se ho rahi thi jo business kamata nahi. FY27 ke pehle chhah mahine mein ₹15.90 crore ka profit dikhta hai, lekin usme ₹93.04 crore one-time income shamil hai; use hata dein to aadha saal phir loss mein hai. ₹7,000 crore par company apni saalana bikri ke karib 5.4 guna par priced thi.</p>",
+    "<h2>Dukaan ya founder ke liye iska matlab</h2>",
+    "<p>Agar aap appliances bechte hain, to kaam ka number yeh hai ki paisa kahan gaya. Company ko ₹425 crore naya capital mila, aur woh pehle se hi saalana ₹456 crore online bill karti hai, yani revenue ka karib ek tihai. Naye paise aur tezi se badhte online business wali brand usi customer ke liye zyada zor se ladegi, aur share price badhne se dealer ka margin nahi badhta. Agar aap company bana rahe hain, to 5.4 guna sales ka sabak saath rakhein. ₹1 crore saalana sales wala business us multiple par karib ₹5.4 crore ka hota hai, lekin tabhi jab woh 35% saalana badh raha ho aur khareedar maanein ki growth aage bhi rahegi; wahi ₹1 crore ka business jo sikud raha hai, uski value kaafi kam hoti hai. Aur agar aap listing gain ke liye apply kar rahe the, to saaf samajh lein aapne kya kharida: 31% ki first-day uchhal par ek bet, kisi munafe kamane wali company ka hissa nahi.</p>"
+   ]
+  },
+  {
    "slug": "blume-2400-crore-fund-v-what-a-cheque-buys",
    "title": "Blume's ₹2,400 Crore Fund V: What One Cheque Buys",
    "dek": "Blume closed its fifth fund at ₹2,400 crore and will spread it across 30-35 startups. Here is what a $2-6 million cheque really costs a founder in equity.",
