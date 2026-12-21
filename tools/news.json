@@ -2,6 +2,64 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "prozo-330-crore-what-fulfilment-costs-a-brand",
+   "title": "Prozo's ₹330 Crore: What Fulfilment Costs a Brand",
+   "dek": "Prozo raised ₹330 crore led by L Catterton to add fulfilment centres. Here is what warehousing, packing and returns take out of every order a brand ships.",
+   "category": "Small Business",
+   "date": "2026-12-21",
+   "date_display": "December 21, 2026",
+   "source_name": "Livemint",
+   "source_url": "https://www.livemint.com/companies/news/prozo-raises-rs-330-crore-l-catterton-oister-global-11797572643229.html",
+   "cta": {
+    "text": "Fulfilment is billed per order, so what one order is worth decides whether it pays. Put your revenue and your order count in and see the value of a single order.",
+    "href": "/average-order-value-aov",
+    "label": "Open the Average Order Value Calculator"
+   },
+   "related": [
+    {
+     "slug": "marketplace-fees-explained",
+     "title": "Marketplace Fees Explained for Sellers"
+    },
+    {
+     "slug": "cod-rto-loss-explained",
+     "title": "COD and RTO: Where Your Profit Goes"
+    }
+   ],
+   "body_en": [
+    "<p>Prozo, the Gurugram-based consumer logistics company, has raised ₹330 crore in a Series C round led by L Catterton, with Oister Global also participating. The companies announced the deal on 18 December. IndigoEdge was Prozo's exclusive financial adviser.</p>",
+    "<p>Founded in 2015, Prozo runs more than 70 fulfilment centres and a technology-led logistics aggregation platform. It stores a brand's stock, picks and packs the orders, and ships them by surface and air. It also handles packaging, labelling and returns processing. A brand pays it per order instead of running its own godown.</p>",
+    "<h2>What ₹330 crore buys</h2>",
+    "<p>Spread across 70 fulfilment centres, ₹330 crore is roughly ₹5 crore for each site. Picture what that money puts on the floor: racks and racking, packing tables, a returns bench, scanners, and the software that ties the centre to a brand's online shop. That is the physical half of the business. The other half is coverage, which the company says the round will fund - more cities served, more delivery partners, faster delivery promises.</p>",
+    "<h2>Why a brand rents the warehouse instead of building one</h2>",
+    "<p>Take a shop selling a ₹1,000 product. Storage, pick-and-pack, last-mile delivery and returns handling can together cost ₹150 to ₹200 on that order once you count the space, the staff, the packing material and the courier. On a ₹1,000 order, ₹200 is a fifth of the money collected, and it leaves before you pay for the product, the ads that found the customer, or the marketplace commission.</p>",
+    "<p>Build your own and the arithmetic changes shape. A small godown, two packers, a supervisor and a returns corner is a fixed cost you pay whether you ship 100 orders or 2,000. At 100 orders a month that fixed cost per order is painful. At 2,000 it looks cheap. That gap is the whole case for a shared fulfilment centre: many brands pay for the same racks, the same packers and the same software, so each brand pays only for its own orders.</p>",
+    "<h2>The market the cheque is really buying</h2>",
+    "<p>L Catterton partner Vikram Kumaraswamy framed the bet as exposure to Indian consumption rather than to one company. Prozo, he said, is powering the ascent of new-age consumer businesses as well as the next stage of omnichannel retail in India. Oister co-founder and co-chief executive Sandeep Sinha said supply chain efficiency, technology and execution will define competitive advantage.</p>",
+    "<p>The size of the prize is in the numbers the investors cite. A Fireside Ventures and Redseer report from November 2025 projected India's branded retail market roughly doubling to about $730 billion by 2030, inside a retail market of about $1 trillion. L Catterton, which manages about $40 billion, has already backed Jio, SUGAR Cosmetics, Drools, Farmley, Haldiram's and Nandhana Foods, and can invest from $5 million to $5 billion across the capital structure.</p>",
+    "<h2>What it means for your shop</h2>",
+    "<p>Three numbers decide whether fulfilment is helping you or eating you. First, cost per order as a share of order value: if a ₹1,000 order costs ₹200 to fulfil, 20% is gone before product cost. Second, your return and RTO rate: a returned order costs the outbound leg, the return leg and usually the packaging, so a 10% return rate is not a 10% problem. Third, the crossover point: at what monthly volume does your own godown beat paying someone per order?</p>",
+    "<p>Work that last number out before you sign a three-year lease. Add up the fixed monthly cost of space and staff, divide it by your orders, and compare it with the per-order quote you have been given. Below the crossover, a shared centre is cheaper. Above it, owning the warehouse starts to pay, but only if volumes are steady, because the fixed cost does not fall when orders do.</p>",
+    "<h2>The catch in the model</h2>",
+    "<p>A fulfilment business earns a margin on every order it handles, and that margin is thin. It improves with density: more brands in the same city, more orders per centre, more returns processed on the way back. The ₹330 crore is aimed at exactly that. For a brand it means more providers to choose from and, if the market gets denser, better prices. It also means your provider now answers to a large investor who will want volume, so read the service-level terms before you move your stock.</p>"
+   ],
+   "body_hinglish": [
+    "<p>Prozo, Gurugram ki consumer logistics company, ne ₹330 crore ka Series C round raise kiya hai. Round ko L Catterton lead kar raha hai aur Oister Global bhi participate kar raha hai. Deal 18 December ko announce hui. IndigoEdge company ka exclusive financial adviser tha.</p>",
+    "<p>2015 mein shuru hui Prozo 70 se zyada fulfilment centres chalati hai. Woh brand ka stock rakhti hai, order pick aur pack karti hai, surface aur air se delivery karwati hai, aur packaging, labelling aur returns bhi handle karti hai. Brand apna godown chalane ke bajaye per order charge deta hai.</p>",
+    "<h2>₹330 crore se kya banta hai</h2>",
+    "<p>₹330 crore ko 70 centres par baant dein to har centre ke hisse mein lagbhag ₹5 crore aata hai - racks, packing table, returns bench aur woh software jo centre ko brand ki online shop se jodta hai. Round ka doosra hissa coverage hai: zyada sheher, zyada delivery partners, tez delivery ka waada.</p>",
+    "<h2>Brand khud godown kyun nahi banata</h2>",
+    "<p>Maan lijiye aap ₹1,000 ka product bechte hain. Storage, pick-and-pack, last-mile delivery aur returns milakar ek order par ₹150 se ₹200 ka kharcha aa sakta hai. Yeh paisa product cost, ads aur marketplace commission se pehle nikal jaata hai.</p>",
+    "<p>Apna godown banayein to kharcha fixed ho jaata hai: kiraya, do packers, ek supervisor, ek returns corner. 100 order par woh fixed cost per order bahut bhaari lagta hai, 2,000 order par sasta. Shared fulfilment centre isi gap par chalta hai - kai brands ek hi rack, ek hi staff aur ek hi software ka kharcha baant lete hain.</p>",
+    "<h2>Investor asal mein kya kharid raha hai</h2>",
+    "<p>L Catterton ke partner Vikram Kumaraswamy ne is deal ko Indian consumption par ek bet bataya. Oister ke co-founder Sandeep Sinha ne kaha ki supply chain efficiency, technology aur execution hi competitive advantage tay karenge. Fireside Ventures aur Redseer ki November 2025 report ke mutabik India ka branded retail market 2030 tak lagbhag doguna hokar $730 billion ho sakta hai.</p>",
+    "<h2>Aapki shop ke liye matlab</h2>",
+    "<p>Teen numbers dekhein. Pehla: per order fulfilment cost, order value ka kitna percent hai. ₹1,000 ke order par ₹200 matlab 20% paisa nikal gaya. Doosra: return aur RTO rate - return hone par dono taraf ka courier aur packaging jaata hai. Teesra: crossover point - kitne order par apna godown sasta padta hai.</p>",
+    "<p>Lease sign karne se pehle woh crossover nikalein: mahine ka fixed kharcha orders se divide karein aur per-order quote se compare karein. Crossover ke neeche shared centre sasta hai, upar apna godown - lekin sirf tab jab volume steady ho.</p>",
+    "<h2>Model mein catch kya hai</h2>",
+    "<p>Fulfilment business har order par patla margin kamata hai. Margin density se behtar hota hai: ek sheher mein zyada brands, ek centre mein zyada orders. ₹330 crore isi par kharch hoga. Brand ke liye matlab hai zyada provider choice, aur market dense hone par behtar price. Lekin provider ab bade investor ko answerable hai, isliye stock shift karne se pehle service-level terms padh lein.</p>"
+   ]
+  },
+  {
    "slug": "atomberg-ipo-lists-31-percent-what-15000-made",
    "title": "Atomberg Lists at 31%: What One Lot Really Made",
    "dek": "Atomberg opened at ₹166 against a ₹127 issue price on 18 December. Only ₹425 crore of the ₹1,329 crore issue reached the company. The maths, in plain numbers.",

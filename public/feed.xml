@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Sun, 20 Dec 2026 05:33:23 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:36:03 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Prozo&#x27;s ₹330 Crore: What Fulfilment Costs a Brand</title>
+    <link>https://tankmetrics.in/news/prozo-330-crore-what-fulfilment-costs-a-brand</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/prozo-330-crore-what-fulfilment-costs-a-brand</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Small Business</category>
+    <description>Prozo raised ₹330 crore led by L Catterton to add fulfilment centres. Here is what warehousing, packing and returns take out of every order a brand ships.</description>
+  </item>
   <item>
     <title>Atomberg Lists at 31%: What One Lot Really Made</title>
     <link>https://tankmetrics.in/news/atomberg-ipo-lists-31-percent-what-15000-made</link>
@@ -238,14 +246,6 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Working capital turnover shows how much sales each rupee of working capital earns. Learn the formula, one worked example, and what a low ratio signals.</description>
-  </item>
-  <item>
-    <title>Why 94 of 100 New Indian Startups Aren&#x27;t Profitable</title>
-    <link>https://tankmetrics.in/news/icrier-prosus-study-only-6-percent-indian-startups-profitable</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/icrier-prosus-study-only-6-percent-indian-startups-profitable</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Startups</category>
-    <description>The ICRIER and Prosus study tracked a decade of Indian tech startups. Only 6% make a profit, and the way the money is counted changes the story for a shop.</description>
   </item>
 </channel>
 </rss>
