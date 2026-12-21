@@ -438,9 +438,9 @@
       }
     ],
     "intro": "A realistic Cap Table & ESOP Pool example, filled in below.",
-    "outro": "Cap Table & ESOP Pool settles it with Founders' Share = 100% − ESOP Pool − Investor Equity (and any other reserved stake). Edit any input above.",
+    "outro": "Cap Table & ESOP Pool settles it with Founders' Share = 100% − ESOP Pool − Investor Equity. Edit any input above.",
     "hi_intro": "Ek realistic Cap Table & ESOP Pool example, neeche bhara hua.",
-    "hi_outro": "Cap Table & ESOP Pool ka formula: Founders' Share = 100% − ESOP Pool − Investor Equity (aur koi bhi reserved hissa). Koi bhi field badlo."
+    "hi_outro": "Cap Table & ESOP Pool ka formula: Founders' Share = 100% − ESOP Pool − Investor Equity. Koi bhi field badlo."
   },
   "cofounder": {
     "inputs": {
@@ -668,9 +668,9 @@
       }
     ],
     "intro": "A realistic Run Rate example, filled in below.",
-    "outro": "Run Rate settles it with Annual Run Rate = Last Month's Revenue × 12. Edit any input above.",
+    "outro": "Run Rate settles it with Annual Run Rate = 12 x Last Month's Revenue. Edit any input above.",
     "hi_intro": "Ek realistic Run Rate example, neeche bhara hua.",
-    "hi_outro": "Run Rate ka formula: Annual Run Rate = Last Month's Revenue × 12. Koi bhi field badlo."
+    "hi_outro": "Run Rate ka formula: Annual Run Rate = 12 x Last Month's Revenue. Koi bhi field badlo."
   },
   "momyoy": {
     "inputs": {
@@ -1009,9 +1009,9 @@
       }
     ],
     "intro": "A realistic Employee Cost (CTC) Calculator example, filled in below.",
-    "outro": "Employee Cost (CTC) Calculator settles it with Employer Cost = Gross Monthly Salary + Employer PF + Other Monthly Benefits, and the yearly figure is twelve times that. Edit any input above.",
+    "outro": "Employee Cost (CTC) Calculator settles it with Monthly CTC = Gross Monthly Salary + (Gross Monthly Salary x Employer PF %) + Other Monthly Benefits, and Annual CTC = 12 x Monthly CTC. Edit any input above.",
     "hi_intro": "Ek realistic Employee Cost (CTC) Calculator example, neeche bhara hua.",
-    "hi_outro": "Employee Cost (CTC) Calculator ka formula: Employer Cost = Gross Monthly Salary + Employer PF + Other Monthly Benefits, aur saalana figure uska barah guna. Koi bhi field badlo."
+    "hi_outro": "Employee Cost (CTC) Calculator ka formula: Monthly CTC = Gross Monthly Salary + (Gross Monthly Salary x Employer PF %) + Other Monthly Benefits, aur Annual CTC = 12 x Monthly CTC. Koi bhi field badlo."
   },
   "freelance": {
     "inputs": {
@@ -1849,9 +1849,9 @@
       }
     ],
     "intro": "A realistic Days Between Two Dates example, filled in below.",
-    "outro": "Days Between Two Dates settles it with Days = End Date − Start Date, counted as calendar days. Edit any input above.",
+    "outro": "Days Between Two Dates settles it with Days Between = End Date − Start Date, in whole calendar days, with the start date not counted. Edit any input above.",
     "hi_intro": "Ek realistic Days Between Two Dates example, neeche bhara hua.",
-    "hi_outro": "Days Between Two Dates ka formula: Days = End Date − Start Date, calendar din mein. Koi bhi field badlo."
+    "hi_outro": "Days Between Two Dates ka formula: Days Between = End Date − Start Date, poore calendar dinon mein, start date ginti mein nahi. Koi bhi field badlo."
   },
   "bmi": {
     "inputs": {

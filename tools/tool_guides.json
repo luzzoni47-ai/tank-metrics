@@ -476,17 +476,35 @@
    ]
   },
   "captable": {
-   "what": "A cap table is the running list of who owns what: founders, investors, and the employee option pool. This tool takes the ESOP pool and the investor stake and shows what the founders keep. Set aside an 18% option pool and 18% for investors and the founders hold 64%. The cap table is where dilution stops being a feeling and becomes a number, and it is the first document a serious investor asks to see - a messy one reads as a founder who has not done the work.",
-   "formula": "Founders' Share = 100% − ESOP Pool − Investor Equity (and any other reserved stake). 100% − 18% − 18% = 64%. Every row on the cap table is a percentage of the same whole, so the rows must add to 100; if they do not, something is double-counted or missing.",
+   "what": "A cap table answers the question a founder is asked in the first ten minutes of any funding conversation: once the employee option pool and the new investor's slice are carved out, what percentage of the company do the founders still own? You enter the ESOP Pool and the Investor Equity, both as a share of the post-money table, and the tool returns Founders' Share as the remainder. An 18% pool and an 18% investor leave the founding team 64%. Nothing else on the page changes that arithmetic, so the number is a clean read on how much of their own company the founders are giving away to hire and to raise. The ordering is what founders get wrong. The option pool is normally created before the round closes, so it comes out of the founders' side and the investor's percentage is measured on the table that already includes it. That single sequencing decision is worth several points of ownership, and it is the difference between a term sheet that says '15% pool, pre-money' and one that says '15% pool, post-money'. Use this calculator to settle the pre-seed argument about who ends up with what, and to check that the rows an investor has drawn up actually add to 100.",
+   "formula": "Founders' Share = 100% − ESOP Pool − Investor Equity. With an 18% pool and 18% for the investor: 100 − 18 − 18 = 64%, so the founders hold 64% of the post-money company. A 25% pool and a 20% investor leave 55%. Both inputs are percentages of the same whole, so the three rows — founders, pool, investor — must add to 100; if they total 96, a holder is missing from the table.",
    "when": [
-    "You are preparing a data room for a fundraise.",
-    "You are sizing an ESOP pool before hiring senior staff.",
-    "You want to check a term sheet against your current table."
+    "An angel or a seed fund asks what the founding team still owns after their cheque.",
+    "You are sizing the ESOP pool before hiring a senior engineer or a VP.",
+    "You want to check a term sheet's option-pool demand before you sign it."
    ],
    "mistakes": [
-    "Sizing the ESOP pool after the round instead of before, so founders absorb more dilution than planned.",
-    "Leaving out convertible notes or SAFEs, which convert later and dilute the table unexpectedly.",
-    "Letting the percentages not add to 100, which hides a missing holder."
+    "Treating the pool as a share of the founders' stake rather than of the whole table, which understates dilution by a third.",
+    "Creating the ESOP pool after the round closes, so the new investor dilutes with the founders instead of the pool coming out of the founders alone.",
+    "Leaving SAFEs and convertible notes off the table until they convert, then finding the founders' 64% is really 58%."
+   ],
+   "faq": [
+    [
+     "How much do founders keep with an 18% pool and an 18% investor?",
+     "64%. The pool comes out first, then the investor takes 18% of the whole table, leaving 100 − 18 − 18 = 64% for the founding team."
+    ],
+    [
+     "Does the ESOP pool dilute the new investor as well?",
+     "Only if the term sheet calls the pool post-money. A pool created before the round is carved out of the founders' side, so the investor's 18% is measured on a table that already carries it and the founders absorb the whole cost."
+    ],
+    [
+     "What founders' share is too low to keep control?",
+     "Under 50% the founders lose a simple majority at the board and at a shareholder vote; under about 25% a later round can leave them with almost nothing. This tool colours the result at those two lines so the drop is visible."
+    ],
+    [
+     "Why must every row on a cap table add to 100%?",
+     "Each row is a share of the same post-money whole. If founders, pool and investor come to 96%, a 4% holder — an advisor, an early angel, a note holder — is missing from the table."
+    ]
    ]
   },
   "ccc": {
@@ -717,17 +735,35 @@
    ]
   },
   "daysbetween": {
-   "what": "Days between two dates counts the calendar days from one date to another, which sounds trivial until you need it. It is used to work out notice periods, invoice due dates, interest accrual, project timelines and the days left before a deadline. It counts calendar days, not working days, so a 30-day notice period spans weekends and holidays too - which is why a 'one-month' notice is often more than 30 days.",
-   "formula": "Days = End Date − Start Date, counted as calendar days. From 1 April to 30 April is 29 days, not 30, because the start date is not counted. From 15 January to 15 March in a non-leap year is 59 days. For a due date, add the credit period to the invoice date: a 45-day term on a 1 March invoice falls due on 15 April.",
+   "what": "This counts the elapsed calendar days between two dates, which is the number a contract actually runs on. Put a Start Date and an End Date in and the tool returns Days Between as a whole number: 1 April to 21 October 2026 is 203 days. It is the count you need for a notice period, an invoice's credit window, interest accrual, a warranty, a cooling-off window or the gap before a filing deadline — every one of which is written in calendar days, not office days. The distinction that trips people up is calendar days against working days. A 30-day notice served on a Friday runs through two weekends and still ends on day 30, and a 45-day credit period that straddles a festival week does not stretch to compensate. Because a month is not a fixed length either, multiplying by 30 is not a substitute for measuring real dates: a three-month term starting 31 January ends 89 days later, not 90. Measure the two dates and the answer matches what a court or a tax officer would count.",
+   "formula": "Days Between = End Date − Start Date, in whole calendar days, with the start date not counted. 1 April to 21 October 2026 = 203 days. 1 April to 30 April = 29 days, because the 1st is day zero and the 30th is day twenty-nine. The tool takes the absolute difference, so swapping the two dates gives the same number.",
    "when": [
-    "You are checking a notice period or a contract deadline.",
-    "You are working out when an invoice actually falls due.",
-    "You are planning a project timeline and need the number of days."
+    "You are serving a notice period and need the last valid day of it.",
+    "You want the exact due date on an invoice with 45-day credit terms.",
+    "You are dating a warranty, a cooling-off window or a GST filing deadline."
    ],
    "mistakes": [
-    "Counting the start date as day one, which adds a day to every answer.",
-    "Confusing calendar days with working days. Only the first includes weekends and holidays.",
-    "Forgetting that February changes length in a leap year, which shifts every date after it."
+    "Counting the start date as day one, which adds a day to every notice period and pushes a due date one day late.",
+    "Reading the answer as working days: a 45-day credit period that spans a festival week still falls due on day 45.",
+    "Assuming a month is 30 days — 31 January to 30 April is 89 days in a non-leap year, not 90."
+   ],
+   "faq": [
+    [
+     "Is the start date counted as day one?",
+     "No. The tool subtracts one date from the other, so 1 April to 30 April is 29 days. If a contract counts the start date as day one, add one to the answer."
+    ],
+    [
+     "Does it count weekends and public holidays?",
+     "Yes. These are calendar days, so a 30-day notice that runs over a weekend or a festival still ends on day 30. For office working days you have to count weekdays and subtract the holidays yourself."
+    ],
+    [
+     "How many days is a three-month notice from 31 January?",
+     "89 days to 30 April in a non-leap year. Months vary from 28 to 31 days, so measure the two real dates rather than multiplying by 30."
+    ],
+    [
+     "Why is my hand count different from the answer?",
+     "Hand counts usually include both end dates, or lose a weekend. The tool subtracts the two dates exactly, so use it as the tiebreaker when a deadline is disputed."
+    ]
    ]
   },
   "debteq": {

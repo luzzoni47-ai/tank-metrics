@@ -404,17 +404,17 @@
    ]
   },
   "captable": {
-   "what": "Cap table wo chalti hui list hai jisme likha hota hai kiska kitna hissa hai: founders, investors, aur employees ka option pool. Ye tool ESOP pool aur investor stake lekar dikhata hai ki founders ke paas kya bachta hai. 18% option pool aur 18% investors ke liye chhod do toh founders ke paas 64% rehta hai. Cap table wahi jagah hai jahan dilution feeling se number ban jaati hai, aur ye pehla document hai jo serious investor maangta hai - gadbad table se lagta hai founder ne kaam nahi kiya.",
-   "formula": "Founders' Share = 100% − ESOP Pool − Investor Equity (aur koi bhi reserved hissa). 100% − 18% − 18% = 64%. Cap table ki har row ek hi whole ka percentage hai, isliye rows ka jod 100 hona chahiye; agar nahi hai toh kuch double-count ya missing hai.",
+   "what": "Cap table us sawaal ka jawab deti hai jo kisi bhi funding baat-cheet ke pehle das minute mein founder se poocha jaata hai: employee option pool aur naye investor ka hissa nikaalne ke baad founders ke paas company ka kitna percent bachta hai? Aap ESOP Pool aur Investor Equity daalte ho, dono post-money table ke hisse ke roop mein, aur tool bacha hua hissa Founders' Share bata deta hai. 18% pool aur 18% investor ke baad founding team ke paas 64% rehta hai. Iske alawa page par koi cheez is ganit ko nahi badalti, isliye ye seedha pata chalta hai ki hiring aur paisa uthane ke liye founders apni hi company ka kitna hissa de rahe hain. Gadbad order mein hoti hai. Option pool aksar round band hone se pehle banta hai, isliye wo founders ke hisse se jaata hai aur investor ka percentage usi table par naapa jaata hai jisme pool pehle se hai. Ye ek sequencing decision kai percentage points ka farq daalta hai, aur yahi farq hai '15% pool, pre-money' aur '15% pool, post-money' ke beech. Is calculator se pre-seed ki bahas nipta lo ki aakhir kiske paas kya bachega, aur ye bhi check kar lo ki investor ki banayi rows 100 tak pahunchti hain ya nahi.",
+   "formula": "Founders' Share = 100% − ESOP Pool − Investor Equity. 18% pool aur investor ke 18% ke saath: 100 − 18 − 18 = 64%, yani founders ke paas post-money company ka 64%. 25% pool aur 20% investor par 55% bachta hai. Dono inputs ek hi whole ke percentage hain, isliye teenon rows — founders, pool, investor — ka jod 100 hona chahiye; agar 96 banta hai to table se koi holder gayab hai.",
    "when": [
-    "Fundraise ke liye data room taiyaar kar rahe ho.",
-    "Senior hiring se pehle ESOP pool ka size tay kar rahe ho.",
-    "Term sheet ko apni current table se check karna hai."
+    "Jab angel ya seed fund poochhe ki unke cheque ke baad founding team ke paas kya bachta hai.",
+    "Jab senior engineer ya VP hire karne se pehle ESOP pool ka size tay karna ho.",
+    "Jab term sheet par sign karne se pehle uske option-pool demand ko check karna ho."
    ],
    "mistakes": [
-    "ESOP pool round ke baad set karna, pehle nahi - founders planned se zyada dilute ho jaate hain.",
-    "Convertible notes ya SAFEs chhod dena, jo baad me convert hokar table ko achanak dilute kar dete hain.",
-    "Percentages ka jod 100 na hona, jisse koi missing holder chhup jaata hai."
+    "Pool ko founders ke hisse ka percentage samajhna, poore table ka nahi — isse dilution ek-tihai kam dikhta hai.",
+    "ESOP pool round band hone ke baad banana, jisse naya investor founders ke saath dilute hota hai bajaye iske ki pool sirf founders se jaaye.",
+    "SAFEs aur convertible notes ko table se bahar rakhna jab tak wo convert na hon, aur baad mein pata chale ki founders ka 64% asal mein 58% hai."
    ]
   },
   "ccc": {
@@ -608,17 +608,17 @@
    ]
   },
   "daysbetween": {
-   "what": "Days between two dates do dates ke beech calendar din ginta hai, jo trivial lagta hai jab tak iski zaroorat na pade. Iska use notice period, invoice due dates, interest accrual, project timelines aur deadline se pehle bache din nikaalne mein hota hai. Yeh calendar din ginta hai, working days nahi, isliye 30-din ka notice period weekends aur holidays bhi cover karta hai - aur isliye 'ek mahine' ka notice aksar 30 din se zyada hota hai.",
-   "formula": "Days = End Date − Start Date, calendar din mein. 1 April se 30 April 29 din hai, 30 nahi, kyunki start date nahi ginti. 15 January se 15 March, non-leap saal mein, 59 din hai. Due date ke liye invoice date par credit period jodo: 1 March ke invoice par 45-din term 15 April ko due hota hai.",
+   "what": "Ye do dates ke beech ke pure calendar din ginta hai, aur contract asal mein inhi dinon par chalta hai. Start Date aur End Date daalo, tool poora number Days Between bata deta hai: 1 April se 21 October 2026 tak 203 din. Yahi ginti notice period, invoice ki credit window, interest accrual, warranty, cooling-off window ya filing deadline se pehle bache dinon ke liye chahiye — ye sab calendar dinon mein likhe hote hain, office ke dinon mein nahi. Jahan log phaste hain wo calendar din aur working days ka farq hai. Shukravaar ko diya 30-din ka notice do weekend ke through jaata hai aur phir bhi din 30 par khatam hota hai, aur festival wale hafte mein padne se 45-din ki credit period lambi nahi ho jaati. Mahina bhi fixed lambai ka nahi hota, isliye 30 se multiply karna asli dates naapne ka substitute nahi hai: 31 January se shuru teen mahine ka term 89 din baad khatam hota hai, 90 nahi. Do dates naapo aur jawab wahi aayega jo court ya tax officer ginta.",
+   "formula": "Days Between = End Date − Start Date, poore calendar dinon mein, start date ginti mein nahi. 1 April se 21 October 2026 = 203 din. 1 April se 30 April = 29 din, kyunki 1 tarikh din zero hai aur 30 tarikh unteeswan din. Tool absolute difference leta hai, isliye dates badal do to bhi wahi number aata hai.",
    "when": [
-    "Notice period ya contract deadline check kar rahe ho.",
-    "Nikaal rahe ho ki invoice actually kab due hota hai.",
-    "Project timeline plan kar rahe ho aur dinon ki ginti chahiye."
+    "Jab notice period de rahe ho aur uska aakhri valid din chahiye.",
+    "Jab 45-din credit terms wale invoice ki exact due date nikalni ho.",
+    "Jab warranty, cooling-off window ya GST filing deadline ki date tay kar rahe ho."
    ],
    "mistakes": [
-    "Start date ko din ek ginna, jisse har jawab mein ek din badh jaata hai.",
-    "Calendar din aur working days confuse karna. Sirf pehla weekends aur holidays ginnta hai.",
-    "Ye bhool jaana ki February leap year mein badalta hai, jisse uske baad ki har date khisak jaati hai."
+    "Start date ko din ek ginna, jisse har notice period mein ek din badh jaata hai aur due date ek din late ho jaati hai.",
+    "Jawab ko working days samajhna: festival wale hafte mein padne se 45-din ki credit period phir bhi din 45 par due hoti hai.",
+    "Mahine ko 30 din maan lena — non-leap saal mein 31 January se 30 April 89 din hai, 90 nahi."
    ]
   },
   "debteq": {

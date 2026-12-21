@@ -4,11 +4,6 @@
  "worst_pairs": [
   {
    "overlap": 0.062,
-   "a": "/cap-table-and-esop-pool",
-   "b": "/days-between-two-dates"
-  },
-  {
-   "overlap": 0.062,
    "a": "/moic-and-irr",
    "b": "/royalty-deal"
   },
@@ -21,17 +16,54 @@
    "overlap": 0.061,
    "a": "/built-up-area-vs-carpet-area",
    "b": "/down-payment-calculator"
+  },
+  {
+   "overlap": 0.061,
+   "a": "/net-profit-margin",
+   "b": "/operating-margin"
+  },
+  {
+   "overlap": 0.061,
+   "a": "/cpc-cpl-cpa-and-conversion-rate",
+   "b": "/cpm-to-cpc-converter"
+  },
+  {
+   "overlap": 0.061,
+   "a": "/burn-rate-and-runway",
+   "b": "/ltv-cac-ratio"
+  },
+  {
+   "overlap": 0.061,
+   "a": "/property-roi-calculator",
+   "b": "/property-valuation-calculator"
+  },
+  {
+   "overlap": 0.061,
+   "a": "/down-payment-calculator",
+   "b": "/mrp-reverse-calculator"
+  },
+  {
+   "overlap": 0.061,
+   "a": "/dilution-calculator",
+   "b": "/down-payment-calculator"
+  },
+  {
+   "overlap": 0.06,
+   "a": "/landed-cost-calculator",
+   "b": "/marketplace-fee-calculator"
+  },
+  {
+   "overlap": 0.06,
+   "a": "/discount-impact-on-profit",
+   "b": "/mrp-reverse-calculator"
+  },
+  {
+   "overlap": 0.06,
+   "a": "/cagr-compound-annual-growth-rate",
+   "b": "/moic-and-irr"
   }
  ],
  "worst_pages": [
-  {
-   "page": "/cap-table-and-esop-pool",
-   "closest_overlap": 0.062
-  },
-  {
-   "page": "/days-between-two-dates",
-   "closest_overlap": 0.062
-  },
   {
    "page": "/moic-and-irr",
    "closest_overlap": 0.062
@@ -39,6 +71,46 @@
   {
    "page": "/royalty-deal",
    "closest_overlap": 0.062
+  },
+  {
+   "page": "/down-payment-calculator",
+   "closest_overlap": 0.062
+  },
+  {
+   "page": "/stamp-duty-calculator",
+   "closest_overlap": 0.062
+  },
+  {
+   "page": "/built-up-area-vs-carpet-area",
+   "closest_overlap": 0.061
+  },
+  {
+   "page": "/net-profit-margin",
+   "closest_overlap": 0.061
+  },
+  {
+   "page": "/operating-margin",
+   "closest_overlap": 0.061
+  },
+  {
+   "page": "/cpc-cpl-cpa-and-conversion-rate",
+   "closest_overlap": 0.061
+  },
+  {
+   "page": "/cpm-to-cpc-converter",
+   "closest_overlap": 0.061
+  },
+  {
+   "page": "/burn-rate-and-runway",
+   "closest_overlap": 0.061
+  },
+  {
+   "page": "/ltv-cac-ratio",
+   "closest_overlap": 0.061
+  },
+  {
+   "page": "/property-roi-calculator",
+   "closest_overlap": 0.061
   }
  ],
  "median_overlap": 0.055
