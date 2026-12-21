@@ -262,6 +262,12 @@ MAP: dict[str, list[tuple[str, str, str]]] = {
         ("/working-capital", "Working Capital",
          "see how much cash your stock and unpaid invoices leave you to run on"),
     ],
+    "blog-msme-loan-for-women": [
+        ("/loan-emi-calculator", "Loan EMI Calculator",
+         "turn the amount, rate and tenure a lender quotes into the monthly instalment you will actually pay"),
+        ("/debt-service-coverage-ratio-dscr", "Debt Service Coverage Ratio (DSCR)",
+         "check whether the unit's profit covers the instalment before you sign"),
+    ],
     "blog-msme-loan-application": [
         ("/loan-emi-calculator", "Loan EMI Calculator",
          "turn the amount, rate and tenure you are applying for into the monthly instalment"),

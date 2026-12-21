@@ -179,6 +179,7 @@ Every page below is a working calculator with a worked example, a formula and th
 - [Monthly Burn Calculator for Founders](https://tankmetrics.in/monthly-burn-calculator)
 - [How to Apply for an MSME Loan in India](https://tankmetrics.in/msme-loan-application)
 - [MSME Loan Eligibility: What Banks Check](https://tankmetrics.in/msme-loan-eligibility)
+- [MSME Loans for Women: What They Really Cost](https://tankmetrics.in/msme-loan-for-women)
 - [Mutual Fund Exit Load Explained](https://tankmetrics.in/mutual-fund-exit-load-explained)
 - [Old vs New Tax Regime: Which Costs You Less?](https://tankmetrics.in/old-vs-new-tax-regime)
 - [Personal Loan ROI: What the EMI Hides](https://tankmetrics.in/personal-loan-roi)

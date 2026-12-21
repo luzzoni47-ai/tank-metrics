@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Mon, 21 Dec 2026 01:36:03 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 03:35:26 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Prozo&#x27;s ₹330 Crore: What Fulfilment Costs a Brand</title>
@@ -14,6 +14,14 @@
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Prozo raised ₹330 crore led by L Catterton to add fulfilment centres. Here is what warehousing, packing and returns take out of every order a brand ships.</description>
+  </item>
+  <item>
+    <title>MSME Loans for Women: What They Really Cost</title>
+    <link>https://tankmetrics.in/msme-loan-for-women</link>
+    <guid isPermaLink="true">https://tankmetrics.in/msme-loan-for-women</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>Women-owned MSMEs get a small rate edge and lighter collateral rules. Here is what Mudra, Stand-Up India and CGTMSE cover, and what the loan truly costs.</description>
   </item>
   <item>
     <title>Atomberg Lists at 31%: What One Lot Really Made</title>
@@ -238,14 +246,6 @@
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <category>Funding</category>
     <description>FarMart raised $35 million, about ₹325 crore, to move food without owning it. The maths of 12 lakh tonnes and $500 million of orders explains the shop floor.</description>
-  </item>
-  <item>
-    <title>Working Capital Turnover Ratio Explained</title>
-    <link>https://tankmetrics.in/working-capital-turnover-ratio</link>
-    <guid isPermaLink="true">https://tankmetrics.in/working-capital-turnover-ratio</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Working capital turnover shows how much sales each rupee of working capital earns. Learn the formula, one worked example, and what a low ratio signals.</description>
   </item>
 </channel>
 </rss>
