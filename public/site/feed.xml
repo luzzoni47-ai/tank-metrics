@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Mon, 21 Dec 2026 05:33:14 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 01:33:34 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Kharesiya&#x27;s First ₹20 Crore: The Maths of Six Brands</title>
+    <link>https://tankmetrics.in/news/kharesiya-brands-20-crore-six-brands-margin-maths</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/kharesiya-brands-20-crore-six-brands-margin-maths</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Small Business</category>
+    <description>A bootstrapped Delhi brand house turned ₹100 crore of sales into ₹3.5 crore of profit. Its first outside cheque is ₹20 crore, 20% of one year&#x27;s revenue.</description>
+  </item>
   <item>
     <title>Prozo&#x27;s ₹330 Crore: What Fulfilment Costs a Brand</title>
     <link>https://tankmetrics.in/news/prozo-330-crore-what-fulfilment-costs-a-brand</link>
@@ -238,14 +246,6 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>DSCR explained in rupees: what the debt service coverage ratio means, the number a bank wants, and how to work out your own before you apply for an MSME loan.</description>
-  </item>
-  <item>
-    <title>FarMart&#x27;s ₹325 Crore Round: Who Earns on Your Vegetables</title>
-    <link>https://tankmetrics.in/news/farmart-35-million-series-c-325-crore-who-earns-on-your-vegetables</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/farmart-35-million-series-c-325-crore-who-earns-on-your-vegetables</guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Funding</category>
-    <description>FarMart raised $35 million, about ₹325 crore, to move food without owning it. The maths of 12 lakh tonnes and $500 million of orders explains the shop floor.</description>
   </item>
 </channel>
 </rss>

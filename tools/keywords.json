@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T01:32:07Z",
+ "generated": "2026-12-22T01:31:52Z",
  "seed_count": 149,
  "suggestion_count": 1042,
  "keywords": [
@@ -31,6 +31,15 @@
    ]
   },
   {
+   "query": "fd calculator sbi",
+   "demand": 11,
+   "covered": false,
+   "score": 20.24,
+   "from": [
+    "fd calculator"
+   ]
+  },
+  {
    "query": "cagr calculator by finology",
    "demand": 10,
    "covered": false,
@@ -46,15 +55,6 @@
    "score": 18.4,
    "from": [
     "debt equity deal"
-   ]
-  },
-  {
-   "query": "fd calculator axis bank",
-   "demand": 10,
-   "covered": false,
-   "score": 18.4,
-   "from": [
-    "fd calculator"
    ]
   },
   {
@@ -166,7 +166,7 @@
    ]
   },
   {
-   "query": "fd calculator post office",
+   "query": "fd calculator icici",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -247,7 +247,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc bank",
+   "query": "fd calculator axis bank",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -262,15 +262,6 @@
    "score": 14.72,
    "from": [
     "income tax calculator"
-   ]
-  },
-  {
-   "query": "msme loan kya hota hai",
-   "demand": 8,
-   "covered": false,
-   "score": 14.72,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -346,7 +337,7 @@
    ]
   },
   {
-   "query": "fd calculator icici",
+   "query": "fd calculator post office",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -370,6 +361,15 @@
    "score": 12.88,
    "from": [
     "landed cost"
+   ]
+  },
+  {
+   "query": "msme loan kya hota hai",
+   "demand": 7,
+   "covered": false,
+   "score": 12.88,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -485,6 +485,15 @@
    ]
   },
   {
+   "query": "fd calculator hdfc bank",
+   "demand": 6,
+   "covered": false,
+   "score": 11.04,
+   "from": [
+    "fd calculator"
+   ]
+  },
+  {
    "query": "freelance hourly rate graphic design",
    "demand": 6,
    "covered": false,
@@ -538,15 +547,6 @@
    "score": 11.04,
    "from": [
     "landed cost"
-   ]
-  },
-  {
-   "query": "msme loan for women",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -710,15 +710,6 @@
    "score": 9.2,
    "from": [
     "customer lifetime value ltv"
-   ]
-  },
-  {
-   "query": "fd calculator indusind bank",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "fd calculator"
    ]
   },
   {
@@ -911,7 +902,7 @@
    ]
   },
   {
-   "query": "compound interest formula",
+   "query": "compound interest calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1417,7 +1408,7 @@
    ]
   },
   {
-   "query": "run rate",
+   "query": "run rate calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1642,6 +1633,15 @@
    ]
   },
   {
+   "query": "cash conversion cycle formula",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "cash conversion cycle"
+   ]
+  },
+  {
    "query": "churn rate meaning",
    "demand": 12,
    "covered": true,
@@ -1660,7 +1660,7 @@
    ]
   },
   {
-   "query": "compound interest calculator",
+   "query": "compound interest formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1723,21 +1723,21 @@
    ]
   },
   {
-   "query": "ebitda full form",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "ebitda"
-   ]
-  },
-  {
    "query": "ebitda margin and revenue",
    "demand": 12,
    "covered": true,
    "score": 8.28,
    "from": [
     "ebitda and margin"
+   ]
+  },
+  {
+   "query": "ebitda means",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "ebitda"
    ]
   },
   {
@@ -2092,7 +2092,7 @@
    ]
   },
   {
-   "query": "run rate calculator",
+   "query": "run rate",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2400,7 +2400,7 @@
    ]
   },
   {
-   "query": "ebitda meaning",
+   "query": "ebitda full form",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2433,15 +2433,6 @@
    "score": 7.59,
    "from": [
     "epf calculator"
-   ]
-  },
-  {
-   "query": "fd calculator monthly interest",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "fd calculator"
    ]
   },
   {
@@ -2895,7 +2886,7 @@
    ]
   },
   {
-   "query": "fd calculator pnb",
+   "query": "fd calculator indusind bank",
    "demand": 4,
    "covered": false,
    "score": 7.36,
@@ -3239,6 +3230,15 @@
    ]
   },
   {
+   "query": "fd calculator monthly interest",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "fd calculator"
+   ]
+  },
+  {
    "query": "gas agency profit margin india",
    "demand": 10,
    "covered": true,
@@ -3248,7 +3248,7 @@
    ]
   },
   {
-   "query": "gratuity calculator online",
+   "query": "gratuity calculator formula",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3281,15 +3281,6 @@
    "score": 6.9,
    "from": [
     "gst calculator"
-   ]
-  },
-  {
-   "query": "home loan emi calculator google",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "home loan emi calculator"
    ]
   },
   {
@@ -3383,7 +3374,7 @@
    ]
   },
   {
-   "query": "msme loan eligibility",
+   "query": "msme loan scheme",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3419,7 +3410,7 @@
    ]
   },
   {
-   "query": "percentage calculator money",
+   "query": "percentage calculator online",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3624,6 +3615,16 @@
    "from": [
     "client acquisition cost cac",
     "customer acquisition cost cac"
+   ]
+  },
+  {
+   "query": "customer lifetime value ltv to cac ratio",
+   "demand": 12,
+   "covered": true,
+   "score": 6.48,
+   "from": [
+    "client lifetime value ltv",
+    "customer lifetime value ltv"
    ]
   }
  ]

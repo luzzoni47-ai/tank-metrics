@@ -2,6 +2,63 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "kharesiya-brands-20-crore-six-brands-margin-maths",
+   "title": "Kharesiya's First ₹20 Crore: The Maths of Six Brands",
+   "dek": "A bootstrapped Delhi brand house turned ₹100 crore of sales into ₹3.5 crore of profit. Its first outside cheque is ₹20 crore, 20% of one year's revenue.",
+   "category": "Small Business",
+   "date": "2026-12-21",
+   "date_display": "December 21, 2026",
+   "source_name": "Entrackr",
+   "source_url": "https://entrackr.com/snippets/kharesiya-brands-raises-rs-20-cr-in-maiden-funding-round-12932119",
+   "cta": {
+    "text": "A house of brands lives on a thin net margin. Put your revenue and your profit in and see what every ₹100 of sales actually leaves behind.",
+    "href": "/net-profit-margin",
+    "label": "Open the Net Profit Margin Calculator"
+   },
+   "related": [
+    {
+     "slug": "valuation-multiple-d2c-brand-india",
+     "title": "Valuation Multiple for a D2C Brand in India"
+    },
+    {
+     "slug": "revenue-multiple-calculator-india",
+     "title": "Revenue Multiple Calculator India"
+    }
+   ],
+   "body_en": [
+    "<p>Kharesiya Brands, the New Delhi company behind OYOBABY and GADDACO, has raised ₹20 crore from FAAD and Nandan Capital. It is the first outside money the business has taken since Shish Kharesiya founded it in 2013.</p>",
+    "<p>What makes the round worth reading is what it was raised on. In FY26 the company reported ₹100 crore of revenue, ₹5.5 crore of EBITDA and ₹3.5 crore of profit after tax, with profit up 40% on the year before. Six brands sit inside that one set of accounts: OYOBABY in baby care, GADDACO in bedding and sleep, CORVELL in comfort and ergonomics, NEWISH in beauty and personal care, AMORITE in pet care, and REDCOP in home utilities.</p>",
+    "<h2>What the cheque looks like next to the sales</h2>",
+    "<p>Start with the margin. ₹3.5 crore of profit on ₹100 crore of sales is 3.5%. Of every ₹100 a customer pays, ₹96.50 goes back out of the door and ₹3.50 stays. That is an ordinary number for a consumer products business selling through marketplaces and quick commerce, where the platform, the courier and the ad bill each take a cut before the owner does.</p>",
+    "<p>Now hold that 3.5% against the round. ₹20 crore is 20% of one year's revenue. It is also the profit the company would keep on ₹570 crore of sales, which is almost six years of its current turnover. That is why a cheque this size is not spare cash. It has to buy something ₹3.5 crore of annual profit cannot buy: a new category, a bigger team, or shelf space that keeps paying after the money is spent.</p>",
+    "<h2>Six brands, one back office</h2>",
+    "<p>OyoBaby and GaddaCo are the two largest brands and together bring in the majority of revenue. Read that as 60%: ₹60 crore from the two of them, and ₹40 crore across the other four, or about ₹10 crore a brand. Four brands at ₹10 crore each is the shape of this business: small, separate bets riding on one operating base.</p>",
+    "<p>The saving sits in that base. Manufacturing, sourcing, warehousing, technology, supply chain and marketing are shared. If the shared back office costs ₹6 crore a year, each of the six brands carries ₹1 crore of it. Six separate companies doing the same work would each need their own ₹6 crore, and only the biggest would survive paying it. The house-of-brands model is arithmetic before it is strategy.</p>",
+    "<h2>What 40% growth does to the numbers</h2>",
+    "<p>At 40% growth, ₹100 crore of revenue becomes ₹140 crore next year. On the same 3.5% margin that is ₹4.9 crore of profit, close enough to ₹5 crore. No part of the margin has to improve for the bottom line to rise by ₹1.4 crore; the growth alone does it. So a ₹20 crore round that lifts the growth rate by even a few points a year is worth far more than one that only protects what already exists.</p>",
+    "<p>The company is also raising through an angel syndicate and has said it is working towards an IPO in 2030-31. Treat the second as a target rather than a filing. Five years is long enough for a category to turn, and no draft papers have been filed with the regulator.</p>",
+    "<h2>What it means for your shop or brand</h2>",
+    "<p>Two things. First, the cheque came after thirteen years of trading, and after the business was already profitable. The investors were not buying a plan. They were buying a ₹100 crore machine that keeps ₹3.50 out of every ₹100 it sells. If you are building a brand, profit first and the cheque second is still the order that works.</p>",
+    "<p>Second, work out your own margin before you admire anyone else's round. A shop doing ₹10 lakh of sales a month at a 3.5% net margin keeps ₹35,000. Add a product line and the profit does not double — the work doubles first, and the profit follows only once the shared costs are already paid for. That is the whole trick in this deal, and it does not need a ₹20 crore cheque to copy.</p>"
+   ],
+   "body_hinglish": [
+    "<p>Kharesiya Brands, wahi New Delhi company jo OYOBABY aur GADDACO chalati hai, ne FAAD aur Nandan Capital se ₹20 crore uthaye hain. 2013 mein Shish Kharesiya ne business shuru kiya tha, aur tab se ab tak yeh pehla bahar ka paisa hai.</p>",
+    "<p>Is round ko padhne layak cheez yeh hai ki paisa kis cheez par mila. FY26 mein company ne ₹100 crore revenue, ₹5.5 crore EBITDA aur ₹3.5 crore profit after tax kamaya, aur profit pichhle saal se 40% badha. Ek hi account mein chhe brand hain: baby care mein OYOBABY, bedding aur sleep mein GADDACO, comfort mein CORVELL, beauty aur personal care mein NEWISH, pet care mein AMORITE, aur ghar ke kaam ki cheezon mein REDCOP.</p>",
+    "<h2>Sales ke saamne cheque kitna hai</h2>",
+    "<p>Margin se shuru karo. ₹100 crore sales par ₹3.5 crore profit matlab 3.5%. Customer jo ₹100 deta hai, usme se ₹96.50 bahar chala jaata hai aur ₹3.50 rehta hai. Marketplace aur quick commerce par bechne wale consumer brand ke liye yeh normal number hai, kyunki platform, courier aur ad ka bill teeno malik se pehle hissa lete hain.</p>",
+    "<p>Ab isi 3.5% ko round ke saamne rakho. ₹20 crore ek saal ki revenue ka 20% hai. Yeh utna hi profit hai jo company ₹570 crore sales par rakhti, yaani aaj ke turnover ke lagbhag chhe saal ke barabar. Isliye itna cheque khali paisa nahi hota. Usse woh cheez khareedni padti hai jo ₹3.5 crore saal ke profit se nahi khareedi ja sakti: naya category, badi team, ya aisi shelf space jo paisa kharch hone ke baad bhi kaam karti rahe.</p>",
+    "<h2>Chhe brand, ek back office</h2>",
+    "<p>OyoBaby aur GaddaCo sabse bade do brand hain aur dono milkar revenue ka bada hissa laate hain. Ise 60% maan lo: dono se ₹60 crore, aur baaki chaar brand se ₹40 crore, yaani lagbhag ₹10 crore ek brand. Chaar brand, ₹10 crore each — business ka shape yahi hai: chhote alag daanv, ek hi operating base par.</p>",
+    "<p>Bachat us base mein hai. Manufacturing, sourcing, warehousing, technology, supply chain aur marketing sab shared hain. Agar shared back office ka kharcha saal ka ₹6 crore hai, to chhe brand par ₹1 crore aata hai. Wahi kaam chhe alag company karti to har ek ko apna ₹6 crore chahiye hota, aur itna kharcha sirf sabse bada brand jhel pata. House-of-brands model pehle ganit hai, baad mein strategy.</p>",
+    "<h2>40% growth se numbers kaise badalte hain</h2>",
+    "<p>40% growth par ₹100 crore revenue agle saal ₹140 crore ban jaati hai. Usi 3.5% margin par profit ₹4.9 crore, lagbhag ₹5 crore. Margin mein kuchh sudharna zaroori nahi, sirf growth se hi bottom line ₹1.4 crore upar chali jaati hai. Isliye ₹20 crore ka round jo growth ko kuchh point badha de, us round se kaafi zyada worth hai jo sirf maujooda business bachata hai.</p>",
+    "<p>Company angel syndicate se bhi paisa utha rahi hai aur keh rahi hai ki 2030-31 tak IPO karna chahti hai. Doosri baat ko target samjho, filing nahi. Paanch saal mein category palat sakti hai, aur regulator ke paas ab tak koi draft paper jama nahi hua.</p>",
+    "<h2>Aapki dukaan ya brand ke liye iska matlab</h2>",
+    "<p>Do baatein. Pehli, cheque terah saal ke business ke baad aaya, aur tab jab business pehle se profitable tha. Investor plan nahi khareed rahe the. Woh ₹100 crore ki machine khareed rahe the jo har ₹100 par ₹3.50 rakhti hai. Brand bana rahe ho to pehle profit, baad mein cheque — yahi order chalta hai.</p>",
+    "<p>Doosri, kisi aur ka round dekhne se pehle apna margin nikaalo. Mahine ki ₹10 lakh sales par 3.5% net margin hai to haath mein ₹35,000 bachte hain. Ek naya product jodo to profit double nahi hota — pehle kaam double hota hai, profit baad mein aata hai, jab shared kharcha pehle se pay ho chuka ho. Is deal ka pura trick yahi hai, aur ise copy karne ke liye ₹20 crore ka cheque nahi chahiye.</p>"
+   ]
+  },
+  {
    "slug": "prozo-330-crore-what-fulfilment-costs-a-brand",
    "title": "Prozo's ₹330 Crore: What Fulfilment Costs a Brand",
    "dek": "Prozo raised ₹330 crore led by L Catterton to add fulfilment centres. Here is what warehousing, packing and returns take out of every order a brand ships.",
