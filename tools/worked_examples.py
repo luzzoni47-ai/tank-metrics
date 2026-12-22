@@ -124,6 +124,13 @@ OVERRIDES: dict[str, dict[str, str]] = {
     # disagreed with the guide's own ₹4.5 crore example. Both now match the copy.
     "ask": {"need": "4500000", "yourval": "18000000"},
     "exitcalc": {"eq": "18", "exitval": "45000000"},
+    # The generic ladder gave both of these a ₹4.5 lakh cheque and ₹1.8 lakh of
+    # revenue, so MOIC shipped "0.40x / -16.7%" as its realistic example (a deal
+    # that lost 60%) and royalty showed an 18% royalty on ₹1.8 lakh revenue,
+    # repaying a ₹45 lakh cheque in 13.9 years. Both now match the figures the
+    # guide quotes: 3x over 5 years, and 5% of ₹1.8 crore against ₹45 lakh.
+    "moicirr": {"inv": "1000000", "exit": "3000000", "years": "5"},
+    "royalty": {"amt": "4500000", "roy": "5", "rev": "18000000"},
 }
 
 

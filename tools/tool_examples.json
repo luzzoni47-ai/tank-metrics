@@ -407,24 +407,24 @@
   },
   "royalty": {
     "inputs": {
-      "Investment Amount": "450000 ₹",
-      "Royalty Rate": "18 % of revenue",
-      "Expected Annual Revenue": "180000 ₹"
+      "Investment Amount": "4500000 ₹",
+      "Royalty Rate": "5 % of revenue",
+      "Expected Annual Revenue": "18000000 ₹"
     },
     "rows": [
       {
         "l": "Annual Royalty",
-        "v": "₹32,400"
+        "v": "₹9,00,000"
       },
       {
         "l": "Payback Period",
-        "v": "13.9 years"
+        "v": "5.0 years"
       }
     ],
-    "intro": "A realistic Royalty Deal example, filled in below.",
-    "outro": "Royalty Deal settles it with Annual Royalty = Expected Annual Revenue × Royalty Rate %; Payback Period (years) = Investment ÷ Annual Royalty. Edit any input above.",
-    "hi_intro": "Ek realistic Royalty Deal example, neeche bhara hua.",
-    "hi_outro": "Royalty Deal ka formula: Annual Royalty = Expected Annual Revenue × Royalty Rate %; Payback Period (years) = Investment ÷ Annual Royalty. Koi bhi field badlo."
+    "intro": "A ₹45 lakh cheque against ₹1.8 crore of sales at 5% - the annual royalty below is one rupee in every twenty of revenue.",
+    "outro": "Raise the rate or drop the revenue and payback stretches, while the royalty stays due every month either way.",
+    "hi_intro": "₹45 lakh ka cheque, ₹1.8 crore sales, 5% royalty - neeche ka saalana figure har bees rupaye revenue me se ek rupaya hai.",
+    "hi_outro": "Rate badhao ya revenue girao, payback lamba hota jaata hai - par royalty har mahine chukni hi padti hai."
   },
   "captable": {
     "inputs": {
@@ -1064,24 +1064,24 @@
   },
   "moicirr": {
     "inputs": {
-      "Investment Amount": "450000 ₹",
-      "Exit Amount": "180000 ₹",
+      "Investment Amount": "1000000 ₹",
+      "Exit Amount": "3000000 ₹",
       "Years Held": "5"
     },
     "rows": [
       {
         "l": "MOIC",
-        "v": "0.40x"
+        "v": "3.00x"
       },
       {
         "l": "IRR",
-        "v": "-16.7%"
+        "v": "24.6%"
       }
     ],
-    "intro": "A realistic MOIC & IRR example, filled in below.",
-    "outro": "MOIC & IRR settles it with MOIC = Exit Amount ÷ Investment Amount. Edit any input above.",
-    "hi_intro": "Ek realistic MOIC & IRR example, neeche bhara hua.",
-    "hi_outro": "MOIC & IRR ka formula: MOIC = Exit Amount ÷ Investment Amount. Koi bhi field badlo."
+    "intro": "A ₹10 lakh cheque, a ₹30 lakh exit five years later - the arithmetic below can be checked without a spreadsheet.",
+    "outro": "Change Years Held and watch IRR fall while MOIC stays at 3.00x. That is the whole lesson of the tool.",
+    "hi_intro": "₹10 lakh ka cheque, paanch saal baad ₹30 lakh ka exit - neeche ka ganit bina spreadsheet ke check ho jaata hai.",
+    "hi_outro": "Years Held badlo aur dekho: MOIC 3.00x hi rehta hai par IRR girta hai. Yahi is tool ka poora sabak hai."
   },
   "exitcalc": {
     "inputs": {

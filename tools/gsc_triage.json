@@ -411,7 +411,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T16:55:15Z",
-   "overlap": 0.062,
+   "overlap": null,
    "canonical_ok": true
   },
   {
@@ -459,7 +459,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T11:05:20Z",
-   "overlap": null,
+   "overlap": 0.061,
    "canonical_ok": true
   },
   {
@@ -999,7 +999,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-25T11:40:11Z",
-   "overlap": null,
+   "overlap": 0.061,
    "canonical_ok": true
   },
   {
@@ -1263,7 +1263,7 @@
    "cause": "Google knows the URL but has not crawled it - crawl budget is going to the near-duplicate cluster instead.",
    "action": "Give the page unique per-tool copy, link it from indexed pages, then re-submit the sitemap.",
    "last_crawl": null,
-   "overlap": 0.062,
+   "overlap": null,
    "canonical_ok": true
   },
   {

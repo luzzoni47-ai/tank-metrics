@@ -1084,18 +1084,20 @@
    ]
   },
   "moicirr": {
-   "what": "MOIC aur IRR wahi do numbers hain jin par venture investor actually deal judge karta hai. MOIC saada hai: paisa kitne guna wapas aaya. ₹1 daala aur ₹3 mile, matlab 3x. IRR wahi natija saalana rate mein batata hai, aur yahi number do deals ko comparable banata hai. Teen saal mein 3x aur das saal mein 3x bilkul ek achievement nahi hai - pehla takreeban 44% saalana hai, doosra takreeban 12%. Jo founder ye do numbers bolna seekh jaata hai, usse cheque likhne wale galat nahi samajhte.",
-   "formula": "MOIC = Exit Amount ÷ Investment Amount. IRR woh saalana rate hai jisse investment exit value tak pahunchta hai: IRR = (Exit ÷ Investment)^(1 ÷ Years) − 1. ₹1 crore 5 saal mein ₹3 crore: 3x MOIC aur takreeban 24.6% IRR. Wahi ₹3 crore 10 saal mein: 3x MOIC par IRR sirf takreeban 11.6%. Investors aksar 3x ya zyada aur 25% ya behtar chahte hain.",
+   "what": "MOIC aur IRR har funding baat-cheet ka ek sawaal settle karte hain: cheque clear hone se lekar company bike tak investor ka paisa asal me kya karta hai? Investment, exit value aur saal daaliye, aur tool ek hi natije ke do roop dikhata hai - seedha multiple, aur wahi multiple saalana rate me. Yeh tool woh faisla settle karta hai ki koi term sheet ya exit scenario sign karne layak hai ya nahi, jab time ko bhi price me gina jaye.\n\nDono numbers saath padhne ke liye hain. ₹10 lakh ke cheque par ₹30 lakh ka exit dono soorat me 3x hai, par teen saal me ye takreeban 44% saalana hai aur das saal me sirf 11.6% - itne risk ke liye FD se bas thoda behtar. Isi wajah se founder ko kabhi akela multiple nahi bolna chahiye: investor mann hi mann usse IRR me badal leta hai, aur slow 3x bilkul alag deal lagti hai.",
+   "formula": "MOIC = Exit Amount ÷ Investment Amount. IRR = (Exit Amount ÷ Investment Amount)^(1 ÷ Years Held) − 1, percentage me. ₹10 lakh ka investment 5 saal me ₹30 lakh par exit ho toh 3.00x MOIC aur 24.6% IRR. Wahi ₹30 lakh 10 saal me: 3.00x par IRR sirf 11.6%. ₹10 lakh ke cheque par ₹9 lakh ka exit 0.90x hai aur IRR negative, kyunki investor ko lagaya hua kam mila. Amount field me \"1 crore\" ya \"50 lakh\" seedha type kar sakte hain.",
    "when": [
-    "Pitch kar rahe ho aur valuation ke saath-saath round ka return dikhana hai.",
-    "Do offers compare kar rahe ho jinke amount aur period alag hain.",
-    "Apne investors ko report de rahe ho aur MOIC aur IRR sahi likhna hai."
+    "Investor poochta hai ₹50 crore exit par return kya hoga aur aapko woh number chahiye jo unki spreadsheet me tik jaye.",
+    "Do term sheets hain, cheque size aur promised exit alag - dono ko ek hi scale par compare karna hai.",
+    "Apne LPs ya board ko report de rahe ho aur MOIC aur IRR sahi likhna hai, jo accha lage woh nahi."
    ],
    "mistakes": [
-    "Multiple batana par saal nahi. 3x ka koi matlab nahi jab tak period na bolo.",
-    "IRR compare karna bina ye note kiye ki IRR maanta hai paisa usi rate par reinvest hota hai, jo aksar nahi hota.",
-    "Partial exit par MOIC ko poora picture maan lena - aadha hissa becha toh multiple bhi aadha hi realised hai."
-   ]
+    "Multiple batana par saal nahi. Teen saal me 3x aur das saal me 3x ek hi MOIC hain par bilkul alag deal.",
+    "Post-money valuation par ganit karna cheque ke bajaye. MOIC exit ko us paise se baantta hai jo investor ne asal me diya.",
+    "Negative IRR ko calculator ki galti samajhna. ₹10 lakh par ₹9 lakh ka exit asli loss hai aur tool use loss hi dikhata hai."
+   ],
+   "hi_intro": "₹10 lakh ka cheque, paanch saal baad ₹30 lakh ka exit - neeche ka ganit bina spreadsheet ke check ho jaata hai.",
+   "hi_outro": "Years Held badlo aur dekho: MOIC 3.00x hi rehta hai par IRR girta hai. Yahi is tool ka poora sabak hai."
   },
   "momyoy": {
    "what": "Ye calculator har mahine ke end par ek hi sawaal tay karta hai: business actually badha ya calendar ne badhaya? Aap do monthly total dete ho - prev pichhle mahine ka number, curr is mahine ka - aur tool ek Growth percentage deta hai, month-on-month rate. Jawab unit-free hai, isliye revenue, orders, active customers ya GMV sab par same chalta hai, par sirf tab jab dono mahine ek hi cheez count karte hon: net revenue wale mahine ko gross revenue wale mahine se compare karna growth rate nahi, definition badalna hai.\n\nNumber chhota hai, interpretation hi poora kaam hai. Tool 15% ya usse zyada ko green dikhata hai - ye investors ka early-stage convention hai, kisi dukaan, distributor ya service firm ke baare mein kuch nahi kehta. Aur wahi +8% April mein kuch aur October mein kuch aur matlab rakhta hai, kyunki Diwali, monsoon, school year aur shaadi season Indian demand ko zyadatar businesses se zyada hilate hain. Isliye imaandaar monthly read jodi mein hota hai: MoM batata hai is mahine kya hua, year-on-year - wahi hisaab par prev pichhle saal ka same mahina - batata hai woh asli tha ya nahi. Dono ke beech ka gap hi seasonality hai, aur ek baar woh pata chal jaye toh August mein panic aur November mein celebration dono band.",
@@ -1465,18 +1467,20 @@
    ]
   },
   "royalty": {
-   "what": "Royalty deal me investor equity ke badle ya uske saath-saath aapki revenue ka ek fixed percentage har mahine leta hai, jab tak tay amount wapas na ho jaye. Sharks ko ye pasand hai kyunki paisa jaldi wapas aata hai, aur founders ko kyunki ownership bahut kam jaati hai. Investment, royalty rate aur expected annual revenue daaliye - saal ki royalty aur kitne saal me wapas hoga, dikh jaata hai. Royalty equity me sasti hai par cash flow me mehngi - ye sales pe lagti hai, profit pe nahi.",
-   "formula": "Annual Royalty = Expected Annual Revenue × Royalty Rate %; Payback Period (years) = Investment ÷ Annual Royalty. ₹1.8 crore revenue pe 18% royalty se investor ko saal ka ₹32.4 lakh milta hai, jo ₹4.5 crore investment ko ~14 saal me wapas karta hai. Sales badhein toh jaldi, slow saal me payback lamba ho jaata hai par royalty phir bhi chukni padti hai.",
+   "what": "Royalty deal ek saaf sauda hai: investor company ka hissa nahi, har mahine ki sales ka ek hissa leta hai. Cheque, royalty rate aur expected revenue daaliye, aur tool saal ki royalty aur kitne saal me paisa wapas hoga dikhata hai. Faisla yeh hai ki equity bachane ke liye mahine ka woh cash dena theek hai ya nahi, jo salary se pehle nikal jaata hai.\n\nEquity ke ulta royalty sales par lagti hai, profit par nahi - kamzor mahine me bhi chukni padti hai. ₹1.8 crore revenue par 5% royalty saal ka ₹9 lakh hai; ₹45 lakh ke cheque par ye paanch saal me wapas ho jaata hai, aur uske baad har saal sirf kharcha hai jab tak cap na ho. Isi liye payback period rate se zyada maayne rakhta hai - 4% sasta lag sakta hai par bade cheque par das saal ka cash kheench leta hai.",
+   "formula": "Annual Royalty = Expected Annual Revenue × Royalty Rate % ÷ 100. Payback Period = Investment Amount ÷ Annual Royalty. ₹45 lakh ka cheque, ₹1.8 crore revenue par 5%, saal ka ₹9 lakh deta hai aur 5 saal me clear hota hai. Rate 10% karo toh 2.5 saal; revenue aadha ₹90 lakh karo toh 5% royalty ₹4.5 lakh reh jaati hai aur payback 10 saal ho jaata hai.",
    "when": [
-    "Shark bade equity stake ke bajaye royalty offer karta hai.",
-    "Ownership bachani hai aur mahine ki revenue se dena theek hai.",
-    "Royalty-heavy aur equity-heavy offers compare kar rahe ho."
+    "Shark equity ke bajaye royalty offer karta hai aur ownership ke saath mahine ka kharcha bhi dekhna hai.",
+    "Usi cheque par royalty-heavy offer aur seedhe equity offer compare kar rahe ho.",
+    "Samajhna hai ki agreement me cap hai ya nahi - aaj ki sales par kitne saal lagenge, wahi dikhata hai."
    ],
    "mistakes": [
-    "Sirf ownership dekhkar deal judge karna aur mahine ka cash bhool jaana.",
-    "Ye maan lena ki revenue hamesha badhegi, jisse payback sirf kaagaz pe chhota dikhta hai.",
-    "Ye bhoolna ki royalty sales pe chukti hai, loss wale mahine me bhi."
-   ]
+    "Sirf ownership dekhkar royalty ko equity se compare karna. Jo hissa bacha woh kisi kaam ka nahi agar royalty growth ka cash kha jaye.",
+    "Cap bhoolna. Maximum payout tay na ho toh cheque wapas hone ke baad bhi investor leta rehta hai.",
+    "Is saal ki revenue poore term ke liye maan lena. Flat ya girti sales payback lamba karti hai par royalty har sale par bani rehti hai."
+   ],
+   "hi_intro": "₹45 lakh ka cheque, ₹1.8 crore sales, 5% royalty - neeche ka saalana figure har bees rupaye revenue me se ek rupaya hai.",
+   "hi_outro": "Rate badhao ya revenue girao, payback lamba hota jaata hai - par royalty har mahine chukni hi padti hai."
   },
   "runrate": {
    "what": "Run rate revenue se chhota sawaal poochta hai: jo mahina abhi band hua uski raftaar par chalein to barah mahine me kitna banega? Ye wahi number hai jo founder tab uthata hai jab poora saal dikhane ko nahi hota - teen mahine ki trading, launch ke baad ka pehla quarter, naya outlet - aur bank, investor ya landlord mahine ka nahi, saalana figure maangta hai. Ye tool ek size ka faisla nipta deta hai: maujooda raftaar us hire, us lease ya us loan ko sambhaal sakti hai ya nahi, jo aap abhi sign karne wale ho.\n\nYe forecast nahi hai. Ek mahine ko barah se guna karne se us mahine ka har unusual hissa bhi barah guna ho jaata hai, aur ek mahina sirf ek data point hai - isliye output ko aisa pace samjho jo aap defend kar sako, aisa promise nahi jo aap kar sako. Agar us mahine me festive week, ek bada order ya koi customer do quarter advance me pay kar gaya, to saalana figure theek usi event se phoola hua hai; stock-out ya dukaan band thi to utna hi ghula hua. Kisi ko number batane se pehle teen mahine ke average par tool dobara chalao.",

@@ -1321,18 +1321,38 @@
    ]
   },
   "moicirr": {
-   "what": "MOIC and IRR are the two numbers a venture investor actually judges a deal on. MOIC is simple: how many times the money came back. Put in ₹1 and get ₹3, that is 3x. IRR is the same outcome expressed as a yearly rate, and it is the number that makes two deals comparable. A 3x in three years and a 3x in ten years are not the same achievement at all - the first is roughly 44% a year, the second about 12%. Founders who learn to speak in these two numbers stop being misunderstood by the people writing the cheques.",
-   "formula": "MOIC = Exit Amount ÷ Investment Amount. IRR is the annual rate at which the investment grows to the exit value over the years held: IRR = (Exit ÷ Investment)^(1 ÷ Years) − 1. ₹1 crore becoming ₹3 crore in 5 years is 3x MOIC and about 24.6% IRR. The same ₹3 crore in 10 years is still 3x MOIC but only about 11.6% IRR. Investors typically want 3x or more and 25% or better.",
+   "what": "MOIC & IRR settles one argument that comes up in every funding conversation: what does the investor's money actually do between the day the cheque clears and the day the company sells? Enter the investment, the exit value and the years held, and the tool returns two views of the same outcome - the raw multiple, and that multiple converted into a yearly rate. The decision it settles is whether a term sheet or an exit scenario is worth signing once time is priced in rather than ignored.\n\nThe two outputs are meant to be read together. A ₹30 lakh exit on a ₹10 lakh cheque is 3x either way, but three years makes it roughly 44% a year while ten years makes it about 11.6%, which barely beats a fixed deposit for the risk taken. That gap is why a founder should never quote a multiple alone: the investor converts it to IRR in their head, and a slow 3x reads very differently from a fast one. Run both figures on the same scenario and the conversation moves from valuation to return.",
+   "formula": "MOIC = Exit Amount ÷ Investment Amount. IRR = (Exit Amount ÷ Investment Amount)^(1 ÷ Years Held) − 1, shown as a percentage. A ₹10 lakh investment exiting at ₹30 lakh after 5 years returns 3.00x MOIC and 24.6% IRR. The same ₹30 lakh after 10 years is still 3.00x but only 11.6% IRR, and a ₹9 lakh exit on the ₹10 lakh cheque is 0.90x with a negative IRR, because the investor got back less than they put in. Amount fields accept plain words, so \"1 crore\" or \"50 lakh\" can be typed straight in.",
    "when": [
-    "You are pitching and want to show the return your round offers, not just the valuation.",
-    "You are comparing two offers that return different amounts over different periods.",
-    "You are reporting to your own investors and need to state MOIC and IRR correctly."
+    "An investor asks what their return looks like at a ₹50 crore exit and you need a number that survives their own spreadsheet.",
+    "You have two term sheets with different cheque sizes and different promised exits and must compare them on one scale.",
+    "You are reporting to your own LPs or board and have to state MOIC and IRR correctly instead of quoting whichever sounds better."
    ],
    "mistakes": [
-    "Quoting a multiple without the years. A 3x means nothing until you say over how long.",
-    "Comparing IRR across deals without noting that IRR assumes money is reinvested at the same rate, which is rarely true.",
-    "Using MOIC on a partial exit and treating it as the full picture - if only half the stake was sold, the multiple is only half-realised."
-   ]
+    "Quoting a multiple with no holding period. 3x over three years and 3x over ten years are the same MOIC and completely different deals.",
+    "Running the maths on the post-money valuation instead of the cheque. MOIC divides the exit by what the investor actually paid, not by the headline valuation.",
+    "Reading a negative IRR as a calculator fault. A ₹9 lakh exit on a ₹10 lakh cheque is a real loss and the tool reports it as one."
+   ],
+   "faq": [
+    [
+     "Is a 3x MOIC good?",
+     "Only with the years attached. 3x in three years is about 44% a year and excellent; 3x in ten years is about 11.6% a year and closer to a debt fund. Investors usually want 3x or more inside five years."
+    ],
+    [
+     "Why is IRR so much lower than MOIC?",
+     "They are different units. MOIC is a multiple of the money - 3x - while IRR is the yearly rate that produces that multiple over the holding period. The longer the wait, the smaller the yearly rate for the same multiple."
+    ],
+    [
+     "Can IRR come out negative?",
+     "Yes. If the exit is smaller than the cheque - ₹9 lakh back on a ₹10 lakh investment, so 0.90x - the yearly rate is negative, and the tool shows it that way instead of hiding it."
+    ],
+    [
+     "Does this allow for dividends or a partial exit?",
+     "No. It assumes one cheque in and one payout at exit, so any dividend or secondary sale during the hold means the real IRR is higher than the figure here."
+    ]
+   ],
+   "intro": "A ₹10 lakh cheque, a ₹30 lakh exit five years later - the arithmetic below can be checked without a spreadsheet.",
+   "outro": "Change Years Held and watch IRR fall while MOIC stays at 3.00x. That is the whole lesson of the tool."
   },
   "momyoy": {
    "what": "This calculator settles one question at the end of every month: did the business actually grow, or did the calendar do the growing? You give it two monthly totals - prev is last month's number, curr is this month's - and it returns a single Growth percentage, the month-on-month rate. Because the answer is unit-free it works the same for revenue, orders, active customers or GMV, but only if both months count the same thing: a month of net revenue compared with a month of gross revenue is not a growth rate, it is a definition change wearing one.\n\nThe number is small and the interpretation is the whole job. The tool paints anything at or above 15% green, which is the convention investors use for early-stage companies and says nothing about a shop, a distributor or a service firm. And the same +8% means opposite things in April and in October, because Diwali, the monsoon, the school year and the wedding season move Indian demand more than most businesses move themselves. That is why the honest monthly read is the pair: MoM tells you what happened this month, year-on-year - the same arithmetic with prev set to the same month last year - tells you whether it was real. The gap between the two numbers is the seasonality, and once you know it you can stop panicking in August and stop celebrating in November.",
@@ -1814,18 +1834,38 @@
    ]
   },
   "royalty": {
-   "what": "In a royalty deal an investor takes a fixed percentage of your revenue every month instead of, or in addition to, equity, until a set amount is repaid. It is popular with sharks because it returns cash quickly, and with founders because it costs far less ownership. Enter the investment, the royalty rate and expected annual revenue, and the calculator shows the yearly royalty and how many years it takes to repay. A royalty is cheap in equity but expensive in cash flow - it is charged on sales, whether or not you made a profit.",
-   "formula": "Annual Royalty = Expected Annual Revenue × Royalty Rate %; Payback Period (years) = Investment ÷ Annual Royalty. On ₹1.8 crore of revenue at an 18% royalty the investor takes ₹32.4 lakh a year, repaying a ₹4.5 crore investment in about 14 years. Higher sales repay faster; a slow year stretches the payback while the royalty still has to be paid.",
+   "what": "A royalty deal settles a specific trade: the investor takes a slice of every month's sales instead of a slice of the company. Enter the cheque, the royalty rate and the revenue you expect, and the tool returns the annual royalty and how many years of it repay the investor. The decision it settles is whether keeping your equity is worth the cash the deal removes from the business every month, before salaries and before any reinvestment.\n\nUnlike equity, a royalty is charged on sales, not on profit, so it is due in a weak month as well as a strong one. A 5% royalty on ₹1.8 crore of revenue is ₹9 lakh a year; against a ₹45 lakh cheque that repays in five years, and every year after that is pure cost unless the agreement has a cap. That is why the payback period matters more than the headline rate - a deal can look cheap at 4% and still drain a decade of cash if the cheque is large relative to sales.",
+   "formula": "Annual Royalty = Expected Annual Revenue × Royalty Rate % ÷ 100. Payback Period = Investment Amount ÷ Annual Royalty. A ₹45 lakh cheque at 5% of ₹1.8 crore revenue returns ₹9 lakh a year and clears in 5 years. Double the rate to 10% and the same deal clears in 2.5 years; halve the revenue to ₹90 lakh and the 5% royalty falls to ₹4.5 lakh, stretching payback to 10 years. Revenue can be typed as \"1.8 crore\" or \"90 lakh\".",
    "when": [
-    "A shark offers royalty instead of a large equity stake.",
-    "You want to keep ownership and are willing to pay from monthly revenue.",
-    "You are comparing royalty-heavy against equity-heavy offers."
+    "A shark offers royalty instead of equity and you need to see the monthly cost, not only the ownership you keep.",
+    "You are comparing a royalty-heavy offer against a straight equity offer for the same cheque.",
+    "You are testing whether an agreement has a cap by seeing how many years of revenue it takes to repay at today's sales."
    ],
    "mistakes": [
-    "Judging the deal on ownership alone and ignoring the monthly cash it takes out.",
-    "Assuming revenue will always grow, which shortens the payback on paper only.",
-    "Forgetting that royalty is paid on sales even in a loss-making month."
-   ]
+    "Comparing a royalty to equity by ownership alone. The stake you keep is worth little if the royalty takes the cash needed to grow.",
+    "Ignoring the cap. With no stated maximum payout the investor keeps collecting after the cheque is repaid, and payback stops being the end of the deal.",
+    "Projecting this year's revenue for the whole term. A flat or falling year stretches payback while the royalty stays due on every sale."
+   ],
+   "faq": [
+    [
+     "What is a normal royalty rate?",
+     "In Indian small deals 2% to 5% of revenue is common, usually with a cap at 1x to 1.5x of the cheque. Above 10% the royalty starts competing with your gross margin."
+    ],
+    [
+     "Is a royalty better than giving equity?",
+     "Cheaper in ownership, dearer in cash. A royalty keeps the cap table intact but leaves the business every month, including loss-making ones; equity costs you upside only when you sell."
+    ],
+    [
+     "How is the payback period worked out?",
+     "Investment Amount ÷ Annual Royalty. A ₹45 lakh cheque with a ₹9 lakh annual royalty pays back in 5 years at the current revenue."
+    ],
+    [
+     "Does the calculator allow for a royalty cap?",
+     "No. It assumes the royalty runs until the cheque is repaid, so if the agreement caps the total payout the real cost is lower than the payback shown here."
+    ]
+   ],
+   "intro": "A ₹45 lakh cheque against ₹1.8 crore of sales at 5% - the annual royalty below is one rupee in every twenty of revenue.",
+   "outro": "Raise the rate or drop the revenue and payback stretches, while the royalty stays due every month either way."
   },
   "runrate": {
    "what": "Run rate answers a narrower question than revenue: at the pace of the month just closed, what would twelve months of trading add up to? It is the number a founder reaches for when there is no full year to show - three months of trading, a first quarter after launch, a new outlet - and a lender, an investor or a landlord wants an annual figure rather than a monthly one. The decision it settles is a sizing one: whether the pace you are on can carry the hire, the lease or the loan you are about to sign.\n\nWhat it is not is a forecast. Twelve times one month multiplies whatever was unusual about that month, and a single month is one data point, so the honest way to read the output is as a pace you can defend rather than a promise you can make. If the month held a festive week, one bulk order or a customer who paid two quarters up front, the annual figure is inflated by exactly that event; if it held a stock-out or a closed shop, it is deflated by it. Re-run the tool on a three-month average before you quote the number to anyone.",

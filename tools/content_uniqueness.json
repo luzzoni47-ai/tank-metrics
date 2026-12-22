@@ -4,11 +4,6 @@
  "worst_pairs": [
   {
    "overlap": 0.062,
-   "a": "/moic-and-irr",
-   "b": "/royalty-deal"
-  },
-  {
-   "overlap": 0.062,
    "a": "/down-payment-calculator",
    "b": "/stamp-duty-calculator"
   },
@@ -59,19 +54,16 @@
   },
   {
    "overlap": 0.06,
-   "a": "/cagr-compound-annual-growth-rate",
-   "b": "/moic-and-irr"
+   "a": "/cod-and-rto-loss-calculator",
+   "b": "/dilution-calculator"
+  },
+  {
+   "overlap": 0.06,
+   "a": "/dilution-calculator",
+   "b": "/landed-cost-calculator"
   }
  ],
  "worst_pages": [
-  {
-   "page": "/moic-and-irr",
-   "closest_overlap": 0.062
-  },
-  {
-   "page": "/royalty-deal",
-   "closest_overlap": 0.062
-  },
   {
    "page": "/down-payment-calculator",
    "closest_overlap": 0.062
@@ -111,7 +103,15 @@
   {
    "page": "/property-roi-calculator",
    "closest_overlap": 0.061
+  },
+  {
+   "page": "/property-valuation-calculator",
+   "closest_overlap": 0.061
+  },
+  {
+   "page": "/mrp-reverse-calculator",
+   "closest_overlap": 0.061
   }
  ],
- "median_overlap": 0.055
+ "median_overlap": 0.054
 }
