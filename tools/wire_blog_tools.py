@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-depreciation-explained": [
+        ("/straight-line-depreciation", "Straight-Line Depreciation",
+         "put your own asset cost, resale value and useful life in to get the yearly and monthly charge this post explains"),
+        ("/net-profit-margin", "Net Profit Margin",
+         "see the depreciation line inside the margin you actually keep, not the cash the month left behind"),
+    ],
     "blog-cofounder-equity-split": [
         ("/co-founder-equity-split", "Co-founder Equity Split",
          "score each founder's time, cash and clients out of 100 and see the percentage that follows"),

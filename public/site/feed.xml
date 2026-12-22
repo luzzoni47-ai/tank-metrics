@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Tue, 22 Dec 2026 01:33:34 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:35:25 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Depreciation: Why Profit Is Not Cash</title>
+    <link>https://tankmetrics.in/depreciation-explained</link>
+    <guid isPermaLink="true">https://tankmetrics.in/depreciation-explained</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>Straight-line depreciation spreads the cost of an asset over the years it works, so your profit shows what the machine really costs, not just the bill.</description>
+  </item>
   <item>
     <title>Kharesiya&#x27;s First ₹20 Crore: The Maths of Six Brands</title>
     <link>https://tankmetrics.in/news/kharesiya-brands-20-crore-six-brands-margin-maths</link>
@@ -238,14 +246,6 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>RBI wants company and joint bank accounts inside India&#x27;s Account Aggregator network. Lenders say MSME approvals, now under 5%, could double or triple.</description>
-  </item>
-  <item>
-    <title>DSCR Explained: The Ratio Banks Check First</title>
-    <link>https://tankmetrics.in/dscr-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/dscr-explained</guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>DSCR explained in rupees: what the debt service coverage ratio means, the number a bank wants, and how to work out your own before you apply for an MSME loan.</description>
   </item>
 </channel>
 </rss>
