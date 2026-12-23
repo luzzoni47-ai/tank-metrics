@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Tue, 22 Dec 2026 05:34:24 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 01:34:51 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Traya&#x27;s $54M round: 70% is a cash-out, not new money</title>
+    <link>https://tankmetrics.in/news/traya-54-million-series-c-primary-vs-secondary</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/traya-54-million-series-c-primary-vs-secondary</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Funding</category>
+    <description>Traya raised $54 million, about Rs 500 crore, in a Series C round. Only 30% of it is primary capital. The other 70%, roughly Rs 350 crore, goes to sellers.</description>
+  </item>
   <item>
     <title>Depreciation: Why Profit Is Not Cash</title>
     <link>https://tankmetrics.in/depreciation-explained</link>
@@ -238,14 +246,6 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Return on capital employed (ROCE) shows what each rupee of capital really earns: the formula, a worked shop example, and why it beats plain profit and ROE.</description>
-  </item>
-  <item>
-    <title>RBI Opens Business Bank Data to Lenders: What Changes</title>
-    <link>https://tankmetrics.in/news/rbi-account-aggregator-company-bank-accounts-msme-loans</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/rbi-account-aggregator-company-bank-accounts-msme-loans</guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>RBI wants company and joint bank accounts inside India&#x27;s Account Aggregator network. Lenders say MSME approvals, now under 5%, could double or triple.</description>
   </item>
 </channel>
 </rss>

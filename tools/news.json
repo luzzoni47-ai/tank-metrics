@@ -2,6 +2,65 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "traya-54-million-series-c-primary-vs-secondary",
+   "title": "Traya's $54M round: 70% is a cash-out, not new money",
+   "dek": "Traya raised $54 million, about Rs 500 crore, in a Series C round. Only 30% of it is primary capital. The other 70%, roughly Rs 350 crore, goes to sellers.",
+   "category": "Funding",
+   "date": "2026-12-22",
+   "date_display": "December 22, 2026",
+   "source_name": "Entrackr",
+   "source_url": "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072",
+   "cta": {
+    "text": "A round is not the money you can spend. Put your own monthly burn and cash in and see how many months the difference buys.",
+    "href": "/burn-rate-and-runway",
+    "label": "Open the Burn Rate & Runway Calculator"
+   },
+   "related": [
+    {
+     "slug": "burn-rate-runway-guide",
+     "title": "Burn Rate and Runway: How Long Can Your Startup Actually Survive?"
+    },
+    {
+     "slug": "pre-money-post-money-valuation-india",
+     "title": "Pre Money vs Post Money Valuation India - Free Calculator in Rs"
+    }
+   ],
+   "body_en": [
+    "<h2>What Traya actually raised</h2>",
+    "<p>Hair-health brand Traya said on 22 December that it has raised $54 million, which the company puts at around Rs 500 crore, in a Series C round. Verlinvest, a family-backed consumer investor with more than $2.5 billion under management, was the only investor in the round. Traya runs 42 offline centres and says it has served more than 20 lakh consumers since Saloni Anand and Altaf Saiyed founded it in 2019.</p>",
+    "<p>The number that decides what the round can do is not the headline. The round is 30% primary capital and 70% secondary share purchase. Those two words settle who gets the money.</p>",
+    "<h2>Primary and secondary, in rupees</h2>",
+    "<p>Primary capital is fresh money: the company issues new shares and the cash lands in its bank account, where it can pay for hiring, stores, research and everything else on the plan. Secondary is existing shares changing hands. An early investor or a founder sells part of a holding to the new investor, and the cash goes to the seller.</p>",
+    "<p>On a Rs 500 crore round, a 30/70 split is simple arithmetic. Thirty per cent is Rs 150 crore, and that is primary, so it goes into Traya. Seventy per cent is Rs 350 crore, and that is secondary, so it goes to whoever sold. More than two-thirds of the largest cheque the company has ever taken does not reach the business at all.</p>",
+    "<p>That is not a scandal. A secondary gives early backers and founders some cash without forcing a sale of the company, and it lets a large investor buy a real stake when the founders do not want to dilute further. But it changes what the round can buy. A founder reading the headline should ask which part is new money, and so should a shop owner. For scale: Traya had raised about Rs 596 crore before this round, so the Rs 150 crore of primary money is roughly a quarter of everything the company has raised in its life.</p>",
+    "<h2>What the Rs 150 crore has to pay for</h2>",
+    "<p>Traya said the fresh capital will expand the offline centre network beyond the 42 it runs, set up a dedicated research and development facility, and take the model into international markets. The company is also pushing from hair care into gut health and skincare.</p>",
+    "<p>The accounts show why new money is needed even while sales grow. In FY26 revenue from operations rose 72.6% to Rs 585 crore from Rs 339 crore in FY25, and the net loss widened to Rs 29 crore from Rs 23.5 crore. Divide Rs 29 crore by twelve months and the company was losing about Rs 2.4 crore a month. At that run rate, Rs 150 crore is roughly 62 months of losses, a little over five years, before a rupee is spent on new centres, research or another country. The round is not a rescue; it is fuel for a plan that assumes the loss per rupee of sales keeps shrinking.</p>",
+    "<h2>The arithmetic of the customer</h2>",
+    "<p>Twenty lakh consumers and Rs 585 crore of revenue work out to about Rs 3,000 of revenue per customer served. That single figure explains the shape of the plan. A hair-loss treatment is a course that runs for months rather than a one-time purchase, so the business only works if the money spent to find one customer is earned back over several repeat purchases, not the first one. That is why the offline centres and the research spend matter more than the headline round: both are attempts to raise what one customer is worth over a year.</p>",
+    "<h2>What it means if you run a small business</h2>",
+    "<p>Ask three questions, in that order. First, what part of any funding is primary, because that is the part you can actually spend. Second, work out your own monthly burn from your own books: add up what leaves every month, subtract what comes in, and divide the yearly gap by twelve. Third, keep revenue and profit as two separate lines. Traya grew sales 72.6% and still lost Rs 29 crore, because in a consumer business the cost of growth is paid before the growth is earned. A shop adding a second counter faces the same arithmetic at a smaller scale: rent, staff and stock go out this month, and the extra sales arrive over the next twelve.</p>",
+    "<p>The practical reading of the announcement is narrow. Rs 150 crore of new money, a loss of about Rs 2.4 crore a month, and a plan to spend the difference on centres, research and new markets. If the loss per rupee of sales falls as sales grow, the round buys time and reach. If it does not, the next round arrives with a smaller primary share, because by then the early investors will want out and the founders will want a cushion.</p>"
+   ],
+   "body_hinglish": [
+    "<h2>Traya ne asal mein kitna uthaya</h2>",
+    "<p>Hair-health brand Traya ne 22 December ko bataya ki usne Series C round mein $54 million uthaye hain, jo company ke hisaab se lagbhag Rs 500 crore hai. Verlinvest, jiske paas $2.5 billion se zyada assets hain, is round ka akela investor tha. Traya 42 offline centres chalati hai aur company ka kehna hai ki 2019 mein Saloni Anand aur Altaf Saiyed ke shuru karne ke baad se 20 lakh se zyada consumers ko serve kar chuki hai.</p>",
+    "<p>Round ka asli matlab headline number nahi hai. Round 30% primary capital aur 70% secondary share purchase hai. Ye do shabd tay karte hain ki paisa kisko milega.</p>",
+    "<h2>Primary aur secondary, rupees mein</h2>",
+    "<p>Primary capital naya paisa hota hai: company naye shares jaari karti hai aur cash uske bank account mein aata hai, jahan se hiring, stores, research aur plan ka baaki kharch chalta hai. Secondary mein purane shares haath badalte hain. Koi early investor ya founder apni holding ka hissa naye investor ko bechta hai, aur cash bechne wale ke paas jaata hai.</p>",
+    "<p>Rs 500 crore ke round par 30/70 ka hisaab seedha hai. Tees per cent, yaani Rs 150 crore, primary hai, to wo Traya ke andar jaata hai. Sattar per cent, yaani Rs 350 crore, secondary hai, to wo bechne walon ko jaata hai. Company ki sabse badi cheque ka do-tihai se zyada hissa business tak pahunchta hi nahi.</p>",
+    "<p>Ye koi scam nahi hai. Secondary se early backers aur founders ko company bechne ki zaroorat ke bina kuch cash mil jaata hai, aur bade investor ko asli stake mil jaata hai jab founders aur dilution nahi chahte. Lekin isse badalta hai ki round se kya kharida ja sakta hai. Headline padhne wale founder ko bhi poochna chahiye ki naya paisa kitna hai, aur shop chalane wale ko bhi. Scale ke liye: is round se pehle Traya ne lagbhag Rs 596 crore uthaye the, to Rs 150 crore ka primary hissa company ki zindagi bhar ki poori raising ka takriban chauthai hai.</p>",
+    "<h2>Rs 150 crore par kya kharch hona hai</h2>",
+    "<p>Traya ne kaha ki naya capital 42 offline centres se aage network badhayega, ek alag research and development facility khadega, aur model international markets mein jaayega. Company hair care se gut health aur skincare mein bhi ja rahi hai.</p>",
+    "<p>Accounts dikhate hain ki sales badhne ke bawajood naya paisa kyun chahiye. FY26 mein revenue from operations 72.6% badhkar Rs 585 crore hua, FY25 ke Rs 339 crore se, aur net loss Rs 23.5 crore se badhkar Rs 29 crore ho gaya. Rs 29 crore ko baarah mahine se baanto to company har mahine lagbhag Rs 2.4 crore kho rahi thi. Usi run rate par Rs 150 crore lagbhag 62 mahine ka loss hai, paanch saal se thoda zyada, aur usmein naye centres, research ya doosre desh par ek rupya kharch nahi hua. Round bachav nahi hai; ye us plan ka fuel hai jo maanta hai ki har rupaye sales par loss ghatta rahega.</p>",
+    "<h2>Customer ka hisaab</h2>",
+    "<p>20 lakh consumers aur Rs 585 crore revenue se har customer par lagbhag Rs 3,000 revenue banta hai. Yahi ek figure plan ka shape samjhata hai. Hair-loss treatment ek order nahi, mahino chalu rehne wala course hai, to business tabhi chalta hai jab ek customer ko dhoondhne ka kharch pehle order se nahi, kai repeat purchases se vasool ho. Isi liye offline centres aur research ka kharch headline round se zyada matter karta hai: dono ka maqsad ek customer ki saal bhar ki value badhana hai.</p>",
+    "<h2>Agar aap chhota business chalate hain to iska matlab</h2>",
+    "<p>Teen sawaal isi order mein poochhiye. Pehla, kisi bhi funding mein primary hissa kitna hai, kyunki kharch wahi kar sakte hain. Doosra, apni books se mahine ka burn nikaliye: har mahine jo jaata hai jodiye, jo aata hai ghataiye, aur saal ka gap baarah se baant dijiye. Teesra, revenue aur profit ko do alag lines rakhiye. Traya ki sales 72.6% badhi aur phir bhi Rs 29 crore ka loss hua, kyunki consumer business mein growth ka kharch growth kamane se pehle dena padta hai. Doosra counter kholne wali dukaan ka hisaab chhote scale par wahi hai: rent, staff aur stock is mahine jaate hain, aur extra sales agle baarah mahine mein aate hain.</p>",
+    "<p>Announcement ka practical matlab chhota hai. Rs 150 crore naya paisa, har mahine lagbhag Rs 2.4 crore ka loss, aur bacha paisa centres, research aur naye markets par kharch karne ka plan. Agar sales badhne ke saath har rupaye sales par loss girta hai, to round time aur reach dono kharidta hai. Agar nahi girta, to agla round chhote primary hisse ke saath aayega, kyunki tab tak early investors nikalna chahenge aur founders cushion chahenge.</p>"
+   ]
+  },
+  {
    "slug": "kharesiya-brands-20-crore-six-brands-margin-maths",
    "title": "Kharesiya's First ₹20 Crore: The Maths of Six Brands",
    "dek": "A bootstrapped Delhi brand house turned ₹100 crore of sales into ₹3.5 crore of profit. Its first outside cheque is ₹20 crore, 20% of one year's revenue.",
