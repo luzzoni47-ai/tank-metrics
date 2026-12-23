@@ -3,16 +3,6 @@
  "pages_with_a_near_duplicate": 0,
  "worst_pairs": [
   {
-   "overlap": 0.062,
-   "a": "/down-payment-calculator",
-   "b": "/stamp-duty-calculator"
-  },
-  {
-   "overlap": 0.061,
-   "a": "/built-up-area-vs-carpet-area",
-   "b": "/down-payment-calculator"
-  },
-  {
    "overlap": 0.061,
    "a": "/net-profit-margin",
    "b": "/operating-margin"
@@ -33,16 +23,6 @@
    "b": "/property-valuation-calculator"
   },
   {
-   "overlap": 0.061,
-   "a": "/down-payment-calculator",
-   "b": "/mrp-reverse-calculator"
-  },
-  {
-   "overlap": 0.061,
-   "a": "/dilution-calculator",
-   "b": "/down-payment-calculator"
-  },
-  {
    "overlap": 0.06,
    "a": "/landed-cost-calculator",
    "b": "/marketplace-fee-calculator"
@@ -61,21 +41,29 @@
    "overlap": 0.06,
    "a": "/dilution-calculator",
    "b": "/landed-cost-calculator"
+  },
+  {
+   "overlap": 0.059,
+   "a": "/import-duty-and-customs-calculator",
+   "b": "/landed-cost-calculator"
+  },
+  {
+   "overlap": 0.059,
+   "a": "/epf-calculator",
+   "b": "/gratuity-calculator"
+  },
+  {
+   "overlap": 0.059,
+   "a": "/burn-rate-and-runway",
+   "b": "/landed-cost-calculator"
+  },
+  {
+   "overlap": 0.059,
+   "a": "/cpc-cpl-cpa-and-conversion-rate",
+   "b": "/freelancer-hourly-rate"
   }
  ],
  "worst_pages": [
-  {
-   "page": "/down-payment-calculator",
-   "closest_overlap": 0.062
-  },
-  {
-   "page": "/stamp-duty-calculator",
-   "closest_overlap": 0.062
-  },
-  {
-   "page": "/built-up-area-vs-carpet-area",
-   "closest_overlap": 0.061
-  },
   {
    "page": "/net-profit-margin",
    "closest_overlap": 0.061
@@ -109,9 +97,21 @@
    "closest_overlap": 0.061
   },
   {
+   "page": "/landed-cost-calculator",
+   "closest_overlap": 0.06
+  },
+  {
+   "page": "/marketplace-fee-calculator",
+   "closest_overlap": 0.06
+  },
+  {
+   "page": "/discount-impact-on-profit",
+   "closest_overlap": 0.06
+  },
+  {
    "page": "/mrp-reverse-calculator",
-   "closest_overlap": 0.061
+   "closest_overlap": 0.06
   }
  ],
- "median_overlap": 0.054
+ "median_overlap": 0.053
 }

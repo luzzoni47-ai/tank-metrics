@@ -692,17 +692,17 @@
    ]
   },
   "downpayment": {
-   "what": "Down payment calculator woh cash batata hai jo home loan shuru hone se pehle jodna padta hai, aur yahi number zyadatar first-time buyers ko rok deta hai. India mein banks aksar property value ka 75% se 90% tak lend karte hain, toh bache hue 10% se 25% apni jeb se aane chahiye. ₹80 lakh ke flat par 80% loan-to-value par down payment ₹16 lakh hai - aur ye stamp duty aur registration se pehle, jo loan mein add hi nahi hoti.",
-   "formula": "Down Payment = Property Price × (1 − Loan-to-Value %). ₹80 lakh flat, 80% LTV: ₹16 lakh down aur ₹64 lakh loan. Pehle din jo cash actually chahiye woh zyada hai: stamp duty aur registration jodo, aksar 6% se 8%, matlab takreeban ₹5 lakh zyada - kul ₹21 lakh. Lenders LTV agreement value aur valuation report mein se jo kam ho uspar set karte hain, isliye zyada quoted price hamesha loan nahi badhata.",
+   "what": "Yeh calculator flat ka price nahi batata - yeh batata hai ki us price mein se kitna hissa koi lender fund nahi karega, matlab apna own contribution kitna dena padega bank ke cheque chalne se pehle. Property price aur jo loan-to-value lender de raha hai, woh do number daalo: sanction hone wala loan aur woh cash jo disbursement se pehle aapke account se jaana hai. ₹50 lakh ke flat par 80% LTV par loan ₹40 lakh aur aapka apna paisa ₹10 lakh.\n\nWoh ₹10 lakh ek deadline hai, andaaza nahi. Pehli instalment maangne se pehle yeh kahin real hona chahiye - savings, mature FD, PF withdrawal ya likhit family loan - aur lender isse apni valuation report par naapta hai, aapke tay kiye price par nahi. Yeh tool jaanbujh kar chhota scope rakhta hai. Registration charges, brokerage, under-construction unit ka GST aur interiors alag paise hain; jo buyer inhe own contribution mein mila deta hai, uska shortfall tab dikhta hai jab builder agli tranche maangta hai.",
+   "formula": "Down Payment = Property Price × (1 − Loan-to-Value %), aur Loan Amount = Property Price × Loan-to-Value %. ₹50 lakh par 80% LTV: bank ₹40 lakh degi aur buyer ₹10 lakh laayega; 75% LTV par loan ₹37.5 lakh reh jaata hai aur own contribution ₹12.5 lakh ho jaata hai. Is ticket par LTV ke har paanch percentage point se ₹2.5 lakh cash idhar-udhar hota hai - isliye margin par ek point LTV, interest rate se zyada negotiate karne layak hai. Percentage apni marzi se mat maano: lender isse agreement value aur valuation report mein se jo kam ho uspar lagata hai, aur loan bada hone par maximum ghat jaata hai - sirf sanction letter ka number maayne rakhta hai.",
    "when": [
-    "Property chun li hai aur apply karne se pehle jod-ne wala cash jaanna hai.",
-    "Do flats compare kar rahe ho aur ek mein bahut zyada upfront chahiye.",
-    "Kharidne se pehle kitna bachana padega ye nikaalna hai."
+    "Sanction letter aa gaya hai aur pehle disbursement se pehle jod-ne wala amount chahiye.",
+    "Do flat EMI budget mein hain par ek mein own contribution bahut zyada hai - woh gap rupees mein chahiye.",
+    "Purchase ke liye bacha rahe ho aur 20% ke andaze ki jagah ek proper target amount chahiye."
    ],
    "mistakes": [
-    "Sirf down payment ka budget rakhna aur stamp duty aur registration bhool jaana, jo typical flat par kai lakh jodte hain.",
-    "Maanna ki bank poora property price fund karegi. LTV cap valuation par hai, asking price par nahi.",
-    "Down payment ke liye poori savings khaali kar dena aur registration, shifting costs ya emergency ke liye kuch na chhodna."
+    "Yeh maanna ki ticket bada hone par bhi LTV wahi rahega. Bade loan par cap ghat jaata hai, toh chhote flat ka 80% bade flat par 75% ban jaata hai aur difference cash mein dena padta hai.",
+    "Own contribution agreement value par naapna jabki lender apni valuation report par naapta hai. Valuation kam aayi toh gap buyer ke hisse mein aata hai.",
+    "Poora reserve down payment mein lagana aur disbursement par registration, under-construction GST ya pehli EMI ke liye kuch na bachana."
    ]
   },
   "ebitda": {
@@ -1555,17 +1555,17 @@
    ]
   },
   "stampduty": {
-   "what": "Stamp duty calculator woh paisa nikalta hai jo property register karne ke din sarkar ko dena padta hai, aur ye takreeban hamesha budget se zyada hota hai. Stamp duty transaction par state tax hai aur registration uske naam karane ki fee; dono milaakar zyadatar states mein property value ka takreeban 6% se 8% ban jate hain, aur kuch mein 10% se upar. ₹80 lakh ke flat par ye ₹5 lakh se ₹8 lakh hai, ek saath dena padta hai, aur loan mein add nahi hota. Yeh calculator dono charges aur woh total dikhata hai jo sub-registrar office le jaana hai.",
-   "formula": "Stamp duty = Property Value × Stamp Duty Rate, aur Registration = Property Value × Registration Rate. Kharidne ki kul cost = Property Value + Stamp Duty + Registration. ₹80 lakh ka flat, 6% stamp duty aur 1% registration: ₹80 lakh + ₹4.8 lakh + ₹80,000 = us din ₹85.6 lakh. Dhyan rahe, kuch states agreement value aur circle rate mein se zyada par duty lagati hain, toh sarkar ka apna floor price bill badha sakta hai.",
+   "what": "Yeh calculator property kharidne mein sarkar ka hissa nikaalta hai: state jo transaction par stamp duty lagati hai, aur deed ko buyer ke naam record karne ki registration fee. Property value aur aapke state aur buyer category ke do rates daalo, aur yeh dono charges alag-alag aur unka total dikhata hai - woh total jo registration ke din ek saath dena padta hai. ₹50 lakh ke flat par 6% duty aur 1% registration: duty ₹3 lakh, registration ₹50,000, matlab kuch bhi own karne se pehle ₹3.5 lakh dena hai.\n\nDono charges ek jaise nahi chalte. Stamp duty tax hai - rate state, buyer category, property use aur kabhi seller ki history ke saath badalta hai; registration admin fee hai, aksar value ka seedha percentage. Dono home loan mein add nahi hote. Dono ki ganana agreement value aur state ke circle rate mein se jo zyada ho uspar hoti hai - circle rate us ilaake ka sarkari floor price hai. Isi wajah se mushkil se nikla discount bill ko utna kam nahi karta jitna buyer sochta hai.",
+   "formula": "Stamp Duty = Property Value × Stamp Duty Rate, Registration = Property Value × Registration Rate, aur Total Charges = Stamp Duty + Registration. ₹50 lakh par 6% duty aur 1% registration: duty ₹3 lakh, registration ₹50,000, total ₹3.5 lakh - price ka saat percent, ek hi din mein dena. Apne state ke rates use karo, doosre state se copy mat karo; kai states mahila buyers ya ek threshold se kam value par kam charge karti hain. Agar ilaake ka circle rate agreement value se zyada hai to rates circle rate par lagao, kyunki registrar wahi karega.",
    "when": [
-    "Property register karne wale ho aur us din ka exact cash pata karna hai.",
-    "Do states ya do sheher compare kar rahe ho aur transaction cost budget badal deti hai.",
-    "Purchase ki asli all-in cost nikaalni hai, sirf seller ka bataya price nahi."
+    "Sale deed draft ho raha hai aur registrar office le jaane ke liye exact demand draft chahiye.",
+    "Do sheher ya do ilaake compare kar rahe ho aur transaction tax itna hai ki affordability badal jaati hai.",
+    "Yeh check karna hai ki savings poore purchase ke liye kaafi hai - price plus duty plus registration - sirf listing ka price nahi."
    ],
    "mistakes": [
-    "Price ka budget rakhna aur duty bhool jaana - ₹80 lakh ke flat par ye kai lakh zyada hota hai.",
-    "Stamp duty sab jagah same maan lena. Yeh state subject hai - state, buyer (auraton par kabhi kam) aur property type ke hisaab se badalta hai.",
-    "Ye bhool jaana ki stamp duty home loan mein finance nahi hoti, isliye apna cash chahiye."
+    "Rates negotiated figure par lagana jab ilaake ka circle rate zyada hai. Registrar zyada value leta hai, toh buyer counter par kam pad jaata hai.",
+    "Ek national rate maan lena. Duty state subject hai aur buyer category aur property use se badalti hai - doosre state ke article ka rate do percentage point tak galat ho sakta hai.",
+    "Duty home loan se bharne ka plan. Lender property finance karta hai, sarkari charges nahi - yeh paisa savings se aana chahiye."
    ]
   },
   "takehome": {

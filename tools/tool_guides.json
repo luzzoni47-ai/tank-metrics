@@ -837,17 +837,35 @@
    ]
   },
   "downpayment": {
-   "what": "A down payment calculator tells you the cash you must arrange before a home loan starts, and it is the number that stops most first-time buyers. Banks in India typically lend 75% to 90% of the property value, so the remaining 10% to 25% has to come from your own pocket. On a ₹80 lakh flat at an 80% loan-to-value, the down payment is ₹16 lakh - and that is before stamp duty and registration, which cannot be borrowed at all.",
-   "formula": "Down Payment = Property Price × (1 − Loan-to-Value %). A ₹80 lakh flat at 80% LTV needs ₹16 lakh down and a ₹64 lakh loan. The cash you actually need on day one is larger: add stamp duty and registration, usually 6% to 8%, so about ₹5 lakh more, making it ₹21 lakh. Lenders set the LTV from the lower of the agreement value and the valuation report, so a high quoted price does not always raise the loan.",
+   "what": "The question this calculator settles is not what the flat costs but how much of that price no lender will fund - the own contribution a buyer has to put down before the bank's cheque moves. Enter the property price and the loan-to-value the lender has offered, and it returns two figures: the loan the bank will sanction, and the cash that has to leave your account before disbursement. On a ₹50 lakh flat at 80% LTV the loan is ₹40 lakh and your own money is ₹10 lakh.\n\nThat ₹10 lakh is a date, not an estimate. It has to exist somewhere real - savings, a matured fixed deposit, a provident fund withdrawal, or a documented family loan - by the time the first instalment is called, and lenders test it against their own valuation report rather than the price you agreed to pay. The tool keeps its scope deliberately narrow. Registration charges, brokerage, GST on an under-construction unit and interiors are separate piles of money, and a buyer who merges them into the own contribution discovers the shortfall exactly when the builder asks for the next tranche.",
+   "formula": "Down Payment = Property Price × (1 − Loan-to-Value %), with Loan Amount = Property Price × Loan-to-Value %. At ₹50 lakh and 80% LTV the bank funds ₹40 lakh and the buyer brings ₹10 lakh; drop to 75% LTV and the loan falls to ₹37.5 lakh while the own contribution climbs to ₹12.5 lakh. Every five percentage points of LTV moves ₹2.5 lakh of cash on this ticket, which is why a single point of LTV is worth negotiating harder than the interest rate at the margin. The percentage is not yours to assume: lenders apply it to the lower of the agreement value and their valuation report, and the maximum shrinks as the loan gets larger, so the sanction letter is the only number that counts.",
    "when": [
-    "You have picked a property and need to know the cash to arrange before applying.",
-    "You are comparing two flats and one needs far more upfront than the other.",
-    "You are working out how much you need to save before you can buy."
+    "The sanction letter has arrived and you need to know how much to actually arrange before the first disbursement.",
+    "Two flats both fit the EMI budget but one demands a far bigger own contribution, and you want that gap in rupees rather than percentages.",
+    "You are saving towards a purchase and want a target amount for the bank account instead of a vague 20% rule of thumb."
    ],
    "mistakes": [
-    "Budgeting only the down payment and forgetting stamp duty and registration, which add several lakh on a typical flat.",
-    "Assuming the bank will fund the full property price. The LTV cap is on the valuation, not the asking price.",
-    "Draining your entire savings for the down payment and leaving nothing for registration, shifting costs or an emergency."
+    "Assuming the LTV stays the same as the ticket grows. The cap tightens on larger loans, so 80% quoted for a small flat can come back as 75% on a bigger one, and the shortfall is cash.",
+    "Measuring the own contribution against the agreement value while the lender measures it against its valuation report. If the valuation is lower, the difference lands on the buyer.",
+    "Spending the entire reserve on the down payment and reaching disbursement with nothing left for registration, GST on an under-construction unit, or the first EMI."
+   ],
+   "faq": [
+    [
+     "Does the down payment include stamp duty and registration?",
+     "No. Those are government charges paid at registration and are not part of the price the loan is sized on, so they sit on top of the own contribution. Budget them as a separate line: on a ₹50 lakh flat they can add ₹3 lakh or more depending on the state."
+    ],
+    [
+     "Why is my down payment larger than 20% of the price?",
+     "Two reasons usually stack up: the lender caps the loan at a share of its own valuation rather than the agreed price, and the maximum LTV falls as the loan grows. Any shortfall between the two valuations is added to the cash you bring."
+    ],
+    [
+     "Can I take a personal loan for the down payment?",
+     "Lenders expect the own contribution to be genuinely yours and ask for a funding trail, so a loan taken to cover it weakens the file rather than helping it. It also loads a second EMI on top of the home loan from month one."
+    ],
+    [
+     "What loan-to-value can I get in India?",
+     "Broadly 90% on homes up to ₹30 lakh, 80% between ₹30 lakh and ₹75 lakh, and 75% above ₹75 lakh, with the exact cap set by the lender and the borrower's profile. Confirm it in the sanction letter before treating this output as final."
+    ]
    ]
   },
   "ebitda": {
@@ -1996,17 +2014,35 @@
    ]
   },
   "stampduty": {
-   "what": "A stamp duty calculator works out the money you pay the government on the day you register a property, and it is almost always more than a buyer has budgeted. Stamp duty is a state tax on the transaction and registration is the fee to record it in your name; together they add roughly 6% to 8% of the property value in most states, and in a few they cross 10%. On a ₹80 lakh flat that is ₹5 lakh to ₹8 lakh, paid in one go, and it cannot be added to the loan. This calculator shows the two charges and the total you have to carry to the sub-registrar's office.",
-   "formula": "Stamp Duty = Property Value × Stamp Duty Rate, and Registration = Property Value × Registration Rate. Total cost of buying = Property Value + Stamp Duty + Registration. A ₹80 lakh flat in a state charging 6% stamp duty and 1% registration costs ₹80 lakh + ₹4.8 lakh + ₹80,000, so ₹85.6 lakh on the day. Some states charge stamp duty on the higher of the agreement value and the circle rate, so the government's own floor price can push the bill up.",
+   "what": "This calculator prices the government's share of a property purchase: the stamp duty a state charges on the transaction, plus the registration fee that records the deed in the buyer's name. Enter the property value and the two rates that apply to your state and buyer category, and it returns each charge separately with the total that must be paid in one go on registration day. A ₹50 lakh flat at 6% duty and 1% registration carries ₹3 lakh of duty and ₹50,000 of registration, so ₹3.5 lakh is owed before the buyer owns anything.\n\nThe two charges do not behave alike. Stamp duty is a tax whose rate moves with the state, the buyer's category, the property's use and sometimes the seller's history; registration is an administrative fee that is normally a flat percentage of value. Neither can be rolled into the home loan. Both are assessed on the higher of the agreement value and the state's circle rate, the government's own floor price for that locality - which is why a hard-won discount does not always shrink the bill as far as the buyer expects.",
+   "formula": "Stamp Duty = Property Value × Stamp Duty Rate, Registration = Property Value × Registration Rate, and Total Charges = Stamp Duty + Registration. On ₹50 lakh with duty at 6% and registration at 1%: duty ₹3 lakh, registration ₹50,000, total ₹3.5 lakh - seven percent of the price, payable in a single day. Substitute your own state's rates rather than borrowing them from another state; several states charge less for women buyers or for property below a threshold value. If the circle rate for the locality exceeds the agreement value, run the rates on the circle rate, because that is what the registrar will do.",
    "when": [
-    "You are about to register a property and want the exact cash you must arrange on that day.",
-    "You are comparing two states or two cities and the transaction cost changes your budget.",
-    "You are working out the true all-in cost of a purchase, not just the price the seller quoted."
+    "The sale deed is being drafted and you need the exact demand draft to carry to the registrar's office.",
+    "You are comparing two cities or two localities and the transaction tax is large enough to change which one you can afford.",
+    "You are checking whether savings cover the whole purchase - price plus duty plus registration - and not merely the price on the listing."
    ],
    "mistakes": [
-    "Budgeting for the price and forgetting the duty, which on a ₹80 lakh flat is several lakh more.",
-    "Assuming stamp duty is the same everywhere. It is a state subject and varies by state, by buyer (women sometimes pay less) and by property type.",
-    "Forgetting that stamp duty cannot be financed in the home loan, so it has to be your own cash."
+    "Applying the rates to the negotiated figure when the state's circle rate for the locality is higher. The registrar uses the higher value, so the buyer arrives short.",
+    "Assuming one national rate. Duty is a state subject and shifts with buyer category and property use, so a rate copied from another state's article can be off by two percentage points.",
+    "Planning to fund the duty out of the home loan. Lenders finance the property, not the government's charges, so this money has to be arranged from savings."
+   ],
+   "faq": [
+    [
+     "Is stamp duty calculated on the agreement value or the circle rate?",
+     "Whichever is higher. The circle rate is the state's published minimum valuation for the locality, so a deal struck below it is still taxed at the circle rate."
+    ],
+    [
+     "Who pays stamp duty, the buyer or the seller?",
+     "By convention the buyer pays in India, though the two sides can agree otherwise in the sale agreement. Whoever pays, the duty has to be cleared before registration - an unregistered deed does not transfer title."
+    ],
+    [
+     "Can stamp duty be added to the home loan?",
+     "No. Banks lend against a mortgage on the property, not against the state's tax and fee, so both charges come from your own funds, normally by demand draft or an online challan."
+    ],
+    [
+     "Is TDS deducted when I buy a property?",
+     "On consideration of ₹50 lakh or more, Section 194-IA requires the buyer to deduct 1% TDS, deposit it with the Income Tax Department against the seller's PAN, and file the return. That is separate from stamp duty and is credited to the seller's tax account."
+    ]
    ]
   },
   "takehome": {
