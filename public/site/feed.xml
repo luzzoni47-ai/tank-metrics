@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Wed, 23 Dec 2026 05:36:27 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 01:36:57 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Revised ITR from 1 January costs up to ₹5,000</title>
+    <link>https://tankmetrics.in/news/revised-itr-after-december-31-234i-fee-what-a-shop-pays</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/revised-itr-after-december-31-234i-fee-what-a-shop-pays</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Tax Rules</category>
+    <description>The fee-free window to correct an ITR closes on 31 December 2026. After that, Section 234-I charges ₹1,000 or ₹5,000, on top of any late fee and interest.</description>
+  </item>
   <item>
     <title>TAM SAM SOM: How Big Is Your Market?</title>
     <link>https://tankmetrics.in/tam-sam-som-explained</link>
@@ -238,14 +246,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Debt costs interest and is repaid; equity sells a slice of the business forever. See why debt is cheaper, what each really costs, and how to choose wisely.</description>
-  </item>
-  <item>
-    <title>Razorpay IPO Papers: 27 Paise on Every ₹100</title>
-    <link>https://tankmetrics.in/news/razorpay-ipo-papers-27-paise-on-every-100-processed</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/razorpay-ipo-papers-27-paise-on-every-100-processed</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>Razorpay&#x27;s IPO papers show ₹4,400 crore of revenue, a ₹390 crore loss, and 27 paise of revenue on every ₹100 it processes. What your card fee pays for.</description>
   </item>
 </channel>
 </rss>

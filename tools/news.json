@@ -2,6 +2,69 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "revised-itr-after-december-31-234i-fee-what-a-shop-pays",
+   "title": "Revised ITR from 1 January costs up to ₹5,000",
+   "dek": "The fee-free window to correct an ITR closes on 31 December 2026. After that, Section 234-I charges ₹1,000 or ₹5,000, on top of any late fee and interest.",
+   "category": "Tax Rules",
+   "date": "2026-12-24",
+   "date_display": "December 24, 2026",
+   "source_name": "CNBC TV18",
+   "source_url": "https://www.cnbctv18.com/personal-finance/filing-a-revised-itr-after-december-31-new-section-234-i-rule-will-cost-you-up-to-5000-from-january-1-20057569.htm",
+   "cta": {
+    "text": "A revised return starts with the numbers. Put your income in and see which regime leaves you the smaller bill before you file.",
+    "href": "/income-tax-calculator-old-vs-new-regime",
+    "label": "Open the Income Tax Calculator"
+   },
+   "related": [
+    {
+     "slug": "old-vs-new-tax-regime",
+     "title": "Old vs New Tax Regime: Which Costs You Less?"
+    },
+    {
+     "slug": "advance-tax-four-dates",
+     "title": "Advance Tax: The Four Dates Founders Miss"
+    }
+   ],
+   "body_en": [
+    "<p>The last day to correct an income tax return for the year that ended in March 2026 without paying a fee is 31 December 2026. From 1 January 2027, a revised return carries a new charge under Section 234-I of the Income-tax Act: ₹1,000 if total income is up to ₹5 lakh, and ₹5,000 above that. For a shop, a consultancy or a founder filing as a proprietor, that is one more line on a bill that already has interest and a late fee on it.</p>",
+    "<h2>What the Finance Act changed</h2>",
+    "<p>The Finance Act, 2026 rewrote Section 139(5). Until now a revised return had to be filed by 31 December; the new window runs to 31 March 2027, or until the assessment is completed, whichever is earlier. The extra three months are not free. Section 234-I, introduced by the same Act, applies to every revision filed between 1 January and 31 March 2027, which is why 31 December is still the date that matters for anyone trying to fix a mistake at no cost.</p>",
+    "<h2>Two fees, not one</h2>",
+    "<p>There are two separate charges and a business can attract both. Section 234F is the late fee for not filing by the original due date: ₹1,000 where total income is up to ₹5 lakh and ₹5,000 above it. Section 234-I is the new revision fee. A proprietor who files a belated return in December and then corrects it in January pays both, plus interest under Section 234A at 1% a month on the tax still unpaid. None of these three is the tax itself; they sit on top of it.</p>",
+    "<h2>The arithmetic for a shop</h2>",
+    "<p>Take a shop owner with ₹12 lakh of total income and ₹40,000 of tax still unpaid, filing on 20 December 2026, four months after the due date. Section 234A interest is 1% a month on the unpaid tax, so ₹400 a month, or ₹1,600 for four months. Section 234F adds ₹5,000 because income is above ₹5 lakh. That is ₹6,600 over the tax. In January the owner finds a deduction that was left out and revises the return. Section 234-I adds another ₹5,000. The correction, filed one day after the deadline, costs exactly as much as the entire late-filing fee. Had the revision gone in by 31 December, it would have cost nothing.</p>",
+    "<h2>If 31 December is missed completely</h2>",
+    "<p>Missing 31 December also closes the belated route. The only way left is an updated return under Section 139(8A), which carries additional tax of 25% of the tax and interest in the first year, 50% in the second, 60% in the third and 70% in the fourth. On ₹40,000 of tax, the first-year surcharge alone is ₹10,000, and an updated return cannot be used to claim a refund or to increase a loss.</p>",
+    "<h2>What to do this week</h2>",
+    "<p>Download Form 26AS and the AIS and match every entry against your books. TDS that never got credited is the most common reason a return needs revising, and it is usually a supplier or a client who filed late.</p>",
+    "<p>Check the bank interest, the deductions under 80C and 80D, and the turnover you reported in the return against the turnover in your GST returns. A mismatch here is what triggers a notice later.</p>",
+    "<p>If nothing has been filed at all, file the belated return now. A belated return can be revised, so it is not a dead end, and the 234F fee is fixed either way.</p>",
+    "<p>E-verify within 30 days. A return that is uploaded but not verified is treated as not filed, and the deadline does not wait for it.</p>",
+    "<p>If you are revising, do it before 31 December. The same correction on 1 January costs ₹5,000.</p>",
+    "<h2>What it means for you</h2>",
+    "<p>A ₹5,000 fee looks small next to a shop's monthly rent, but it is not the whole bill. Interest keeps running at 1% a month, the revision fee stacks on the late fee, and after 31 March 2027 the updated-return route adds 25% of the tax itself. The cheapest correction is the one filed this month. Book an hour with your accountant before the year closes, not after it.</p>"
+   ],
+   "body_hinglish": [
+    "<p>March 2026 mein khatam hue saal ka income tax return bina kisi fees ke theek karne ki aakhri tareekh 31 December 2026 hai. 1 January 2027 se revised return par Income-tax Act ki Section 234-I ke tehat naya charge lagega: total income ₹5 lakh tak ho to ₹1,000, aur usse zyada ho to ₹5,000. Dukaan, consultancy ya proprietor ke roop mein file karne wale founder ke liye yeh us bill par ek aur line hai jismein interest aur late fee pehle se hai.</p>",
+    "<h2>Finance Act ne kya badla</h2>",
+    "<p>Finance Act, 2026 ne Section 139(5) ko dobara likha hai. Pehle revised return 31 December tak hi file hota tha; ab window 31 March 2027 tak hai, ya assessment poora hone tak, jo pehle aaye. Yeh teen extra mahine free nahi hain. Usi Act se aayi Section 234-I 1 January se 31 March 2027 ke beech file hone wale har revision par lagti hai, isliye bina kharch correction karne wale ke liye 31 December hi asli tareekh hai.</p>",
+    "<h2>Do fees, ek nahi</h2>",
+    "<p>Do alag charges hain aur ek business dono mein aa sakta hai. Section 234F original due date tak return na bharne ki late fee hai: total income ₹5 lakh tak ho to ₹1,000 aur usse zyada par ₹5,000. Section 234-I naya revision fee hai. Jo proprietor December mein belated return bharta hai aur January mein use theek karta hai, woh dono bharta hai, aur saath mein Section 234A interest bhi, baaki tax par 1% mahina. Inmein se koi bhi tax nahi hai; yeh sab tax ke upar baithe hain.</p>",
+    "<h2>Dukaan ka hisaab</h2>",
+    "<p>Maan lijiye ek dukaan malik ki total income ₹12 lakh hai aur ₹40,000 tax abhi baaki hai, aur return 20 December 2026 ko file hota hai, due date se chaar mahine baad. Section 234A interest baaki tax par 1% mahina hai, yani ₹400 mahina, chaar mahine ka ₹1,600. Section 234F se ₹5,000 judta hai kyunki income ₹5 lakh se zyada hai. Tax ke upar kul ₹6,600. January mein malik ko ek chhooti hui deduction dikhti hai aur woh return revise karta hai. Section 234-I ek aur ₹5,000 jodta hai. Deadline ke ek din baad wahi correction poori late-filing fee ke barabar padti hai. 31 December tak revision chala jata to kuch bhi nahi lagta.</p>",
+    "<h2>31 December nikal gaya to</h2>",
+    "<p>31 December miss hone par belated raasta bhi band ho jata hai. Bachta hai sirf updated return, Section 139(8A), jismein additional tax lagta hai: pehle saal tax aur interest ka 25%, doosre saal 50%, teesre saal 60% aur chauthay saal 70%. ₹40,000 tax par pehle saal ka surcharge hi ₹10,000 hai, aur updated return se refund nahi claim kiya ja sakta, na loss badhaya ja sakta hai.</p>",
+    "<h2>Is hafte kya karein</h2>",
+    "<p>Form 26AS aur AIS download karke har entry apni books se milaiye. TDS credit na hona revision ki sabse aam wajah hai, aur aksar galti supplier ya client ki late filing ki hoti hai.</p>",
+    "<p>Bank interest, 80C aur 80D ki deductions, aur return mein dikhaya turnover GST returns ke turnover se compare kijiye. Yahan mismatch hi baad mein notice laata hai.</p>",
+    "<p>Agar return hi nahi bhara hai to abhi belated return bhar dijiye. Belated return ko revise kiya ja sakta hai, yeh dead end nahi hai, aur 234F ki fee dono haal mein lagti hai.</p>",
+    "<p>30 din ke andar e-verify kijiye. Upload hua par verify na hua return bhara hua nahi mana jata, aur deadline uska intezaar nahi karti.</p>",
+    "<p>Revision karni hai to 31 December se pehle kijiye. Wahi correction 1 January ko ₹5,000 ki padti hai.</p>",
+    "<h2>Aapke liye iska matlab</h2>",
+    "<p>₹5,000 ki fee dukaan ke mahine ke kiraye ke saamne chhoti lagti hai, par poora bill yahi nahi hai. Interest 1% mahina chalta rehta hai, revision fee late fee ke upar judti hai, aur 31 March 2027 ke baad updated return tax ka 25% alag se maangta hai. Sabse sasti correction wahi hai jo isi mahine file ho jaye. Saal band hone se pehle, baad mein nahi, apne accountant ke saath ek ghanta nikal lijiye.</p>"
+   ]
+  },
+  {
    "slug": "traya-54-million-series-c-primary-vs-secondary",
    "title": "Traya's $54M round: 70% is a cash-out, not new money",
    "dek": "Traya raised $54 million, about Rs 500 crore, in a Series C round. Only 30% of it is primary capital. The other 70%, roughly Rs 350 crore, goes to sellers.",
