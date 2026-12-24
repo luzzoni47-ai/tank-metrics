@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-mobile-shop-profit-margin": [
+        ("/gross-profit-and-margin", "Gross Profit & Margin",
+         "put your own cost and selling price in to get the gross profit and margin this post works out on one handset"),
+        ("/inventory-turnover-ratio", "Inventory Turnover Ratio",
+         "see how many times a year your stock sells through, which is the number that decides whether a price drop eats the margin"),
+    ],
     "blog-tam-sam-som-explained": [
         ("/tam-sam-som", "TAM / SAM / SOM",
          "put your own total market, reachable share and winnable share in to get the three sizes this post explains"),

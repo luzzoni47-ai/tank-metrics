@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Thu, 24 Dec 2026 01:36:57 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 03:34:57 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Revised ITR from 1 January costs up to ₹5,000</title>
@@ -14,6 +14,14 @@
     <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     <category>Tax Rules</category>
     <description>The fee-free window to correct an ITR closes on 31 December 2026. After that, Section 234-I charges ₹1,000 or ₹5,000, on top of any late fee and interest.</description>
+  </item>
+  <item>
+    <title>Mobile Shop Profit Margin: What You Keep</title>
+    <link>https://tankmetrics.in/mobile-shop-profit-margin</link>
+    <guid isPermaLink="true">https://tankmetrics.in/mobile-shop-profit-margin</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>A ₹9,000 handset earns ₹1,000. Here is what the rent, card fees and dead stock take back, and the margin a small mobile shop in India really keeps in a month.</description>
   </item>
   <item>
     <title>TAM SAM SOM: How Big Is Your Market?</title>
@@ -238,14 +246,6 @@
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>slice raised $100 million on 8 December at a ₹5,300 crore valuation, up from ₹4,200 crore in September. Here is the deposit, dilution and ownership maths.</description>
-  </item>
-  <item>
-    <title>Why Debt Is Cheaper Than Equity</title>
-    <link>https://tankmetrics.in/debt-vs-equity-cost</link>
-    <guid isPermaLink="true">https://tankmetrics.in/debt-vs-equity-cost</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Debt costs interest and is repaid; equity sells a slice of the business forever. See why debt is cheaper, what each really costs, and how to choose wisely.</description>
   </item>
 </channel>
 </rss>
