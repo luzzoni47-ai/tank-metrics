@@ -234,12 +234,24 @@ def guide_for_hinglish(c: dict) -> dict:
     }
 
 
+def paragraphs(text: str) -> str:
+    """`what` is written as two paragraphs, separated by a blank line.
+
+    Rendered inside a single <p> the blank line collapsed and 56 guides shipped
+    as one long block, which is hard to read on a phone.
+    """
+    out = "".join(
+        f"<p>{p.strip()}</p>" for p in str(text).split("\n\n") if p.strip()
+    )
+    return out
+
+
 def guide_html_hinglish(c: dict) -> str:
     g = guide_for_hinglish(c)
     parts = []
     if g.get("what"):
         parts.append("<h2>Ye calculator kis kaam ka hai</h2>")
-        parts.append(f'<p>{g["what"]}</p>')
+        parts.append(paragraphs(g["what"]))
     if g.get("formula"):
         parts.append("<h2>Ganit kaise chalta hai</h2>")
         parts.append(f'<p>{g["formula"]}</p>')
@@ -347,7 +359,7 @@ def guide_html(c: dict) -> str:
     parts = []
     if g.get("what"):
         parts.append(f"<h2>What the {name} is for</h2>")
-        parts.append(f'<p>{g["what"]}</p>')
+        parts.append(paragraphs(g["what"]))
     if g.get("formula"):
         parts.append(f"<h2>How the {name} does the maths</h2>")
         parts.append(f'<p>{g["formula"]}</p>')

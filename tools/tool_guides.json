@@ -1402,20 +1402,38 @@
    ]
   },
   "netmargin": {
-   "what": "The Net Profit Margin Calculator turns two figures — revenue and net profit — into the one percentage that says how much of every rupee of sales the business actually keeps. Net profit is the last line: after the cost of goods, after salaries and rent, after interest on any loan, and after tax. So this is the smallest and the most honest of the margin figures.",
-   "formula": "Net margin is net profit divided by revenue, multiplied by 100: `np` ÷ `rev` × 100. If a business earns ₹4,50,000 of revenue and keeps ₹1,80,000 after every cost and tax, the net margin is 1,80,000 ÷ 4,50,000 = 40%. Net profit is what remains after cost of goods, operating expenses, interest and tax; subtract any one of those later and the percentage rises.",
+   "what": "The Net Profit Margin Calculator answers the question an owner asks once the year closes: of every ₹100 of sales, how many rupees did I actually keep? You enter two figures — revenue for the period, and the net profit on the last line of the profit and loss statement — and it returns one percentage. Nothing else on that statement is as final: gross margin stops at the cost of goods, operating margin stops before interest and tax, and this line stops at nothing.\n\nThat makes it the number to reach for when the decision is about the whole business rather than the shop floor. A trader with a 12% operating margin can still show a 2% net margin if an overdraft and a term loan eat the difference, and the two percentages together say whether to fix the trading or the borrowing. It is also the figure a lender reads before sanctioning working capital, and the figure a buyer recalculates first when you name a price for the business.",
+   "formula": "Net Profit Margin = Net Profit ÷ Revenue × 100. Revenue (`rev`) is the top line for the same period as the profit figure; Net Profit (`np`) is what remains after cost of goods, salaries, rent, interest and tax. ₹8,00,000 of revenue with ₹56,000 of net profit is 56,000 ÷ 8,00,000 = 7%. The tool colours 10% and above green, anything from 0% to 10% amber, and a negative figure red — the thresholds a lender applies to a small trading business, where 3-8% is ordinary and 15% is exceptional.",
    "when": [
-    "You want to know how much of each rupee of sales the business keeps after everything is paid.",
-    "You are comparing your margin with others selling the same kind of product or service.",
-    "You are preparing accounts or a pitch and need the bottom-line percentage investors will ask for."
+    "A loan or an overdraft has been running for a year and you want to know whether the business still earns anything after paying for the money it borrowed.",
+    "A buyer, a lender or a new partner asks what the business keeps, and you need the bottom-line percentage rather than the trading one.",
+    "Two years of accounts sit side by side and you are deciding whether the difference came from pricing, from overheads, or from tax."
    ],
    "mistakes": [
-    "Comparing the margin against a business in another industry. A grocery chain at 3% can be healthy while a software company at 3% is in trouble; the fair comparison is within the same trade.",
-    "Using profit before tax and calling it net. Net means after tax and after interest, which is why it is lower than the operating margin on the same revenue.",
-    "Reading a high percentage on a small revenue as a strong business. 40% of ₹4,50,000 is ₹1,80,000 — a large margin on a tiny turnover is still a small profit."
+    "Entering operating profit in the Net Profit field. The two differ by exactly interest and tax, so the percentage comes out several points too high and the page reports a margin the tax return will not support.",
+    "Leaving the proprietor's own salary or drawings out of expenses. If the owner is paid through drawings, the net margin flatters the business by the cost of the person running it.",
+    "Comparing your 6% with the consolidated net margin of a listed company, where other income, a one-off asset sale and deferred tax all land in the same line. Compare inside your own trade and on the same accounting basis."
    ],
-   "intro": "Take a business with ₹4,50,000 of revenue that keeps ₹1,80,000 after every cost and tax. Here is the net margin.",
-   "outro": "40% is a strong net margin for most trades. If your figure is much lower, the leak is below the gross line — look at overheads, interest and tax before you look at price."
+   "faq": [
+    [
+     "Is net profit margin the same as profit margin?",
+     "Only if the figure you divide is net profit. Gross margin uses revenue minus cost of goods, and operating margin uses profit before interest and tax — on the same ₹8,00,000 of sales they give three different percentages."
+    ],
+    [
+     "What is a good net profit margin for a small Indian business?",
+     "Traders and shops usually run 3-8%, service businesses 10-20%. Below 3% one slow month turns the year into a loss, and above 20% is rare outside software and specialised services."
+    ],
+    [
+     "Why is my net margin lower than my operating margin?",
+     "Because interest and tax sit between the two. The gap is the cost of how the business is funded, not of what it sells, so cutting staff will not close it."
+    ],
+    [
+     "Does the calculator work on a monthly figure?",
+     "Yes, as long as revenue and net profit cover the same period. A month, a quarter and a year each give a valid margin; a month of sales against a year of profit does not."
+    ]
+   ],
+   "intro": "A trader bills ₹8,00,000 in a year and keeps ₹56,000 after every cost, the interest on the loan and tax. Here is the net margin.",
+   "outro": "7% is a working margin for a small trading business, and thin enough that one bad quarter wipes it out. If your figure is lower, the leak is almost always below the operating line — interest, a loan repayment booked as an expense, or tax."
   },
   "nps": {
    "what": "NPS, the National Pension Scheme, is the government's market-linked retirement account, run by PFRDA, and the decision this calculator settles is narrow and useful: at a given monthly contribution, assumed return and years to 60, how large does the corpus get? It projects that corpus from three inputs only - what you contribute each month, the return you assume and the years left - and ignores everything else about your NPS account, including the 80CCD deductions, the employer's share and the annuity you must buy at 60. Use it as the arithmetic baseline, then judge whether the monthly amount is enough once the 40% annuity slice and your EPF or PPF pot are counted in.",
@@ -1500,18 +1518,38 @@
    "outro": "Always check the words against the digits before you sign. A mismatch is what causes a payment to be held up."
   },
   "opmargin": {
-   "what": "Operating Margin answers whether the business makes money from trading, before the cost of the money it borrowed and the tax it owes. Revenue goes in, operating profit — what is left after the day-to-day costs of running the business — goes in, and the tool shows what share of each rupee of sales survives. It is the cleanest single read on whether the core operation works, because financing and one-off items stay out of it.\n\nWhat matters is what “operating profit” leaves out. Interest on a loan is a cost of how the business is funded, not of what it sells; a tax charge depends on the whole company's position; a one-time asset sale is not trading. Strip those away and the margin shows the engine on its own. That is why it sits beside EBITDA rather than replacing it: EBITDA adds depreciation and amortisation back, so the two move together for an asset-light business and part ways for a factory.",
-   "formula": "Operating Margin = Operating Profit ÷ Revenue × 100. Revenue (rev) is the top line; Operating Profit (ebit) is what remains after the cost of goods sold and the operating expenses, but before interest and tax. ₹18,000 of operating profit on ₹45,000 of revenue is a 40% margin. Above 10% usually signals a healthy core; a negative margin means the operation itself is losing money and no amount of financing will fix it.",
+   "what": "Operating Margin answers a narrower and more useful question than the bottom line: does the trading itself make money? You enter revenue and operating profit — what is left after the cost of goods and the day-to-day running costs — and the tool returns the share of each rupee of sales that survives. Interest, tax and one-off items stay outside the calculation by definition, and that is what makes the figure comparable between two businesses funded in completely different ways.\n\nRead it beside the net margin and the pair tells you where to work. A healthy operating margin with a thin net margin means the loan or the tax position is the problem, and cutting staff will not fix it. A thin operating margin with a thin net margin means the trading is the problem, and no refinancing will fix that either. Which of the two to attack first is the decision this calculator settles.",
+   "formula": "Operating Margin = Operating Profit ÷ Revenue × 100. Revenue (`rev`) is the top line for the period; Operating Profit (`ebit`) is what remains after cost of goods sold and operating expenses, and before interest and tax. ₹5,00,000 of revenue with ₹60,000 of operating profit is 60,000 ÷ 5,00,000 = 12%. The tool marks 10% and above green, the threshold this site uses for a healthy core, and anything below 0% red, because a negative operating margin means the trading loses money before the lender or the tax office is involved.",
    "when": [
-    "A busy month left little in the bank and you want to know whether the problem is the operation or the financing.",
-    "You are comparing your business with a competitor and want the one figure that ignores how each is funded.",
-    "You are preparing for a buyer or a lender and want to show the core business standing on its own."
+    "A month was busy but the bank balance barely moved, and you need to know whether the trading or the borrowing is the reason.",
+    "You are comparing your business with a competitor of a different size and want the one margin that ignores how each of you is financed.",
+    "A buyer asks for a normalised figure and you want to show the core business before interest, tax and one-off items."
    ],
    "mistakes": [
-    "Putting net profit in the operating-profit field. Interest and tax are not operating costs, so using net profit understates the margin.",
-    "Comparing the margin across two companies without checking what each counts as operating. One may treat marketing as operating expense and another as a one-off.",
-    "Reading a single quarter as the trend. One-off costs and seasonality move the margin; trust the direction over several periods."
-   ]
+    "Entering profit after interest in the Operating Profit field. That is a profit-before-tax margin, and it drops the moment a business takes a loan even though nothing about the trading has changed.",
+    "Leaving a one-off inside operating profit — an asset sale gain, an insurance payout, a GST refund for an earlier year — so the margin looks healthy in a month that will never repeat.",
+    "Comparing an asset-heavy shop with an asset-light one without checking depreciation. Both can show the same EBITDA margin and very different operating margins."
+   ],
+   "faq": [
+    [
+     "Is operating margin the same as EBITDA margin?",
+     "No. EBITDA adds depreciation and amortisation back to operating profit, so the two agree only for a business with little depreciation; a factory's EBITDA margin sits well above its operating margin."
+    ],
+    [
+     "What counts as operating profit here?",
+     "Revenue minus cost of goods sold and operating expenses. Interest on a loan, tax, and one-off gains such as an asset sale stay out of the figure you enter."
+    ],
+    [
+     "What is a healthy operating margin for a small business?",
+     "Above 10% is comfortable in most trades. Retail and distribution often run 4-8% and survive on volume; a negative margin means the trading itself loses money."
+    ],
+    [
+     "Can operating margin be higher than net margin?",
+     "Yes, and it almost always is, because interest and tax are subtracted between the two. A gap of more than a few points is worth explaining to a lender."
+    ]
+   ],
+   "intro": "A shop bills ₹5,00,000 in a month and clears ₹60,000 after the goods and the running costs, before the loan and the tax. Here is the operating margin.",
+   "outro": "12% says the trading works and the money is being made in the shop rather than lost to it. If this figure is healthy and the bank balance is not, look below the line — interest, tax and one-off costs."
   },
   "payback": {
    "what": "The CAC payback period is the month in which a customer finally hands back the money you spent winning them. It settles a funding question rather than a marketing one: at a ₹6,000 acquisition cost and ₹1,200 of gross profit a month, a customer repays the CAC in five months, so the same rupee can be spent again inside the same year; at twenty months it cannot, and the gap has to be bridged with cash from the bank or an investor. Two companies with identical LTV:CAC ratios can have five-month and twenty-month paybacks, and only one of them can grow out of its own bank account.\n\nThe calculator needs three numbers that most dashboards blur together. CAC is everything spent to win one customer in the period - ad spend, the sales team's salary, the agency retainer, the demo tooling - divided by the customers actually won, not the leads captured. Monthly revenue per customer is what a typical account pays each month, and gross margin is what is left after delivery cost: hosting, support, the freelancer who does the work. A payback inside 12 months is the target most self-funded Indian businesses use; the tool marks 12 to 18 months amber and anything longer red, because past 18 months each new customer is funded by debt or equity rather than by the last one.",

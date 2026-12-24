@@ -64,6 +64,11 @@ OVERRIDES: dict[str, dict[str, str]] = {
     "runrate": {"lm": "100000"},
     "breakeven": {"fixed": "100000", "sp": "1000", "vc": "600"},
     "roi": {"profit": "100000", "inv": "1000000"},
+    # Both margin pages took the generic ladder and shipped the same ₹4.5 lakh /
+    # ₹1.8 lakh example, so the pair read as one calculator. Different revenue
+    # and a different story: 7% net on ₹8 lakh against 12% operating on ₹5 lakh.
+    "netmargin": {"rev": "800000", "np": "56000"},
+    "opmargin": {"rev": "500000", "ebit": "60000"},
     # "Monthly revenue" and "Monthly profit" match the generic "month" rule and
     # became 24, so both pages shipped a payback of 104,166 / 18,750 months.
     "payback": {"cac": "6000", "mrev": "3000", "gm": "40"},

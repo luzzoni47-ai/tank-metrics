@@ -1129,18 +1129,20 @@
    ]
   },
   "netmargin": {
-   "what": "Net Profit Margin Calculator do figure — revenue aur net profit — ko us ek percentage me badal deta hai jo batata hai ki sales ke har rupaye me se business asli me kitna rakhta hai. Net profit last line hai: cost of goods ke baad, salary aur rent ke baad, loan ke interest ke baad, aur tax ke baad. Isliye ye teen margin numbers me sabse chhota aur sabse sachcha hai.",
-   "formula": "Net margin = net profit ÷ revenue × 100 (`np` ÷ `rev` × 100). Agar business ₹4,50,000 revenue kamaye aur har cost aur tax ke baad ₹1,80,000 bachaye, to net margin 1,80,000 ÷ 4,50,000 = 40% hai. Net profit wo bachta hai jo cost of goods, operating expenses, interest aur tax ke baad rehta hai; inme se koi bhi kam ho to percentage badh jaata hai.",
+   "what": "Net Profit Margin Calculator wo sawaal pakadta hai jo owner saal band hone par poochta hai: sales ke har ₹100 me se asli me kitne rupaye bache? Do figure daalne hote hain — period ki revenue aur profit and loss statement ki aakhri line ka net profit — aur jawab me ek percentage milta hai. Statement par isse zyada final kuch nahi hai: gross margin cost of goods par ruk jaata hai, operating margin interest aur tax se pehle rukta hai, aur ye line kisi par nahi rukti.\n\nIsliye ye number tab use karo jab faisla poore business ka ho, sirf dukaan ke floor ka nahi. 12% operating margin wala trader bhi 2% net margin dikha sakta hai agar overdraft aur term loan ka interest beech ka farq kha jaaye — dono percentage saath me batate hain ki trading theek karni hai ya udhaar. Lender bhi working capital sanction karne se pehle yahi figure dekhta hai, aur buyer price poochte waqt sabse pehle isi ko dobara nikaalta hai.",
+   "formula": "Net Profit Margin = Net Profit ÷ Revenue × 100. Revenue (`rev`) top line hai usi period ki jiska profit figure hai; Net Profit (`np`) wo bachta hai jab cost of goods, salary, rent, interest aur tax sab nikal jaayein. ₹8,00,000 revenue par ₹56,000 net profit matlab 56,000 ÷ 8,00,000 = 7%. Tool 10% aur usse upar ko green dikhata hai, 0% se 10% tak amber, aur negative ko red — wahi threshold jo lender chhoti trading business par lagata hai, jahan 3-8% normal hai aur 15% exceptional.",
    "when": [
-    "Aap jaanna chahein ki sales ke har rupaye me se sab kuch dene ke baad business kitna rakhta hai.",
-    "Apne margin ko usi tarah ka product ya service bechne walon se compare kar rahe ho.",
-    "Accounts ya pitch taiyaar kar rahe ho aur bottom-line percentage chahiye jo investor poochta hai."
+    "Loan ya overdraft ek saal se chal raha hai aur aap jaanna chahte ho ki udhaar ka paisa dene ke baad business kuch kamata bhi hai ya nahi.",
+    "Buyer, lender ya naya partner poochta hai ki business kya rakhta hai, aur aapko bottom-line percentage chahiye, trading wala nahi.",
+    "Do saal ke accounts saamne rakhe hain aur decide karna hai ki farq pricing se aaya, overheads se, ya tax se."
    ],
    "mistakes": [
-    "Margin ko doosri industry ke business se compare karna. Grocery chain ka 3% theek ho sakta hai jabki software company ka 3% mushkil me hai; sahi comparison apne hi trade me hai.",
-    "Profit before tax ko net keh dena. Net matlab tax aur interest ke baad, isliye wahi revenue par operating margin se kam hota hai.",
-    "Chhoti revenue par bada percentage dekh kar business ko strong maan lena. ₹4,50,000 ka 40% matlab ₹1,80,000 — chhoti turnover par bada margin bhi chhota profit hi hai."
-   ]
+    "Net Profit field me operating profit daal dena. Dono me exactly interest aur tax ka farq hai, isliye percentage kuch point zyada aa jaata hai aur page wo margin dikhata hai jo tax return support nahi karega.",
+    "Proprietor ki apni salary ya drawings ko expense se bahar chhod dena. Agar owner drawings se paisa leta hai, to net margin business ko us aadmi ki lagat ke barabar bada dikhata hai.",
+    "Apne 6% ko listed company ke consolidated net margin se compare karna, jahan other income, ek baar ki asset sale aur deferred tax sab ek hi line me aate hain. Apne hi trade aur apne accounting basis me compare karo."
+   ],
+   "hi_intro": "Ek trader saal me ₹8,00,000 ka bill karta hai aur har kharch, loan ka interest aur tax ke baad ₹56,000 rakhta hai. Yahi net margin hai.",
+   "hi_outro": "7% chhoti trading business ke liye kaam chalau margin hai, aur itna patla ki ek kharab quarter isko mita de. Figure isse kam ho to leak aksar operating line ke neeche hota hai — interest, expense me book kiya gaya loan repayment, ya tax."
   },
   "nps": {
    "what": "NPS yaani National Pension Scheme, PFRDA ke through chalne wala sarkar ka market-linked retirement account hai. Ye calculator ek hi sawaal ka jawab deta hai: diye gaye monthly contribution, maane gaye return aur 60 tak bache saalon par corpus kitna banega? Wo sirf teen input se project karta hai - har mahine ka paisa, return assumption aur bache saal - aur NPS account ki baaki cheezein, jaise 80CCD deductions, employer ka hissa aur 60 par khareedni padne wali annuity, sab ignore karta hai. Ise arithmetic baseline maano, phir 40% annuity wale hisse aur apne EPF ya PPF pot ko jodkar dekho ki monthly amount kaafi hai ya nahi.",
@@ -1187,18 +1189,20 @@
    ]
   },
   "opmargin": {
-   "what": "Operating Margin batata hai ki business apne trading se paisa bana raha hai ya nahi — us paise ki lagat aur tax se pehle jo usne udhaar liya. Revenue aur operating profit daalo, aur tool dikhata hai ki sales ke har rupee ka kitna hissa bacha. Core operation chalta hai ya nahi, iska ye sabse saaf single reading hai, kyunki financing aur one-off items isse bahar rehte hain.\n\nFarq ye hai ki “operating profit” kya chhodta hai. Loan ka interest is baat ki lagat hai ki business funded kaise hua, na ki wo kya bechta hai; tax company ki poori position par depend karta hai; ek baar wali asset sale trading nahi hai. Ye sab hata do to margin akela engine dikhata hai. Isliye ye EBITDA ke saath rehta hai, uski jagah nahi: EBITDA me depreciation aur amortisation wapas jod diye jaate hain, isliye asset-light business me dono saath chalte hain aur factory wale business me alag ho jaate hain.",
-   "formula": "Operating Margin = Operating Profit ÷ Revenue × 100. Revenue (rev) top line hai; Operating Profit (ebit) wo hai jo cost of goods sold aur operating expenses ke baad bachta hai, lekin interest aur tax se pehle. ₹45,000 revenue par ₹18,000 operating profit matlab 40% margin. 10% se upar aam taur par healthy core maana jaata hai; negative margin matlab operation khud paisa gawa raha hai aur koi financing isko theek nahi kar sakti.",
+   "what": "Operating Margin bottom line se zyada tikakar wala sawaal poochta hai: trading khud paisa bana rahi hai ya nahi? Revenue aur operating profit — cost of goods aur roz ke chalane ke kharch ke baad jo bacha — daalo, aur tool batata hai ki sales ke har rupaye ka kitna hissa bacha. Interest, tax aur one-off cheezein definition se hi bahar rehti hain, aur isi wajah se do aise business ki figure compare ho jaati hai jo bilkul alag tarah se funded hain.\n\nIsko net margin ke saath padho, to jodi batati hai ki mehnat kahan karni hai. Operating margin theek hai aur net patla hai, to problem loan ya tax position hai — staff kam karne se kuch nahi hoga. Operating bhi patla aur net bhi patla, to trading hi problem hai, aur refinance se wo bhi theek nahi hoga. Pehle kaam kis par karna hai, bas yahi faisla ye calculator settle karta hai.",
+   "formula": "Operating Margin = Operating Profit ÷ Revenue × 100. Revenue (`rev`) period ki top line hai; Operating Profit (`ebit`) cost of goods sold aur operating expenses ke baad bachta hai, lekin interest aur tax se pehle. ₹5,00,000 revenue par ₹60,000 operating profit matlab 60,000 ÷ 5,00,000 = 12%. Tool 10% aur upar ko green karta hai — is site ka healthy core threshold — aur 0% se neeche red, kyunki negative operating margin matlab trading paisa gawa rahi hai, lender ya tax office aane se pehle hi.",
    "when": [
-    "Jab mahina busy tha par bank me kuch nahi bacha, aur aap jaanna chahte ho problem operation me hai ya financing me.",
-    "Jab aap apne business ko competitor se compare kar rahe ho aur wo ek number chahiye jo funding ko ignore kare.",
-    "Jab aap buyer ya lender ke liye tayyaar ho rahe ho aur core business ko alag dikhana chahte ho."
+    "Mahina busy tha par bank balance hilta nahi dikha, aur aapko jaanna hai ki wajah trading hai ya udhaar.",
+    "Apne business ko doosre size ke competitor se compare karna hai aur aisa margin chahiye jo dono ke funding tarike ignore kare.",
+    "Buyer normalised figure maang raha hai aur aapko core business dikhana hai — interest, tax aur one-off cheezon se pehle."
    ],
    "mistakes": [
-    "Operating profit ki jagah net profit daal dena. Interest aur tax operating cost nahi hain, isliye margin kam dikhta hai.",
-    "Do company ka margin bina ye dekhe compare karna ki unme operating kya ginta hai. Ek marketing ko operating me rakhti hai, doosri one-off maanti hai.",
-    "Ek quarter ko trend maan lena. One-off cost aur seasonality se margin hilta rehta hai; direction par bharosa karo."
-   ]
+    "Operating Profit field me interest ke baad ka profit daalna. Wo profit-before-tax margin ban jaata hai, aur loan lete hi gir jaata hai chahe trading me kuch na badla ho.",
+    "Operating profit ke andar one-off chhod dena — asset sale ka gain, insurance payout, pichle saal ka GST refund — to margin us mahine healthy dikhta hai jo dobara nahi aayega.",
+    "Asset-heavy dukaan ko asset-light se compare karna bina depreciation dekhe. Dono ka EBITDA margin same ho sakta hai aur operating margin bilkul alag."
+   ],
+   "hi_intro": "Ek dukaan mahine me ₹5,00,000 ka bill karti hai aur goods aur chalane ke kharch ke baad ₹60,000 bachati hai — loan aur tax se pehle. Yahi operating margin hai.",
+   "hi_outro": "12% matlab trading chal rahi hai aur paisa dukaan me ban raha hai. Agar ye figure theek hai par bank balance nahi, to line ke neeche interest, tax aur one-off kharch dekho."
   },
   "payback": {
    "what": "CAC payback period wo mahina hai jab customer aapko jeetne ka kharch wapas kar deta hai. Ye marketing ka sawaal nahi, funding ka sawaal hai: ₹6,000 CAC aur mahine ka ₹1,200 gross profit matlab customer paanch mahine me kharch wapas karta hai, to wahi rupaya saal me do baar dobara lag sakta hai; bees mahine matlab nahi, aur wo gap bank ke paise ya investor se bharna padta hai. Do company ka LTV:CAC ratio ek jaisa ho sakta hai, par payback paanch mahine aur bees mahine ka farak hi batata hai ki kaun apne bank account se grow kar sakti hai.\n\nCalculator ko teen number chahiye jo zyadatar dashboard mila dete hain. CAC matlab period me ek customer jeetne ka poora kharch - ad spend, sales team ki salary, agency retainer, demo tools - jitne customers mile unse divide, leads se nahi. Monthly revenue per customer matlab ek aam account har mahine kitna deta hai, aur gross margin matlab delivery cost - hosting, support, kaam karne wala freelancer - ke baad kitna bachta hai. 12 mahine ke andar payback zyadatar self-funded Indian business ka target hai; tool 12 se 18 mahine amber dikhata hai aur usse zyada red, kyunki 18 mahine ke baad har naya customer pichle customer ke paise se nahi, loan ya equity se fund hota hai.",

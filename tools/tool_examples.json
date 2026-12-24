@@ -178,35 +178,35 @@
   },
   "opmargin": {
     "inputs": {
-      "Revenue": "450000 ₹",
-      "Operating Profit": "180000 ₹"
+      "Revenue": "500000 ₹",
+      "Operating Profit": "60000 ₹"
     },
     "rows": [
       {
         "l": "Operating Margin",
-        "v": "40.0%"
+        "v": "12.0%"
       }
     ],
-    "intro": "A realistic Operating Margin example, filled in below.",
-    "outro": "Operating Margin settles it with Operating Margin = Operating Profit ÷ Revenue × 100. Edit any input above.",
-    "hi_intro": "Ek realistic Operating Margin example, neeche bhara hua.",
-    "hi_outro": "Operating Margin ka formula: Operating Margin = Operating Profit ÷ Revenue × 100. Koi bhi field badlo."
+    "intro": "A shop bills ₹5,00,000 in a month and clears ₹60,000 after the goods and the running costs, before the loan and the tax. Here is the operating margin.",
+    "outro": "12% says the trading works and the money is being made in the shop rather than lost to it. If this figure is healthy and the bank balance is not, look below the line — interest, tax and one-off costs.",
+    "hi_intro": "Ek dukaan mahine me ₹5,00,000 ka bill karti hai aur goods aur chalane ke kharch ke baad ₹60,000 bachati hai — loan aur tax se pehle. Yahi operating margin hai.",
+    "hi_outro": "12% matlab trading chal rahi hai aur paisa dukaan me ban raha hai. Agar ye figure theek hai par bank balance nahi, to line ke neeche interest, tax aur one-off kharch dekho."
   },
   "netmargin": {
     "inputs": {
-      "Revenue": "450000 ₹",
-      "Net Profit": "180000 ₹"
+      "Revenue": "800000 ₹",
+      "Net Profit": "56000 ₹"
     },
     "rows": [
       {
         "l": "Net Profit Margin",
-        "v": "40.0%"
+        "v": "7.0%"
       }
     ],
-    "intro": "Take a business with ₹4,50,000 of revenue that keeps ₹1,80,000 after every cost and tax. Here is the net margin.",
-    "outro": "40% is a strong net margin for most trades. If your figure is much lower, the leak is below the gross line — look at overheads, interest and tax before you look at price.",
-    "hi_intro": "Ek realistic Net Profit Margin example, neeche bhara hua.",
-    "hi_outro": "Net Profit Margin ka formula: Net margin = net profit ÷ revenue × 100 (`np` ÷ `rev` × 100). Koi bhi field badlo."
+    "intro": "A trader bills ₹8,00,000 in a year and keeps ₹56,000 after every cost, the interest on the loan and tax. Here is the net margin.",
+    "outro": "7% is a working margin for a small trading business, and thin enough that one bad quarter wipes it out. If your figure is lower, the leak is almost always below the operating line — interest, a loan repayment booked as an expense, or tax.",
+    "hi_intro": "Ek trader saal me ₹8,00,000 ka bill karta hai aur har kharch, loan ka interest aur tax ke baad ₹56,000 rakhta hai. Yahi net margin hai.",
+    "hi_outro": "7% chhoti trading business ke liye kaam chalau margin hai, aur itna patla ki ek kharab quarter isko mita de. Figure isse kam ho to leak aksar operating line ke neeche hota hai — interest, expense me book kiya gaya loan repayment, ya tax."
   },
   "cm": {
     "inputs": {
@@ -1411,9 +1411,9 @@
       }
     ],
     "intro": "A realistic Stamp Duty Calculator example, filled in below.",
-    "outro": "Stamp Duty Calculator settles it with Stamp Duty = Property Value × Stamp Duty Rate, and Registration = Property Value × Registration Rate. Edit any input above.",
+    "outro": "Stamp Duty Calculator settles it with Stamp Duty = Property Value × Stamp Duty Rate, Registration = Property Value × Registration Rate, and Total Charges = Stamp Duty + Registration. Edit any input above.",
     "hi_intro": "Ek realistic Stamp Duty Calculator example, neeche bhara hua.",
-    "hi_outro": "Stamp Duty Calculator ka formula: Stamp duty = Property Value × Stamp Duty Rate, aur Registration = Property Value × Registration Rate. Koi bhi field badlo."
+    "hi_outro": "Stamp Duty Calculator ka formula: Stamp Duty = Property Value × Stamp Duty Rate, Registration = Property Value × Registration Rate, aur Total Charges = Stamp Duty + Registration. Koi bhi field badlo."
   },
   "brokerage": {
     "inputs": {
@@ -1469,9 +1469,9 @@
       }
     ],
     "intro": "A realistic Down Payment Calculator example, filled in below.",
-    "outro": "Down Payment Calculator settles it with Down Payment = Property Price × (1 − Loan-to-Value %). Edit any input above.",
+    "outro": "Down Payment Calculator settles it with Down Payment = Property Price × (1 − Loan-to-Value %), with Loan Amount = Property Price × Loan-to-Value %. Edit any input above.",
     "hi_intro": "Ek realistic Down Payment Calculator example, neeche bhara hua.",
-    "hi_outro": "Down Payment Calculator ka formula: Down Payment = Property Price × (1 − Loan-to-Value %). Koi bhi field badlo."
+    "hi_outro": "Down Payment Calculator ka formula: Down Payment = Property Price × (1 − Loan-to-Value %), aur Loan Amount = Property Price × Loan-to-Value %. Koi bhi field badlo."
   },
   "areabreakdown": {
     "inputs": {

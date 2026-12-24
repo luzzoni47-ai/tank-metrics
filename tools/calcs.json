@@ -295,7 +295,8 @@
           "u": "₹"
         }
       ],
-      "compute": "function(e){var t=val(e,\"rev\"),a=val(e,\"ebit\"),n=t?a/t*100:0;return{rows:[{l:\"Operating Margin\",v:pct(n),cls:n>=10?\"good\":n>=0?\"warn\":\"bad\"}]}}"
+      "compute": "function(e){var t=val(e,\"rev\"),a=val(e,\"ebit\"),n=t?a/t*100:0;return{rows:[{l:\"Operating Margin\",v:pct(n),cls:n>=10?\"good\":n>=0?\"warn\":\"bad\"}]}}",
+      "seo_desc": "How much of every rupee of sales turns into profit from your core business. Enter revenue and operating profit to see the margin before interest and tax."
     },
     {
       "id": "netmargin",
@@ -315,7 +316,8 @@
           "u": "₹"
         }
       ],
-      "compute": "function(e){var t=val(e,\"rev\"),a=val(e,\"np\"),n=t?a/t*100:0;return{rows:[{l:\"Net Profit Margin\",v:pct(n),cls:n>=10?\"good\":n>=0?\"warn\":\"bad\"}]}}"
+      "compute": "function(e){var t=val(e,\"rev\"),a=val(e,\"np\"),n=t?a/t*100:0;return{rows:[{l:\"Net Profit Margin\",v:pct(n),cls:n>=10?\"good\":n>=0?\"warn\":\"bad\"}]}}",
+      "seo_desc": "What actually lands in your pocket after every expense and tax. Enter revenue and net profit to see the net margin, and why it sits under operating margin."
     },
     {
       "id": "cm",
