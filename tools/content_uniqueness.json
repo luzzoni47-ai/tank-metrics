@@ -16,16 +16,6 @@
    "overlap": 0.06,
    "a": "/landed-cost-calculator",
    "b": "/marketplace-fee-calculator"
-  },
-  {
-   "overlap": 0.06,
-   "a": "/discount-impact-on-profit",
-   "b": "/mrp-reverse-calculator"
-  },
-  {
-   "overlap": 0.06,
-   "a": "/cod-and-rto-loss-calculator",
-   "b": "/dilution-calculator"
   }
  ],
  "worst_pages": [
@@ -40,14 +30,6 @@
   {
    "page": "/property-roi-calculator",
    "closest_overlap": 0.061
-  },
-  {
-   "page": "/property-valuation-calculator",
-   "closest_overlap": 0.061
-  },
-  {
-   "page": "/landed-cost-calculator",
-   "closest_overlap": 0.06
   }
  ],
  "median_overlap": 0.052

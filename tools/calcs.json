@@ -836,7 +836,8 @@
           "u": ""
         }
       ],
-      "compute": "function(e){var t=val(e,\"spend\"),a=val(e,\"clicks\"),n=val(e,\"leads\"),r=val(e,\"conv\");return{rows:[{l:\"Cost per Click\",v:inr2(a?t/a:0)},{l:\"Cost per Lead\",v:inr2(n?t/n:0)},{l:\"Cost per Sale\",v:inr2(r?t/r:0)},{l:\"Conversion Rate\",v:pct(a?r/a*100:0)}]}}"
+      "compute": "function(e){var t=val(e,\"spend\"),a=val(e,\"clicks\"),n=val(e,\"leads\"),r=val(e,\"conv\");return{rows:[{l:\"Cost per Click\",v:inr2(a?t/a:0)},{l:\"Cost per Lead\",v:inr2(n?t/n:0)},{l:\"Cost per Sale\",v:inr2(r?t/r:0)},{l:\"Conversion Rate\",v:pct(a?r/a*100:0)}]}}",
+      "seo_desc": "Price every step of one ad budget: enter spend, clicks, leads and conversions to see the cost per click, per lead and per sale, and where the money leaks."
     },
     {
       "id": "saas",
