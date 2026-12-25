@@ -580,17 +580,17 @@
    "hi_outro": "Conversion 2% kar do toh wahi click ₹1,000 ka customer; ad nahi badla, landing page badla."
   },
   "cpmcpc": {
-   "what": "CPM to CPC converter us price ko badalta hai jo aapne hazar impressions ke liye diya, us price mein jo aapne actually ek click ke liye diya. CPM ad platforms inventory bechne ka tareeka hai - hazar views ka price. CPC woh hai jo asli log click karne par padta hai. Dono ke beech ka gap aapka click-through rate hai, aur yahi ek number campaign ko sasta ya mehnga banata hai. Do campaigns dono ₹200 CPM par quote ho sakte hain par CPC bilkul alag de sakte hain, kyunki ek creative click hoti hai aur doosri nahi.",
-   "formula": "CPC = (CPM ÷ 1000) × Impressions ÷ Clicks, ya seedha CPM ÷ (CTR% × 10). ₹200 CPM par 50,000 impressions aur 1,000 clicks: spend ₹10,000, toh CPC ₹10. CTR 4% kar do toh CPM badle bina CPC aadha ho jaata hai, ₹5. Isliye behtar creative aksar bade budget se zyada kaam ka hota hai - ye har click ka price kam kar deti hai.",
+   "what": "CPM hazar impressions ka price hai — platform isi unit mein inventory bechta hai — aur click wahi price hai jab asli log click karna shuru karte hain. Ye converter dono ke beech badalta hai: CPM, Impressions aur Clicks daalo, aur ye un impressions ke peeche ka Estimated Spend aur us spend ka CPC dikhata hai. ₹200 CPM par 50,000 impressions matlab ₹10,000 ka spend, aur us par 1,000 clicks se CPC ₹10. Dono row ek hi hisaab ki chain hain — pehle spend, phir click ka price — toh har step haath se check ho jaata hai.\n\nFaisla ye hai ki inventory ka deal sasta hai ya nahi. Do placement dono ₹200 CPM par quote ho sakte hain aur ek ₹10 ka click de doosra ₹25 ka — farq CPM ka kabhi nahi hota, click-through rate ka hota hai, aur ye tool use maangta nahi, nikaal leta hai: 50,000 impressions par 1,000 clicks matlab 2%. Toh CPC aapki limit se upar aaye toh lever bid nahi, creative ya placement hai, kyunki click-through rate double karne se CPC aadha ho jaata hai CPM badle bina. Ye page ye nahi batata ki clicks kaam ke hain ya nahi: ₹4 ka click jo kabhi register hi nahi hota, ₹20 ke us click se mehnga hai jo bik jaata hai.",
+   "formula": "Estimated Spend = CPM ÷ 1,000 × Impressions; CPC = Estimated Spend ÷ Clicks, ya seedha CPM × Impressions ÷ (1,000 × Clicks). ₹200 CPM par 50,000 impressions se ₹10,000 spend; us spend par 1,000 clicks matlab ₹10 ka click, aur wahi spend 500 clicks par ₹20 ka. Ulta karke CPC = CPM ÷ (CTR% × 10), toh ₹200 ÷ (2% × 10) = ₹10. Clicks zero hone par CPC row em dash dikhati hai: bina click wale impressions ka per-click price hota hi nahi, ise missing data samjho, free traffic nahi.",
    "when": [
-    "Platform CPM quote kar raha hai aur budget dene se pehle asli cost per click jaanna hai.",
-    "Do channels CPM par same lag rahe hain aur CPC par compare karna hai.",
-    "Target CPC set kar rahe ho aur uske liye zaroori click-through rate nikaalna hai."
+    "Publisher ya network CPM quote kar raha hai aur flat buy se pehle cost per click jaanna hai.",
+    "Report mein impressions aur clicks hain aur unke peeche ka spend chahiye taaki figures invoice se mil sakein.",
+    "Naya creative test kar rahe ho aur aaj ke click-through rate ka CPC double CTR wale CPC ke saath dekhna hai, taaki test ko kya dena hoga pata chale."
    ],
    "mistakes": [
-    "CPM ko final cost maan lena. Yeh entry price hai, outcome nahi.",
-    "Kam CPC ko achha maan lena bina clicks ki quality dekhe. Jo sasta click kabhi convert nahi hota, wahi sabse mehnga hai.",
-    "CPM ko per thousand impressions ki jagah per impression maan lena - isse arithmetic 1,000 guna bigad jaata hai."
+    "CPM field mein invoice ka total daalna, per thousand rate ki jagah. ₹200 ki jagah ₹10,000 se har output hazar guna bada aa jaata hai aur CPC ₹10,000 per click jaisa dikhta hai.",
+    "Estimated Spend ko platform ka bill samajhna. CPM field ek rate hai aur bill cleared CPM par banta hai, toh ₹200 ka bid jo ₹140 par jeeta, wahi impressions par ₹7,000 ka bill dega.",
+    "Do placement ka CPC tab compare karna jab unke clicks bahut alag hain — ek par chaar-chhah clicks hi CPC ko doosre se aadha dikha sakte hain, sirf noise se."
    ]
   },
   "ctc": {
@@ -824,17 +824,17 @@
    ]
   },
   "funnel": {
-   "what": "Marketing funnel calculator dikhata hai ki aap har step par kitna dete ho - per click, per lead aur per sale - taaki saaf dikhe ki paisa kahaan leak ho raha hai. Har stage ki apni cost hoti hai, aur har stage ki cost pichhli stage divided by uske conversion rate hoti hai. Zyadatar businesses ad spend aur sales jaante hain aur beech mein kuch nahi, jisse ye pata karna namumkin ho jaata hai ki problem ad hai, landing page hai ya follow-up.",
-   "formula": "CPC = Ad Spend ÷ Clicks. CPL = Ad Spend ÷ Leads. CPA = Ad Spend ÷ Conversions. ₹50,000 se 2,500 clicks, 250 leads aur 25 sales: CPC ₹20, CPL ₹200 aur CPA ₹2,000. Ab dikh jaata hai ki lead-to-sale rate 20% karne se CPA ₹1,000 ho jaata hai - jo CPC aadha karne se kaafi sasta hai.",
+   "what": "Zyadatar ad reports campaign ke do sire dikhate hain — paisa gaya, orders aaye — beech ka kuch nahi. Ye page beech ka hissa bharta hai: ek mahine ka Ad Spend aur usi kharch se aaye Clicks, Leads aur Conversions leke har stage ka price saath saath dikhata hai, toh ek hi budget se cost per click, cost per lead aur cost per sale — teeno usi paise se. Yahi is page ki khaas baat hai. Teen alag tool teen alag number price karte hain; yahan har row ka sawaal ek hi hai — is budget mein se is stage ka kitna kharcha hua — aur sirf isi shakal mein stages compare ho sakte hain.\n\nYe tool tay karta hai agla rupaya kahan jaana chahiye. Cost per Click market rate ke aas paas ho par Cost per Sale sau guna ho, toh bid badalne se mahina theek nahi hoga: leak click aur lead ke beech hai — offer, landing page ya form. Click mehnga ho par sale uske kareeb ho, toh problem traffic ki hai. Conversion Rate row clicks mein se sale banne ki share batati hai, sales team ne leads mein se kitne close kiye wo nahi, aur ladder sale par ruk jaati hai — margin, repeat orders aur lifetime value bahar hain, toh ₹2,000 ka Cost per Sale tabhi theek hai jab ek customer poore rishte mein ₹2,000 se zyada ka ho.",
+   "formula": "Cost per Click = Ad Spend ÷ Clicks; Cost per Lead = Ad Spend ÷ Leads; Cost per Sale = Ad Spend ÷ Conversions; Conversion Rate = Conversions ÷ Clicks × 100. Ad Spend ₹50,000, 2,500 Clicks, 250 Leads aur 25 Conversions par chaar row ₹20, ₹200, ₹2,000 aur 1.0% padhti hain. Aakhri row kya naapti hai dhyan do: 25 conversions 2,500 clicks ke against, toh 250 leads se 25 sales wali giraavat usme chhupi hai — us 10% ke liye Conversions ko Leads se divide karo. Jis row ka divisor zero ho wahan ₹0.00 print hota hai: ginti hi nahi, stage free nahi — field bharna reh gaya ho toh check karo.",
    "when": [
-    "Campaign profitable nahi hai aur dhoondhna hai kaunsa stage fail ho raha hai.",
-    "Launch se pehle CPC, CPL aur CPA ke targets set kar rahe ho.",
-    "Do channels compare kar rahe ho jo sirf ad spend par same lagte hain."
+    "Pehla mahina poora ho gaya, spend aur orders pata hai par kaunsa stage fail ho raha hai nahi — teen row wahi jagah pakad leti hain.",
+    "Do channels ka cost per sale same hai aur dekhna hai koi sasta click kharid raha hai ya sasta lead — dono bhar ke pehli rows compare karo.",
+    "Ek hi campaign ke liye bid, cost-per-lead cap aur target cost per sale set kar rahe ho aur teeno ek hi budget se nikalne chahiye."
    ],
    "mistakes": [
-    "CPC sudharna jab leak funnel mein neeche hai. Jo sasta click kabhi convert nahi hota, bekaar hai.",
-    "Channel ko last click par measure karna jab customer ne pehle teen touchpoints dekhe the.",
-    "CPA channels ke beech compare karna bina ye dekhe ki har channel ka customer kaisa hai."
+    "Leads aur Conversions mein ek hi number daal dena. Page 100% Conversion Rate aur teen barabar cost dikhata hai; rows tabhi matlab rakhti hain jab har ginti pichli se chhoti ho — 2,500 clicks, 250 leads, 25 sales.",
+    "Conversion Rate row ko lead-to-sale rate samajhna. Ye Conversions ko Clicks se divide karti hai, toh achha dikhne wala 1% us sales team ke upar baithe ho sakta hai jo das lead mein ek close karti hai; dono rate alag sawaal ke jawab hain.",
+    "Conversions platform ke us count se bharna jinme add-to-cart ya form fill bhi gine jaate hain. Cost per Sale tabhi kaam ki hai jab wo field wahi event ho jo aapka bank statement sale maanta hai."
    ]
   },
   "gratuity": {

@@ -1478,7 +1478,8 @@
           "u": ""
         }
       ],
-      "compute": "function(e){var t=val(e,\"cpm\"),a=val(e,\"impressions\"),n=val(e,\"clicks\");return{rows:[{l:\"Estimated Spend\",v:inr2(t*a/1e3)},{l:\"CPC\",v:n?inr2(t*a/1e3/n):\"—\"}]}}"
+      "compute": "function(e){var t=val(e,\"cpm\"),a=val(e,\"impressions\"),n=val(e,\"clicks\");return{rows:[{l:\"Estimated Spend\",v:inr2(t*a/1e3)},{l:\"CPC\",v:n?inr2(t*a/1e3/n):\"—\"}]}}",
+      "seo_desc": "Convert CPM to CPC: enter CPM, impressions and clicks to see the spend behind those impressions and the real price you paid for each click you bought."
     },
     {
       "id": "cpcpa",

@@ -124,6 +124,12 @@ OVERRIDES: dict[str, dict[str, str]] = {
     # the example had to agree: 1% on a ₹50 lakh flat, ₹20 a click at 4%.
     "brokerage": {"amount": "5000000", "rate": "1"},
     "cpcpa": {"cpc": "20", "rate": "4"},
+    # The generic rules put 12 in Clicks, Leads and Conversions, so both of these
+    # pages shipped a 100% conversion rate and three identical stage costs. The
+    # copy quotes one month of spend split across a real funnel (₹20 a click,
+    # ₹200 a lead, ₹2,000 a sale) and a ₹200 CPM that clears at ₹10 a click.
+    "funnel": {"spend": "50000", "clicks": "2500", "leads": "250", "conv": "25"},
+    "cpmcpc": {"cpm": "200", "impressions": "50000", "clicks": "1000"},
     # The generic rupee ladder gave the ask a ₹4.5 lakh cheque against a ₹1.8
     # lakh valuation - a 250% equity offer - and the exit an ₹81,000 payout that
     # disagreed with the guide's own ₹4.5 crore example. Both now match the copy.

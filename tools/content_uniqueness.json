@@ -4,11 +4,6 @@
  "worst_pairs": [
   {
    "overlap": 0.061,
-   "a": "/cpc-cpl-cpa-and-conversion-rate",
-   "b": "/cpm-to-cpc-converter"
-  },
-  {
-   "overlap": 0.061,
    "a": "/burn-rate-and-runway",
    "b": "/ltv-cac-ratio"
   },
@@ -31,37 +26,9 @@
    "overlap": 0.06,
    "a": "/cod-and-rto-loss-calculator",
    "b": "/dilution-calculator"
-  },
-  {
-   "overlap": 0.06,
-   "a": "/dilution-calculator",
-   "b": "/landed-cost-calculator"
-  },
-  {
-   "overlap": 0.059,
-   "a": "/import-duty-and-customs-calculator",
-   "b": "/landed-cost-calculator"
-  },
-  {
-   "overlap": 0.059,
-   "a": "/epf-calculator",
-   "b": "/gratuity-calculator"
-  },
-  {
-   "overlap": 0.059,
-   "a": "/burn-rate-and-runway",
-   "b": "/landed-cost-calculator"
   }
  ],
  "worst_pages": [
-  {
-   "page": "/cpc-cpl-cpa-and-conversion-rate",
-   "closest_overlap": 0.061
-  },
-  {
-   "page": "/cpm-to-cpc-converter",
-   "closest_overlap": 0.061
-  },
   {
    "page": "/burn-rate-and-runway",
    "closest_overlap": 0.061
@@ -80,18 +47,6 @@
   },
   {
    "page": "/landed-cost-calculator",
-   "closest_overlap": 0.06
-  },
-  {
-   "page": "/marketplace-fee-calculator",
-   "closest_overlap": 0.06
-  },
-  {
-   "page": "/discount-impact-on-profit",
-   "closest_overlap": 0.06
-  },
-  {
-   "page": "/mrp-reverse-calculator",
    "closest_overlap": 0.06
   }
  ],

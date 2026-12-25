@@ -605,33 +605,33 @@
   },
   "funnel": {
     "inputs": {
-      "Ad Spend": "450000 ₹",
-      "Clicks": "12",
-      "Leads": "12",
-      "Conversions": "12"
+      "Ad Spend": "50000 ₹",
+      "Clicks": "2500",
+      "Leads": "250",
+      "Conversions": "25"
     },
     "rows": [
       {
         "l": "Cost per Click",
-        "v": "₹37,500.00"
+        "v": "₹20.00"
       },
       {
         "l": "Cost per Lead",
-        "v": "₹37,500.00"
+        "v": "₹200.00"
       },
       {
         "l": "Cost per Sale",
-        "v": "₹37,500.00"
+        "v": "₹2,000.00"
       },
       {
         "l": "Conversion Rate",
-        "v": "100.0%"
+        "v": "1.0%"
       }
     ],
     "intro": "A realistic CPC, CPL, CPA & Conversion Rate example, filled in below.",
-    "outro": "CPC, CPL, CPA & Conversion Rate settles it with CPC = Ad Spend ÷ Clicks. Edit any input above.",
+    "outro": "CPC, CPL, CPA & Conversion Rate settles it with Cost per Click = Ad Spend ÷ Clicks; Cost per Lead = Ad Spend ÷ Leads; Cost per Sale = Ad Spend ÷ Conversions; Conversion Rate = Conversions ÷ Clicks × 100. Edit any input above.",
     "hi_intro": "Ek realistic CPC, CPL, CPA & Conversion Rate example, neeche bhara hua.",
-    "hi_outro": "CPC, CPL, CPA & Conversion Rate ka formula: CPC = Ad Spend ÷ Clicks. Koi bhi field badlo."
+    "hi_outro": "CPC, CPL, CPA & Conversion Rate ka formula: Cost per Click = Ad Spend ÷ Clicks; Cost per Lead = Ad Spend ÷ Leads; Cost per Sale = Ad Spend ÷ Conversions; Conversion Rate = Conversions ÷ Clicks × 100. Koi bhi field badlo."
   },
   "saas": {
     "inputs": {
@@ -1149,24 +1149,24 @@
   },
   "cpmcpc": {
     "inputs": {
-      "CPM": "450000 ₹",
-      "Impressions": "12",
-      "Clicks": "12"
+      "CPM": "200 ₹",
+      "Impressions": "50000",
+      "Clicks": "1000"
     },
     "rows": [
       {
         "l": "Estimated Spend",
-        "v": "₹5,400.00"
+        "v": "₹10,000.00"
       },
       {
         "l": "CPC",
-        "v": "₹450.00"
+        "v": "₹10.00"
       }
     ],
     "intro": "A realistic CPM to CPC Converter example, filled in below.",
-    "outro": "CPM to CPC Converter settles it with CPC = (CPM ÷ 1000) × Impressions ÷ Clicks, which simplifies to CPM ÷ (CTR% × 10). Edit any input above.",
+    "outro": "CPM to CPC Converter settles it with Estimated Spend = CPM ÷ 1,000 × Impressions; CPC = Estimated Spend ÷ Clicks, which is the same as CPM × Impressions ÷ (1,000 × Clicks). Edit any input above.",
     "hi_intro": "Ek realistic CPM to CPC Converter example, neeche bhara hua.",
-    "hi_outro": "CPM to CPC Converter ka formula: CPC = (CPM ÷ 1000) × Impressions ÷ Clicks, ya seedha CPM ÷ (CTR% × 10). Koi bhi field badlo."
+    "hi_outro": "CPM to CPC Converter ka formula: Estimated Spend = CPM ÷ 1,000 × Impressions; CPC = Estimated Spend ÷ Clicks, ya seedha CPM × Impressions ÷ (1,000 × Clicks). Koi bhi field badlo."
   },
   "cpcpa": {
     "inputs": {

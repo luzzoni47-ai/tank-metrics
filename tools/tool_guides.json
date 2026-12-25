@@ -689,17 +689,35 @@
    "outro": "Drop the conversion rate to 2% and the same click costs ₹1,000 a customer; the ad did not change, the landing page did."
   },
   "cpmcpc": {
-   "what": "A CPM to CPC converter turns what you paid for a thousand impressions into what you actually paid for one click. CPM is how ad platforms sell inventory - the price per thousand views. CPC is what that costs you in practice once real people start clicking. The gap between the two is your click-through rate, and it is the single number that decides whether a campaign is cheap or expensive. Two campaigns can both be quoted at ₹200 CPM and deliver wildly different CPCs, because one creative gets clicked and the other does not.",
-   "formula": "CPC = (CPM ÷ 1000) × Impressions ÷ Clicks, which simplifies to CPM ÷ (CTR% × 10). At ₹200 CPM with 50,000 impressions and 1,000 clicks: spend is ₹10,000, so CPC is ₹10. Double the click-through rate to 4% and the CPC halves to ₹5 with no change in CPM. That is why a better creative is usually worth more than a bigger budget - it lowers the price of every click you buy.",
+   "what": "CPM is the price of a thousand impressions — the unit platforms sell inventory in — and a click is what that price becomes once real people start clicking. This converter moves between the two: you enter the CPM, the Impressions and the Clicks, and it returns the Estimated Spend behind those impressions together with the CPC that spend works out to. ₹200 CPM across 50,000 impressions is ₹10,000 of spend, and 1,000 clicks on it make the CPC ₹10. The two rows are one chain of arithmetic, spend first and click price second, so a reader can check each step by hand.\n\nThe decision is whether an inventory deal is cheap. Two placements both quoted at ₹200 CPM can deliver a ₹10 click and a ₹25 click, and the CPM is never the difference — the click-through rate is, and this tool implies it rather than asking for it: 1,000 clicks from 50,000 impressions is 2%. So when the CPC lands above what you can pay, the lever is the creative or the placement rather than the bid, because doubling the click-through rate halves the CPC at an unchanged CPM. What the page will not tell you is whether those clicks are worth having: a ₹4 click that never registers is dearer than a ₹20 click that buys.",
+   "formula": "Estimated Spend = CPM ÷ 1,000 × Impressions; CPC = Estimated Spend ÷ Clicks, which is the same as CPM × Impressions ÷ (1,000 × Clicks). ₹200 CPM with 50,000 impressions gives ₹10,000 of spend; 1,000 clicks on that spend is ₹10 a click, while 500 clicks on the same spend would be ₹20. Rearranged, CPC = CPM ÷ (CTR% × 10), so ₹200 ÷ (2% × 10) = ₹10. While Clicks is zero the CPC row shows an em dash: impressions with no clicks have no per-click price, and the row should read as missing data rather than as free traffic.",
    "when": [
-    "A platform quotes you a CPM and you want to know the real cost per click before you commit budget.",
-    "Two channels look similarly priced on CPM and you want to compare them on CPC.",
-    "You are setting a target CPC and working backwards to the click-through rate you need."
+    "A publisher or a network quotes a CPM and you want the cost per click before you agree to the flat buy.",
+    "You have impressions and clicks from a report and need the spend behind them so the figures can be checked against an invoice.",
+    "You are testing a new creative and want the CPC at today's click-through rate beside the CPC at double it, to see what the test has to deliver."
    ],
    "mistakes": [
-    "Comparing CPM across platforms as if it were the final cost. It is the entry price, not the outcome.",
-    "Reading a low CPC as good without checking the quality of the clicks. Cheap clicks that never convert are the most expensive kind.",
-    "Forgetting that CPM is per thousand impressions, not per impression, which throws the arithmetic off by a factor of 1,000."
+    "Typing the invoice total into the CPM field instead of the rate per thousand. ₹10,000 instead of ₹200 makes every output a thousand times too large, and the CPC reads like ₹10,000 a click.",
+    "Reading Estimated Spend as the amount the platform will bill. The CPM field is a rate and the invoice follows the cleared CPM, so a ₹200 bid that wins at ₹140 bills ₹7,000 on the same impressions.",
+    "Judging two placements on CPC when their click counts are far apart — a few dozen clicks on one of them can make its CPC look half the other's on noise alone."
+   ],
+   "faq": [
+    [
+     "Why is the CPC smaller than the CPM?",
+     "They price different things: CPM prices a thousand impressions, CPC prices a single click, and each click arrives only from the impressions that got clicked. At ₹200 CPM and a 2% click-through rate, twenty clicks come out of every thousand impressions, so ₹200 spread over twenty clicks is ₹10 — a tenth of the CPM."
+    ],
+    [
+     "Where do I enter the click-through rate?",
+     "Nowhere — the tool derives it from Impressions and Clicks. 1,000 clicks from 50,000 impressions is 2%, and CPC = CPM ÷ (CTR% × 10), so ₹200 ÷ 20 = ₹10. If all you have is a CPM and a CTR, work that formula backwards instead of inventing impression counts."
+    ],
+    [
+     "Should I use the CPM I bid or the CPM I was charged?",
+     "The one you were charged. A bid is a ceiling and the auction usually clears below it; entering the bid prices clicks you never paid for, and the CPC comes out too high."
+    ],
+    [
+     "Does anything I type into this page leave the browser?",
+     "No. CPM, Impressions and Clicks are converted in JavaScript in this tab, and nothing is uploaded or stored anywhere."
+    ]
    ]
   },
   "ctc": {
@@ -1041,17 +1059,35 @@
    ]
   },
   "funnel": {
-   "what": "A marketing funnel calculator shows what you pay at every step - per click, per lead and per sale - so you can see exactly where the money is leaking. Each stage has its own cost, and each stage's cost is the previous one divided by its conversion rate. Most businesses know their ad spend and their sales and nothing in between, which makes it impossible to tell whether the problem is the ad, the landing page or the sales follow-up.",
-   "formula": "CPC = Ad Spend ÷ Clicks. CPL = Ad Spend ÷ Leads. CPA = Ad Spend ÷ Conversions. Spend ₹50,000 for 2,500 clicks, 250 leads and 25 sales: CPC is ₹20, CPL is ₹200 and CPA is ₹2,000. Now you can see that doubling the lead-to-sale rate to 20% halves the CPA to ₹1,000, which is far cheaper than trying to halve the CPC.",
+   "what": "Most ad reports show the two ends of a campaign — money out, orders in — and nothing in between. This page fills in the middle: it takes one month's Ad Spend plus the Clicks, Leads and Conversions that spend produced, and prints the price of each stage side by side, so a single budget becomes a cost per click, a cost per lead and a cost per sale out of the same money. That shared denominator is the point. Three separate tools would each price a different figure; here every row answers one question — what did this stage cost us out of this budget — and only in that form can the stages be compared.\n\nThe decision it settles is where the next rupee goes. If Cost per Click sits near market rate but Cost per Sale is a hundred times larger, no bid change will rescue the month: the leak is between click and lead, so it is the offer, the landing page or the form. If the click is expensive and the sale is close behind it, the traffic is the problem. The Conversion Rate row is the share of clicks that became sales, not the share of leads the sales team closed, and the ladder stops at the sale — margin, repeat orders and lifetime value sit outside it, so a Cost per Sale of ₹2,000 is only healthy when one customer is worth more than ₹2,000 to you.",
+   "formula": "Cost per Click = Ad Spend ÷ Clicks; Cost per Lead = Ad Spend ÷ Leads; Cost per Sale = Ad Spend ÷ Conversions; Conversion Rate = Conversions ÷ Clicks × 100. With Ad Spend ₹50,000, 2,500 Clicks, 250 Leads and 25 Conversions the four rows read ₹20, ₹200, ₹2,000 and 1.0%. Watch what the last row measures: 25 conversions against 2,500 clicks, so the fall from 250 leads to 25 sales is hidden inside it — divide Conversions by Leads yourself for that 10%. Any row whose divisor is zero prints ₹0.00, which means the count is missing, not that the stage was free.",
    "when": [
-    "A campaign is not profitable and you want to find which stage is failing.",
-    "You are setting targets for CPC, CPL and CPA before launching.",
-    "You are comparing two channels that look similar on ad spend alone."
+    "A campaign has finished its first month and you know the spend and the orders but not which stage is failing — the three rows localise it.",
+    "Two channels report the same cost per sale and you want to see whether one is buying cheap clicks or cheap leads — fill both and compare the earlier rows.",
+    "You are setting a bid, a cost-per-lead cap and a target cost per sale for one campaign and want all three to come out of the same budget."
    ],
    "mistakes": [
-    "Optimising CPC when the leak is further down the funnel. Cheap clicks that never convert are worthless.",
-    "Measuring a channel on its last click when the customer saw three touchpoints first.",
-    "Comparing CPA across channels without checking the quality of the customers each one brings."
+    "Putting the same number in Leads and Conversions. The page then returns a 100% Conversion Rate and three identical costs; the rows only mean something when each count is strictly smaller than the one before it — 2,500 clicks, 250 leads, 25 sales.",
+    "Reading the Conversion Rate row as the lead-to-sale rate. It divides Conversions by Clicks, so a healthy-looking 1% can sit on top of a sales team that closes one lead in ten; the two rates answer different questions.",
+    "Filling Conversions from a platform count that includes add-to-cart or form fills. Cost per Sale is only useful when that field holds the event your bank statement recognises as a sale."
+   ],
+   "faq": [
+    [
+     "How is this different from the CPC to CPA converter?",
+     "The converter takes two figures a platform already reports — a cost per click and a conversion rate — and returns one number. This page takes a whole month of Ad Spend and prices three stages of that same spend from it, then adds the click-to-conversion rate. Use the converter when you are setting a bid; use this when you want to know which stage of a live campaign to fix."
+    ],
+    [
+     "Why is my Conversion Rate row lower than my lead-to-sale rate?",
+     "Because it is Conversions ÷ Clicks — the share of clicks that ended in a sale, not the share of leads that did. 250 leads closing 25 sales is 10%; the same campaign shows 1% here because it took 2,500 clicks to produce those 25 sales. Divide Conversions by Leads for the sales-team number."
+    ],
+    [
+     "What is a good Cost per Sale?",
+     "Whatever sits below the gross margin one sale carries. At ₹2,000 a sale, an order with ₹600 of gross margin loses money on the first purchase and needs the customer to come back; at ₹800 it is profitable immediately. The tool cannot know your margin, which is why that row is a price and not a verdict."
+    ],
+    [
+     "Does anything I type into this page leave the browser?",
+     "No. Ad Spend, Clicks, Leads and Conversions are divided in JavaScript in this tab, and nothing is uploaded or stored — an agency can price a client's funnel here without exporting its numbers."
+    ]
    ]
   },
   "gratuity": {
