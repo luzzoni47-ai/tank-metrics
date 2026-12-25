@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-hra-exemption-explained": [
+        ("/hra-exemption-calculator", "HRA Exemption Calculator",
+         "put your own basic salary, HRA received and rent in to get the exemption this post works out by hand"),
+        ("/income-tax-calculator-old-vs-new-regime", "Income Tax Calculator (Old vs New Regime)",
+         "see the exemption land in taxable income under the old regime, the only regime that allows it"),
+    ],
     "blog-mobile-shop-profit-margin": [
         ("/gross-profit-and-margin", "Gross Profit & Margin",
          "put your own cost and selling price in to get the gross profit and margin this post works out on one handset"),

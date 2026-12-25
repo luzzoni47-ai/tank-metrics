@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Fri, 25 Dec 2026 01:35:28 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 03:36:31 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Hocco&#x27;s ₹460 Crore: The Ice Cream Counter Maths</title>
@@ -14,6 +14,14 @@
     <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Sofina has put ₹460 crore into ice cream brand Hocco, but only ₹290 crore is fresh money. What 50,000 counters and 400 distributors actually earn in a year.</description>
+  </item>
+  <item>
+    <title>HRA exemption: how much rent you can claim</title>
+    <link>https://tankmetrics.in/hra-exemption-explained</link>
+    <guid isPermaLink="true">https://tankmetrics.in/hra-exemption-explained</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>HRA exemption is the smallest of three numbers: HRA received, rent minus 10% of basic, and 50% or 40% of basic salary. Both cases worked here, step by step.</description>
   </item>
   <item>
     <title>Revised ITR from 1 January costs up to ₹5,000</title>
@@ -238,14 +246,6 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>India could announce trade deals with Canada, the US and the EU between December 11 and 16. Here is what the tariff maths really means for a small exporter.</description>
-  </item>
-  <item>
-    <title>Churn Rate: What Each Lost Customer Costs</title>
-    <link>https://tankmetrics.in/churn-rate-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/churn-rate-explained</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Churn rate is the share of customers you lose each month. Learn the formula, work it out from your own orders, and see what every lost customer costs you.</description>
   </item>
 </channel>
 </rss>
