@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Thu, 24 Dec 2026 05:39:55 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 01:35:28 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Hocco&#x27;s ₹460 Crore: The Ice Cream Counter Maths</title>
+    <link>https://tankmetrics.in/news/hocco-460-crore-ice-cream-counter-freezer-maths</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/hocco-460-crore-ice-cream-counter-freezer-maths</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Small Business</category>
+    <description>Sofina has put ₹460 crore into ice cream brand Hocco, but only ₹290 crore is fresh money. What 50,000 counters and 400 distributors actually earn in a year.</description>
+  </item>
   <item>
     <title>Revised ITR from 1 January costs up to ₹5,000</title>
     <link>https://tankmetrics.in/news/revised-itr-after-december-31-234i-fee-what-a-shop-pays</link>
@@ -238,14 +246,6 @@
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Churn rate is the share of customers you lose each month. Learn the formula, work it out from your own orders, and see what every lost customer costs you.</description>
-  </item>
-  <item>
-    <title>slice&#x27;s $100M Round Values the Bank at ₹5,300 Crore</title>
-    <link>https://tankmetrics.in/news/slice-100-million-round-5300-crore-valuation</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/slice-100-million-round-5300-crore-valuation</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>slice raised $100 million on 8 December at a ₹5,300 crore valuation, up from ₹4,200 crore in September. Here is the deposit, dilution and ownership maths.</description>
   </item>
 </channel>
 </rss>

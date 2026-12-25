@@ -2,6 +2,81 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "hocco-460-crore-ice-cream-counter-freezer-maths",
+   "title": "Hocco's ₹460 Crore: The Ice Cream Counter Maths",
+   "dek": "Sofina has put ₹460 crore into ice cream brand Hocco, but only ₹290 crore is fresh money. What 50,000 counters and 400 distributors actually earn in a year.",
+   "category": "Small Business",
+   "date": "2026-12-25",
+   "date_display": "December 25, 2026",
+   "source_name": "Entrackr",
+   "source_url": "https://entrackr.com/news/ice-cream-brand-hocco-raises-rs-460-cr-from-sofina-12938683",
+   "cta": {
+    "text": "A freezer full of ice cream is stock before it is profit. Put your yearly cost of goods and average stock in and see how many times a year the box turns.",
+    "href": "/inventory-turnover-ratio",
+    "label": "Open the Inventory Turnover Calculator"
+   },
+   "related": [
+    {
+     "slug": "fmcg-distributor-margin-explained",
+     "title": "FMCG Distributor Margin: Who Earns What"
+    },
+    {
+     "slug": "inventory-turnover-ratio-explained",
+     "title": "Inventory Turnover Ratio: What It Tells You"
+    }
+   ],
+   "body_en": [
+    "<p>Ahmedabad's Hocco has raised ₹460 crore from Sofina, the Belgian investment company, in a deal announced this week. The cheque splits into ₹290 crore of fresh capital and ₹170 crore of secondary share sales. The fresh money goes into new states, more factory capacity and a stronger cold chain, and the company says it wants to sell ice cream across India by 2028.</p>",
+    "<p>Hocco is three years old and reported net sales of over ₹530 crore in FY26. It is also the second act of the Chona family, which sold Havmor to Lotte in 2017 for ₹1,020 crore. That history matters more than the headline number, because it tells you what an ice cream business in India actually costs to build.</p>",
+    "<h2>Only ₹290 crore of the ₹460 crore is money to spend</h2>",
+    "<p>The ₹170 crore secondary slice never enters the company. It buys shares from early angel investors and lets employees cash out their ESOPs — more than a third of the cheque. Founders should note the pattern: in a later round, part of the headline is an exit for the people who came in first, not fuel for the business.</p>",
+    "<p>Even the fresh ₹290 crore is modest against the scale it has to fund. It is a little more than half of one year of the reported FY26 sales. Across three years Hocco has now raised ₹782 crore of primary capital to build a business doing about ₹530 crore of sales — roughly ₹1.5 of investor money for every ₹1 of yearly turnover.</p>",
+    "<h2>Fifty thousand counters, and what each one sells</h2>",
+    "<p>Hocco reaches consumers through more than 50,000 retail touchpoints and about 400 exclusive distributors in 20 states. Do the division. ₹530 crore spread over 50,000 counters is about ₹1 lakh of ice cream a year for an average touchpoint, or roughly ₹9,000 a month. Spread over 400 distributors, the same sales come to about ₹1.3 crore a year per distributor.</p>",
+    "<p>Those are averages, and averages hide the shape of the business. A busy parlour in a metro does many times that; a kirana with one freezer in a small town does a fraction of it. The company sells about 200 SKUs under Hocco, Huber &amp; Holly and Chillfi. No single counter carries 200 lines. It carries the 20 or 30 that move, and the distributor carries the rest. That is the whole reason the distributor exists.</p>",
+    "<h2>The freezer decides your economics</h2>",
+    "<p>Hocco does not publish its trade margins, so treat this as a worksheet with round numbers, not as its price list. Say a counter rings up ₹10,000 of ice cream at MRP in a month. If the retailer keeps a 20% margin, it bought that stock for ₹8,000 and keeps ₹2,000 in gross. If the distributor takes 10% of that ₹8,000, it earns ₹800 and the brand is left with ₹7,200.</p>",
+    "<p>Now the capital cost. A visi-cooler freezer is the shop's cost, not the brand's, and it runs all day. At ₹30,000 for the unit, a counter earning ₹2,000 of gross a month needs 15 months of ice cream sales just to pay for the box, before a rupee of electricity. That one number explains why ice cream distribution is a freezer-by-freezer business: the brand needs thousands of shops to say yes to a box that takes a year and a quarter to pay back.</p>",
+    "<p>Stock turns fast once the box is in place. A counter selling ₹10,000 a month is not holding much stock at any time, because the limit is cold space, not shelf space. That is why the new money goes into the cold chain rather than into the recipe.</p>",
+    "<h2>Why a ₹530 crore brand needed ₹782 crore</h2>",
+    "<p>Ice cream is one of the few consumer categories where growth is bought in steel and compressors: factories with blast freezers, reefer trucks, and a box in every shop. Add 400 exclusive distributors, each with routes, vans and people on the ground, and the capital requirement compounds. A three-year-old brand doing ₹530 crore of sales on ₹782 crore of raised capital is a reminder that food and beverage scaling is capital-hungry, not asset-light — the opposite of the software story most pitch decks borrow from.</p>",
+    "<p>The reward, if it works, is visible in the family's own history. Havmor went to Lotte for ₹1,020 crore in 2017, and ice cream in India has a real exit market because the buyer is usually a larger food company that wants the distribution.</p>",
+    "<h2>Where the growth is coming from</h2>",
+    "<p>Offline trade is 80% of Hocco's business and quick commerce is the other 20%. For a shop owner, that one-in-five is the number to watch. The same cup sitting in your freezer is on a 10-minute delivery app, often at a discount, and the app is judged on delivery time rather than on your footfall. The counter's defence is not price. It is the impulse buy: the single cone, the family pack at 9 pm, the child who points at the box.</p>",
+    "<p>The category itself is still growing. The India Brand Equity Foundation expects the Indian ice cream market to reach ₹50,000 crore by 2028, and organised players such as NIC, Hangyo, NOTO and Kwality Wall's are all pushing into the same towns. Competition for freezer space will get worse before it gets better.</p>",
+    "<h2>What it means for you</h2>",
+    "<p>If you run a shop, measure gross profit per freezer per month, not per scoop. Ask the distributor for the margin scheme in writing, and count the electricity bill against the ₹2,000 a month the box has to earn. If the box does not clear ₹2,000 of gross, the ice cream is renting your floor.</p>",
+    "<p>If you want to distribute, the arithmetic above is your business case. One brand rarely fills a route, and Hocco could sign 400 exclusive distributors because it had 50,000 outlets to serve. Start with density: fewer brands, more counters per route, and let the freezer payback decide which towns you enter first.</p>",
+    "<p>If you are building a food brand, note that more than a third of this cheque went to people leaving, and that the fresh money was still only half a year of sales. Plan the capital you need in years of turnover, not in headlines.</p>",
+    "<p>Hocco's ₹460 crore is not really a story about a cheque. It is a story about 50,000 freezers, 400 distributors and a ₹1 lakh a year average — the unglamorous arithmetic that decides whether an ice cream brand becomes pan-India by 2028 or stays a regional favourite.</p>"
+   ],
+   "body_hinglish": [
+    "<p>Ahmedabad ki ice cream company Hocco ne Sofina, Belgium ki investment company, se ₹460 crore uthaye hain. Deal is hafte announce hui. Isme ₹290 crore naya paisa hai aur ₹170 crore secondary share sale hai. Naya paisa naye states, factory capacity aur cold chain par jaayega, aur company ka plan 2028 tak poore India mein ice cream bechne ka hai.</p>",
+    "<p>Hocco teen saal purani hai aur FY26 mein iski net sales ₹530 crore se zyada report hui hai. Yeh Chona family ka doosra innings bhi hai, jinhone 2017 mein Havmor Lotte ko ₹1,020 crore mein becha tha. Yeh history headline number se zyada matter karti hai, kyunki isse pata chalta hai ki India mein ice cream business khada karne ka asli kharcha kya hai.</p>",
+    "<h2>₹460 crore mein se sirf ₹290 crore kharch karne ka paisa hai</h2>",
+    "<p>₹170 crore ka secondary hissa company ke andar nahi aata. Woh early angel investors se shares kharidta hai aur employees ko ESOP ka cash out deta hai — cheque ka ek tihai se zyada. Founders ko pattern samajhna chahiye: badi round mein headline ka ek hissa un logon ka exit hota hai jo shuru mein aaye the, business ka fuel nahi.</p>",
+    "<p>Naya ₹290 crore bhi us scale ke saamne chhota hai jo usse fund karna hai. Yeh reported FY26 sales ke ek saal ka aadha se thoda zyada hai. Teen saal mein Hocco ne ab tak ₹782 crore primary capital uthaya hai, aur business ₹530 crore sales kar raha hai — matlab har ₹1 saal ki sale par lagbhag ₹1.5 investor ka paisa.</p>",
+    "<h2>Pachas hazaar counter, aur har ek kitna bechta hai</h2>",
+    "<p>Hocco 20 states mein 50,000 se zyada retail touchpoints aur lagbhag 400 exclusive distributors ke through pahunchti hai. Division kar lo. ₹530 crore ko 50,000 counters par baanto to ek average touchpoint ka saal ka ₹1 lakh, yaani mahine ka lagbhag ₹9,000. Wahi sales 400 distributors par baanto to ek distributor ka saal ka lagbhag ₹1.3 crore.</p>",
+    "<p>Yeh average hain, aur average business ka asli shape chhupa dete hain. Metro ka busy parlour isse kai guna karta hai; chhote town ki ek freezer wali kirana iska chhota hissa. Company Hocco, Huber &amp; Holly aur Chillfi ke naam se lagbhag 200 SKU bechti hai. Koi bhi counter 200 line nahi rakhta. Woh 20 ya 30 rakhta hai jo chalte hain, baaki distributor rakhta hai. Distributor exist hi isi liye karta hai.</p>",
+    "<h2>Freezer aapka economics decide karta hai</h2>",
+    "<p>Hocco apne trade margins publish nahi karti, isliye isse round numbers ka worksheet samjho, uski price list nahi. Maan lo ek counter mahine mein MRP par ₹10,000 ki ice cream bechta hai. Agar retailer 20% margin rakhta hai, to usne woh stock ₹8,000 ka kharida aur ₹2,000 gross kamaya. Agar distributor us ₹8,000 par 10% leta hai, to uska ₹800 aur brand ke paas ₹7,200 bachta hai.</p>",
+    "<p>Ab capital cost dekho. Visi-cooler freezer dukaan ka kharcha hai, brand ka nahi, aur woh din bhar chalta hai. ₹30,000 ke unit par, mahine ka ₹2,000 gross kamane wale counter ko sirf box ka paisa nikalne mein 15 mahine lagenge, bijli ka ek rupaya count kiye bina. Yeh ek number hi batata hai ki ice cream distribution freezer-by-freezer business kyun hai: brand ko hazaaron dukaanon ka haan chahiye, aur box ka payback saal se zyada hai.</p>",
+    "<p>Box lag jaane ke baad stock fast ghumta hai. Mahine ka ₹10,000 bechne wala counter zyada stock hold nahi karta, kyunki limit cold space hai, shelf space nahi. Isi liye naya paisa recipe mein nahi, cold chain mein jaata hai.</p>",
+    "<h2>₹530 crore sales wale brand ko ₹782 crore kyun chahiye tha</h2>",
+    "<p>Ice cream un gine-chune consumer categories mein hai jahan growth steel aur compressor mein kharidi jaati hai: blast freezer wali factories, reefer trucks, aur har dukaan mein ek box. Usme 400 exclusive distributors jodo, har ek ke route, van aur ground staff — capital ki zaroorat compound hoti jaati hai. Teen saal ki company ₹530 crore sales par ₹782 crore capital utha chuki hai; yeh yaad dilata hai ki food aur beverage scaling capital-hungry hai, asset-light nahi — ulta us software story ka jo zyadatar pitch decks mein chalti hai.</p>",
+    "<p>Agar chalta hai to inaam family ki apni history mein dikhta hai. Havmor 2017 mein Lotte ko ₹1,020 crore mein gayi, aur India mein ice cream ka exit market asli hai kyunki kharidne wala aksar bada food company hota hai jo distribution chahta hai.</p>",
+    "<h2>Growth kahan se aa rahi hai</h2>",
+    "<p>Hocco ka 80% business offline trade hai aur 20% quick commerce. Dukaan chalane wale ke liye wahi ek-panchwa hissa dekhne wali number hai. Aapke freezer wali same cup 10-minute delivery app par hai, aksar discount par, aur app ki tijori delivery time par hai, aapke footfall par nahi. Counter ka bachav price nahi hai. Woh impulse buy hai: single cone, raat 9 baje ka family pack, box ki taraf ungli karta bachcha.</p>",
+    "<p>Category khud badh rahi hai. India Brand Equity Foundation ko 2028 tak Indian ice cream market ₹50,000 crore tak pahunchne ki ummeed hai, aur NIC, Hangyo, NOTO aur Kwality Wall's jaise organised players usi kasbon mein aa rahe hain. Freezer space ki race pehle aur kharab hogi, baad mein behtar.</p>",
+    "<h2>Aapke liye iska matlab</h2>",
+    "<p>Agar aap dukaan chalate hain, to per scoop nahi, per freezer per month gross profit naapo. Distributor se margin scheme likhit mein maango, aur bijli ke bill ko us ₹2,000 ke saamne rakho jo box ko har mahine kamana hai. Agar box mahine ka ₹2,000 gross nahi kama raha, to ice cream aapki jagah kirae par le rahi hai.</p>",
+    "<p>Agar aap distributor banna chahte hain, to upar ka hisaab aapka business case hai. Ek brand se route nahi bharta, aur Hocco 400 exclusive distributors isliye sign kar payi ki uske paas 50,000 outlets the. Density se shuru karo: kam brand, per route zyada counter, aur kaunse town pehle lena hai yeh freezer payback se decide karo.</p>",
+    "<p>Agar aap food brand bana rahe hain, to note karo ki is cheque ka ek tihai se zyada hissa jaane wale logon ko gaya, aur naya paisa bhi sales ke aadhe saal ka tha. Zaroorat ka capital saal ki turnover mein socho, headlines mein nahi.</p>",
+    "<p>Hocco ke ₹460 crore asal mein cheque ki kahani nahi hai. Yeh 50,000 freezer, 400 distributor aur saal ka ₹1 lakh average ki kahani hai — wahi boring hisaab jo tay karta hai ki ice cream brand 2028 tak pan-India banega ya regional favourite rahega.</p>"
+   ]
+  },
+  {
    "slug": "revised-itr-after-december-31-234i-fee-what-a-shop-pays",
    "title": "Revised ITR from 1 January costs up to ₹5,000",
    "dek": "The fee-free window to correct an ITR closes on 31 December 2026. After that, Section 234-I charges ₹1,000 or ₹5,000, on top of any late fee and interest.",
