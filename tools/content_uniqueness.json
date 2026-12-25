@@ -16,6 +16,41 @@
    "overlap": 0.061,
    "a": "/property-roi-calculator",
    "b": "/property-valuation-calculator"
+  },
+  {
+   "overlap": 0.06,
+   "a": "/landed-cost-calculator",
+   "b": "/marketplace-fee-calculator"
+  },
+  {
+   "overlap": 0.06,
+   "a": "/discount-impact-on-profit",
+   "b": "/mrp-reverse-calculator"
+  },
+  {
+   "overlap": 0.06,
+   "a": "/cod-and-rto-loss-calculator",
+   "b": "/dilution-calculator"
+  },
+  {
+   "overlap": 0.06,
+   "a": "/dilution-calculator",
+   "b": "/landed-cost-calculator"
+  },
+  {
+   "overlap": 0.059,
+   "a": "/import-duty-and-customs-calculator",
+   "b": "/landed-cost-calculator"
+  },
+  {
+   "overlap": 0.059,
+   "a": "/epf-calculator",
+   "b": "/gratuity-calculator"
+  },
+  {
+   "overlap": 0.059,
+   "a": "/burn-rate-and-runway",
+   "b": "/landed-cost-calculator"
   }
  ],
  "worst_pages": [
@@ -30,6 +65,34 @@
   {
    "page": "/burn-rate-and-runway",
    "closest_overlap": 0.061
+  },
+  {
+   "page": "/ltv-cac-ratio",
+   "closest_overlap": 0.061
+  },
+  {
+   "page": "/property-roi-calculator",
+   "closest_overlap": 0.061
+  },
+  {
+   "page": "/property-valuation-calculator",
+   "closest_overlap": 0.061
+  },
+  {
+   "page": "/landed-cost-calculator",
+   "closest_overlap": 0.06
+  },
+  {
+   "page": "/marketplace-fee-calculator",
+   "closest_overlap": 0.06
+  },
+  {
+   "page": "/discount-impact-on-profit",
+   "closest_overlap": 0.06
+  },
+  {
+   "page": "/mrp-reverse-calculator",
+   "closest_overlap": 0.06
   }
  ],
  "median_overlap": 0.052
