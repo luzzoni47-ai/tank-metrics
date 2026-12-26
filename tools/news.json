@@ -2,6 +2,65 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "sagar-defence-ipo-only-1200-crore-of-3410-crore-is-new-money",
+   "title": "Sagar Defence IPO: Only 35% of the ₹3,410 Cr Is New Money",
+   "dek": "Sagar Defence's ₹3,410 crore IPO closed 1.84 times subscribed, but ₹2,210 crore went to sellers, not the company. That 35/65 split decides who gets the cash.",
+   "category": "Funding",
+   "date": "2026-12-26",
+   "date_display": "December 26, 2026",
+   "source_name": "Dhan",
+   "source_url": "https://dhan.co/blog/ipo/sagar-defence-engineering-ipo-day-3",
+   "cta": {
+    "text": "A listing price is a multiple of profit, not a verdict. Put your own revenue and profit in and see what price a buyer could justify.",
+    "href": "/implied-valuation",
+    "label": "Open the Implied Valuation Calculator"
+   },
+   "related": [
+    {
+     "slug": "revenue-multiple-calculator-india",
+     "title": "Revenue Multiple Calculator India"
+    },
+    {
+     "slug": "pre-money-post-money-valuation-india",
+     "title": "Pre Money vs Post Money Valuation India Explained"
+    }
+   ],
+   "body_en": [
+    "<p>Sagar Defence Engineering's ₹3,410 crore initial public offering closed on 24 December, and the final numbers say something different from the headline. The mainboard issue was subscribed 1.84 times overall, with retail investors at 2.98 times and employees at 4.28 times. Allotment is due on 28 December, refunds on 29 December, and the shares are scheduled to list on the BSE and NSE on 30 December.</p>",
+    "<p>The first two days looked like a flop. Day one closed at 0.10 times, day two at 0.27 times, and only the last session took the book past full. That pattern is worth remembering if you ever raise money or apply to a listing: in India, institutional money often arrives on the final afternoon.</p>",
+    "<h2>Where the ₹3,410 crore actually goes</h2>",
+    "<p>Only ₹1,200 crore of the issue is fresh capital that reaches Sagar Defence. The other ₹2,210 crore is an offer for sale, where existing shareholders sell part of their stake to the public. In percentage terms, about 35 paise of every rupee raised goes to the company and 65 paise goes to the sellers.</p>",
+    "<p>The same split exists when a small business sells a stake. Suppose a shop is valued at ₹1 crore and the owner brings in an investor for ₹20 lakh. If the ₹20 lakh is fresh money, the shop gets it and can buy a freezer, hire a second person or pay off a supplier. If the owner instead sells 20% of his own shares for ₹20 lakh, the shop gets nothing and the cash sits in his account. Both get called a ₹20 lakh round in the market. Only one of them pays for growth.</p>",
+    "<h2>The business behind the price</h2>",
+    "<p>The prospectus numbers explain the demand. Revenue rose from about ₹40 crore in FY24 to ₹255 crore in FY26, and profit moved from a loss to ₹88 crore. That is a net margin near 35%, which is rare in manufacturing and rarer in hardware. The order book stood at ₹890 crore at the end of September 2026, roughly three and a half years of FY26 revenue.</p>",
+    "<p>The price is not cheap. The issue was priced at ₹93 to ₹98 a share. After the issue the company has about 220 crore shares, so FY26 profit of ₹88 crore works out to roughly 40 paise of earnings per share. At ₹98, that is about 245 times earnings. Investors are paying for the order book and for growth, not for today's profit.</p>",
+    "<h2>The risk a small supplier would recognise</h2>",
+    "<p>Government of India orders were about 96.83% of FY26 revenue. In round terms, roughly 97 paise of every rupee of sales came from one customer. Any shop that has lost its biggest buyer knows what that means: a single cancelled order can wipe out a year.</p>",
+    "<p>It also means the growth is policy-linked. India's defence procurement budget, not ordinary consumer demand, decides how fast that ₹890 crore order book turns into revenue. That is a different risk from a consumer brand's, and it should carry a different price.</p>",
+    "<h2>What it means for your own numbers</h2>",
+    "<p>Three questions are worth asking before you sell a stake, or before you read the next funding headline as good news. Is the money fresh, or is somebody cashing out? What share of revenue comes from the top customer? And what multiple of profit is being paid, worked out on the share count after the round rather than before?</p>",
+    "<p>Take a shop with ₹1 crore of annual profit and one buyer who brings 60% of sales. A buyer offering five times profit is offering ₹5 crore. The same buyer will offer less once the concentration is on the table, because the risk lands on whoever owns the business after the deal.</p>",
+    "<p>Sagar Defence lists on 30 December. Until then the issue price of ₹98 is an opinion about the future, not a market price. For a small business, the useful part is the structure: 35% new money, 65% exit, and one customer bringing about 97% of revenue.</p>"
+   ],
+   "body_hinglish": [
+    "<p>Sagar Defence Engineering ka ₹3,410 crore IPO 24 December ko band hua, aur final numbers headline se alag kahani batate hain. Mainboard issue overall 1.84 times subscribed hua, retail investors 2.98 times aur employees 4.28 times. Allotment 28 December ko, refunds 29 December ko, aur listing BSE aur NSE par 30 December ko expected hai.</p>",
+    "<p>Pehle do din flop lag rahe the. Day one 0.10 times, day two 0.27 times, aur sirf last session ne book ko full ke paar pahunchaya. Yeh pattern yaad rakhne layak hai agar aap kabhi paisa uthate hain ya kisi listing mein apply karte hain: India mein institutional paisa aksar aakhri dopahar mein aata hai.</p>",
+    "<h2>₹3,410 crore ka jaata kahan hai</h2>",
+    "<p>Issue mein se sirf ₹1,200 crore fresh capital hai jo Sagar Defence ke paas pahunchta hai. Baaki ₹2,210 crore offer for sale hai, jisme purane shareholders apna hissa public ko bechte hain. Percentage mein, har rupee ka lagbhag 35 paisa company ko aur 65 paisa bechne walon ko jaata hai.</p>",
+    "<p>Yahi split chhoti business ke stake sale mein bhi hota hai. Maan lijiye ek dukaan ki value ₹1 crore hai aur owner ₹20 lakh ka investor laata hai. Agar ₹20 lakh fresh money hai to dukaan ko milta hai, jisse freezer, ek extra aadmi ya supplier ka payment ho sakta hai. Agar owner apne 20% shares ₹20 lakh mein bechta hai to dukaan ko kuch nahi milta aur cash uske account mein baith jaata hai. Market dono ko ₹20 lakh ka round hi kehta hai. Growth sirf ek se pay hoti hai.</p>",
+    "<h2>Price ke peeche ka business</h2>",
+    "<p>Prospectus ke numbers demand explain karte hain. Revenue FY24 ke lagbhag ₹40 crore se FY26 mein ₹255 crore hua, aur profit loss se ₹88 crore par aaya. Yeh lagbhag 35% ka net margin hai, jo manufacturing mein kam aur hardware mein aur bhi kam milta hai. September 2026 ke end mein order book ₹890 crore tha, yaani FY26 revenue ke lagbhag saadhe teen saal.</p>",
+    "<p>Price sasta nahi hai. Issue ₹93 se ₹98 per share par tha. Issue ke baad company ke paas lagbhag 220 crore shares hain, to FY26 ka ₹88 crore profit roughly 40 paise earnings per share banta hai. ₹98 par yeh lagbhag 245 times earnings hai. Investor aaj ke profit ke liye nahi, order book aur growth ke liye pay kar raha hai.</p>",
+    "<h2>Woh risk jo har chhota supplier pehchanta hai</h2>",
+    "<p>FY26 revenue mein Government of India ke orders lagbhag 96.83% the. Round figure mein, har rupee sales ka taqreeban 97 paisa ek hi customer se aaya. Jis dukaan ka sabse bada buyer chhut gaya ho, woh jaanta hai iska matlab: ek order cancel hone se saal kharab ho sakta hai.</p>",
+    "<p>Iska matlab yeh bhi hai ki growth policy se judi hai. India ka defence procurement budget, aam consumer demand nahi, tay karta hai ki ₹890 crore ka order book kitni tezi se revenue banega. Yeh consumer brand ke risk se alag hai, aur iska price bhi alag hona chahiye.</p>",
+    "<h2>Aapke apne numbers ke liye iska matlab</h2>",
+    "<p>Stake bechne se pehle, ya agle funding headline ko good news samajhne se pehle, teen sawal poochne chahiye. Paisa fresh hai ya koi cash out kar raha hai? Revenue ka kitna hissa top customer se aata hai? Aur profit ka kitna multiple diya ja raha hai, round ke baad wale share count par, pehle wale par nahi?</p>",
+    "<p>Maan lijiye ek dukaan ka saalana profit ₹1 crore hai aur ek buyer 60% sales laata hai. Paanch times profit dene wala buyer ₹5 crore de raha hai. Yeh concentration saamne aane ke baad wahi buyer kam dega, kyunki risk deal ke baad business ke owner par rehta hai.</p>",
+    "<p>Sagar Defence 30 December ko list karega. Tab tak ₹98 ka issue price future ke baare mein ek raay hai, market price nahi. Chhoti business ke liye kaam ki baat structure hai: 35% naya paisa, 65% exit, aur ek customer se lagbhag 97% revenue.</p>"
+   ]
+  },
+  {
    "slug": "hocco-460-crore-ice-cream-counter-freezer-maths",
    "title": "Hocco's ₹460 Crore: The Ice Cream Counter Maths",
    "dek": "Sofina has put ₹460 crore into ice cream brand Hocco, but only ₹290 crore is fresh money. What 50,000 counters and 400 distributors actually earn in a year.",

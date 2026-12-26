@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Fri, 25 Dec 2026 05:36:12 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 01:34:03 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Sagar Defence IPO: Only 35% of the ₹3,410 Cr Is New Money</title>
+    <link>https://tankmetrics.in/news/sagar-defence-ipo-only-1200-crore-of-3410-crore-is-new-money</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/sagar-defence-ipo-only-1200-crore-of-3410-crore-is-new-money</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Funding</category>
+    <description>Sagar Defence&#x27;s ₹3,410 crore IPO closed 1.84 times subscribed, but ₹2,210 crore went to sellers, not the company. That 35/65 split decides who gets the cash.</description>
+  </item>
   <item>
     <title>Hocco&#x27;s ₹460 Crore: The Ice Cream Counter Maths</title>
     <link>https://tankmetrics.in/news/hocco-460-crore-ice-cream-counter-freezer-maths</link>
@@ -238,14 +246,6 @@
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>A Pune snack brand raised ₹7.5 crore to sell more millet chips and wants ₹100 crore in revenue by 2028. The pack-by-pack maths shows how big a jump that is.</description>
-  </item>
-  <item>
-    <title>India&#x27;s Trade-Deal Week: What Small Exporters Get</title>
-    <link>https://tankmetrics.in/news/india-trade-deal-week-what-small-exporters-get</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/india-trade-deal-week-what-small-exporters-get</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>India could announce trade deals with Canada, the US and the EU between December 11 and 16. Here is what the tariff maths really means for a small exporter.</description>
   </item>
 </channel>
 </rss>

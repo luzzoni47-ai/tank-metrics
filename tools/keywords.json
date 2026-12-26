@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T03:33:49Z",
+ "generated": "2026-12-26T01:32:08Z",
  "seed_count": 149,
  "suggestion_count": 1043,
  "keywords": [
@@ -166,7 +166,7 @@
    ]
   },
   {
-   "query": "fd calculator icici",
+   "query": "fd calculator axis bank",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -181,6 +181,15 @@
    "score": 16.56,
    "from": [
     "fd fixed deposit calculator"
+   ]
+  },
+  {
+   "query": "msme loan kya hota hai",
+   "demand": 9,
+   "covered": false,
+   "score": 16.56,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -229,7 +238,7 @@
    ]
   },
   {
-   "query": "fd calculator axis bank",
+   "query": "fd calculator post office",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -253,15 +262,6 @@
    "score": 14.72,
    "from": [
     "landed cost"
-   ]
-  },
-  {
-   "query": "msme loan kya hota hai",
-   "demand": 8,
-   "covered": false,
-   "score": 14.72,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -346,7 +346,7 @@
    ]
   },
   {
-   "query": "fd calculator post office",
+   "query": "fd calculator hdfc bank",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -476,7 +476,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc bank",
+   "query": "fd calculator icici",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -902,7 +902,7 @@
    ]
   },
   {
-   "query": "compound interest calculator",
+   "query": "compound interest formula",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1408,7 +1408,7 @@
    ]
   },
   {
-   "query": "run rate",
+   "query": "run rate calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1513,15 +1513,6 @@
    "score": 8.64,
    "from": [
     "return on ad spend roas"
-   ]
-  },
-  {
-   "query": "age calculator online",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "age calculator"
    ]
   },
   {
@@ -1660,7 +1651,7 @@
    ]
   },
   {
-   "query": "compound interest formula",
+   "query": "compound interest calculator",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1750,7 +1741,7 @@
    ]
   },
   {
-   "query": "epf calculator online",
+   "query": "epf calculator with existing balance",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2092,7 +2083,7 @@
    ]
   },
   {
-   "query": "run rate calculator",
+   "query": "run rate",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2210,7 +2201,7 @@
    ]
   },
   {
-   "query": "age calculator by year",
+   "query": "age calculator online",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2427,7 +2418,7 @@
    ]
   },
   {
-   "query": "epf calculator with existing balance",
+   "query": "epf calculator on salary",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2995,6 +2986,15 @@
    ]
   },
   {
+   "query": "age calculator by year",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "age calculator"
+   ]
+  },
+  {
    "query": "arr vs recurring revenue",
    "demand": 10,
    "covered": true,
@@ -3203,7 +3203,7 @@
    ]
   },
   {
-   "query": "epf calculator for private employees",
+   "query": "epf calculator with current balance",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3347,7 +3347,7 @@
    ]
   },
   {
-   "query": "msme loan scheme",
+   "query": "msme loan eligibility",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3545,6 +3545,15 @@
    ]
   },
   {
+   "query": "age calculator by date of birth",
+   "demand": 12,
+   "covered": true,
+   "score": 6.48,
+   "from": [
+    "age calculator"
+   ]
+  },
+  {
    "query": "cagr compound annual growth rate calculator",
    "demand": 12,
    "covered": true,
@@ -3616,15 +3625,6 @@
    "score": 6.48,
    "from": [
     "numerology calculator"
-   ]
-  },
-  {
-   "query": "pre money and post money valuation meaning",
-   "demand": 12,
-   "covered": true,
-   "score": 6.48,
-   "from": [
-    "pre money and post money valuation"
    ]
   }
  ]
