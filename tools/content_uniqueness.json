@@ -4,11 +4,6 @@
  "worst_pairs": [
   {
    "overlap": 0.061,
-   "a": "/burn-rate-and-runway",
-   "b": "/ltv-cac-ratio"
-  },
-  {
-   "overlap": 0.061,
    "a": "/property-roi-calculator",
    "b": "/property-valuation-calculator"
   },
@@ -16,21 +11,26 @@
    "overlap": 0.06,
    "a": "/landed-cost-calculator",
    "b": "/marketplace-fee-calculator"
+  },
+  {
+   "overlap": 0.06,
+   "a": "/discount-impact-on-profit",
+   "b": "/mrp-reverse-calculator"
   }
  ],
  "worst_pages": [
   {
-   "page": "/burn-rate-and-runway",
-   "closest_overlap": 0.061
-  },
-  {
-   "page": "/ltv-cac-ratio",
-   "closest_overlap": 0.061
-  },
-  {
    "page": "/property-roi-calculator",
    "closest_overlap": 0.061
+  },
+  {
+   "page": "/property-valuation-calculator",
+   "closest_overlap": 0.061
+  },
+  {
+   "page": "/landed-cost-calculator",
+   "closest_overlap": 0.06
   }
  ],
- "median_overlap": 0.052
+ "median_overlap": 0.051
 }

@@ -362,17 +362,17 @@
    "hi_outro": "Rate 2% kar do toh wahi flat ₹1,00,000 dega — poora negotiation ek field mein."
   },
   "burn": {
-   "what": "Burn rate batata hai business har mahine kitni tezi se cash kharch karta hai; runway batata hai ki paisa khatam hone me kitne mahine bache hain. ₹10,00,000 bank me aur ₹1,00,000 monthly burn pe das mahine. Dono numbers aane wale kal ka andaaza hain jise aap abhi badal sakte ho - yahi baat hai: jo founder March me runway jaanta hai wo March me cost kaat sakta hai, jo December me pata chalta hai wo nahi. Runway wo ek number hai jo tay karta hai plan chalane ke liye kitna time hai.",
-   "formula": "Runway (mahine) = Cash in Bank ÷ Net Monthly Burn. Net burn matlab monthly kharch minus monthly income - agar business kharch se zyada kama raha hai toh burn nahi hai aur runway unlimited hai. ₹10,00,000 ÷ ₹1,00,000 = 10 mahine. Har mahine dobara nikalo, kyunki cash aur burn dono badalte hain.",
+   "what": "Runway ek tareekh hai, koi grade nahi. Jo paisa business is hafte sach me kharch kar sakta hai - bank balance aur wo deposit jo aap nikal sakte ho - usse ek normal mahine ke net cash outgo par divide karo. Jawab me milta hai ki balance zero hone se pehle kitne mahine ki aam trading bachi hai, yaani wo aakhri point jahan raise karna ya kharch kaatna abhi bhi aapka choice hai, majboori nahi.\n\nHar mahine nikalne ki wajah ye hai ki jawab dono taraf hilta hai aur dono taraf ke option alag hote hain. Do mahine kam ho gaye to abhi bhi purchase tal sakti hai, retainer ruk sakta hai, receivable chase ho sakta hai. Teen hafte bache ho to har option mehnga hai: equity par discount, stock cost se neeche bechna, personal guarantee. Monthly Burn me bahar jaane wala paisa ghatao, bheja hua invoice nahi.",
+   "formula": "Runway (mahine) = Cash in Bank ÷ Monthly Burn. Cash in Bank wo hai jo is hafte kharch ho sake, jo customer ne dena hai wo nahi. Monthly Burn net hai: mahine ke saare payment - salary, rent, software, freight, interest - minus jo paisa us mahine bank me aaya. ₹10 lakh ÷ ₹1 lakh = 10.0 mahine; wahi balance ₹2.5 lakh mahine par 4.0 mahine. Readout 12 mahine ya zyada par green, 6 se 12 ke beech amber, 6 se neeche red.",
    "when": [
-    "Fundraise kitne time me close karna hai, ye plan kar rahe ho.",
-    "Abhi hire karein ya rukein, ye tay kar rahe ho.",
-    "Investors ko report kar rahe ho aur cash position ek line me chahiye."
+    "Jab term sheet table par ho aur jaanna ho ki sign karna kab majboori banega, usse pehle kitni der negotiate kar sakte ho.",
+    "Jab ek salary add kar rahe ho aur dekhna hai tareekh par kya asar padega, sirf monthly cost par nahi.",
+    "Jab ek strong ya weak mahina khatam hua ho aur jaanna ho ki runway badla ya sirf mood."
    ],
    "mistakes": [
-    "Gross burn (kharch) use karna net burn (kharch minus income) ke bajaye, jisse runway kam dikta hai.",
-    "One-off costs - tax bill, bada renewal - bhool jaana jo runway window me aate hain.",
-    "Runway ko fixed maan lena; revenue ya spend badalte hi ye badal jaata hai, isliye har mahine nikalo."
+    "Monthly Burn me gross kharch daal dena aur collections chhod dena, jisse ₹40,000 mahine ka loss ₹2.5 lakh mahine ka loss jaisa dikhta hai.",
+    "Customer ka 60 din baad aane wala invoice cash maan lena, jo balance sabse tight hone ke waqt runway do mahine lamba dikhata hai.",
+    "Aise mahine se divide karna jo dohrayega nahi - tax payment, annual renewal, festival stock - normal mahine ke net burn ki jagah."
    ]
   },
   "cac": {
@@ -488,17 +488,17 @@
    ]
   },
   "codrto": {
-   "what": "COD & RTO Loss Calculator cash-on-delivery ke un orders ka nuksaan rupaye me dikhata hai jo wapas aa jaate hain. RTO — return to origin — wo parcel hai jise courier customer tak le gaya, deliver nahi kar paya aur wapas aapke paas le aaya; forward freight, return freight aur aksar packaging aap bharte ho, aur sale hui hi nahi. Tool aapke COD volume aur RTO rate se nikaalta hai ki kitne parcel bounce hue aur unse mahine me kitna paisa gaya. Ye tab kholo jab category kagaz par profitable lagti hai par bank balance mana kar deta hai.",
-   "formula": "RTO orders = total COD orders x RTO rate / 100. Total loss = RTO orders x loss per RTO order. Loss per RTO order matlab ek bounce ki poori cost — forward freight plus return freight plus packaging plus re-attempt charge — sirf wahi courier bill nahi jo pehle dikhta hai. Tool dono ko multiply karta hai taki volume ke saath loss kitna badhta hai ye dikhe.",
+   "what": "Har cash-on-delivery parcel aisa delivery hai jise aap paisa milne se pehle finance karte ho: maal nikal jaata hai, freight diya jaata hai, aur rupaya tab aata hai jab customer darwaza kholta hai. Kuch nahi kholte - order refuse, adhura address, phone kabhi nahi utha. Wo parcel RTO ban kar godown wapas aata hai, return to origin, aur chhote seller ke liye sabse mehnga order type yahi hai: outbound leg aap bharte ho, return leg aap bharte ho, stock pada rehta hai, aur sale hui hi nahi. Tool aapke COD orders aur RTO rate se nikaalta hai ki kitne parcel wapas aayenge aur mahine se kitne rupaye nikalenge.\n\nCOD me kuch badalne se pehle ise chalao, kyunki faisla RTO percentage ka akele nahi, us percentage ke peeche pade rupayon ka hota hai. 200 COD orders par 10% return ek chhoti dikkat hai; wahi 10% 8,000 orders par ek mahine ka profit hai. Yahi ek number prepaid discount ko beat karna hai, yahi sasta courier jiska return record kharab hai use bachana hai, aur yahi kisi category ko prepaid-only karne se pehle dekhna hai.",
+   "formula": "RTO Orders = Total COD Orders × RTO Rate ÷ 100. Total Loss = RTO Orders × Loss per RTO Order. Loss per RTO Order poora bounce hai, ek leg nahi: outbound freight, return freight, packaging aur koi re-attempt ya address-correction charge. 1,000 COD orders par 20% RTO rate matlab 200 parcel wapas; ₹200 per bounce par mahine ka loss ₹40,000. Rate 10% kar do to wahi book ₹20,000 khoti hai - yahi bachat prepaid discount ka budget hai.",
    "when": [
-    "Jab aapka COD share zyada ho aur cut karne se pehle jaanna ho ki returns kitna kha rahe hain.",
-    "Jab aap soch rahe ho ki prepaid discount de kar customers ko COD se hataana chahiye ya nahi.",
-    "Jab aap freight rate negotiate kar rahe ho aur courier ko dikhana ho ki RTO aapko kitna mehnga pad raha hai."
+    "Jab prepaid discount propose ho raha ho aur usse harane wala monthly loss chahiye.",
+    "Jab do courier alag rate aur alag return behaviour de rahe hain aur aapko rate card nahi, all-in cost chahiye.",
+    "Jab kisi category ko prepaid-only karne wale ho aur sales ke pushback se pehle rupaye dekhna chahte ho."
    ],
    "mistakes": [
-    "Sirf return freight ginna aur forward leg bhool jaana, jo aap har haal me bharte ho.",
-    "RTO ko saare orders ka percent maanna, sirf COD orders ka nahi, jisse aankda kam dikhta hai.",
-    "Ye na dekhna ki wapas aaya parcel ek doosri sale bhi maarta hai, kyunki stock ek hafte market se bahar rehta hai."
+    "Loss per RTO Order me sirf return freight daalna. Outbound leg pehle hi diya ja chuka hai, isliye ₹200 ka bounce ₹120 type ho jaata hai aur loss ek tihai kam dikhta hai.",
+    "Poore business ka RTO rate use karna jab accessories 5% aur apparel 30% par ship hote hain. Average dono problem chhupa deta hai aur koi category theek nahi hoti.",
+    "Cash kitni der atka rahega ye na dekhna. Do hafte transit me pada parcel wo stock hai jo bik nahi sakta aur wo COD remittance hai jo kharch nahi ho sakta - unit dobara bikne par bhi cost lagti hai."
    ]
   },
   "cofounder": {

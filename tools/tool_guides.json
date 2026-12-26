@@ -434,17 +434,35 @@
    "outro": "Change the rate to 2% and the same flat pays ₹1,00,000 — the whole negotiation, sitting in one field."
   },
   "burn": {
-   "what": "Burn rate is how fast a business spends its cash each month; runway is how many months are left before the money runs out. Put ₹10,00,000 in the bank against a ₹1,00,000 monthly burn and you have ten months. Both numbers are estimates of a future you can still change, which is the point: a founder who knows the runway in March can cut costs in March, and one who finds out in December cannot. Runway is the single number that decides how long you have to make the plan work.",
-   "formula": "Runway (months) = Cash in Bank ÷ Net Monthly Burn. Net burn is monthly expenses minus monthly income - if the business already earns more than it spends, there is no burn and the runway is unlimited. ₹10,00,000 ÷ ₹1,00,000 = 10 months. Recalculate every month, because both the cash and the burn move.",
+   "what": "The runway is a date, not a grade. Take the money the business can actually reach this week - the bank balance and any deposit you could withdraw - and divide it by the net cash the business gives up in an ordinary month. What comes back is the number of months of normal trading left before the balance reaches zero, which is the latest point at which a raise or a cost cut is still a choice rather than a scramble.\n\nRunning it every month is worth the two minutes because the answer moves in both directions, and each direction buys different options. Two months shorter and you can still delay a purchase, pause a retainer, chase a receivable. Three weeks long and every option is expensive: a discount on the equity, stock sold below cost, a personal guarantee. Enter the burn as money out minus money that actually arrived, not the invoice you sent.",
+   "formula": "Runway (months) = Cash in Bank ÷ Monthly Burn. Cash in Bank is what you could spend this week, not what customers owe you. Monthly Burn is the net figure: every payment the business makes in a month - salaries, rent, software, freight, interest - minus the money that landed in the bank that month. ₹10 lakh ÷ ₹1 lakh = 10.0 months; the same balance against ₹2.5 lakh a month gives 4.0 months. The readout is green at 12 months or more, amber between 6 and 12, red below 6.",
    "when": [
-    "You are planning how long a fundraise has to close.",
-    "You are deciding whether to hire now or wait.",
-    "You are reporting to investors and need the cash position in one line."
+    "A term sheet is on the table and you need to know how long you can negotiate before signing stops being optional.",
+    "You are adding a salary and want to see what it does to the date, not only to the monthly cost.",
+    "One strong or weak month just closed and you need to know whether the runway changed or only the mood."
    ],
    "mistakes": [
-    "Using gross burn (expenses) instead of net burn (expenses minus income), which understates the runway.",
-    "Forgetting one-off costs - a tax bill, a big renewal - that lands inside the runway window.",
-    "Treating runway as fixed; it changes the moment revenue or spend changes, so it must be recalculated monthly."
+    "Typing gross spend into Monthly Burn and leaving out the collections, so a business losing ₹40,000 a month is shown the runway of one losing ₹2.5 lakh.",
+    "Counting an invoice a customer will pay in 60 days as cash, which lengthens the runway by two months exactly when the balance is tightest.",
+    "Dividing by a month that will not repeat - a tax payment, an annual renewal, festival stock - instead of an ordinary month's net burn."
+   ],
+   "faq": [
+    [
+     "Should Cash in Bank include money customers owe me?",
+     "No. Bank balance plus any deposit you could withdraw today. A receivable is a promise with a date on it, and a runway measured on promises is how founders find themselves short a fortnight after believing they were safe."
+    ],
+    [
+     "Is Monthly Burn all my costs, or costs minus revenue?",
+     "Costs minus the money actually collected that month. A ₹10 lakh balance against ₹2.5 lakh of outgo and ₹1 lakh of collections is a ₹1.5 lakh burn, so about seven months rather than four - the difference decides whether you can hire."
+    ],
+    [
+     "Is a 10-month runway comfortable?",
+     "Only if the next raise is not the plan. A round usually takes four to six months of conversations before money reaches the bank, so ten months means starting now, not after next quarter's numbers."
+    ],
+    [
+     "Why did the runway change when nothing in the business changed?",
+     "Because it is a ratio. Either the balance moved - a large payment cleared - or the burn moved. Recalculate after every big payment rather than on the first of the month; the denominator moves more often than the numerator."
+    ]
    ]
   },
   "cac": {
@@ -597,17 +615,35 @@
    ]
   },
   "codrto": {
-   "what": "The COD & RTO Loss Calculator puts a rupee figure on the cash-on-delivery orders that come back. RTO — return to origin — is the parcel a courier carries to the customer, fails to deliver, and brings back to you; you pay the forward freight, the return freight and often the packaging, and you never make the sale. The tool turns your COD volume and RTO rate into the number of parcels that bounce and the money those bounces take out of the month. Open it when a category looks profitable on paper but the bank balance disagrees, because RTO is the cost that never appears in a margin sheet until it is added by hand.",
-   "formula": "RTO orders = total COD orders x RTO rate / 100. Total loss = RTO orders x loss per RTO order. Loss per RTO order is the all-in cost of one bounce — forward freight plus return freight plus packaging plus any re-attempt charge — not just the courier bill you see first. The tool multiplies the two so you can watch the loss scale with volume.",
+   "what": "Every cash-on-delivery parcel is a delivery you finance before you are paid: the goods leave, the freight is paid, and the rupee arrives only if the customer opens the door. Some do not open it - the order was refused, the address was half-written, the phone never answered. That parcel travels back to your warehouse as an RTO, return to origin, and it is the most expensive order type a small seller carries: you pay the outbound leg, you pay the return leg, the stock sits unsold, and the sale never happened. The tool turns your COD order count and RTO rate into the number of parcels that come back and the rupees they take out of the month.\n\nUse it before you change anything about COD, because the decision is never about the RTO percentage on its own - it is about the rupees that percentage is attached to. A 10% return rate on 200 COD orders a month is a small annoyance; the same rate on 8,000 orders is a month's profit. That one figure is what a prepaid discount has to beat, what a cheaper courier with a worse return record has to save, and what a category has to lose before you make it prepaid only.",
+   "formula": "RTO Orders = Total COD Orders × RTO Rate ÷ 100. Total Loss = RTO Orders × Loss per RTO Order. Loss per RTO Order is the whole bounce, not one leg: outbound freight, return freight, packaging and any re-attempt or address-correction charge. On 1,000 COD orders at a 20% RTO rate, 200 parcels come back; at ₹200 per bounce the month loses ₹40,000. Bring the rate down to 10% and the same book loses ₹20,000 - that saving is the budget a prepaid discount spends from.",
    "when": [
-    "Your COD share is high and you want to know what the returns cost before you cut it.",
-    "You are deciding whether a prepaid discount is worth moving customers off COD.",
-    "You are negotiating freight rates and want to show the courier what RTO is costing you."
+    "A prepaid discount is being proposed and you need the monthly loss it has to beat.",
+    "Two couriers quote different rates and different return behaviour, and you want the all-in cost rather than the rate card.",
+    "You are about to make a category prepaid-only and want the rupees at stake before sales pushes back."
    ],
    "mistakes": [
-    "Counting only the return freight and forgetting the forward leg, which you pay either way.",
-    "Treating RTO as a share of all orders rather than of COD orders, which understates it.",
-    "Ignoring the second sale a returned parcel kills, since the stock sits out of the market for a week."
+    "Entering only the return freight as Loss per RTO Order. The outbound leg is already paid and gone, so a ₹200 bounce gets typed as ₹120 and the loss looks a third smaller.",
+    "Using a business-wide RTO rate when accessories ship at 5% and apparel at 30%. Averaged together the rate hides both problems and neither category gets fixed.",
+    "Ignoring how long the cash is held. A parcel in transit for two weeks is stock you cannot sell and COD remittance you cannot spend, which costs you even when the unit is resold."
+   ],
+   "faq": [
+    [
+     "Is an RTO the same as a return?",
+     "No. A return is a delivered order the customer sends back after receiving it; an RTO never reached the customer at all. Both cost you freight, but an RTO also costs a re-attempt or an address call, and it tends to happen on the orders you were least sure about."
+    ],
+    [
+     "What RTO rate should I budget for?",
+     "Under 10% is healthy for most categories, and it is the line this tool grades against. The honest benchmark is your own last three months, split by category: fashion and footwear routinely run 25% to 40%, so 20% on apparel is ordinary while 20% on phone cases is a problem."
+    ],
+    [
+     "Does cutting COD share actually cut the loss?",
+     "It cuts the number of orders exposed to it and moves the rest to prepaid, where the customer has already paid. The trade is volume, because COD converts better, so weigh the orders you would lose against the bounces you would avoid."
+    ],
+    [
+     "Why multiply by loss per order instead of using revenue?",
+     "Because a bounce is not a share of revenue. A ₹1,200 order and a ₹300 order cost roughly the same to send out and bring back, so the loss per RTO stays near-fixed while the sale does not - which is why cheap, high-RTO products are the ones that bleed."
+    ]
    ]
   },
   "cofounder": {
