@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-section-44ad-presumptive-tax": [
+        ("/income-tax-calculator-old-vs-new-regime", "Income Tax Calculator (Old vs New Regime)",
+         "put the 6% or 8% deemed profit in as business income and see the slab tax the section leaves you with"),
+        ("/net-profit-margin", "Net Profit Margin",
+         "work out the margin you really earn and compare it with the 8% the section deems, which is the whole decision"),
+    ],
     "blog-hra-exemption-explained": [
         ("/hra-exemption-calculator", "HRA Exemption Calculator",
          "put your own basic salary, HRA received and rent in to get the exemption this post works out by hand"),

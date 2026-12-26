@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Sat, 26 Dec 2026 01:34:03 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 03:34:52 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Sagar Defence IPO: Only 35% of the ₹3,410 Cr Is New Money</title>
@@ -14,6 +14,14 @@
     <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
     <category>Funding</category>
     <description>Sagar Defence&#x27;s ₹3,410 crore IPO closed 1.84 times subscribed, but ₹2,210 crore went to sellers, not the company. That 35/65 split decides who gets the cash.</description>
+  </item>
+  <item>
+    <title>Section 44AD: Tax on 8% of Your Turnover</title>
+    <link>https://tankmetrics.in/section-44ad-presumptive-tax</link>
+    <guid isPermaLink="true">https://tankmetrics.in/section-44ad-presumptive-tax</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>Section 44AD lets a small trader declare 6-8% of turnover as profit, skip the audit and file a one-page return. Here is the maths, the limit and the trap.</description>
   </item>
   <item>
     <title>Hocco&#x27;s ₹460 Crore: The Ice Cream Counter Maths</title>
@@ -238,14 +246,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>CAC payback shows the month a customer repays what you spent winning them. See the formula, worked examples, the target bands and the traps you must avoid.</description>
-  </item>
-  <item>
-    <title>A Millet Snack Brand&#x27;s ₹7.5 Crore Seed, in Numbers</title>
-    <link>https://tankmetrics.in/news/healthy-binge-7-5-crore-seed-millet-snacks</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/healthy-binge-7-5-crore-seed-millet-snacks</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>A Pune snack brand raised ₹7.5 crore to sell more millet chips and wants ₹100 crore in revenue by 2028. The pack-by-pack maths shows how big a jump that is.</description>
   </item>
 </channel>
 </rss>
