@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Sat, 26 Dec 2026 05:34:34 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 01:33:48 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Zero seed rounds: D2C brands took 70% of the money</title>
+    <link>https://tankmetrics.in/news/zero-seed-rounds-d2c-brands-took-70-percent-of-the-money</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/zero-seed-rounds-d2c-brands-took-70-percent-of-the-money</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Funding</category>
+    <description>Indian startups raised $184.7 Mn across 16 deals in the week to December 25. Ecommerce brands took seven dollars in ten, and no seed round was signed.</description>
+  </item>
   <item>
     <title>Sagar Defence IPO: Only 35% of the ₹3,410 Cr Is New Money</title>
     <link>https://tankmetrics.in/news/sagar-defence-ipo-only-1200-crore-of-3410-crore-is-new-money</link>
@@ -238,14 +246,6 @@
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Kids&#x27; brand Basil raised ₹60 crore for lunch boxes and bottles. Its ₹80 crore run-rate works out to about ₹2,700 a year from each of its 3 lakh families.</description>
-  </item>
-  <item>
-    <title>CAC Payback Period: Months to Win It Back</title>
-    <link>https://tankmetrics.in/cac-payback-period-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/cac-payback-period-explained</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>CAC payback shows the month a customer repays what you spent winning them. See the formula, worked examples, the target bands and the traps you must avoid.</description>
   </item>
 </channel>
 </rss>

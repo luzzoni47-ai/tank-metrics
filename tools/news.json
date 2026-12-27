@@ -2,6 +2,73 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "zero-seed-rounds-d2c-brands-took-70-percent-of-the-money",
+   "title": "Zero seed rounds: D2C brands took 70% of the money",
+   "dek": "Indian startups raised $184.7 Mn across 16 deals in the week to December 25. Ecommerce brands took seven dollars in ten, and no seed round was signed.",
+   "category": "Funding",
+   "date": "2026-12-27",
+   "date_display": "December 27, 2026",
+   "source_name": "Inc42",
+   "source_url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "cta": {
+    "text": "With no seed rounds in the market, the gap falls on your own cash cycle. Put your monthly sales, stock days and credit days in and see the money a growing shop has to find from itself.",
+    "href": "/working-capital",
+    "label": "Open the Working Capital Calculator"
+   },
+   "related": [
+    {
+     "slug": "working-capital-explained",
+     "title": "How Much Working Capital Your Shop Needs"
+    },
+    {
+     "slug": "cash-conversion-cycle-explained",
+     "title": "What Is the Cash Conversion Cycle?"
+    }
+   ],
+   "body_en": [
+    "<p>Indian startups raised $184.7 Mn between December 21 and December 25, 2026, according to Inc42's weekly funding roundup. That is 27% less than the $253.1 Mn raised the week before, and the number of rounds fell from 25 to 16, a drop of 36%. Fewer cheques, and a week that ended with no seed rounds at all.</p>",
+    "<p>The totals hide something more useful than the decline. Almost all of the money went to brands that already sell in volume, and almost none of it went to a company still hunting for its first customer.</p>",
+    "<h2>What the week actually added up to</h2>",
+    "<p>Sixteen deals and $184.7 Mn works out to an average of about $11.5 Mn a round. The week before, 25 deals and $253.1 Mn came to about $10.1 Mn a round. So the average cheque barely moved. What vanished was the number of companies getting one: nine fewer rounds, and about $68 Mn of the shortfall is simply the money those missing deals would have carried.</p>",
+    "<h2>Seven deals took seven dollars in ten</h2>",
+    "<p>Ecommerce drew $130.1 Mn across seven rounds, which is 70% of the week's money from 44% of the deals. Two of those seven did most of the work. Traya raised $54 Mn in a Series C led by Verlinvest, and HOCCO raised $49.5 Mn with Sofina leading. Together that is $103.5 Mn, or nearly 80% of the ecommerce total.</p>",
+    "<p>The rest of the ecommerce list reads the same way: Zouk at $14.6 Mn in a Series C led by Tata Capital Growth Fund III, Yu Foods at $7 Mn, Kharesiya Brands at $2.2 Mn, Mainrose at $1.6 Mn with Unilever Ventures backing it, and Nootie at $1.2 Mn. Every one of the seven is an ecommerce brand selling a physical product direct to a consumer, not a software company selling seats.</p>",
+    "<p>Below ecommerce the money thinned quickly. Cleantech came second with $29.7 Mn across two deals, nearly all of it Bounce's $27 Mn. Fintech followed with $16.2 Mn in a single round, Metafin's Series B led by Lightrock. That is the whole top three, and it accounts for $176 Mn of the $184.7 Mn.</p>",
+    "<h2>The first cheque did not happen</h2>",
+    "<p>At the bottom of the table sat two pre-seed rounds: Epicure Robotics at $1 Mn and Zoomedo at $350K. Between them, $1.35 Mn, which is under 1% of the week's funding. Inc42 recorded no seed-stage round at all between Monday and Friday.</p>",
+    "<p>Read that twice if you are raising. The seed round is the first serious cheque a company gets, the one that turns a product into a business. Of the sixteen rounds this week, only two were first cheques, and those two raised $1.35 Mn between them. The ladder did not start at the bottom; it started at rung three.</p>",
+    "<h2>What this means if you are raising</h2>",
+    "<p>First, the price of the round matters more than the size of it. If you raise ₹1 crore at a ₹9 crore pre-money valuation, you sell 10% of the company. Raise the same ₹1 crore at a ₹4 crore pre-money valuation and you sell 20%. The difference between a good week to raise and a bad one is measured in that percentage, not in the headline figure.</p>",
+    "<p>Second, plan to fund the gap yourself. Say your shop bills ₹10 lakh a month. Your supplier wants payment in 15 days, your stock sits for 45 days before it sells, and your buyers take 30 days to pay. Money leaves on day 15 and comes back on day 75. Sixty days, two months of billing, has to be found from your own pocket, and at ₹10 lakh a month that is ₹20 lakh sitting outside your bank account before the next order lands.</p>",
+    "<p>That gap is exactly what a seed cheque used to cover. In a week with no seed rounds, it has to come from somewhere else: a working capital line, invoice discounting, or a term loan against the same orders. Money is available for that, but it is priced and repaid, not handed over for equity.</p>",
+    "<h2>The money has not gone, it moved</h2>",
+    "<p>Two fund launches say where it went. Triton Investment Advisors closed its second fund at ₹275 crore against a target of ₹240 crore, and it will write cheques to post-revenue B2B startups in enterprise software, small-business tech, agentic AI and deeptech. IIT Guwahati and NABARD also opened a ₹2.7 crore Catalytic Capital Fund for early-stage startups in the Northeast, spread over two years.</p>",
+    "<p>On the exit side, three companies filed draft papers with SEBI in the same week. Battery Smart filed for a ₹1,650 crore IPO, of which ₹1,500 crore is fresh money, so about 91% of the issue adds to the company's bank balance and the rest is existing shareholders selling. Acko filed for a fresh issue of ₹1,250 crore plus an offer for sale, and Scripbox filed through the confidential route.</p>",
+    "<p>Put together, the week says something unglamorous but useful to anyone running a shop or building a brand. The capital that is moving is priced against numbers a lender or an investor can read: revenue, retention, and how long your cash takes to come back. The ₹275 crore fund wants post-revenue companies. The ₹2.7 crore Northeast fund wants early teams with a plan. Neither is looking for a story. Write the numbers down, then go and ask.</p>"
+   ],
+   "body_hinglish": [
+    "<p>21 se 25 December 2026 ke beech Indian startups ne $184.7 Mn raise kiya, Inc42 ke weekly funding roundup ke mutabik. Yeh pichhle hafte ke $253.1 Mn se 27% kam hai, aur rounds ki ginti 25 se girkar 16 ho gayi, yani 36% ki girawat. Kam cheque, aur hafta aisa khatam hua jisme ek bhi seed round nahi hua.</p>",
+    "<p>Total number girawat se zyada useful baat chhupa raha hai. Lagbhag saara paisa un brands ke paas gaya jo pehle se volume mein bik rahe hain, aur lagbhag kuch bhi us company ko nahi mila jo abhi apna pehla customer dhoond rahi hai.</p>",
+    "<h2>Hafte ka asli hisaab</h2>",
+    "<p>Solah deals aur $184.7 Mn ka matlab hai average kareeb $11.5 Mn per round. Pichhle hafte 25 deals aur $253.1 Mn ka average kareeb $10.1 Mn per round tha. Yani average cheque badla nahi. Jo cheez gayi woh thi companies ki ginti: nau rounds kam, aur kareeb $68 Mn ki kami seedha un missing deals ka paisa hai.</p>",
+    "<h2>Saat deal, das mein se saat rupaye</h2>",
+    "<p>Ecommerce ne saat rounds mein $130.1 Mn kheencha, yani hafte ka 70% paisa sirf 44% deals se. In saat mein se do ne kaam kiya. Traya ne Verlinvest ki aguvai mein Series C mein $54 Mn uthaye, aur HOCCO ne Sofina ki aguvai mein $49.5 Mn. Dono milakar $103.5 Mn, yani ecommerce total ka lagbhag 80%.</p>",
+    "<p>Baaki list bhi wahi kahani: Zouk $14.6 Mn Series C mein Tata Capital Growth Fund III ki aguvai mein, Yu Foods $7 Mn, Kharesiya Brands $2.2 Mn, Mainrose $1.6 Mn Unilever Ventures ke saath, aur Nootie $1.2 Mn. Saat ke saat ecommerce brands hain jo seedha customer ko product bechte hain, software seats nahi.</p>",
+    "<p>Ecommerce ke neeche paisa jaldi patla ho gaya. Cleantech doosre number par raha, $29.7 Mn do deals mein, jisme lagbhag pura Bounce ka $27 Mn. Fintech teesre par $16.2 Mn ek hi round mein, Metafin ka Series B Lightrock ki aguvai mein. Yahi pura top three hai, aur yahi $184.7 Mn mein se $176 Mn hai.</p>",
+    "<h2>Pehla cheque hi nahi hua</h2>",
+    "<p>Table ke neeche do pre-seed rounds the: Epicure Robotics $1 Mn aur Zoomedo $350K. Dono milakar $1.35 Mn, jo hafte ke funding ka 1% se bhi kam hai. Inc42 ke record mein Somvaar se Shukravaar tak ek bhi seed-stage round nahi hai.</p>",
+    "<p>Agar aap raise kar rahe hain to ise do baar padhiye. Seed round pehla serious cheque hota hai, jo product ko business banata hai. Is hafte ke solah rounds mein sirf do pehle cheque the, aur un dono ne milakar $1.35 Mn uthaye. Seedhi baat: shuruat neeche se nahi, teesri seedhi se hui.</p>",
+    "<h2>Agar aap raise kar rahe hain to iska matlab</h2>",
+    "<p>Pehli baat, round ka size se zyada uska price matter karta hai. Agar aap ₹1 crore ₹9 crore pre-money valuation par uthate hain to company ka 10% dete hain. Wahi ₹1 crore ₹4 crore pre-money par uthaiye to 20% dena padega. Achhe hafte aur bure hafte ka farq is percentage mein hai, headline figure mein nahi.</p>",
+    "<p>Doosri baat, gap khud bharne ki taiyari rakhiye. Maan lijiye aapki dukaan har mahine ₹10 lakh ka bill karti hai. Supplier 15 din mein paisa maangta hai, stock bikne mein 45 din lagte hain, aur grahak 30 din mein pay karte hain. Paisa din 15 par jaata hai aur din 75 par wapas aata hai. Saath din, yani do mahine ki billing, apni jeb se laani padegi, aur ₹10 lakh mahine par yeh ₹20 lakh hai jo agle order se pehle bank account se bahar hai.</p>",
+    "<p>Yahi gap pehle seed cheque bharta tha. Jis hafte ek bhi seed round nahi hua, wahan yeh kisi aur jagah se aana chahiye: working capital line, invoice discounting, ya usi order ke against term loan. Is tarah ka paisa milta hai, par uski keemat aur wapsi hoti hai, woh equity ke badle muft nahi milta.</p>",
+    "<h2>Paisa gaya nahi, hil gaya hai</h2>",
+    "<p>Do fund launches batate hain paisa kahan gaya. Triton Investment Advisors ne apna doosra fund ₹275 crore par close kiya, target ₹240 crore ke against, aur woh post-revenue B2B startups ko cheque dega: enterprise software, small-business tech, agentic AI aur deeptech. IIT Guwahati aur NABARD ne bhi Northeast ke early-stage startups ke liye do saal mein ₹2.7 crore ka Catalytic Capital Fund khola hai.</p>",
+    "<p>Exit side par usi hafte teen companies ne SEBI ke paas draft papers file kiye. Battery Smart ne ₹1,650 crore IPO ke liye file kiya, jisme ₹1,500 crore fresh paisa hai, yani issue ka kareeb 91% company ke bank balance mein jaata hai aur baaki purane shareholders bech rahe hain. Acko ne ₹1,250 crore fresh issue aur offer for sale ke liye file kiya, aur Scripbox ne confidential route se file kiya.</p>",
+    "<p>Milakar hafta ek simple, bina chamak wali baat kehta hai. Jo capital chal raha hai woh un numbers par price hota hai jo lender ya investor padh sakte hain: revenue, retention, aur cash wapas aane mein kitna time lagta hai. ₹275 crore ka fund post-revenue companies chahta hai. ₹2.7 crore ka Northeast fund plan ke saath early teams chahta hai. Kisi ko kahani nahi chahiye. Numbers likhiye, phir maangiye.</p>"
+   ]
+  },
+  {
    "slug": "sagar-defence-ipo-only-1200-crore-of-3410-crore-is-new-money",
    "title": "Sagar Defence IPO: Only 35% of the ₹3,410 Cr Is New Money",
    "dek": "Sagar Defence's ₹3,410 crore IPO closed 1.84 times subscribed, but ₹2,210 crore went to sellers, not the company. That 35/65 split decides who gets the cash.",
