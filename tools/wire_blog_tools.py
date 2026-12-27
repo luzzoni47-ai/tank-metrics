@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-income-tax-calculator-what-to-enter": [
+        ("/income-tax-calculator-old-vs-new-regime", "Income Tax Calculator (Old vs New Regime)",
+         "run the six inputs from this guide through both regimes and see what each deduction is worth"),
+        ("/salary-take-home-estimator", "Salary Take-Home Estimator",
+         "turn the offer letter's CTC into the gross pay that actually goes into the tax calculator"),
+    ],
     "blog-section-44ad-presumptive-tax": [
         ("/income-tax-calculator-old-vs-new-regime", "Income Tax Calculator (Old vs New Regime)",
          "put the 6% or 8% deemed profit in as business income and see the slab tax the section leaves you with"),
