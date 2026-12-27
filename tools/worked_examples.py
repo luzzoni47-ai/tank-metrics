@@ -85,7 +85,7 @@ OVERRIDES: dict[str, dict[str, str]] = {
     "stampduty": {"value": "5000000", "stamp": "6", "registration": "1"},
     "downpayment": {"price": "5000000", "ltv": "80"},
     "propertyvalue": {"area": "1000", "rate": "5000"},
-    "propertyroi": {"purchase": "5000000", "sale": "6000000", "rent": "20000", "years": "5"},
+    "propertyroi": {"purchase": "5000000", "sale": "6000000", "rent": "240000", "years": "5"},
     "ctc": {"gross": "50000", "pf": "1800", "benefits": "2000"},
     "freelance": {"income": "100000", "hours": "5", "weeks": "4"},
     # Market share is the example the user asked for: 10,000 in the market,

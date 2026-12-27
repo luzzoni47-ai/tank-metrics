@@ -717,9 +717,9 @@
       }
     ],
     "intro": "A realistic Burn Rate & Runway example, filled in below.",
-    "outro": "Burn Rate & Runway settles it with Runway (months) = Cash in Bank ÷ Net Monthly Burn. Edit any input above.",
+    "outro": "Burn Rate & Runway settles it with Runway (months) = Cash in Bank ÷ Monthly Burn. Edit any input above.",
     "hi_intro": "Ek realistic Burn Rate & Runway example, neeche bhara hua.",
-    "hi_outro": "Burn Rate & Runway ka formula: Runway (mahine) = Cash in Bank ÷ Net Monthly Burn. Koi bhi field badlo."
+    "hi_outro": "Burn Rate & Runway ka formula: Runway (mahine) = Cash in Bank ÷ Monthly Burn. Koi bhi field badlo."
   },
   "breakeven": {
     "inputs": {
@@ -934,9 +934,9 @@
       }
     ],
     "intro": "A realistic COD & RTO Loss Calculator example, filled in below.",
-    "outro": "COD & RTO Loss Calculator settles it with RTO orders = total COD orders x RTO rate / 100. Edit any input above.",
+    "outro": "COD & RTO Loss Calculator settles it with RTO Orders = Total COD Orders × RTO Rate ÷ 100. Edit any input above.",
     "hi_intro": "Ek realistic COD & RTO Loss Calculator example, neeche bhara hua.",
-    "hi_outro": "COD & RTO Loss Calculator ka formula: RTO orders = total COD orders x RTO rate / 100. Koi bhi field badlo."
+    "hi_outro": "COD & RTO Loss Calculator ka formula: RTO Orders = Total COD Orders × RTO Rate ÷ 100. Koi bhi field badlo."
   },
   "discountimpact": {
     "inputs": {
@@ -1318,10 +1318,10 @@
         "v": "₹50,00,000.00"
       }
     ],
-    "intro": "A realistic Property Valuation Calculator example, filled in below.",
-    "outro": "Property Valuation Calculator settles it with Property Value = Area (sq ft) × Price per Sq Ft. Edit any input above.",
-    "hi_intro": "Ek realistic Property Valuation Calculator example, neeche bhara hua.",
-    "hi_outro": "Property Valuation Calculator ka formula: Property Value = Area (sq ft) × Price per Sq Ft. Koi bhi field badlo."
+    "intro": "A 1,000 sq ft flat at ₹5,000 per sq ft, which is the rate the locality actually trades at.",
+    "outro": "₹50 lakh is the price at ₹5,000 per sq ft. Enter the rate your broker quoted to see what it implies per square foot.",
+    "hi_intro": "1,000 sq ft ka flat ₹5,000 per sq ft par - wahi rate jo locality mein actually chalta hai.",
+    "hi_outro": "₹5,000 per sq ft par ₹50 lakh. Broker ka rate daalke dekho ki woh per square foot kitna ban raha hai."
   },
   "homeemi": {
     "inputs": {
@@ -1435,23 +1435,23 @@
     "inputs": {
       "Purchase Price": "5000000 ₹",
       "Current / Sale Value": "6000000 ₹",
-      "Annual Rent": "20000 ₹",
+      "Annual Rent": "240000 ₹",
       "Holding Period": "5 years"
     },
     "rows": [
       {
         "l": "Total Return",
-        "v": "₹11,00,000.00"
+        "v": "₹22,00,000.00"
       },
       {
         "l": "ROI",
-        "v": "22.0%"
+        "v": "44.0%"
       }
     ],
-    "intro": "A realistic Property ROI Calculator example, filled in below.",
-    "outro": "Property ROI Calculator settles it with Total gain = (Sale Value − Purchase Price) + Rent collected over the holding period. Edit any input above.",
-    "hi_intro": "Ek realistic Property ROI Calculator example, neeche bhara hua.",
-    "hi_outro": "Property ROI Calculator ka formula: Total gain = (Sale Value − Purchase Price) + holding period ka kul kiraya. Koi bhi field badlo."
+    "intro": "A flat bought at ₹50 lakh, held five years, now worth ₹60 lakh and let out at ₹2.4 lakh a year.",
+    "outro": "The ₹22 lakh Total Return is ₹10 lakh of appreciation plus ₹12 lakh of rent, a 44% ROI. Change any box to price your own flat.",
+    "hi_intro": "₹50 lakh ka flat, paanch saal rakha, ab ₹60 lakh, ₹2.4 lakh saalana kiraya.",
+    "hi_outro": "₹22 lakh Total Return = ₹10 lakh appreciation + ₹12 lakh kiraya, ROI 44%. Apne flat ke number daalo."
   },
   "downpayment": {
     "inputs": {

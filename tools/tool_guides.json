@@ -1698,32 +1698,72 @@
    "outro": "₹10,00,000 on a ₹90,00,000 pre-money makes a ₹1,00,00,000 company and hands over 10%. Hold the pre-money and raise the cheque and the stake rises with it; change either field to watch the split move."
   },
   "propertyroi": {
-   "what": "A property ROI calculator answers the question every second-home buyer gets wrong: what did this flat actually earn me? There are two separate returns and they are easy to confuse. One is cash - the rent you collected. The other is on paper - how much the flat's value went up. A property can look like a great investment on appreciation alone and still have paid you almost nothing in cash, which matters on the day the tenant leaves or the EMI does not wait. This calculator shows both together, over the years you actually held it.",
-   "formula": "Total gain = (Sale Value − Purchase Price) + Rent collected over the holding period. ROI = Total gain ÷ Purchase Price × 100, and the annualised figure spreads that over the years held. A flat bought at ₹60 lakh and sold at ₹85 lakh after 6 years with ₹1.2 lakh rent a year: the gain is ₹25 lakh plus ₹7.2 lakh, so ₹32.2 lakh on ₹60 lakh, about 54% in total and roughly 7.4% a year. Rental yield, which is just annual rent ÷ purchase price, is the number to compare against a fixed deposit.",
-   "when": [
-    "You own a flat that is rented out and want to know the return you are actually earning.",
-    "You are deciding between a second property and a fixed deposit or a debt fund.",
-    "You are about to sell and want the full gain, cash plus appreciation, before you agree a price."
-   ],
+   "what": "A property ROI calculator settles one decision: is this flat earning more than the same money would earn anywhere else? Rent and appreciation are two separate returns and most buyers read only one of them. The Annual Rent box is the cash the flat puts in your hand each year; the gap between Purchase Price and Current / Sale Value is the paper gain you collect only on the day you sell. A flat can look brilliant on appreciation and still have paid you almost nothing in cash, and that is exactly the flat that hurts on the month the tenant leaves while the EMI does not.\n\nRead the two result rows as a pair. Total Return is the rupees the flat made, cash plus appreciation, and ROI turns that into a percentage of what you actually paid. The Holding Period is what makes the percentage comparable: 44% across five years is a very different investment from 44% across twelve, so always ask what the same money would have done in a fixed deposit or an index fund over those exact years. The calculator is a gross figure. It does not deduct stamp duty, registration, brokerage, maintenance or the interest on the loan, so subtract your own costs before you commit to a second property.",
+   "formula": "Total Return = (Current / Sale Value − Purchase Price) + (Annual Rent × Holding Period), then ROI = Total Return ÷ Purchase Price × 100. Take a flat bought at ₹50 lakh, worth ₹60 lakh after five years and let out at ₹2.4 lakh a year: the appreciation is ₹10 lakh, the rent adds ₹12 lakh, so Total Return is ₹22 lakh and ROI is 44%, about 7.6% a year once it is compounded. Rental yield is the narrower figure, Annual Rent ÷ Purchase Price, and that is the one to set against a fixed deposit rate.",
    "mistakes": [
-    "Counting appreciation and ignoring the rent, or the other way round. The two together are the return.",
-    "Forgetting the money that went out - stamp duty, registration, brokerage, maintenance and the interest on the loan.",
-    "Comparing a 6% rental yield with a 7% fixed deposit without adding the appreciation, which is the whole reason people buy property."
-   ]
+    "Leaving loan interest and maintenance out of the comparison. The ROI row is gross, and a rented flat that clears 4% before costs can lose to a fixed deposit after them.",
+    "Reading the ROI row as an annual number. 44% earned across five years is not 44% a year, so compound it before you compare it with any yearly rate.",
+    "Comparing a rental yield of 3% with a 7% fixed deposit and calling property the loser, when appreciation is the part the yield leaves out entirely."
+   ],
+   "when": [
+    "A flat you already own is let out and you want the return it has actually produced, cash plus value, not the rent alone.",
+    "You are choosing between a second property and a debt fund and want both on one percentage basis before you sign anything.",
+    "A buyer has made an offer and you want to know what your own holding period earned before you decide whether to accept it."
+   ],
+   "faq": [
+    [
+     "How is ROI different from rental yield?",
+     "Rental yield uses only the rent: Annual Rent ÷ Purchase Price. ROI adds the change in the flat's value to that rent, so it is the larger number whenever the property has appreciated since you bought it."
+    ],
+    [
+     "Does this subtract my home loan interest?",
+     "No. It works from the purchase price, the sale value and the rent you enter. Interest is a real cost, so take the EMIs you paid off Total Return before you hold the ROI up against a fixed deposit."
+    ],
+    [
+     "Why is a 44% return over five years not 44% a year?",
+     "Because the gain built up across five years rather than in one. ₹22 lakh on ₹50 lakh over five years compounds to roughly 7.6% a year, and that yearly figure is the one to compare with a deposit rate."
+    ],
+    [
+     "Should I count rent for months the flat was empty?",
+     "Only count rent you actually collected. A vacant month earns nothing, and counting it turns a weak investment into a strong-looking one on paper."
+    ]
+   ],
+   "intro": "A flat bought at ₹50 lakh, held five years, now worth ₹60 lakh and let out at ₹2.4 lakh a year.",
+   "outro": "The ₹22 lakh Total Return is ₹10 lakh of appreciation plus ₹12 lakh of rent, a 44% ROI. Change any box to price your own flat."
   },
   "propertyvalue": {
-   "what": "A property valuation is an estimate of what a flat, house or plot is worth today. For most homes the fastest honest way to get there is simple: the area you are buying, multiplied by the rate the locality is actually trading at per square foot. Banks, brokers and buyers all start from this number before they argue about anything else. The rate per square foot is the whole argument - a 1,000 sq ft flat is worth ₹80 lakh on one street and ₹1.6 crore two kilometres away, and the area never changed. So this calculator asks for the two numbers that matter and nothing else.",
-   "formula": "Property Value = Area (sq ft) × Price per Sq Ft. A 900 sq ft flat at ₹7,500 per sq ft is ₹67.5 lakh. A 1,400 sq ft flat at ₹11,000 per sq ft is ₹1.54 crore. The reverse is just as useful: if a broker quotes ₹1.2 crore for a 1,200 sq ft flat, the rate being asked is ₹10,000 per sq ft, and you can compare that against what nearby flats actually sold for. That single division is how you catch an overpriced listing.",
-   "when": [
-    "You have seen a flat and want to sanity-check the asking price against the going rate per square foot.",
-    "You are comparing two localities and want both prices on the same per-square-foot basis.",
-    "A broker has quoted a lump sum and you want to see what rate per square foot it implies."
-   ],
+   "what": "A property valuation calculator answers the question a seller's number cannot answer on its own: at this rate per square foot, is the asking price normal for the street? Every listing quotes one lump sum, and a lump sum hides the only figure worth comparing, which is the rate per square foot. Two flats in the same building, one on the fourth floor and one on the twelfth, can be quoted ₹40 lakh apart while the buyer never learns which of the two is actually the cheaper deal. Multiply the area by the local rate and you have a value you can argue with, in rupees, in ten seconds.\n\nThe second thing to know is what the estimate deliberately ignores. It prices the shell, area and rate, and nothing else: not the floor, not the age of the building, not the facing, not whether the area you were quoted is carpet or built-up. That is why the output is a sanity check and not the valuation report a bank would accept. Use it to catch a listing that sits 25% above the going rate before you spend a Saturday on the visit, then let a valuer price the things arithmetic cannot see.",
+   "formula": "Property Value = Area × Price Per Sq. Ft. A 1,000 sq ft flat at ₹5,000 per sq ft comes to ₹50 lakh, and the same flat at ₹7,500 per sq ft is ₹75 lakh, which is the entire argument about locality in one line. Run it backwards to test a listing: a broker asking ₹60 lakh for 800 sq ft is asking ₹7,500 per sq ft, and that rate is what you compare with the last three sales in the same building. Stamp duty, registration and brokerage sit on top of this figure, never inside it.",
    "mistakes": [
-    "Using the built-up area when the price is quoted on carpet area. The same flat can be 20% smaller on carpet area, and the rate per square foot then looks higher for no reason.",
-    "Taking the asking rate as the market rate. Asking prices sit above what actually closes, sometimes by 10% or more.",
-    "Ignoring the floor, the age of the building and the facing, which move the rate even within one building."
-   ]
+    "Mixing carpet and built-up area inside one comparison. The rate per square foot only means something when both sides use the same definition, and built-up area can be a fifth larger than carpet.",
+    "Treating an asking rate as a transacted rate. Ask what the last three flats in the building actually closed at, because listings sit above closing prices.",
+    "Forgetting what the rate excludes, such as floor rise, parking, club charges, stamp duty and registration, so the cash you need ends up well above the estimate the calculator prints."
+   ],
+   "when": [
+    "A listing quotes one lump sum and you want the rate per square foot before you decide whether the flat is worth a visit.",
+    "Two flats in different localities look similarly priced and you want both on one per-square-foot basis.",
+    "You are negotiating and need a defensible number to open with rather than the seller's figure."
+   ],
+   "faq": [
+    [
+     "Should I enter carpet area or built-up area?",
+     "Enter whichever area the quoted rate is based on. Most Indian listings price built-up or super built-up area, so divide the asking price by that same area; switching definitions halfway is what makes one flat look a fifth cheaper."
+    ],
+    [
+     "Does this include stamp duty and registration?",
+     "No. The estimate is the property's price on its own. Stamp duty and registration usually add 5-8% on top, so a ₹75 lakh flat costs closer to ₹80 lakh in cash to actually buy."
+    ],
+    [
+     "Is this the same as the valuation a bank does for a home loan?",
+     "No. A bank's valuer inspects the flat, its floor, its age and its title. This calculator prices area times rate, which is the first number that valuer writes down, not the final one."
+    ],
+    [
+     "Where do I find an honest price per square foot?",
+     "From recent registrations and closed sales in the same building or society, not from asking prices on portals. Three closed deals on the street beat thirty live listings."
+    ]
+   ],
+   "intro": "A 1,000 sq ft flat at ₹5,000 per sq ft, which is the rate the locality actually trades at.",
+   "outro": "₹50 lakh is the price at ₹5,000 per sq ft. Enter the rate your broker quoted to see what it implies per square foot."
   },
   "rashi": {
    "what": "The Rashi (Moon Sign) Calculator answers exactly one question: with only a date of birth, which of the twelve Vedic moon signs does a daily rashi forecast, a panchang column or a matching table mean for this person? Rashi is the sign the moon occupied at birth, and Vedic practice reads it for the daily forecast, so it decides which of the twelve columns is yours. The tool takes a single field, Date of Birth, and returns the sign in the traditional order Mesha, Vrishabha, Mithuna, Karka, Simha, Kanya, Tula, Vrishchika, Dhanu, Makara, Kumbha, Meena.\n\nThis is deliberately not a kundli. The moon crosses into the next rashi about every 54 hours, so a date that sits within a day of a crossing can fall on either side, and only the birth time settles it. Because the tool works from the day of the month rather than the moon's true longitude, it is solid in the middle of a rashi and openly unsure at the edge. Reach for it to pick the right forecast column, never to time a muhurat, a wedding or a property purchase.",

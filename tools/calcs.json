@@ -1680,8 +1680,8 @@
         }
       ],
       "compute": "function(e){return{rows:[{l:\"Estimated Property Value\",v:inr2(val(e,\"area\")*val(e,\"rate\"))}]}}",
-      "seo_title": "Property Valuation Calculator India - Free & Instant",
-      "seo_desc": "Free property valuation calculator for India. Estimate a house or flat's worth from rent, area and rate per sq ft - in ₹ lakh and crore, no sign-up."
+      "seo_title": "Property Valuation Calculator India | Tank Metrics",
+      "seo_desc": "Free property valuation calculator for India. Estimate a flat or house's worth from its area and the local rate per sq ft, in lakh and crore, no sign-up."
     },
     {
       "id": "homeemi",

@@ -1279,32 +1279,72 @@
    "hi_outro": "₹90,00,000 pre-money par ₹10,00,000 ka cheque ₹1,00,00,000 company banata hai aur 10% de deta hai. Pre-money jaga par rakho aur cheque badhao to stake bhi badhta hai; split hilta dekhne ke liye koi bhi field badlo."
   },
   "propertyroi": {
-   "what": "Property ROI calculator us sawaal ka jawab deta hai jo doosra ghar kharidne wala aksar galat nikalta hai: is flat ne mujhe actually kitna kamaya? Do alag return hote hain aur dono confuse karna aasan hai. Ek cash hai - jo kiraya aapne liya. Doosra kagaz par - flat ki value kitni badhi. Sirf appreciation dekhkar property badi investment lagti hai, par cash mein kuch nahi mila ho sakta - aur tenant jaane ya EMI rukne par yahi maayne rakhta hai. Yeh calculator dono ek saath dikhata hai, un saalon ke hisaab se jitne aapne rakha.",
-   "formula": "Total gain = (Sale Value − Purchase Price) + holding period ka kul kiraya. ROI = Total gain ÷ Purchase Price × 100, aur annualised figure isse saalon par baant deta hai. ₹60 lakh ka flat, 6 saal baad ₹85 lakh par becha, ₹1.2 lakh saalana kiraya: gain ₹25 lakh plus ₹7.2 lakh = ₹32.2 lakh, ₹60 lakh par - kul takreeban 54%, saalana takreeban 7.4%. Rental yield, matlab saalana kiraya ÷ purchase price, wahi number hai jise FD se compare karna chahiye.",
-   "when": [
-    "Flat kiraye par hai aur jaan-na hai ki actually kitna return mil raha hai.",
-    "Doosri property aur FD ya debt fund ke beech choose karna hai.",
-    "Bechna hai aur price tay karne se pehle poora gain - cash aur appreciation dono - dekhna hai."
-   ],
+   "what": "Property ROI calculator ek hi faisla settle karta hai: yeh flat usi paise se zyada kama raha hai jo wahi paisa kahin aur kamata? Kiraya aur appreciation do alag return hain aur zyadatar log sirf ek dekhte hain. Annual Rent box woh cash hai jo flat har saal haath mein deta hai; Purchase Price aur Current / Sale Value ka antar woh kagaz ka gain hai jo sirf bechne wale din milega. Koi flat appreciation par shaandar dikh sakta hai aur cash mein lagbhag kuch bhi na de, aur dikkat theek usi mahine aati hai jab tenant chala jata hai par EMI nahi rukta.\n\nDono result rows ko jodi ki tarah padho. Total Return woh rupaye hain jo flat ne kamaye, cash plus appreciation, aur ROI usse aapke diye paise ka percentage ban deta hai. Holding Period hi percentage ko tulna-yogya banata hai: paanch saal mein 44% aur baarah saal mein 44% do bilkul alag investment hain, isliye poocho ki wahi paisa FD ya index fund mein in hi saalon mein kitna karta. Yeh calculator gross figure deta hai - stamp duty, registration, brokerage, maintenance aur loan interest ismein minus nahi hote, isliye doosri property lene se pehle apne kharch khud ghatao.",
+   "formula": "Total Return = (Current / Sale Value − Purchase Price) + (Annual Rent × Holding Period), phir ROI = Total Return ÷ Purchase Price × 100. ₹50 lakh ka flat, paanch saal baad ₹60 lakh, ₹2.4 lakh saalana kiraya: appreciation ₹10 lakh, kiraya ₹12 lakh, toh Total Return ₹22 lakh aur ROI 44%, compound karke lagbhag 7.6% saalana. Rental yield chhota number hai, Annual Rent ÷ Purchase Price, aur FD rate se compare isi ko karna chahiye.",
    "mistakes": [
-    "Appreciation ginna aur kiraya bhool jaana, ya ulta. Return dono ko milaakar banta hai.",
-    "Jo paisa gaya woh bhool jaana - stamp duty, registration, brokerage, maintenance aur loan ka interest.",
-    "6% rental yield ko 7% FD se compare karna bina appreciation jode, jabki log property isi wajah se kharidte hain."
-   ]
+    "Loan interest aur maintenance compare se bahar rakhna. ROI row gross hai, aur kharch ke baad 4% dene wala kirayedar flat FD se haar sakta hai.",
+    "ROI row ko saalana number samajhna. Paanch saal mein kamaya 44% saalana 44% nahi hota - kisi bhi yearly rate se compare karne se pehle compound karo.",
+    "3% rental yield ko 7% FD se compare karke property ko loser keh dena, jabki appreciation wahi hissa hai jo yield chhod deta hai."
+   ],
+   "when": [
+    "Aapka flat kiraye par hai aur jaan-na hai ki usne actually kitna diya, cash aur value dono milaakar, sirf kiraya nahi.",
+    "Doosri property aur debt fund ke beech choose karna hai aur dono ko ek hi percentage basis par dekhna hai.",
+    "Buyer ne offer diya hai aur accept karne se pehle dekhna hai ki aapke holding period ne kitna kamaya."
+   ],
+   "faq": [
+    [
+     "ROI aur rental yield mein kya farq hai?",
+     "Rental yield sirf kiraya leta hai: Annual Rent ÷ Purchase Price. ROI usme flat ki value ka badlaav bhi jodta hai, isliye jab property appreciate hui ho toh ROI bada number hota hai."
+    ],
+    [
+     "Kya yeh home loan interest ghata raha hai?",
+     "Nahi. Yeh purchase price, sale value aur aapka diya kiraya use karta hai. Interest asli kharch hai, isliye diye gaye EMI Total Return se ghatao, phir ROI ko FD se compare karo."
+    ],
+    [
+     "Paanch saal mein 44% return, saalana 44% kyun nahi?",
+     "Kyunki gain paanch saalon mein bana, ek saal mein nahi. ₹50 lakh par ₹22 lakh paanch saal mein compound hokar takreeban 7.6% saalana banta hai, aur deposit rate se compare yahi karna chahiye."
+    ],
+    [
+     "Khaali mahino ka kiraya ginna chahiye?",
+     "Sirf woh kiraya ginno jo actually mila. Khaali mahina kuch nahi kamata, aur usse ginne par kamzor investment kagaz par achhi dikhne lagti hai."
+    ]
+   ],
+   "hi_intro": "₹50 lakh ka flat, paanch saal rakha, ab ₹60 lakh, ₹2.4 lakh saalana kiraya.",
+   "hi_outro": "₹22 lakh Total Return = ₹10 lakh appreciation + ₹12 lakh kiraya, ROI 44%. Apne flat ke number daalo."
   },
   "propertyvalue": {
-   "what": "Property valuation matlab aaj aapka flat, house ya plot kitne ka hai, iska estimate. Zyadatar ghar ke liye sabse seedha tareeka yahi hai: area jitna hai, usse locality ka actual per square foot rate multiply kar do. Banks, brokers aur buyers sab isi number se shuru karte hain. Asli bahas rate per square foot par hoti hai - 1,000 sq ft ka flat ek gali mein ₹80 lakh ka hai aur do kilometre door ₹1.6 crore ka, aur area wahi hai. Isliye yeh calculator sirf do numbers maangta hai.",
-   "formula": "Property Value = Area (sq ft) × Price per Sq Ft. 900 sq ft ka flat ₹7,500 per sq ft par ₹67.5 lakh. 1,400 sq ft ka flat ₹11,000 per sq ft par ₹1.54 crore. Ulta bhi kaam ka hai: agar broker 1,200 sq ft ke flat ka ₹1.2 crore maang raha hai, toh rate ₹10,000 per sq ft ban raha hai - ab isse aas-paas ke actual sold rates se compare kar lo. Yahi ek division overpriced listing pakad leti hai.",
-   "when": [
-    "Flat dekh liya aur asking price ko locality ke per square foot rate se check karna hai.",
-    "Do localities compare kar rahe ho aur dono ko ek hi per-square-foot basis par laana hai.",
-    "Broker ne lump sum bola hai aur aap dekhna chahte ho ki usme rate per square foot kitna nikal raha hai."
-   ],
+   "what": "Property valuation calculator us sawaal ka jawab deta hai jo seller ka number khud nahi de sakta: is per square foot rate par, kya asking price is gali ke hisaab se normal hai? Har listing ek lump sum bolti hai, aur lump sum usi ek figure ko chhupa deti hai jise compare karna chahiye - rate per square foot. Ek hi building mein chauthi manzil aur barahvin manzil ke do flat ₹40 lakh ke antar se quote ho sakte hain, aur buyer ko kabhi pata nahi chalta ki sasta kaun hai. Area ko locality ke rate se multiply karo aur das second mein woh value mil jaati hai jispar aap behes kar sakte ho.\n\nDoosri baat yeh hai ki estimate kya jaan-boojhkar chhodta hai. Yeh sirf shell ka daam lagata hai, area aur rate, aur kuch nahi: na floor, na building ki age, na facing, na yeh ki area carpet hai ya built-up. Isliye output ek sanity check hai, bank wali valuation report nahi. Isse aap us listing ko pakad sakte ho jo going rate se 25% upar hai, Saturday barbaad karne se pehle - aur jo arithmetic nahi dekh sakti, woh valuer dekhega.",
+   "formula": "Property Value = Area × Price Per Sq. Ft. 1,000 sq ft ka flat ₹5,000 per sq ft par ₹50 lakh, aur wahi flat ₹7,500 per sq ft par ₹75 lakh - locality ki poori behes ek line mein. Ulta chalao listing test karne ke liye: broker 800 sq ft ka ₹60 lakh maang raha hai matlab ₹7,500 per sq ft, aur isi rate ko same building ke pichhle teen sales se milao. Stamp duty, registration aur brokerage is figure ke upar aate hain, andar nahi.",
    "mistakes": [
-    "Built-up area use karna jab price carpet area par quote hui ho. Wahi flat carpet par 20% chhota lagta hai aur rate per square foot bina wajah zyada dikhta hai.",
-    "Asking rate ko market rate maan lena. Asking prices actual closing se upar hoti hain, kabhi 10% ya zyada.",
-    "Floor, building ki age aur facing ignore karna - ye ek hi building ke andar bhi rate badal dete hain."
-   ]
+    "Ek hi comparison mein carpet aur built-up area mila dena. Rate per square foot tabhi matlab rakhta hai jab dono taraf ek hi definition ho, aur built-up area carpet se paanchva hissa bada ho sakta hai.",
+    "Asking rate ko transacted rate maan lena. Poocho ki building ke pichhle teen flat kitne par close hue, kyunki listing closing price se upar hoti hai.",
+    "Yeh bhoolna ki rate mein kya nahi hai - floor rise, parking, club charges, stamp duty aur registration - isliye cash calculator ke estimate se kaafi upar chala jata hai."
+   ],
+   "when": [
+    "Listing ek lump sum bol rahi hai aur visit karne se pehle rate per square foot dekhna hai.",
+    "Do alag localities ke flat lagbhag ek jaise daam par hain aur dono ko ek hi per-square-foot basis par laana hai.",
+    "Baat-cheet kar rahe ho aur seller ke number ki jagah apna defend karne layak number chahiye."
+   ],
+   "faq": [
+    [
+     "Carpet area daalun ya built-up area?",
+     "Jis area par rate quote hui hai wahi daalo. Zyadatar Indian listings built-up ya super built-up par price karti hain, isliye asking price ko usi area se divide karo; beech mein definition badalna hi ek flat ko paanchva hissa sasta dikha deta hai."
+    ],
+    [
+     "Kya isme stamp duty aur registration shaamil hai?",
+     "Nahi. Estimate sirf property ka price hai. Stamp duty aur registration aam taur par 5-8% upar aate hain, isliye ₹75 lakh ka flat kharidne mein ₹80 lakh ke aas-paas cash lagta hai."
+    ],
+    [
+     "Kya yeh wahi valuation hai jo bank home loan ke liye karta hai?",
+     "Nahi. Bank ka valuer flat, floor, age aur title dekhta hai. Yeh calculator area into rate lagata hai, jo us valuer ka pehla number hai, final nahi."
+    ],
+    [
+     "Imaandaar price per square foot kahan milega?",
+     "Same building ya society ke recent registration aur closed sales se, portals ke asking price se nahi. Gali ke teen closed deals thirty live listings se behtar hain."
+    ]
+   ],
+   "hi_intro": "1,000 sq ft ka flat ₹5,000 per sq ft par - wahi rate jo locality mein actually chalta hai.",
+   "hi_outro": "₹5,000 per sq ft par ₹50 lakh. Broker ka rate daalke dekho ki woh per square foot kitna ban raha hai."
   },
   "rashi": {
    "what": "Rashi (Moon Sign) Calculator sirf ek sawaal ka jawab deta hai: jab sirf birth date pata ho, to daily rashi forecast, panchang column ya matching table me aapke liye kaun sa Vedic moon sign hai. Rashi wo sign hai jis me janm ke waqt chaand tha, aur Vedic practice daily forecast ke liye isi ko padhti hai, is liye yahi tay karta hai ki twelve columns me se aapka kaun sa hai. Tool ek hi field leta hai, Date of Birth, aur sign traditional order Mesha, Vrishabha, Mithuna, Karka, Simha, Kanya, Tula, Vrishchika, Dhanu, Makara, Kumbha, Meena me deta hai.\n\nYe jaan-boojh kar kundli nahi hai. Chaand har 54 ghante ke aas-paas agla rashi pakadta hai, is liye boundary ke ek din andar ki date dono taraf gir sakti hai aur use sirf birth time tay karta hai. Tool mahine ke din se kaam karta hai, chaand ki asli longitude se nahi, is liye rashi ke beech me pakka hai aur kinare par saaf-saaf unsure. Isse sahi forecast column chuno, muhurat, shaadi ya property ka time tay karne ke liye kabhi na use karo.",
