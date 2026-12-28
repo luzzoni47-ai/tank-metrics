@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Mon, 28 Dec 2026 01:37:06 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 03:34:18 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>GSTR-9 Is Due December 31: What Filing Late Costs</title>
@@ -14,6 +14,14 @@
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     <category>Tax Rules</category>
     <description>The annual GST return for FY 2025-26 closes on December 31 and cannot be revised. Late fee is ₹50 to ₹200 a day, and the real cost is the three-year bar.</description>
+  </item>
+  <item>
+    <title>TDS on Freelance Income: The 10% Cut</title>
+    <link>https://tankmetrics.in/tds-on-freelance-income</link>
+    <guid isPermaLink="true">https://tankmetrics.in/tds-on-freelance-income</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>Your client deducts 10% TDS on professional fees before paying. Here is when it applies, how to confirm the credit in 26AS, and how you claim it back.</description>
   </item>
   <item>
     <title>Zero seed rounds: D2C brands took 70% of the money</title>
@@ -238,14 +246,6 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>A 10% flat loan really costs about 20% a year. See how the EMI hides the real rate, what a processing fee adds, and how to compare two loan offers fairly.</description>
-  </item>
-  <item>
-    <title>Curefoods&#x27; ₹125 Crore Debt Round: The Interest Maths</title>
-    <link>https://tankmetrics.in/news/curefoods-125-crore-debt-round-interest-maths</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/curefoods-125-crore-debt-round-interest-maths</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Funding</category>
-    <description>Curefoods borrowed ₹125 crore from BlackSoil while it still loses money. Here is what the yearly interest bill looks like, and why debt beat selling shares.</description>
   </item>
 </channel>
 </rss>

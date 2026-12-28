@@ -250,6 +250,12 @@ MAP: dict[str, list[tuple[str, str, str]]] = {
         ("/employee-utilization-rate", "Employee Utilization Rate",
          "measure the share of your hours a client actually pays for"),
     ],
+    "blog-tds-on-freelance-income": [
+        ("/freelancer-hourly-rate", "Freelancer Hourly Rate",
+         "set a fee that already survives the 10% the client deducts before paying"),
+        ("/income-tax-calculator-old-vs-new-regime", "Income Tax Calculator (Old vs New Regime)",
+         "work out the final tax that the TDS credits are settled against at filing"),
+    ],
     "blog-rental-yield-explained": [
         ("/rental-yield-calculator", "Rental Yield Calculator",
          "turn any flat's monthly rent and price into the yearly yield this post explains"),
