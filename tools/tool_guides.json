@@ -1263,17 +1263,35 @@
    ]
   },
   "landed": {
-   "what": "Landed cost is the true total of getting a product into your warehouse, and it is almost always higher than the invoice. Manufacturing is only the first line - packaging, freight, insurance, customs clearance, and the last-mile delivery to your godown all land on the same unit. Founders who price from the manufacturing cost alone discover months later that they have been selling at a loss, because the number they used was never the real cost.",
-   "formula": "Landed Cost per Unit = (Manufacturing + Packaging + Shipping + Other Costs) ÷ Units. A batch of 1,000 units costing ₹4,00,000 to make, ₹40,000 to pack, ₹60,000 to ship and ₹30,000 in other charges lands at (4,00,000 + 40,000 + 60,000 + 30,000) ÷ 1,000 = ₹530 per unit. If you have been pricing at ₹500, every sale has been losing ₹30, and that is the whole point of calculating this.",
+   "what": "The Landed Cost Calculator adds the four bills one batch generates — manufacturing, packaging, freight and whatever you have filed under other — so you know what the stock sitting in your godown actually cost before you quote a price from it. The factory invoice is the first line and the least frightening one: it stops at the gate. Freight, insurance, clearing-agent charges, port and CFS fees and the tempo delivery to your warehouse all land on the same units, and not one of them appears on that invoice.\n\nWhat it settles is the number a selling price has to clear. The tool returns one total for the batch, so divide by the units before you argue about price: a 100-unit batch at ₹1,100 of manufacturing each (₹1.1 lakh), ₹8,400 of packaging, ₹6,900 of freight and ₹3,200 of clearing charges lands at ₹1.28 lakh, which is ₹1,285 a unit. Launch at ₹1,240 because the factory quoted ₹1,100 and you are short roughly ₹45 on every sale, before any marketplace has taken its commission. Run it again when a freight rate moves, because a landed cost from last quarter is a guess wearing a number.",
+   "formula": "Total Landed Cost = mfg + pack + ship + other, and Landed Cost per Unit = (mfg + pack + ship + other) ÷ units. The four fields are batch totals taken from the invoices, not per-unit prices: mfg ₹1.1 lakh, pack ₹8,400, ship ₹6,900 and other ₹3,200 give a Total Landed Cost of ₹1.28 lakh, and across 100 units each unit carries ₹1,285 of it. The calculator stops at the batch total, so keep the unit count beside the answer — a price list needs the per-unit figure — and record duty you will claim back separately from duty you paid in cash.",
    "when": [
-    "You are setting a selling price and need the true cost of one unit.",
-    "You are comparing a domestic supplier with an imported one.",
-    "You are checking whether a product line is actually making money."
+    "A supplier has quoted you ex-factory and you need the per-unit cost a shelf price must beat.",
+    "You are comparing an importer quoting FOB with a domestic supplier quoting delivered, and the two numbers are not comparable until both are landed.",
+    "A product sells at a price that should work but does not, and you need to see which of the four cost lines is missing."
    ],
    "mistakes": [
-    "Pricing from the manufacturing cost and leaving freight and clearance out.",
-    "Spreading one-off costs like tooling across a single batch instead of the volumes it will serve.",
-    "Forgetting that duties and taxes paid on import can be credited back later, so the cash cost and the real cost differ."
+    "Entering the factory's per-unit quote in mfg and then dividing the total by units a second time, so a ₹1,285 unit gets priced as if it cost ₹13.",
+    "Filling other with a round guess instead of the clearing agent's bill, the CFS charges and the inland freight — that is where about 10% of a batch's cost hides.",
+    "Carrying one container's freight rate into the next quarter; a rate that moved from ₹6,900 to ₹9,400 on the same 100 units is ₹25 a unit straight off the margin."
+   ],
+   "faq": [
+    [
+     "Does the Landed Cost Calculator return a per-unit cost or a batch total?",
+     "A batch total — it adds the four amounts you type in. Divide that total by the units in the batch for the per-unit figure: ₹1.28 lakh across 100 units is ₹1,285 each, and that is the number a selling price has to clear."
+    ],
+    [
+     "Should GST be inside landed cost?",
+     "Only when you cannot claim it back. For a registered business buying against a tax invoice, GST is a cash-flow item rather than a cost of goods; on an exempt or unregistered purchase the tax stays in, and it belongs in the other field."
+    ],
+    [
+     "Is import duty part of landed cost?",
+     "Yes, at the cash you actually pay at the port. If a duty drawback or RoDTEP refund will return part of it, record the refund as its own line instead of shrinking the duty, so the landed cost shows what the batch cost on the day it arrived."
+    ],
+    [
+     "Why is the landed cost so much higher than the factory quote?",
+     "Because the quote stops at the factory gate. Packaging, freight, insurance, clearing charges and the delivery to your godown are the whole gap, and on a small batch they routinely add 15-20% to the factory price."
+    ]
    ]
   },
   "landunits": {
@@ -1367,17 +1385,35 @@
    ]
   },
   "marketplace": {
-   "what": "The Marketplace Fee Calculator shows what a seller actually banks from an order on Amazon, Flipkart or Meesho after the platform takes its cut. The commission is the headline charge, but it is rarely the only one: shipping, closing fees, payment-gateway charges and any fixed other fees come out of the same order. The tool subtracts all of them from the selling price and shows the amount that lands in your account. It is the number that decides whether a product is worth listing at a price the platform's own fee table can eat alive.",
-   "formula": "Total fees = selling price x commission rate / 100 + shipping fee + other fees. You receive = selling price minus total fees. Commission is charged on the selling price, not on your cost, so a 15% commission on a 1,000 rupee item is 150 rupees whether you made the product for 300 or for 800. Enter your real shipping and other fees, not a guess, or the answer flatters you.",
+   "what": "The Marketplace Fee Calculator turns a listed price on Amazon, Flipkart or Meesho into the amount that actually reaches your settlement account. Commission is the fee sellers remember, and it is charged on the selling price, so it shrinks the moment you discount — but the shipping fee and the fixed other fees do not move at all. On a small-ticket item those flat charges, not the commission, are what convert a healthy-looking listing into a loss.\n\nIt settles one question: which price to list at, and whether the product belongs on the platform at all. A ₹999 sale at 15% commission with ₹70 of shipping and ₹25 of closing fees pays you ₹754. Drop the price to ₹899 in a sale and the payout falls to ₹669, so a ₹100 discount costs you ₹85 — the commission falls with the price, the flat fees do not. Change only comm, ship and other to price the same product on a second marketplace before you have shipped a single unit to it.",
+   "formula": "Total Fees = sp × comm ÷ 100 + ship + other, and You Receive = sp − Total Fees. Commission is a percentage of sp, never of your cost: at sp ₹999 and comm 15% the platform takes ₹150 whether the product cost you ₹300 or ₹800 to make. Ship and other are rupee amounts, so a ₹70 shipping fee is the same ₹70 on a ₹299 order and on a ₹2,999 order — which is why Total Fees and You Receive do not move in step as you change the price.",
    "when": [
-    "You are pricing a product for a marketplace and want the net payout, not the gross price.",
-    "You are comparing the same product across two marketplaces with different fee tables.",
-    "A commission slab changed and you want to see how much of the price you just lost."
+    "You are about to list a new SKU and need the payout at a price a customer will actually pay.",
+    "A platform changes a commission slab or adds a fixed fee and you want the effect on prices already live.",
+    "The same product sells on two marketplaces and you want to know which fee table takes more of the order."
    ],
    "mistakes": [
-    "Using the commission rate alone and forgetting shipping and closing fees, which can double the cut.",
-    "Assuming the fee applies to your cost. It applies to the selling price, so a thin-margin item can lose money.",
-    "Forgetting GST on the commission, which the platform charges on its own fee."
+    "Entering the commission slab alone and leaving the closing fee and payment-gateway charge out; on a ₹299 item those fixed fees are often larger than the commission itself.",
+    "Comparing two marketplaces on commission rate — two 15% platforms can sit ₹60 apart on one order once ship and other are entered for each.",
+    "Reading You Receive as profit. It is your payout, so subtract the product's landed cost from it before calling the listing viable."
+   ],
+   "faq": [
+    [
+     "Is commission charged on my selling price or on my cost?",
+     "Selling price. At ₹999 with a 15% commission the platform takes ₹150 no matter what the item cost you to make, which is why a thin-margin product can lose money at a price that looks generous."
+    ],
+    [
+     "Why is the payout here higher than my settlement report?",
+     "Because GST on the commission, TCS and any weight-based shipping adjustment are not in the two flat fields. Add them to other, or enter the shipping figure the settlement shows, and the two numbers line up."
+    ],
+    [
+     "Is the shipping fee what the customer pays me?",
+     "No. Enter what the platform deducts from you for the order. A free-delivery listing still costs the seller shipping, and it is the deduction, not the customer's charge, that decides your payout."
+    ],
+    [
+     "Can I use one commission rate for every product?",
+     "No. Amazon and Flipkart set commission per category and sometimes per price slab, so use the rate from the current fee table for that exact product and price band."
+    ]
    ]
   },
   "marketshare": {

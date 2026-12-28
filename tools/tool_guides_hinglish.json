@@ -956,17 +956,17 @@
    ]
   },
   "landed": {
-   "what": "Landed cost matlab product ko apne warehouse tak laane ki asli kul cost, aur yeh lagbhag hamesha invoice se zyada hoti hai. Manufacturing pehli line hi hai - packaging, freight, insurance, customs clearance aur godown tak ki last-mile delivery sab usi unit par aate hain. Jo founder sirf manufacturing cost se price karta hai, usse mahino baad pata chalta hai ki woh loss par bech raha tha, kyunki jo number use kiya woh asli cost hi nahi thi.",
-   "formula": "Landed Cost per Unit = (Manufacturing + Packaging + Shipping + Other Costs) ÷ Units. 1,000 units ka batch, banane mein ₹4,00,000, pack karne mein ₹40,000, ship karne mein ₹60,000 aur baaki ₹30,000: (4,00,000 + 40,000 + 60,000 + 30,000) ÷ 1,000 = ₹530 per unit. Agar aap ₹500 par bech rahe the, toh har sale par ₹30 ka loss tha - aur yahi nikaalna is calculator ka poora point hai.",
+   "what": "Landed Cost Calculator un chaar bill ko jodta hai jo ek batch par aate hain - manufacturing, packaging, freight aur jo kuch aapne other me daala hai - taaki price quote karne se pehle pata ho ki godown me rakha maal asli me kitne ka pada. Factory ka invoice pehli line hai aur sabse kam daraane wali: wo gate par hi khatam ho jaata hai. Freight, insurance, clearing agent ka charge, port aur CFS fees aur warehouse tak ki tempo delivery, sab usi unit par baithte hain, aur inme se ek bhi us invoice par nahi hota.\n\nYe ek hi cheez tay karta hai: selling price ko kaunsa number beat karna hai. Tool poore batch ka ek total deta hai, isliye price par baat karne se pehle units se divide karo: 100 units ka batch, manufacturing ₹1,100 per unit (₹1.1 lakh), packaging ₹8,400, freight ₹6,900 aur clearing ₹3,200, total ₹1.28 lakh, matlab ₹1,285 per unit. Factory ne ₹1,100 bola tha isliye ₹1,240 par launch kiya, toh har sale par takriban ₹45 ki kami hai, marketplace commission se pehle. Freight rate badle to dobara chalao, kyunki pichhle quarter ka landed cost ek andaaza hai jise number ka libaas pehna diya gaya ho.",
+   "formula": "Total Landed Cost = mfg + pack + ship + other, aur Landed Cost per Unit = (mfg + pack + ship + other) ÷ units. Chaar fields batch ke total hain invoice se, per-unit price nahi: mfg ₹1.1 lakh, pack ₹8,400, ship ₹6,900 aur other ₹3,200 se Total Landed Cost ₹1.28 lakh banta hai, aur 100 units par har unit par ₹1,285 aata hai. Calculator batch total par ruk jaata hai, isliye units ka count paas me rakho, kyunki price list ko per-unit number chahiye. Jo duty wapas milegi use cash me di gayi duty se alag line me rakho.",
    "when": [
-    "Selling price set kar rahe ho aur ek unit ki asli cost chahiye.",
-    "Domestic supplier ko imported supplier se compare kar rahe ho.",
-    "Check karna hai ki koi product line actually paisa bana rahi hai ya nahi."
+    "Supplier ne ex-factory quote diya ho aur aapko wo per-unit cost chahiye jise shelf price beat kare.",
+    "Importer FOB par quote de raha ho aur domestic supplier delivered par, aur dono landed hone tak comparison theek nahi baithta.",
+    "Product aisi price par bik raha ho jahan chalna chahiye tha par nahi chal raha, aur dekhna ho kaunsi cost line chhoot rahi hai."
    ],
    "mistakes": [
-    "Manufacturing cost se price karna aur freight aur clearance chhod dena.",
-    "Tooling jaise one-off costs ko ek hi batch par baant dena, un volumes par nahi jinme woh kaam karenge.",
-    "Ye bhool jaana ki import par di gayi duties aur taxes baad mein credit ho sakti hain, isliye cash cost aur asli cost alag hote hain."
+    "mfg me factory ka per-unit quote daalna aur phir total ko dobara units se divide karna, jisse ₹1,285 ki unit ₹13 ki lagne lagti hai.",
+    "other me clearing agent ka bill, CFS charges aur inland freight ke bajaye round figure daalna; batch ki takriban 10% cost wahin chhupi hoti hai.",
+    "Ek container ka freight rate agle quarter tak le jaana; 100 units par ₹6,900 se ₹9,400 ka rate matlab ₹25 per unit seedhe margin se gaye."
    ]
   },
   "landunits": {
@@ -1042,17 +1042,17 @@
    "hi_outro": "Nau saal baad bhi wahi din 9 hi deta hai - 2004-06-15 aur 2013-06-15 dono 9 par aate hain, kyunki nau saal ka step digit total ko nau ke multiple se badalta hai. Date of Birth badlo aur digit bhi badal jaata hai."
   },
   "marketplace": {
-   "what": "Marketplace Fee Calculator dikhata hai ki Amazon, Flipkart ya Meesho par order ke baad platform apna hissa kaatne ke baad aapke account me asli kitna aata hai. Commission headline charge hai, par aksar wo akela nahi hota: shipping, closing fee, payment-gateway charge aur koi fixed other fees bhi usi order se nikalte hain. Tool in sab ko selling price se ghata kar wo amount dikhata hai jo aapko milta hai. Yahi number tay karta hai ki product ko us price par list karna theek hai ya nahi.",
-   "formula": "Total fees = selling price x commission rate / 100 + shipping fee + other fees. You receive = selling price minus total fees. Commission selling price par lagta hai, aapki cost par nahi, isliye 1,000 rupaye ke item par 15% commission 150 rupaye hai — chahe aapne use 300 me banaya ho ya 800 me. Apni asli shipping aur other fees daalo, andaaza nahi.",
+   "what": "Marketplace Fee Calculator Amazon, Flipkart ya Meesho par list ki hui price ko us amount me badal deta hai jo asli me aapke settlement account tak pahunchta hai. Commission wo fee hai jo seller ko yaad rehti hai, aur ye selling price par lagti hai, isliye discount dene par ghat jaati hai, par shipping fee aur fixed other fees zara bhi nahi hilti. Chhoti ticket ke item par commission nahi, yahi flat charges hain jo acchi dikhne wali listing ko loss me badal dete hain.\n\nYe ek hi sawaal tay karta hai: kis price par list karna hai, aur product platform par rakhna banta bhi hai ya nahi. ₹999 ki sale par 15% commission, ₹70 shipping aur ₹25 closing fee ke saath aapko ₹754 milte hain. Sale me price ₹899 karne par payout ₹669 reh jaata hai, matlab ₹100 ka discount aapke ₹85 le jaata hai, kyunki commission price ke saath girta hai par flat fees nahi. Sirf comm, ship aur other badal kar usi product ko doosre marketplace par price karo, ek bhi unit bheje bina.",
+   "formula": "Total Fees = sp × comm ÷ 100 + ship + other, aur You Receive = sp − Total Fees. Commission sp ka percentage hai, aapki cost ka kabhi nahi: sp ₹999 aur comm 15% par platform ₹150 leta hai, chahe product ₹300 me bana ho ya ₹800 me. Ship aur other rupee amounts hain, isliye ₹70 shipping fee ₹299 ke order par bhi ₹70 hai aur ₹2,999 ke order par bhi, isi wajah se price badalne par Total Fees aur You Receive ek saath nahi badalte.",
    "when": [
-    "Jab aap marketplace ke liye product price kar rahe ho aur gross price nahi, net payout chahiye.",
-    "Jab aap ek hi product do marketplaces ke alag fee table par compare kar rahe ho.",
-    "Jab commission slab badla ho aur aap dekhna chahte ho ki price ka kitna hissa chala gaya."
+    "Naya SKU list karne wale ho aur aisi price par payout chahiye jo customer asli me de.",
+    "Platform commission slab badle ya fixed fee lagaye aur live prices par asar dekhna ho.",
+    "Ek hi product do marketplaces par bikta ho aur jaanna ho kaunsa fee table order ka zyada hissa kha raha hai."
    ],
    "mistakes": [
-    "Sirf commission rate dekhna aur shipping aur closing fee bhool jaana, jo cut ko dugna kar sakte hain.",
-    "Ye maan lena ki fee aapki cost par lagti hai. Ye selling price par lagti hai, isliye patla-margin item loss me ja sakta hai.",
-    "Commission par GST bhool jaana, jo platform apni fee par leta hai."
+    "Sirf commission slab daalna aur closing fee aur payment-gateway charge chhod dena; ₹299 ke item par ye fixed fees aksar commission se bhi badi hoti hain.",
+    "Do marketplaces ko sirf commission rate par compare karna: dono 15% par bhi ship aur other daalne ke baad ek order par ₹60 ka farq aa jaata hai.",
+    "You Receive ko profit samajh lena. Ye payout hai, isliye listing ko viable kehne se pehle product ka landed cost isse ghatao."
    ]
   },
   "marketshare": {
