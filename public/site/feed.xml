@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Sun, 27 Dec 2026 05:33:42 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 01:37:06 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>GSTR-9 Is Due December 31: What Filing Late Costs</title>
+    <link>https://tankmetrics.in/news/gstr-9-due-december-31-what-a-late-annual-return-costs</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/gstr-9-due-december-31-what-a-late-annual-return-costs</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Tax Rules</category>
+    <description>The annual GST return for FY 2025-26 closes on December 31 and cannot be revised. Late fee is ₹50 to ₹200 a day, and the real cost is the three-year bar.</description>
+  </item>
   <item>
     <title>Zero seed rounds: D2C brands took 70% of the money</title>
     <link>https://tankmetrics.in/news/zero-seed-rounds-d2c-brands-took-70-percent-of-the-money</link>
@@ -238,14 +246,6 @@
     <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     <category>Funding</category>
     <description>Curefoods borrowed ₹125 crore from BlackSoil while it still loses money. Here is what the yearly interest bill looks like, and why debt beat selling shares.</description>
-  </item>
-  <item>
-    <title>How to Apply for an MSME Loan in India</title>
-    <link>https://tankmetrics.in/msme-loan-application</link>
-    <guid isPermaLink="true">https://tankmetrics.in/msme-loan-application</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>The MSME loan application, step by step: the Udyam certificate, the documents lenders ask for, where to apply, the fees, and what the loan really costs.</description>
   </item>
 </channel>
 </rss>

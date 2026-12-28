@@ -2,6 +2,63 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "gstr-9-due-december-31-what-a-late-annual-return-costs",
+   "title": "GSTR-9 Is Due December 31: What Filing Late Costs",
+   "dek": "The annual GST return for FY 2025-26 closes on December 31 and cannot be revised. Late fee is ₹50 to ₹200 a day, and the real cost is the three-year bar.",
+   "category": "Tax Rules",
+   "date": "2026-12-28",
+   "date_display": "December 28, 2026",
+   "source_name": "Taxmann",
+   "source_url": "https://www.taxmann.com/post/blog/gstr-9-late-fee",
+   "cta": {
+    "text": "The annual return reconciles GST you charged with GST you paid. Check any bill's tax split before you enter it in the tables.",
+    "href": "/gst-calculator",
+    "label": "Open the GST Calculator"
+   },
+   "related": [
+    {
+     "slug": "gst-input-tax-credit-explained",
+     "title": "Input Tax Credit: Why You Get GST Back"
+    },
+    {
+     "slug": "gst-composition-scheme-explained",
+     "title": "GST Composition Scheme: 1% Tax, Explained"
+    }
+   ],
+   "body_en": [
+    "<p>GSTR-9, the annual GST return for the year ended 31 March 2026, is due on Thursday, 31 December 2026. The same date applies to GSTR-9C, the reconciliation statement that goes with it for larger businesses. The return is filed under Section 44 of the CGST Act and Rule 80 of the CGST Rules, and unlike a monthly return it cannot be revised once you submit it. Whatever you file is the figure the department will compare with a year of monthly returns.</p>",
+    "<h2>Who has to file, and who can skip</h2>",
+    "<p>GSTR-9 is mandatory if your all-India aggregate turnover on one PAN crossed ₹2 crore in FY 2025-26. Below ₹2 crore it is optional. Above ₹5 crore you also file GSTR-9C, a self-certified statement that ties the return to your books; a chartered accountant's certificate is no longer needed.</p>",
+    "<p>Some businesses are out of scope. Composition dealers file GSTR-4 instead, and casual taxable persons, non-resident taxable persons, input service distributors, TDS deductors and e-commerce operators collecting TCS do not file GSTR-9. The annual return tile on the portal opens only after every GSTR-1 and GSTR-3B for the year has been filed, so one missing month blocks the whole thing.</p>",
+    "<h2>What a late annual return costs</h2>",
+    "<p>The late fee under Section 47(2) starts on 1 January 2027 and runs one day at a time until you file. It is charged in two halves, CGST and SGST, and the rate depends on turnover. Up to ₹5 crore it is ₹25 plus ₹25, so ₹50 a day, capped at 0.04% of your turnover in the state. Between ₹5 crore and ₹20 crore it is ₹100 a day, also capped at 0.04%. Above ₹20 crore it is ₹200 a day, capped at 0.5% of turnover.</p>",
+    "<h2>What the fee looks like on a real return</h2>",
+    "<p>A shop with ₹3 crore turnover that files on 10 January 2027 is 10 days late and pays 10 x ₹50 = ₹500. Its cap is 0.04% of ₹3 crore, which is ₹12,000, so the daily rate decides. If the same shop files a year late, 400 days at ₹50 comes to ₹20,000, and the fee stops at ₹12,000. A company with ₹12 crore turnover filing 40 days late pays 40 x ₹100 = ₹4,000 against a cap of ₹48,000. Above ₹20 crore the daily rate is higher but so is the ceiling: a ₹25 crore firm 30 days late pays ₹6,000, while its cap is ₹12.5 lakh.</p>",
+    "<p>One trap makes that fee bigger than it looks. Where GSTR-9C applies, the annual return is not complete until both forms are filed. Circular No. 246/03/2025-GST says the fee is charged once, for the delay in the complete return, and it keeps running until the later of the two filings. File GSTR-9 on 28 December and GSTR-9C on 12 January and you owe 12 days of fee, not zero.</p>",
+    "<h2>The deadline that is harder to fix than the fee</h2>",
+    "<p>After 31 December 2026 a return can still be filed with late fee for up to three years from the due date. Past that it is time-barred, and the department can assess the year from your monthly returns anyway. This is also the last date on which a GSTR-9 for FY 2022-23 can be filed at all, because its three-year window closes on the same day.</p>",
+    "<p>This year's return is harder to prepare than last year's. FY 2025-26 straddles two rate structures, because the 12% and 28% slabs were withdrawn on 22 September 2025, so outward supplies have to be split in Tables 9 and 17 between the old rates and the new ones. The rest of the work is reconciliation: the return ties your books to a year of GSTR-1, GSTR-3B and GSTR-2B filings, and a gap that you leave in it is the gap a later scrutiny starts from.</p>",
+    "<p>One deadline has already passed. Any input tax credit for FY 2025-26 not claimed in a return filed by 30 November 2026 is gone under Section 16(4), and it cannot be added back in GSTR-9.</p>",
+    "<p>What this means for you: check your PAN-level turnover for FY 2025-26 first, because it decides both whether you file and what the fee is. Reconcile GSTR-1, GSTR-3B, GSTR-2B and your books before you open the form, since there is no revision afterwards. If the reconciliation turns up a shortfall, pay the extra tax through DRC-03 with interest instead of leaving the year unfiled. The return then matches the portal, and the late fee is the smaller of the two problems.</p>"
+   ],
+   "body_hinglish": [
+    "<p>GSTR-9, yaani 31 March 2026 par khatam hue saal ka saalana GST return, 31 December 2026, Thursday ko due hai. Yahi date GSTR-9C par bhi lagti hai, jo bade kaarobar ke liye reconciliation statement hai. Return Section 44 aur Rule 80 ke tehat file hota hai, aur mahine ke return ki tarah ise submit karne ke baad revise nahi kar sakte. Jo aap file karenge, department usi ko saal bhar ke monthly returns se milayega.</p>",
+    "<h2>Kisko file karna hai, kaun chhod sakta hai</h2>",
+    "<p>Agar ek PAN par aapka all-India aggregate turnover FY 2025-26 mein ₹2 crore se upar gaya, to GSTR-9 zaroori hai. ₹2 crore se neeche ye optional hai. ₹5 crore se upar GSTR-9C bhi file hota hai, jo aapki books se return milane wala self-certified statement hai; CA ka certificate ab nahi chahiye.</p>",
+    "<p>Kuch kaarobar iske bahar hain. Composition dealer GSTR-4 file karte hain, aur casual taxable person, non-resident taxable person, input service distributor, TDS deductors aur TCS collect karne wale e-commerce operators GSTR-9 nahi bharte. Portal par annual return ka tile tabhi khulta hai jab saal ke saare GSTR-1 aur GSTR-3B file ho jayein, isliye ek chhoota mahina poora kaam rok deta hai.</p>",
+    "<h2>Late annual return ka asli kharcha</h2>",
+    "<p>Section 47(2) ka late fee 1 January 2027 se shuru hota hai aur file karne tak roz chalta hai. Ye do hisson mein lagta hai, CGST aur SGST, aur rate turnover par depend karta hai. ₹5 crore tak ₹25 plus ₹25, yaani ₹50 roz, state ke turnover ke 0.04% par ruk jata hai. ₹5 crore se ₹20 crore tak ₹100 roz, wahi 0.04% cap. ₹20 crore se upar ₹200 roz, cap 0.5%.</p>",
+    "<h2>Asli return par fee kaisi dikhti hai</h2>",
+    "<p>₹3 crore turnover wali dukaan 10 January 2027 ko file kare to 10 din late hai aur 10 x ₹50 = ₹500 deti hai. Uski cap ₹3 crore ka 0.04%, yaani ₹12,000 hai, isliye daily rate chalta hai. Wahi dukaan saal bhar late file kare to 400 din x ₹50 = ₹20,000 banta hai, par fee ₹12,000 par ruk jati hai. ₹12 crore turnover wali company 40 din late file kare to 40 x ₹100 = ₹4,000, jabki cap ₹48,000 hai. ₹20 crore se upar rate bhi zyada hai aur ceiling bhi: ₹25 crore ki firm 30 din late par ₹6,000 deti hai, cap ₹12.5 lakh.</p>",
+    "<p>Ek jaal is fee ko dekha hua bada bana deta hai. Jahan GSTR-9C lagta hai, wahan dono form file hone tak annual return poora nahi hota. Circular No. 246/03/2025-GST kehti hai ki fee ek hi baar lagti hai, poore return ki deri par, aur dono filing mein jo baad mein ho tab tak chalti hai. GSTR-9 28 December ko aur GSTR-9C 12 January ko file kiya, to 12 din ki fee banti hai, zero nahi.</p>",
+    "<h2>Wo deadline jo fee se bhi mushkil hai</h2>",
+    "<p>31 December 2026 ke baad return late fee ke saath teen saal tak file ho sakta hai. Uske baad time-bar ho jata hai, aur department monthly returns se saal ka assessment kar sakta hai. 31 December 2026 hi wo aakhri din hai jab FY 2022-23 ka GSTR-9 file ho sakta hai, kyunki uski teen saal ki window usi din band hoti hai.</p>",
+    "<p>Is saal ka return pichhle saal se mushkil hai. FY 2025-26 do rate structures ke beech baanta hai, kyunki 12% aur 28% slab 22 September 2025 ko hat gaye, isliye Table 9 aur 17 mein outward supply purane aur naye rate par alag dikhani padti hai. Baaki kaam reconciliation ka hai: return aapki books ko saal bhar ke GSTR-1, GSTR-3B aur GSTR-2B se milata hai, aur jo gap aap chhodte hain wahi aage scrutiny ki shuruaat banta hai.</p>",
+    "<p>Ek deadline pehle hi nikal chuki hai. FY 2025-26 ka jo input tax credit 30 November 2026 tak file hue return mein claim nahi hua, wo Section 16(4) ke tehat chala gaya, aur GSTR-9 mein wapas nahi jod sakte.</p>",
+    "<p>Aapke liye matlab: pehle FY 2025-26 ka PAN-level turnover dekho, kyunki wahi tay karta hai file karna hai ya nahi aur fee kitni hogi. Form kholne se pehle GSTR-1, GSTR-3B, GSTR-2B aur books mila lo, kyunki baad mein revision nahi hota. Agar reconciliation mein kami nikle to extra tax DRC-03 se interest ke saath bhar do, saal ko unfiled chhodne ke bajaye. Return portal se match kar jayega, aur late fee do dikkaton mein chhoti hai.</p>"
+   ]
+  },
+  {
    "slug": "zero-seed-rounds-d2c-brands-took-70-percent-of-the-money",
    "title": "Zero seed rounds: D2C brands took 70% of the money",
    "dek": "Indian startups raised $184.7 Mn across 16 deals in the week to December 25. Ecommerce brands took seven dollars in ten, and no seed round was signed.",
