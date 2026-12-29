@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Mon, 28 Dec 2026 05:34:15 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 01:35:32 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>From 1 January, GST Self-Invoices Need an IRN</title>
+    <link>https://tankmetrics.in/news/gst-self-invoices-need-an-irn-from-1-january</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/gst-self-invoices-need-an-irn-from-1-january</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Tax Rules</category>
+    <description>Self-invoices for reverse-charge purchases join e-invoicing on 1 January 2027, above ₹5 crore turnover. E-way bill numbers also grow from 12 to 14 digits.</description>
+  </item>
   <item>
     <title>GSTR-9 Is Due December 31: What Filing Late Costs</title>
     <link>https://tankmetrics.in/news/gstr-9-due-december-31-what-a-late-annual-return-costs</link>
@@ -238,14 +246,6 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <category>Funding</category>
     <description>ZFunds raised ₹50 crore to put 20,000 independent wealth managers on one platform. Its ₹3,000 crore of assets works out to about ₹15 lakh for each of them.</description>
-  </item>
-  <item>
-    <title>Personal Loan ROI: What the EMI Hides</title>
-    <link>https://tankmetrics.in/personal-loan-roi</link>
-    <guid isPermaLink="true">https://tankmetrics.in/personal-loan-roi</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>A 10% flat loan really costs about 20% a year. See how the EMI hides the real rate, what a processing fee adds, and how to compare two loan offers fairly.</description>
   </item>
 </channel>
 </rss>

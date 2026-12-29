@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T01:32:08Z",
+ "generated": "2026-12-29T01:32:55Z",
  "seed_count": 149,
  "suggestion_count": 1043,
  "keywords": [
@@ -166,7 +166,7 @@
    ]
   },
   {
-   "query": "fd calculator axis bank",
+   "query": "fd calculator icici",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -181,15 +181,6 @@
    "score": 16.56,
    "from": [
     "fd fixed deposit calculator"
-   ]
-  },
-  {
-   "query": "msme loan kya hota hai",
-   "demand": 9,
-   "covered": false,
-   "score": 16.56,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -238,7 +229,7 @@
    ]
   },
   {
-   "query": "fd calculator post office",
+   "query": "fd calculator axis bank",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -262,6 +253,15 @@
    "score": 14.72,
    "from": [
     "landed cost"
+   ]
+  },
+  {
+   "query": "msme loan kya hota hai",
+   "demand": 8,
+   "covered": false,
+   "score": 14.72,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -346,7 +346,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc bank",
+   "query": "fd calculator post office",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -476,7 +476,7 @@
    ]
   },
   {
-   "query": "fd calculator icici",
+   "query": "fd calculator hdfc bank",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -902,7 +902,7 @@
    ]
   },
   {
-   "query": "compound interest formula",
+   "query": "compound interest calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -975,7 +975,7 @@
    ]
   },
   {
-   "query": "down payment calculator",
+   "query": "down payment calculator car",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1173,7 +1173,7 @@
    ]
   },
   {
-   "query": "love calculator name",
+   "query": "love calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1399,7 +1399,7 @@
    ]
   },
   {
-   "query": "roi calculator in loan",
+   "query": "roi calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1651,7 +1651,7 @@
    ]
   },
   {
-   "query": "compound interest calculator",
+   "query": "compound interest formula",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1705,7 +1705,7 @@
    ]
   },
   {
-   "query": "down payment calculator car",
+   "query": "down payment calculator for bike",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1741,7 +1741,7 @@
    ]
   },
   {
-   "query": "epf calculator with existing balance",
+   "query": "epf calculator online",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1876,7 +1876,7 @@
    ]
   },
   {
-   "query": "love calculator",
+   "query": "love calculator name",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2074,7 +2074,7 @@
    ]
   },
   {
-   "query": "roi calculator india",
+   "query": "roi calculator in loan",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2116,6 +2116,15 @@
    "score": 8.28,
    "from": [
     "simple interest"
+   ]
+  },
+  {
+   "query": "sip calculator sbi",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "sip calculator"
    ]
   },
   {
@@ -2373,7 +2382,7 @@
    ]
   },
   {
-   "query": "down payment calculator for bike",
+   "query": "down payment calculator for mobile",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2418,7 +2427,7 @@
    ]
   },
   {
-   "query": "epf calculator on salary",
+   "query": "epf calculator with existing balance",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2589,7 +2598,7 @@
    ]
   },
   {
-   "query": "msme loan apply",
+   "query": "msme loan scheme",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2742,7 +2751,7 @@
    ]
   },
   {
-   "query": "roi calculator online",
+   "query": "roi calculator india",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2775,15 +2784,6 @@
    "score": 7.59,
    "from": [
     "simple interest"
-   ]
-  },
-  {
-   "query": "sip calculator sbi",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "sip calculator"
    ]
   },
   {
@@ -3158,7 +3158,7 @@
    ]
   },
   {
-   "query": "down payment calculator for mobile",
+   "query": "down payment calculator india",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3203,7 +3203,7 @@
    ]
   },
   {
-   "query": "epf calculator with current balance",
+   "query": "epf calculator on salary",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3347,7 +3347,7 @@
    ]
   },
   {
-   "query": "msme loan eligibility",
+   "query": "msme loan apply",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3455,7 +3455,7 @@
    ]
   },
   {
-   "query": "roi calculator formula",
+   "query": "roi calculator online",
    "demand": 10,
    "covered": true,
    "score": 6.9,
