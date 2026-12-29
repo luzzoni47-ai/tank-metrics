@@ -568,24 +568,24 @@
   },
   "retention": {
     "inputs": {
-      "Customers (Start)": "12",
-      "Customers (End)": "12",
-      "New Customers Added": "12"
+      "Customers (Start)": "1000",
+      "Customers (End)": "1000",
+      "New Customers Added": "100"
     },
     "rows": [
       {
         "l": "Retention",
-        "v": "0.0%"
+        "v": "90.0%"
       },
       {
         "l": "Churn",
-        "v": "100.0%"
+        "v": "10.0%"
       }
     ],
-    "intro": "A realistic Repeat Rate, Retention & Churn example, filled in below.",
-    "outro": "Repeat Rate, Retention & Churn settles it with Retention % = (Customers at End − New Customers) ÷ Customers at Start × 100; Churn % = 100 − Retention %. Edit any input above.",
-    "hi_intro": "Ek realistic Repeat Rate, Retention & Churn example, neeche bhara hua.",
-    "hi_outro": "Repeat Rate, Retention & Churn ka formula: Retention % = (Customers at End − New Customers) ÷ Customers at Start × 100; Churn % = 100 − Retention %. Koi bhi field badlo."
+    "intro": "A month that ends exactly where it started, with 100 new customers inside it. The three numbers are below, and the 900 who stayed are the answer.",
+    "outro": "Set New Customers Added to 0 and this reads 100% retention, which is why the field exists: the tool trusts your arrival count to tell it who is new. Edit any input above.",
+    "hi_intro": "Ek mahina jo wahin khatam hua jahan shuru hua, beech me 100 naye customers. Teen numbers neeche hain, aur jawab hai woh 900 jo ruke.",
+    "hi_outro": "New Customers Added ko 0 karo to page 100% retention dikhata hai — isi liye ye field hai: tool aapke naye customers ki ginti par bharosa karta hai. Koi bhi field badlo."
   },
   "roas": {
     "inputs": {
@@ -891,9 +891,9 @@
       }
     ],
     "intro": "A realistic Landed Cost Calculator example, filled in below.",
-    "outro": "Landed Cost Calculator settles it with Landed Cost per Unit = (Manufacturing + Packaging + Shipping + Other Costs) ÷ Units. Edit any input above.",
+    "outro": "Landed Cost Calculator settles it with Total Landed Cost = mfg + pack + ship + other, and Landed Cost per Unit = (mfg + pack + ship + other) ÷ units. Edit any input above.",
     "hi_intro": "Ek realistic Landed Cost Calculator example, neeche bhara hua.",
-    "hi_outro": "Landed Cost Calculator ka formula: Landed Cost per Unit = (Manufacturing + Packaging + Shipping + Other Costs) ÷ Units. Koi bhi field badlo."
+    "hi_outro": "Landed Cost Calculator ka formula: Total Landed Cost = mfg + pack + ship + other, aur Landed Cost per Unit = (mfg + pack + ship + other) ÷ units. Koi bhi field badlo."
   },
   "marketplace": {
     "inputs": {
@@ -913,9 +913,9 @@
       }
     ],
     "intro": "A realistic Marketplace Fee Calculator example, filled in below.",
-    "outro": "Marketplace Fee Calculator settles it with Total fees = selling price x commission rate / 100 + shipping fee + other fees. Edit any input above.",
+    "outro": "Marketplace Fee Calculator settles it with Total Fees = sp × comm ÷ 100 + ship + other, and You Receive = sp − Total Fees. Edit any input above.",
     "hi_intro": "Ek realistic Marketplace Fee Calculator example, neeche bhara hua.",
-    "hi_outro": "Marketplace Fee Calculator ka formula: Total fees = selling price x commission rate / 100 + shipping fee + other fees. Koi bhi field badlo."
+    "hi_outro": "Marketplace Fee Calculator ka formula: Total Fees = sp × comm ÷ 100 + ship + other, aur You Receive = sp − Total Fees. Koi bhi field badlo."
   },
   "codrto": {
     "inputs": {
@@ -1256,24 +1256,24 @@
   },
   "clientprofit": {
     "inputs": {
-      "Client Fee": "450000 ₹",
-      "Delivery Cost": "180000 ₹",
-      "Allocated Overhead": "95000 ₹"
+      "Client Fee": "200000 ₹",
+      "Delivery Cost": "130000 ₹",
+      "Allocated Overhead": "30000 ₹"
     },
     "rows": [
       {
         "l": "Client Profit",
-        "v": "₹1,75,000.00"
+        "v": "₹40,000.00"
       },
       {
         "l": "Margin",
-        "v": "38.9%"
+        "v": "20.0%"
       }
     ],
-    "intro": "A realistic Client Profitability example, filled in below.",
-    "outro": "Client Profitability settles it with Client Profit = Fee − Delivery Cost − Allocated Overhead. Edit any input above.",
-    "hi_intro": "Ek realistic Client Profitability example, neeche bhara hua.",
-    "hi_outro": "Client Profitability ka formula: Client Profit = Fee − Delivery Cost − Allocated Overhead. Koi bhi field badlo."
+    "intro": "A ₹2 lakh retainer, ₹1.3 lakh of delivery cost and ₹30,000 of allocated overhead. The ₹40,000 left over is the whole point of the page.",
+    "outro": "Raise the fee to ₹2.5 lakh with the same delivery cost typed above and the margin goes to 36% — that price rise is the lever this page exists to find. Edit any input above.",
+    "hi_intro": "₹2 lakh retainer, ₹1.3 lakh delivery cost aur ₹30,000 allocated overhead. Bacha ₹40,000 hi is page ka poora matlab hai.",
+    "hi_outro": "Upar fee ₹2.5 lakh kar do, delivery cost wahi rehne par margin 36% ho jaata hai — isi price lever ko dhoondhne ke liye ye page hai. Koi bhi field badlo."
   },
   "utilization": {
     "inputs": {

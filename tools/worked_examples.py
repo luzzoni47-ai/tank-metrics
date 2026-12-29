@@ -78,6 +78,12 @@ OVERRIDES: dict[str, dict[str, str]] = {
     "dilution": {"before": "100", "offered": "10"},
     "bmi": {"weight": "70", "height": "175"},
     "savegoal": {"goal": "1000000", "have": "100000", "monthly": "10000"},
+    # The generic ladder gave start=end=new=12, so the page shipped a 0% retention
+    # / 100% churn example — the opposite of the guide's own 90/10 illustration.
+    "retention": {"start": "1000", "end": "1000", "new": "100"},
+    # Generic 450000/180000/95000 read like a placeholder order; the guide's
+    # 20%-margin agency account is what the page is actually arguing about.
+    "clientprofit": {"fee": "200000", "delivery": "130000", "overhead": "30000"},
     # 1 crore market, 10% reachable, 10% winnable — round at every step.
     "tam": {"tam": "10000000", "sampct": "10", "sompct": "10"},
     "numwords": {"n": "100000"},

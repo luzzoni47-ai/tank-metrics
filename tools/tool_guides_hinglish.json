@@ -460,18 +460,20 @@
    ]
   },
   "clientprofit": {
-   "what": "Client profitability woh sawaal hai jo agency owner bahut der se poochta hai: team, tools aur overhead nikalne ke baad, is client ne mujhe paisa banaya ya nahi? ₹2 lakh mahina ka retainer achha client lagta hai - jab tak us par lage teen log, ad tools, aur rent-admin ka hissa na gin lo. Bahut agencies ko pata chalta hai ki unka sabse bada client sabse patla margin hai, aur sabse chhota chup-chaap sabse profitable. Yeh calculator fee ke saath delivery cost aur overhead rakhta hai.",
-   "formula": "Client Profit = Fee − Delivery Cost − Allocated Overhead. Margin % = (Profit ÷ Fee) × 100. ₹2,00,000 fee, ₹1,30,000 delivery cost aur ₹30,000 allocated overhead par ₹40,000 bachta hai - 20% margin. Agencies ke liye 40% se 60% healthy hai, 20% kamzor, aur 15% se neeche client aksar ek late payment door loss se hota hai. Maksad clients ko nikaalna nahi, jinki price badhani hai unhe dhoondhna hai.",
+   "what": "Client Profitability ek hi account dekhta hai — uski fee, use serve karne ki delivery cost, aur agency overhead ka uska hissa — aur wahi sawaal poochta hai jo owner buri quarter ke baad poochta hai: team, tools aur rent nikalne ke baad is client ne kuch chhoda ya nahi? ₹2 lakh ka retainer achha lagta hai jab tak ₹1.3 lakh salary-freelancer aur ₹30,000 allocated rent-software-admin samne na rakho; bache ₹40,000 matlab 20% margin, jo agency ke liye patla hai — healthy 40-60% hota hai. Ye renewal ka faisla hai: kiski price badhegi, kiska scope katega, kisko politely bye.\n\nPer-account hona hi is page aur Agency Profit Margin ka farak hai — woh total revenue aur total cost se shuru karta hai. Yahan overhead woh allocation hai jo aap type karte ho, headcount ya revenue ke hisaab se, aur tool aapka rule jaisa hai waisa maan leta hai; imaandari typing se pehle tay karne me hai. Delivery cost sirf is account ko serve karne ki lagat hai: team hours, media tools, freelancer invoice. Founder ka apna waqt chhod do to 20% margin wala account chup-chaap poora hafta kha jaata hai.",
+   "formula": "Client Profit = fee − delivery − overhead, aur Margin % = Client Profit ÷ fee × 100, teen fields ke saath: fee (Client Fee), delivery (Delivery Cost) aur overhead (Allocated Overhead). Fee ₹2 lakh, delivery ₹1.3 lakh, overhead ₹30,000 par ₹40,000 bachta hai — 20.0% margin. Client Profit negative matlab late payment se pehle hi account loss me hai. 40% se upar bench time aur sales ka kharcha uthta hai; 15% se 25% ke beech ek scope creep ya late invoice ise loss bana deta hai.",
    "when": [
-    "Client list review kar rahe ho aur dekhna hai kaunsa rishta actually paisa deta hai.",
-    "Retainer renew karne wale ho aur price tay karne se pehle numbers chahiye.",
-    "Naya client unke diye price par lena hai ya nahi ye decide karna hai."
+    "Retainer renew hone wala hai aur nayi fee bolne se pehle margin samne chahiye.",
+    "Client list team se badi ho gayi hai aur accounts ko fee ke bajaye profit se rank karna hai.",
+    "Client usi fee me extra scope maang raha hai aur extra kaam ki lagat tay karni hai."
    ],
    "mistakes": [
-    "Overhead chhod dena. Rent, software aur admin asli costs hain aur har client unme hissa rakhta hai.",
-    "Sirf woh ghante ginna jo dikhte hain. Agency owner ka apna waqt bhi cost hai, chahe timesheet par na ho.",
-    "Low-margin client ko price badhane se pehle nikaal dena. Aksar fix zyada fee hoti hai, khoya client nahi."
-   ]
+    "Allocated overhead zero chhod dena. Rent, software seats aur admin asli cash hain aur har account unme hissa rakhta hai; inke bina margin bank statement se zyada dikhta hai.",
+    "Founder ke ghante free maan lena. Jab owner hi delivery team hai, account woh salary kha raha hai jo kabhi timesheet par nahi aati.",
+    "Patle account ko price badhane se pehle nikaal dena. 20% wala client 15% zyada fee maan le to woh naya client dhoondhne ki lagat se sasta padta hai."
+   ],
+   "hi_intro": "₹2 lakh retainer, ₹1.3 lakh delivery cost aur ₹30,000 allocated overhead. Bacha ₹40,000 hi is page ka poora matlab hai.",
+   "hi_outro": "Upar fee ₹2.5 lakh kar do, delivery cost wahi rehne par margin 36% ho jaata hai — isi price lever ko dhoondhne ke liye ye page hai. Koi bhi field badlo."
   },
   "cm": {
    "what": "Contribution margin batata hai ki har sale se variable cost nikalne ke baad kya bachta hai, aur yahi number batata hai ki product business ka kharcha utha sakta hai ya nahi. Rs 500 me becho aur variable cost Rs 300 ho to contribution Rs 200, yaani 40% margin. Yahi Rs 200 rent, salary, ads aur baaki fixed costs cover karta hai; fixed costs cover hone ke baad hi profit banta hai. Ye calculator selling price aur variable cost se per-unit contribution aur percentage deta hai.",
@@ -1439,18 +1441,20 @@
    ]
   },
   "retention": {
-   "what": "Retention matlab kitne customers wapas aate hain; churn matlab kitne chhod dete hain. Dono milkar tay karte hain growth compound karegi ya leak karegi. Mahine ki shuruaat 1,000 customers se, aakhir bhi 1,000, aur beech me 100 naye aaye - matlab 100 purane gaye: retention 90%, churn 10%. Business har mahine customers jodta reh sakta hai aur phir bhi sikud sakta hai agar churn acquisition se zyada ho. Ye calculator dono dikhata hai, taaki leak bucket khaali hone se pehle dikh jaaye.",
-   "formula": "Retention % = (Customers at End − New Customers) ÷ Customers at Start × 100; Churn % = 100 − Retention %. 1,000 se shuru, 1,000 pe khatam, 100 naye: retained = 1,000 − 100 = 900, toh retention 90% aur churn 10%. Yahi ghatana zyadatar founders chhod dete hain - naye customers purane jaane ko chhupa dete hain, aur sirf calculation sach dikhati hai.",
+   "what": "Repeat Rate, Retention & Churn wahi teen ginti leta hai jo mahine ke aakhir me founder ke paas already hoti hai — shuruaat ke customers, aakhir ke customers, aur closing count me se kitne usi mahine jeete gaye — aur batata hai closing base me kitne log pehle mahine se kharid rahe the. 1,000 se shuru, 1,000 par khatam, beech me 100 naye, matlab 900 purane ruke: retention 90%, churn 10%, growth zero. Ye ek hi faisla settle karta hai — acquisition ka paisa badhti hui base me lag raha hai ya leak bharte ja raha hai.\n\nYe jaan-boojh kar cohort ka rate hai, company ka health score nahi. Churn Rate page aapse gaye customers poochta hai; ye page start, end aur new se hi nikal leta hai, kyunki zyadatar dashboard closing total deta hai jisme mahine ki nayi sales pehle se mili hoti hai. New Customers Added ka alag field isi liye hai — achha sales month loyalty nahi banta — aur retention-churn saath dikhte hain kyunki achhe mahine me dono ulti taraf jaate hain.",
+   "formula": "Retention % = (end − new) ÷ start × 100, aur Churn % = 100 − Retention %, jahan start = Customers (Start), end = Customers (End) aur new = New Customers Added. 1,000 / 1,000 / 100 par retained = 900, yaani Retention 90.0% aur Churn 10.0%. Opening count zero ho to tool 0% deta hai, divide-by-zero nahi karta. Agar end − new start se bada aaye to naye customers do baar gine gaye hain ya opening figure kisi doosri base ka hai.",
    "when": [
-    "Subscription ya repeat-purchase business healthy hai ya nahi, ye naap rahe ho.",
-    "Retention pe invest karein ya acquisition pe, ye tay kar rahe ho.",
-    "Churn badalne ka saal bhar ke growth pe asar dekhna hai."
+    "Mahina shuru se zyada customers par band hua aur jaanna hai unme purane kitne hain.",
+    "Agle quarter ka budget retention offer aur naye ad spend me baant rahe ho.",
+    "Investor cohort retention maangta hai aur dashboard sirf total customers dikhata hai."
    ],
    "mistakes": [
-    "Naye customers ko retention ginna, jisse gaye hue chhup jaate hain.",
-    "Churn mahine ka naapkar business ko saal ke numbers pe judge karna, ya ulta.",
-    "Chhote churn ko harmless maan lena - 5% mahina matlab saal me aadhi se zyada base gayi."
-   ]
+    "New Customers Added khaali chhod dena. Tool phir poora closing count retained maan leta hai aur 100% retention, 0% churn dikhata hai — ganit ko pata hi nahi chal sakta ki naye buyers aaye, jab tak aap likho nahi.",
+    "Closing count se divide karna, opening count se nahi. Isse badhte mahine me retention kam dikhta hai aur sikudte mahine me zyada, yaani mahine compare karna band ho jaate hain.",
+    "Mahine ka rate aur saal ka rate mila dena. Is page ki benchmark line saal ka churn range deti hai, aur period badal dene se sehatmand business sankat lagne lagta hai ya asli leak chhup jaata hai."
+   ],
+   "hi_intro": "Ek mahina jo wahin khatam hua jahan shuru hua, beech me 100 naye customers. Teen numbers neeche hain, aur jawab hai woh 900 jo ruke.",
+   "hi_outro": "New Customers Added ko 0 karo to page 100% retention dikhata hai — isi liye ye field hai: tool aapke naye customers ki ginti par bharosa karta hai. Koi bhi field badlo."
   },
   "revmul": {
    "what": "Revenue Multiple price-to-sales test hai: ye batata hai ki business saal me jitne rupaye bechta hai, buyer uske har rupaye ke liye kitne rupaye de raha hai. Price ko Valuation aur barah mahine ki sales ko Annual Revenue me daalo, aur wahi multiple milta hai jo broker early-stage, tez badhti ya unprofitable companies ke liye sabse pehle bolta hai. Ye multiple tab kaam aata hai jab profit patla ho ya jaan-boojh kar reinvest ho raha ho, kyunki sales se bahas karna mushkil hai - koi add-back nahi, koi depreciation policy nahi, koi owner-salary adjustment nahi.\n\nBaaki ye hai ki turnover ke baad kya bachta hai, ye yahan nahi dikhta. Recurring subscription ka ek rupaya aur one-off project ka ek rupaya yahan barabar ginte hain, jabki buyers dono ke liye bahut alag dete hain. Isliye 3x revenue ka matlab tab tak kam hai jab tak margin aur growth saath na ho: 3x par do firms ek 30 paisa aur doosri 5 paisa per rupaya rakh sakti hain. Multiple se sector ki range tay karo, phir margin, retention aur growth se range ke andar ka point chuno.",

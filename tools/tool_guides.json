@@ -587,18 +587,38 @@
    ]
   },
   "clientprofit": {
-   "what": "Client profitability answers the question an agency owner asks too late: after paying the team, the tools and the overhead, did this client actually make me money? A ₹2 lakh a month retainer feels like a good client until you count the three people on it, the ad tools, and the share of rent and admin it consumes. Many agencies discover their biggest client is their thinnest margin, and their smallest is quietly the most profitable. This calculator puts the delivery cost and the overhead next to the fee.",
-   "formula": "Client Profit = Fee − Delivery Cost − Allocated Overhead. Margin % = (Profit ÷ Fee) × 100. A ₹2,00,000 fee with ₹1,30,000 of delivery cost and ₹30,000 of allocated overhead leaves ₹40,000, a 20% margin. For agencies, 40% to 60% is healthy, 20% is fragile, and below 15% the client is usually one late payment away from being a loss. The point of the exercise is to find the clients to raise prices for, not to fire them.",
+   "what": "Client Profitability takes one account — the fee it pays, the delivery cost of serving it, and the slice of agency overhead it carries — and answers the question an owner usually asks after a bad quarter: net of the people, the tools and the rent, did this client leave anything? A ₹2 lakh retainer reads well until ₹1.3 lakh of salary and freelancer invoices and ₹30,000 of allocated rent, software and admin are set against it; the ₹40,000 that survives is a 20% margin, thin for an agency that needs 40-60% to fund bench time and new business. It exists for the renewal conversation: which client gets a price rise, which gets its scope cut, and which gets a polite goodbye.\n\nPer-account is the whole difference between this page and Agency Profit Margin, which starts from total revenue and total costs. Overhead here is an allocation you type in — a share of rent by headcount, or by revenue — and the tool takes your rule at face value, so the honest part happens before you type. Delivery cost is only what serving this account consumes: team hours, media tools, the freelancer invoice. Leave the founder's own time out and an account that looks like 20% margin quietly eats the week.",
+   "formula": "Client Profit = fee − delivery − overhead, and Margin % = Client Profit ÷ fee × 100, using the three fields fee (Client Fee), delivery (Delivery Cost) and overhead (Allocated Overhead). Fee ₹2 lakh with delivery ₹1.3 lakh and overhead ₹30,000 leaves ₹40,000, a 20.0% margin. Negative Client Profit means the account loses money before a single late payment. Above 40% it funds bench time and sales; between 15% and 25% one scope creep or a delayed invoice turns it into a loss.",
    "when": [
-    "You are reviewing the client list and want to see which relationships actually pay.",
-    "You are about to renew a retainer and want the numbers before you agree a price.",
-    "You are deciding whether to take on a new client at the price they are offering."
+    "A retainer is up for renewal and you want the margin in front of you before quoting the new fee.",
+    "The client list has outgrown the team and accounts need ranking by profit rather than by fee.",
+    "A client asks for extra scope inside the same fee and you want to price what the extra work costs to deliver."
    ],
    "mistakes": [
-    "Leaving overhead out. Rent, software and admin are real costs and every client carries a share of them.",
-    "Counting only the hours you can see. An agency owner's own time is a cost even when it is not on a timesheet.",
-    "Firing the low-margin client before trying a price increase. Often the fix is a higher fee, not a lost client."
-   ]
+    "Leaving allocated overhead at zero. Rent, software seats and admin are real cash, and every account carries a share; without them the margin reads higher than the bank statement.",
+    "Pricing the founder's own hours at nothing. When the owner is the delivery team, the account is consuming a salary that never lands on a timesheet.",
+    "Dropping the thin account before repricing it. A 20% client who accepts a 15% fee increase is usually worth more than the cost of replacing them."
+   ],
+   "faq": [
+    [
+     "How is this different from the Agency Profit Margin calculator?",
+     "Agency Profit Margin takes agency revenue and total costs and returns the margin of the whole business. This one is a single account: its fee, against its own delivery cost and an overhead share you allocate."
+    ],
+    [
+     "What belongs in allocated overhead?",
+     "The fixed bills that do not move with this client — rent, software subscriptions, admin and finance time. Pick one allocation rule, by headcount or by revenue share, and apply it to every account so the ranking compares like with like."
+    ],
+    [
+     "Why does the margin differ from what my accountant reports?",
+     "The accountant spreads real invoices across the year. This tool uses the fee, delivery and overhead you type, so it answers whether the account is worth keeping, not what the year-end P&L will show."
+    ],
+    [
+     "Should the owner's time go into delivery cost?",
+     "Yes, at what you would pay someone else to do the work. Leaving it out is the most common way an agency finds out too late that its cheapest-looking client is the one losing money."
+    ]
+   ],
+   "intro": "A ₹2 lakh retainer, ₹1.3 lakh of delivery cost and ₹30,000 of allocated overhead. The ₹40,000 left over is the whole point of the page.",
+   "outro": "Raise the fee to ₹2.5 lakh with the same delivery cost typed above and the margin goes to 36% — that price rise is the lever this page exists to find. Edit any input above."
   },
   "cm": {
    "what": "Contribution margin is what is left from each sale after the variable cost of making it, and it is the number that tells you whether a product can pay for the business at all. Sell at Rs 500 with Rs 300 of variable cost and the contribution is Rs 200, a 40% margin. That Rs 200 is what covers rent, salaries, ads and every other fixed cost; only once the fixed costs are covered does any of it become profit. This calculator takes your selling price and variable cost per unit and returns the contribution per unit and as a percentage, so you can see how many units it takes to break even.",
@@ -1912,18 +1932,38 @@
    ]
   },
   "retention": {
-   "what": "Retention is the share of customers who come back; churn is the share who leave. Together they decide whether growth compounds or leaks. If you start a month with 1,000 customers, end with 1,000 and added 100 new ones along the way, then 100 old customers left - retention is 90% and churn is 10%. A business can add customers every month and still shrink if churn is higher than acquisition. This calculator shows both, so the leak is visible before it empties the bucket.",
-   "formula": "Retention % = (Customers at End − New Customers) ÷ Customers at Start × 100; Churn % = 100 − Retention %. Start with 1,000, end with 1,000, add 100 new: retained = 1,000 − 100 = 900, so retention is 90% and churn 10%. The subtraction is what most founders miss - new customers mask old ones leaving, and only the calculation shows the truth.",
+   "what": "Repeat Rate, Retention & Churn takes the three counts a founder already has at month end — customers at the start, customers at the end, and how many of the closing count were won during the month — and works out how much of that closing base was already buying a month earlier. Start with 1,000, finish with 1,000 and add 100 new buyers, and 900 of the original thousand stayed: retention 90%, churn 10%, growth zero. It settles one decision, and only one: whether the money going into acquisition is compounding a growing base or refilling a leaking one.\n\nIt is deliberately a cohort's own rate, not a company health score. The Churn Rate page on this site asks you for the customers who left; this one infers departures from start, end and new, because most dashboards hand an owner a closing total with the month's sales already mixed in. New Customers Added is a separate field precisely so that a good sales month cannot pass for loyalty, and retention and churn print side by side because they move in opposite directions the moment a month goes well. The comparison worth making is this month against the same count last month, on the same period length — the same 5% is noise over a year and an emergency over a week.",
+   "formula": "Retention % = (end − new) ÷ start × 100, and Churn % = 100 − Retention %, where start is Customers (Start), end is Customers (End) and new is New Customers Added. At 1,000 / 1,000 / 100 the retained cohort is 1,000 − 100 = 900, so Retention 90.0% and Churn 10.0%. An opening count of zero returns 0% instead of dividing by zero. If end − new comes out above start, new customers were counted twice or the opening figure was pulled from a different base.",
    "when": [
-    "You are measuring whether a subscription or repeat-purchase business is healthy.",
-    "You are deciding how much to invest in retention versus acquisition.",
-    "You want to see how a churn change affects growth over a year."
+    "A month closed with more customers than it opened and you want to know how many of them are old ones.",
+    "You are splitting next quarter's budget between a retention offer and more acquisition spend.",
+    "An investor asks for cohort retention and the dashboard only shows a customer total."
    ],
    "mistakes": [
-    "Counting new customers as retention, which hides the ones who left.",
-    "Measuring churn monthly but judging the business on annual numbers, or the reverse.",
-    "Assuming a small churn is harmless - 5% a month is more than half the base gone in a year."
-   ]
+    "Leaving New Customers Added blank. The tool then reads the whole closing count as retained and prints 100% retention and 0% churn — the arithmetic has no way to know buyers arrived unless you type them.",
+    "Dividing by the closing count instead of the opening one. That understates retention in a growth month and flatters it in a shrinking one, so the months stop being comparable.",
+    "Mixing a monthly rate with an annual one. The benchmark line on this page quotes a yearly churn range, and blending the periods turns a healthy business into a crisis or hides a real leak."
+   ],
+   "faq": [
+    [
+     "How is this different from the Churn Rate calculator?",
+     "Churn Rate asks for the customers who left and divides by the opening count. This page never asks for departures — it infers them from start, end and new, so new sales cannot hide old losses."
+    ],
+    [
+     "Why does retention read 100% after a month I know lost customers?",
+     "Because New Customers Added is zero. With start and end equal and no arrivals, every customer still counted looks like a kept one; entering the real arrivals splits the two."
+    ],
+    [
+     "Should I count customers or orders?",
+     "Customers: unique accounts, phone numbers or subscription IDs. Counting orders makes one person who buys twice look like two retained customers and inflates the base the rate is measured against."
+    ],
+    [
+     "Which period should the three counts cover?",
+     "One month of subscription data, or one season of retail, always the same length. The 5-7% in the benchmark line is yearly; 5% monthly compounds to about 46% of the base gone in a year."
+    ]
+   ],
+   "intro": "A month that ends exactly where it started, with 100 new customers inside it. The three numbers are below, and the 900 who stayed are the answer.",
+   "outro": "Set New Customers Added to 0 and this reads 100% retention, which is why the field exists: the tool trusts your arrival count to tell it who is new. Edit any input above."
   },
   "revmul": {
    "what": "The Revenue Multiple is the price-to-sales test: it tells you how many rupees a buyer is paying for each rupee the business sells in a year. Put the price in as Valuation and twelve months of turnover in as Annual Revenue, and it gives the multiple a broker quotes first for early-stage, fast-growing or unprofitable companies. It is the multiple of choice when profit is thin or deliberately reinvested, because sales are hard to argue with - no add-backs, no depreciation policy, no owner-salary adjustment.\n\nThe catch is that turnover says nothing about what survives it. A rupee of annual subscription renewals and a rupee of one-off project work both count the same here, yet buyers pay very differently for them. That is why 3x revenue means little until you put the margin and the growth rate beside it: two firms at 3x can be keeping 30 paise and 5 paise of every sales rupee respectively. Use the multiple to fix the range for the sector, then let margin, retention and growth decide the point inside it.",
