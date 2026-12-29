@@ -14,11 +14,6 @@
   },
   {
    "overlap": 0.059,
-   "a": "/cagr-compound-annual-growth-rate",
-   "b": "/repeat-rate-retention-and-churn"
-  },
-  {
-   "overlap": 0.059,
    "a": "/dilution-calculator",
    "b": "/mrp-reverse-calculator"
   },
@@ -26,6 +21,36 @@
    "overlap": 0.059,
    "a": "/ltv-cac-ratio",
    "b": "/shark-tank-pitch-check"
+  },
+  {
+   "overlap": 0.058,
+   "a": "/dilution-calculator",
+   "b": "/hra-exemption-calculator"
+  },
+  {
+   "overlap": 0.058,
+   "a": "/gratuity-calculator",
+   "b": "/hra-exemption-calculator"
+  },
+  {
+   "overlap": 0.058,
+   "a": "/dilution-calculator",
+   "b": "/gratuity-calculator"
+  },
+  {
+   "overlap": 0.058,
+   "a": "/ltv-cac-ratio",
+   "b": "/straight-line-depreciation"
+  },
+  {
+   "overlap": 0.058,
+   "a": "/dilution-calculator",
+   "b": "/salary-take-home-estimator"
+  },
+  {
+   "overlap": 0.058,
+   "a": "/built-up-area-vs-carpet-area",
+   "b": "/discount-impact-on-profit"
   }
  ],
  "worst_pages": [
@@ -46,9 +71,29 @@
    "closest_overlap": 0.059
   },
   {
-   "page": "/cagr-compound-annual-growth-rate",
+   "page": "/dilution-calculator",
    "closest_overlap": 0.059
+  },
+  {
+   "page": "/ltv-cac-ratio",
+   "closest_overlap": 0.059
+  },
+  {
+   "page": "/shark-tank-pitch-check",
+   "closest_overlap": 0.059
+  },
+  {
+   "page": "/hra-exemption-calculator",
+   "closest_overlap": 0.058
+  },
+  {
+   "page": "/straight-line-depreciation",
+   "closest_overlap": 0.058
+  },
+  {
+   "page": "/salary-take-home-estimator",
+   "closest_overlap": 0.058
   }
  ],
- "median_overlap": 0.05
+ "median_overlap": 0.049
 }
