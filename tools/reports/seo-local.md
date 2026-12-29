@@ -1,6 +1,6 @@
 # SEO check (local) - 2026-12-29
 
-Pages checked: **300**
+Pages checked: **301**
 All 200: **yes**
 Problems: **0**
 

@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Tue, 29 Dec 2026 01:35:32 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 03:35:13 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>From 1 January, GST Self-Invoices Need an IRN</title>
@@ -14,6 +14,14 @@
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     <category>Tax Rules</category>
     <description>Self-invoices for reverse-charge purchases join e-invoicing on 1 January 2027, above ₹5 crore turnover. E-way bill numbers also grow from 12 to 14 digits.</description>
+  </item>
+  <item>
+    <title>What to Charge a Client Who Pays in Dollars</title>
+    <link>https://tankmetrics.in/freelance-rate-in-dollars</link>
+    <guid isPermaLink="true">https://tankmetrics.in/freelance-rate-in-dollars</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>Quote a rate for an overseas client without losing it to the currency spread, wire fees, GST on service exports and advance tax — worked out on one invoice.</description>
   </item>
   <item>
     <title>GSTR-9 Is Due December 31: What Filing Late Costs</title>
@@ -238,14 +246,6 @@
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Gratuity is 4.81% of basic plus DA you owe every employee after five years. See the 15/26 formula, the five-year rule, and what to set aside every month.</description>
-  </item>
-  <item>
-    <title>ZFunds&#x27; ₹50 Crore Round: ₹15 Lakh Per Adviser</title>
-    <link>https://tankmetrics.in/news/zfunds-50-crore-series-a-15-lakh-per-wealth-manager</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/zfunds-50-crore-series-a-15-lakh-per-wealth-manager</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Funding</category>
-    <description>ZFunds raised ₹50 crore to put 20,000 independent wealth managers on one platform. Its ₹3,000 crore of assets works out to about ₹15 lakh for each of them.</description>
   </item>
 </channel>
 </rss>
