@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-29T01:32:55Z",
+ "generated": "2026-12-30T01:32:13Z",
  "seed_count": 149,
- "suggestion_count": 1043,
+ "suggestion_count": 1046,
  "keywords": [
   {
    "query": "debt equity transaction",
@@ -40,7 +40,7 @@
    ]
   },
   {
-   "query": "cagr calculator by finology",
+   "query": "cagr calculator excel",
    "demand": 10,
    "covered": false,
    "score": 18.4,
@@ -112,6 +112,15 @@
    ]
   },
   {
+   "query": "roas calculator shopee",
+   "demand": 10,
+   "covered": false,
+   "score": 18.4,
+   "from": [
+    "roas calculator"
+   ]
+  },
+  {
    "query": "startup valuation course",
    "demand": 10,
    "covered": false,
@@ -157,7 +166,7 @@
    ]
   },
   {
-   "query": "cagr calculator excel",
+   "query": "cagr calculator by finology",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -166,7 +175,7 @@
    ]
   },
   {
-   "query": "fd calculator icici",
+   "query": "fd calculator axis bank",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -211,6 +220,15 @@
    ]
   },
   {
+   "query": "landed cost management in oracle fusion",
+   "demand": 11,
+   "covered": false,
+   "score": 15.84,
+   "from": [
+    "landed cost"
+   ]
+  },
+  {
    "query": "ask astrology calculator",
    "demand": 8,
    "covered": false,
@@ -229,7 +247,7 @@
    ]
   },
   {
-   "query": "fd calculator axis bank",
+   "query": "fd calculator post office",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -256,15 +274,6 @@
    ]
   },
   {
-   "query": "msme loan kya hota hai",
-   "demand": 8,
-   "covered": false,
-   "score": 14.72,
-   "from": [
-    "msme loan"
-   ]
-  },
-  {
    "query": "rental yield in dubai",
    "demand": 8,
    "covered": false,
@@ -274,7 +283,7 @@
    ]
   },
   {
-   "query": "roas calculator shopee",
+   "query": "roas calculator trendtrack",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -310,15 +319,6 @@
    ]
   },
   {
-   "query": "landed cost management in oracle fusion",
-   "demand": 10,
-   "covered": false,
-   "score": 14.4,
-   "from": [
-    "landed cost"
-   ]
-  },
-  {
    "query": "customer acquisition cost meaning in hindi",
    "demand": 9,
    "covered": false,
@@ -346,7 +346,7 @@
    ]
   },
   {
-   "query": "fd calculator post office",
+   "query": "fd calculator hdfc bank",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -373,12 +373,21 @@
    ]
   },
   {
-   "query": "roas calculator dropshipping",
+   "query": "marketplace fees facebook",
    "demand": 7,
    "covered": false,
    "score": 12.88,
    "from": [
-    "roas calculator"
+    "marketplace fees"
+   ]
+  },
+  {
+   "query": "msme loan kya hota hai",
+   "demand": 7,
+   "covered": false,
+   "score": 12.88,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -388,6 +397,15 @@
    "score": 12.88,
    "from": [
     "employee utilization rate"
+   ]
+  },
+  {
+   "query": "startup valuation ranking",
+   "demand": 7,
+   "covered": false,
+   "score": 12.88,
+   "from": [
+    "startup valuation"
    ]
   },
   {
@@ -476,7 +494,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc bank",
+   "query": "fd calculator icici",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -513,15 +531,6 @@
    ]
   },
   {
-   "query": "income tax calculator fy 25-26",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "income tax calculator"
-   ]
-  },
-  {
    "query": "landed cost calculator",
    "demand": 16,
    "covered": true,
@@ -532,12 +541,12 @@
    ]
   },
   {
-   "query": "property valuation bangalore",
+   "query": "marketplace fees roblox",
    "demand": 6,
    "covered": false,
    "score": 11.04,
    "from": [
-    "property valuation"
+    "marketplace fees"
    ]
   },
   {
@@ -548,6 +557,15 @@
    "from": [
     "property valuation",
     "property valuation calculator"
+   ]
+  },
+  {
+   "query": "property valuation online maharashtra",
+   "demand": 6,
+   "covered": false,
+   "score": 11.04,
+   "from": [
+    "property valuation"
    ]
   },
   {
@@ -570,6 +588,15 @@
    ]
   },
   {
+   "query": "roas calculator dropshipping",
+   "demand": 6,
+   "covered": false,
+   "score": 11.04,
+   "from": [
+    "roas calculator"
+   ]
+  },
+  {
    "query": "small business in india reddit",
    "demand": 6,
    "covered": false,
@@ -586,15 +613,6 @@
    "from": [
     "stamp duty",
     "stamp duty calculator"
-   ]
-  },
-  {
-   "query": "startup valuation ranking",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "startup valuation"
    ]
   },
   {
@@ -713,16 +731,16 @@
    ]
   },
   {
-   "query": "gross margin meaning in hindi",
+   "query": "income tax calculator fy 25-26",
    "demand": 5,
    "covered": false,
    "score": 9.2,
    "from": [
-    "gross margin"
+    "income tax calculator"
    ]
   },
   {
-   "query": "landed cost in d365",
+   "query": "landed cost in odoo 19",
    "demand": 5,
    "covered": false,
    "score": 9.2,
@@ -731,12 +749,12 @@
    ]
   },
   {
-   "query": "property valuation online maharashtra",
+   "query": "marketplace fees depop",
    "demand": 5,
    "covered": false,
    "score": 9.2,
    "from": [
-    "property valuation"
+    "marketplace fees"
    ]
   },
   {
@@ -749,21 +767,12 @@
    ]
   },
   {
-   "query": "startup valuation model",
+   "query": "startup valuation methods duke university",
    "demand": 5,
    "covered": false,
    "score": 9.2,
    "from": [
     "startup valuation"
-   ]
-  },
-  {
-   "query": "target roas calculator",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "roas calculator"
    ]
   },
   {
@@ -975,7 +984,7 @@
    ]
   },
   {
-   "query": "down payment calculator car",
+   "query": "down payment calculator",
    "demand": 13,
    "covered": true,
    "score": 8.97,
@@ -1507,6 +1516,15 @@
    ]
   },
   {
+   "query": "average order value formula in excel",
+   "demand": 6,
+   "covered": false,
+   "score": 8.64,
+   "from": [
+    "average order value"
+   ]
+  },
+  {
    "query": "formula for calculating return on advertising spend roas is",
    "demand": 6,
    "covered": false,
@@ -1705,7 +1723,7 @@
    ]
   },
   {
-   "query": "down payment calculator for bike",
+   "query": "down payment calculator car",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1831,7 +1849,7 @@
    ]
   },
   {
-   "query": "hra exemption calculator online",
+   "query": "hra exemption calculator income tax",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2119,15 +2137,6 @@
    ]
   },
   {
-   "query": "sip calculator sbi",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "sip calculator"
-   ]
-  },
-  {
    "query": "small business in india",
    "demand": 12,
    "covered": true,
@@ -2373,7 +2382,7 @@
    ]
   },
   {
-   "query": "distributor margin calculator",
+   "query": "distributor margin in fmcg",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2382,7 +2391,7 @@
    ]
   },
   {
-   "query": "down payment calculator for mobile",
+   "query": "down payment calculator for bike",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2535,15 +2544,6 @@
    ]
   },
   {
-   "query": "landed cost formula",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "landed cost"
-   ]
-  },
-  {
    "query": "loan emi calculator online",
    "demand": 11,
    "covered": true,
@@ -2586,6 +2586,15 @@
    "score": 7.59,
    "from": [
     "markup vs margin"
+   ]
+  },
+  {
+   "query": "moic and irr formula",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "moic and irr"
    ]
   },
   {
@@ -2688,7 +2697,7 @@
    ]
   },
   {
-   "query": "rent vs buy calculator excel",
+   "query": "rent vs buy calculator bangalore",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2784,6 +2793,15 @@
    "score": 7.59,
    "from": [
     "simple interest"
+   ]
+  },
+  {
+   "query": "sip calculator sbi",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "sip calculator"
    ]
   },
   {
@@ -2886,12 +2904,21 @@
    ]
   },
   {
-   "query": "landed cost in odoo 19",
+   "query": "landed cost voucher",
    "demand": 4,
    "covered": false,
    "score": 7.36,
    "from": [
     "landed cost"
+   ]
+  },
+  {
+   "query": "marketplace fees uber",
+   "demand": 4,
+   "covered": false,
+   "score": 7.36,
+   "from": [
+    "marketplace fees"
    ]
   },
   {
@@ -2904,6 +2931,15 @@
    ]
   },
   {
+   "query": "property valuation maharashtra",
+   "demand": 4,
+   "covered": false,
+   "score": 7.36,
+   "from": [
+    "property valuation"
+   ]
+  },
+  {
    "query": "rental yield for commercial property",
    "demand": 4,
    "covered": false,
@@ -2913,7 +2949,7 @@
    ]
   },
   {
-   "query": "startup valuation methods duke university",
+   "query": "startup valuation model",
    "demand": 4,
    "covered": false,
    "score": 7.36,
@@ -2922,12 +2958,12 @@
    ]
   },
   {
-   "query": "average order value formula in excel",
-   "demand": 5,
+   "query": "target roas calculator",
+   "demand": 4,
    "covered": false,
-   "score": 7.2,
+   "score": 7.36,
    "from": [
-    "average order value"
+    "roas calculator"
    ]
   },
   {
@@ -2986,7 +3022,7 @@
    ]
   },
   {
-   "query": "age calculator by year",
+   "query": "age calculator app",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3085,15 +3121,6 @@
    ]
   },
   {
-   "query": "churn rate meaning in hindi",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "churn rate"
-   ]
-  },
-  {
    "query": "compatibility calculator astrology",
    "demand": 10,
    "covered": true,
@@ -3149,7 +3176,7 @@
    ]
   },
   {
-   "query": "distributor margin in fmcg",
+   "query": "distributor margin calculator",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3158,7 +3185,7 @@
    ]
   },
   {
-   "query": "down payment calculator india",
+   "query": "down payment calculator for mobile",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3266,7 +3293,7 @@
    ]
   },
   {
-   "query": "hra exemption calculator income tax",
+   "query": "hra exemption calculator online",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3281,6 +3308,15 @@
    "score": 6.9,
    "from": [
     "implied valuation"
+   ]
+  },
+  {
+   "query": "landed cost formula",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "landed cost"
    ]
   },
   {
@@ -3338,15 +3374,6 @@
    ]
   },
   {
-   "query": "moic and irr formula",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "moic and irr"
-   ]
-  },
-  {
    "query": "msme loan apply",
    "demand": 10,
    "covered": true,
@@ -3383,7 +3410,7 @@
    ]
   },
   {
-   "query": "percentage calculator money",
+   "query": "percentage calculator online",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3598,33 +3625,6 @@
    "score": 6.48,
    "from": [
     "gross profit and margin"
-   ]
-  },
-  {
-   "query": "income tax calculator old vs new regime ay 2026 27",
-   "demand": 12,
-   "covered": true,
-   "score": 6.48,
-   "from": [
-    "income tax calculator old vs new regime"
-   ]
-  },
-  {
-   "query": "lucky number calculator by date of birth",
-   "demand": 12,
-   "covered": true,
-   "score": 6.48,
-   "from": [
-    "lucky number calculator"
-   ]
-  },
-  {
-   "query": "numerology calculator by date of birth",
-   "demand": 12,
-   "covered": true,
-   "score": 6.48,
-   "from": [
-    "numerology calculator"
    ]
   }
  ]

@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Tue, 29 Dec 2026 05:35:47 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 01:34:43 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>India&#x27;s IPO Year: ₹1.98 Lakh Crore, 167 Debuts Fell</title>
+    <link>https://tankmetrics.in/news/indias-ipo-year-198-lakh-crore-half-the-debuts-fell</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/indias-ipo-year-198-lakh-crore-half-the-debuts-fell</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Funding</category>
+    <description>India raised a record ₹1.98 lakh crore from 141 mainboard IPOs in 2026. Without Jio and NSE the year was smaller than 2025, and nearly half the debuts fell.</description>
+  </item>
   <item>
     <title>From 1 January, GST Self-Invoices Need an IRN</title>
     <link>https://tankmetrics.in/news/gst-self-invoices-need-an-irn-from-1-january</link>
@@ -238,14 +246,6 @@
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>India&#x27;s November imports hit $113.02 billion while exports rose 10.22% to $79.48 billion. The trade gap tripled in a year. Here is what that costs a shop.</description>
-  </item>
-  <item>
-    <title>Gratuity: The Debt You Build Every Month</title>
-    <link>https://tankmetrics.in/gratuity-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/gratuity-explained</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>Gratuity is 4.81% of basic plus DA you owe every employee after five years. See the 15/26 formula, the five-year rule, and what to set aside every month.</description>
   </item>
 </channel>
 </rss>

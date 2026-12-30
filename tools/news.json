@@ -2,6 +2,67 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "indias-ipo-year-198-lakh-crore-half-the-debuts-fell",
+   "title": "India's IPO Year: ₹1.98 Lakh Crore, 167 Debuts Fell",
+   "dek": "India raised a record ₹1.98 lakh crore from 141 mainboard IPOs in 2026. Without Jio and NSE the year was smaller than 2025, and nearly half the debuts fell.",
+   "category": "Funding",
+   "date": "2026-12-30",
+   "date_display": "December 30, 2026",
+   "source_name": "Business Standard",
+   "source_url": "https://www.business-standard.com/markets/ipo/ipo-mopup-hits-record-1-98-trillion-in-2026-led-by-jio-platforms-nse-126122801017_1.html",
+   "cta": {
+    "text": "An IPO price is a valuation. Put your own profit and growth into the implied valuation calculator before you decide an issue is cheap.",
+    "href": "/implied-valuation",
+    "label": "Open the Implied Valuation Calculator"
+   },
+   "related": [
+    {
+     "slug": "how-to-calculate-startup-valuation-india",
+     "title": "How to Calculate Valuation of Startup in India"
+    },
+    {
+     "slug": "moic-vs-irr-explained",
+     "title": "MOIC vs IRR: What Your Investor Means"
+    }
+   ],
+   "body_en": [
+    "<h2>A record year that rested on two names</h2>",
+    "<p>India's primary market raised a record ₹1.98 lakh crore through 141 mainboard initial public offerings in 2026, about 12.5% more than the ₹1.76 lakh crore raised through 103 issues in 2025. It is the third year running that mainboard fundraising has crossed ₹1.5 lakh crore, and the average issue was worth about ₹1,400 crore.</p>",
+    "<p>Two names carried it. Jio Platforms raised ₹30,188 crore and the National Stock Exchange ₹22,563 crore, and together they took more than a quarter of the year's money. Take them out and the remaining 139 issues raised about ₹1.45 lakh crore, which is roughly ₹31,000 crore less than 2025's ₹1.76 lakh crore, or about 17% lower.</p>",
+    "<p>That arithmetic matters more than the headline. A record total says the market absorbed a lot of large paper. It does not say the window was open to everything.</p>",
+    "<h2>The middle issue got smaller</h2>",
+    "<p>The median mainboard issue was ₹552 crore, down from ₹745 crore in 2025, which is roughly a quarter smaller. The number of issues rose from 103 to 141 while the typical cheque shrank, so the year grew at the top and thinned in the middle.</p>",
+    "<p>Where the money came from changed too. Fresh capital rose about 50% to ₹96,968 crore, while offers for sale made up 51% of mainboard proceeds, about ₹1.01 lakh crore, down from 63% in 2025. In plain terms, roughly ₹97,000 crore of the ₹1.98 lakh crore went to the company, and the rest went to shareholders who were selling.</p>",
+    "<p>Timing was lopsided as well. The April to June quarter raised just ₹3,794 crore, and the April to September window ₹94,205 crore, which means close to ₹90,000 crore arrived in the three months from July to September alone.</p>",
+    "<h2>Nearly half the debuts were below the offer price</h2>",
+    "<p>Of 343 issues tracked across the mainboard and the SME platform, 167 debuted below their offer price. That is just under half. A record year for issuers was, for buyers, close to a coin toss.</p>",
+    "<p>The arithmetic is simple and it runs both ways. Put ₹1 lakh into an issue that lists 10% above its offer price and the holding is worth ₹1.10 lakh, a gain of ₹10,000. Put the same ₹1 lakh into one that lists 10% below and it is worth ₹90,000, a loss of ₹10,000. Because the losses were as common as the gains, the average return tells you little about what the typical applicant got.</p>",
+    "<p>SME fundraising also cooled: ₹9,701 crore, down 16% from 2025. The small-company platform was the hot corner of the market in 2024 and 2025. In 2026 it was quieter.</p>",
+    "<h2>What it means if you apply or list in 2027</h2>",
+    "<p>PTI reported the same day that about 228 companies with more than ₹3.56 lakh crore of issues are approved or waiting. A queue that size gives buyers the luxury of being picky, and a picky buyer does not pay for hope.</p>",
+    "<p>If you run a company and are thinking of listing, the shrinking median issue is the signal. There is demand for a priced-right issue and thin demand for an optimistic one. Price to leave something for the buyer, and remember that an IPO price is only a valuation: profit and growth decide whether it holds.</p>",
+    "<p>If you apply, read the offer document for one number first: how much of the issue is fresh capital and how much is existing shareholders selling. In 2026 that split was about 49 to 51. In an offer that is mostly a sale, the company raises little and the sellers take the money.</p>"
+   ],
+   "body_hinglish": [
+    "<h2>Ek record saal, par do naam par tika</h2>",
+    "<p>India ke primary market ne 2026 mein 141 mainboard IPO se record ₹1.98 lakh crore uthaye, jo 2025 ke 103 issue se aaye ₹1.76 lakh crore se kareeb 12.5% zyada hai. Lagatar teesra saal hai jab mainboard fundraising ₹1.5 lakh crore ke paar gaya, aur average issue kareeb ₹1,400 crore ka raha.</p>",
+    "<p>Do naam ne ise uthaya. Jio Platforms ne ₹30,188 crore aur National Stock Exchange ne ₹22,563 crore jutaye, aur dono milakar saal ke paise ka ek chauthai se zyada le gaye. Inko hata dein to baaki 139 issue ne kareeb ₹1.45 lakh crore uthaye, jo 2025 ke ₹1.76 lakh crore se kareeb ₹31,000 crore kam hai, yaani tageebag 17% neeche.</p>",
+    "<p>Ye hisaab headline se zyada maayne rakhta hai. Record total ka matlab sirf itna hai ki market ne bade paper nigal liye, ye nahi ki har cheez ke liye darwaza khula tha.</p>",
+    "<h2>Beech ka issue chhota ho gaya</h2>",
+    "<p>Median mainboard issue ₹552 crore ka raha, 2025 mein ₹745 crore tha, yaani kareeb chauthai chhota. Issue ki ginti 103 se 141 ho gayi par aam cheque chhota ho gaya, to saal upar se bada hua aur beech se patla.</p>",
+    "<p>Paisa kahan se aaya, wo bhi badla. Fresh capital kareeb 50% badhkar ₹96,968 crore hua, aur offer for sale mainboard proceeds ka 51% raha, kareeb ₹1.01 lakh crore, jo 2025 mein 63% tha. Seedhi baat: ₹1.98 lakh crore mein se kareeb ₹97,000 crore company ko mila, baaki un shareholders ke paas gaya jo bech rahe the.</p>",
+    "<p>Samay bhi ek taraf jhuka tha. April se June quarter mein sirf ₹3,794 crore aaye, aur April se September window mein ₹94,205 crore, yaani kareeb ₹90,000 crore sirf July se September ke teen mahine mein.</p>",
+    "<h2>Aadhe se thoda kam debut offer price se neeche</h2>",
+    "<p>Mainboard aur SME platform milakar 343 issue mein se 167 apne offer price se neeche list hue. Ye aadhe se thoda kam hai. Issuers ke liye record saal, khareedar ke liye tageebag sikka uchhalna.</p>",
+    "<p>Hisaab seedha hai aur dono taraf chalta hai. ₹1 lakh kisi aise issue mein lagayein jo offer price se 10% upar list ho, to holding ₹1.10 lakh ki hai, yaani ₹10,000 ka fayda. Wahi ₹1 lakh kisi aise issue mein jo 10% neeche list ho, to ₹90,000 ki hai, yaani ₹10,000 ka nuksan. Nuksan utne hi aam hain jitne fayde, isliye average return aam applicant ke haath mein kya aaya, ye nahi batata.</p>",
+    "<p>SME fundraising bhi thanda pada: ₹9,701 crore, 2025 se 16% kam. 2024 aur 2025 mein chhoti company ka platform market ka garam kona tha. 2026 mein wo shaant raha.</p>",
+    "<h2>2027 mein apply karein ya list karein, to iska matlab</h2>",
+    "<p>Usi din PTI ne bataya ki kareeb 228 company ke ₹3.56 lakh crore se zyada ke issue approved hain ya line mein hain. Itni lambi line mein khareedar ko nakhre karne ki chhoot mil jaati hai, aur nakhre wala khareedar umeed ka daam nahi deta.</p>",
+    "<p>Agar aap company chalate hain aur listing soch rahe hain, to median issue ka chhota hona ishara hai. Theek price wale issue ke liye demand hai, zyada umeed wale ke liye nahi. Price aisa rakhein ki khareedar ke liye bhi kuch bache, aur yaad rakhein ki IPO price sirf ek valuation hai: profit aur growth tay karte hain ki wo tikega ya nahi.</p>",
+    "<p>Agar aap apply karte hain, to offer document mein pehle ek number dekhein: issue ka kitna hissa fresh capital hai aur kitna purane shareholders bech rahe hain. 2026 mein ye baant kareeb 49 aur 51 ke beech thi. Jis offer mein zyada hissa bikri ka ho, usme company ko kam milta hai aur paisa bechne walon ke paas jaata hai.</p>"
+   ]
+  },
+  {
    "slug": "gst-self-invoices-need-an-irn-from-1-january",
    "title": "From 1 January, GST Self-Invoices Need an IRN",
    "dek": "Self-invoices for reverse-charge purchases join e-invoicing on 1 January 2027, above ₹5 crore turnover. E-way bill numbers also grow from 12 to 14 digits.",
