@@ -1,6 +1,6 @@
-# SEO check (live) - 2026-12-29
+# SEO check (live) - 2026-12-30
 
-Pages checked: **301**
+Pages checked: **303**
 All 200: **yes**
 Problems: **0**
 
