@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Wed, 30 Dec 2026 01:34:43 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 03:35:11 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>India&#x27;s IPO Year: ₹1.98 Lakh Crore, 167 Debuts Fell</title>
@@ -14,6 +14,14 @@
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     <category>Funding</category>
     <description>India raised a record ₹1.98 lakh crore from 141 mainboard IPOs in 2026. Without Jio and NSE the year was smaller than 2025, and nearly half the debuts fell.</description>
+  </item>
+  <item>
+    <title>FY vs AY: Which Year a Tax Calculator Wants</title>
+    <link>https://tankmetrics.in/fy-vs-ay-tax-calculator</link>
+    <guid isPermaLink="true">https://tankmetrics.in/fy-vs-ay-tax-calculator</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>FY and AY are two different years for the same income. Learn which one an income tax calculator wants, and what picking the wrong year really costs you.</description>
   </item>
   <item>
     <title>From 1 January, GST Self-Invoices Need an IRN</title>
@@ -238,14 +246,6 @@
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>A mixed funding deal puts a loan and equity in one cheque. How the equity part gets priced, what the debt really costs in cash, and when to refuse the deal.</description>
-  </item>
-  <item>
-    <title>India&#x27;s Trade Gap Triples: What Importers Pay Now</title>
-    <link>https://tankmetrics.in/news/india-november-trade-gap-triples-what-importers-pay</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/india-november-trade-gap-triples-what-importers-pay</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>India&#x27;s November imports hit $113.02 billion while exports rose 10.22% to $79.48 billion. The trade gap tripled in a year. Here is what that costs a shop.</description>
   </item>
 </channel>
 </rss>
