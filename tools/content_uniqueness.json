@@ -3,19 +3,9 @@
  "pages_with_a_near_duplicate": 0,
  "worst_pairs": [
   {
-   "overlap": 0.06,
-   "a": "/discount-impact-on-profit",
-   "b": "/mrp-reverse-calculator"
-  },
-  {
    "overlap": 0.059,
    "a": "/epf-calculator",
    "b": "/gratuity-calculator"
-  },
-  {
-   "overlap": 0.059,
-   "a": "/dilution-calculator",
-   "b": "/mrp-reverse-calculator"
   },
   {
    "overlap": 0.059,
@@ -49,19 +39,31 @@
   },
   {
    "overlap": 0.058,
+   "a": "/ltv-cac-ratio",
+   "b": "/salary-take-home-estimator"
+  },
+  {
+   "overlap": 0.058,
+   "a": "/salary-take-home-estimator",
+   "b": "/straight-line-depreciation"
+  },
+  {
+   "overlap": 0.058,
    "a": "/built-up-area-vs-carpet-area",
-   "b": "/discount-impact-on-profit"
+   "b": "/salary-take-home-estimator"
+  },
+  {
+   "overlap": 0.057,
+   "a": "/break-even-point",
+   "b": "/contribution-margin"
+  },
+  {
+   "overlap": 0.057,
+   "a": "/land-area-unit-converter",
+   "b": "/ltv-cac-ratio"
   }
  ],
  "worst_pages": [
-  {
-   "page": "/discount-impact-on-profit",
-   "closest_overlap": 0.06
-  },
-  {
-   "page": "/mrp-reverse-calculator",
-   "closest_overlap": 0.06
-  },
   {
    "page": "/epf-calculator",
    "closest_overlap": 0.059
@@ -71,16 +73,16 @@
    "closest_overlap": 0.059
   },
   {
-   "page": "/dilution-calculator",
-   "closest_overlap": 0.059
-  },
-  {
    "page": "/ltv-cac-ratio",
    "closest_overlap": 0.059
   },
   {
    "page": "/shark-tank-pitch-check",
    "closest_overlap": 0.059
+  },
+  {
+   "page": "/dilution-calculator",
+   "closest_overlap": 0.058
   },
   {
    "page": "/hra-exemption-calculator",
@@ -93,7 +95,23 @@
   {
    "page": "/salary-take-home-estimator",
    "closest_overlap": 0.058
+  },
+  {
+   "page": "/built-up-area-vs-carpet-area",
+   "closest_overlap": 0.058
+  },
+  {
+   "page": "/break-even-point",
+   "closest_overlap": 0.057
+  },
+  {
+   "page": "/contribution-margin",
+   "closest_overlap": 0.057
+  },
+  {
+   "page": "/land-area-unit-converter",
+   "closest_overlap": 0.057
   }
  ],
- "median_overlap": 0.049
+ "median_overlap": 0.047
 }

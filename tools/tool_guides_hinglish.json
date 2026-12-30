@@ -666,17 +666,17 @@
    ]
   },
   "discountimpact": {
-   "what": "Discount impact calculator dikhata hai ki discount aapko actually kitna padta hai, aur yeh percentage se kaafi zyada hota hai. 40% margin wale product par 10% discount aapke profit ka 10% nahi khaata - chauthai kha jaata hai. Yahi number founders miss karte hain jab woh deal close karne ke liye 'chhota' discount dete hain, kyunki discount price se jaata hai par cost bilkul wahin rehti hai.",
-   "formula": "New Price = Selling Price × (1 − Discount %). New Profit = New Price − Cost Price. ₹1,000 mein bikne wala product jiski cost ₹600 hai, ₹400 profit deta hai. 10% discount se price ₹900, toh profit ₹300 - 10% discount par profit mein 25% ki giri. Khooye profit ko wapas kamane ke liye 33% zyada volume chahiye, isliye blanket discounts itne kam kaam ke hote hain.",
+   "what": "Discount impact calculator woh sawaal settle karta hai jo discount dene se pehle poochhna chahiye: is deal se kitni extra units chahiye taaki profit wapas wahin pahunche jahan tha? Aap selling price, cost price aur maanga gaya discount percentage daalte ho, aur tool price after discount, profit before, profit after aur profit kitna percent gira - yeh chaar cheezein deta hai. Discount aur profit drop ke beech ka gap hi is page ka poora point hai: 30% margin par 10% discount profit ka ek tihai le jaata hai, aur 15% margin par wahi 10% do tihai le jaata hai.\n\nIse ek line item par chalao, poore business par nahi. Yeh maanta hai ki ek unit ki cost nahi badalti, isliye jo profit dikhta hai woh worst case hai - agar discount itna bada order laata hai ki aapki buying price kam ho jaaye, toh nayi cost daal kar dobara chalao. GST aur marketplace commission isme nahi hain, woh aapke profit ke bahar rehte hain, isliye saare figures ek hi basis par daalo. Yeh nahi batayega ki customer zyada kharidega ya nahi - woh aapka judgement hai, aur calculator ka kaam us judgement ko volume ka number dena hai.",
+   "formula": "New Price = Selling Price × (1 − Discount %). Profit Before = Selling Price − Cost Price. Profit After = New Price − Cost Price. Drop in Profit = (Profit Before − Profit After) ÷ Profit Before. ₹1,000 par bech kar cost ₹700, profit ₹300; 10% discount se price ₹900 aur profit ₹200, yaani 33% ki giri. Purana profit wapas laane ke liye Profit Before ÷ Profit After = 1.5, yaani 50% zyada units - aur shortcut: margin % ÷ (margin % − discount %) = 30 ÷ (30 − 10).",
    "when": [
-    "Customer discount maang raha hai aur asli cost jaanna hai.",
-    "Sale chala rahe ho aur break-even ke liye zaroori volume nikaalna hai.",
-    "Discount ko sale jeetne ke doosre tareekon se compare kar rahe ho."
+    "Customer, distributor ya marketplace ek specific percentage maang raha hai aur haan bolne ki rupee cost chahiye.",
+    "Sale, coupon ya festive offer plan kar rahe ho aur usse pehle volume target chahiye.",
+    "Discount ko doosri concession - free shipping, lambi credit, bada pack - se compare kar rahe ho aur dono ek hi units mein chahiye."
    ],
    "mistakes": [
-    "Discount ko profit ke percentage ki tarah padhna. Yeh price se jaata hai, aur profit bahut chhota number hota hai.",
-    "Discount dene se pehle ye nikaalna nahi ki usse justify karne ke liye kitna extra volume chahiye.",
-    "Kam margin wale product par discount dena, jahan wahi percentage lagbhag poora profit kha jaata hai."
+    "10% discount ko profit mein 10% ki kami samajhna. ₹300 profit par ₹100 price ka discount uska ek tihai hai; Drop in Profit row padho, discount percentage nahi.",
+    "Kam margin wali line par bina ise chalaye discount dena. 20% se neeche margin par wahi 10% discount do guna volume maangta hai, aur 10% margin par Profit After negative ho jaata hai - aap customer ko product paise de kar de rahe ho.",
+    "Discount tay karna par volume target tay na karna. Haan bolne se pehle likhne wala number 1.5x units hai, 'dekhte hain sale kaisi chalti hai' nahi."
    ]
   },
   "distmargin": {
@@ -1117,17 +1117,17 @@
    "hi_outro": "Month-on-Month / Year-on-Year Growth ka formula: MoM % = (This Month - Last Month) / Last Month x 100. Koi bhi field badlo."
   },
   "mrpreverse": {
-   "what": "MRP reverse calculator pack par chhapi price se shuru karke ulta nikalta hai ki manufacturer ke roop mein aapko actually kitna milta hai. Yeh direction Indian founders ko sabse zyada chahiye, kyunki market MRP aapse bahut pehle tay kar deta hai - competitor ki ₹499 ki bottle wahi price hai jiske saath aapka product baithna hai. Usse retailer ka cut aur distributor ka cut ghatao, jo bachta hai woh aapka landing price hai. Agar woh number aapki cost se neeche hai, toh kitni bhi volume isse theek nahi karegi.",
-   "formula": "Landing Price = MRP × (1 − Retailer Margin %) × (1 − Distributor Margin %). ₹500 MRP, 20% retailer aur 10% distributor margin: ₹500 × 0.80 × 0.90 = ₹360 aapka landing price. Agar cost of goods ₹300 hai, gross margin ₹60 ya 16.7%. Agar cost ₹380 hai, toh har unit par ₹20 ka loss - aur MRP wahi cheez hai jo badalni padegi.",
+   "what": "MRP reverse calculator pack par chhapi price se shuru karke ulta nikalta hai ki factory gate par aapko actually kitna milta hai. Yeh direction Indian founders ko sabse zyada chahiye, kyunki shelf price market aapse bahut pehle tay kar deta hai - competitor ki ₹499 ki bottle wahi price hai jiske saath aapka product baithna hai. MRP, retailer margin aur distributor margin daalo, aur tool price ko chain se neeche le jaata hai: retailer kitne par kharidta hai aur distributor kitne par.\n\nIn dono mein se aakhri number aapki cost sheet se milta hai, aur wahin decision hota hai: agar distributor ka buying price aapki all-in cost se neeche hai, toh volume kabhi product ko profitable nahi karega - fix sirf teen hote hain, MRP badhao, pack sasta karo, ya channel badlo. Dono subtractions ka order chhota lagta hai par matter karta hai. Distributor ka margin us price par lagta hai jo retailer apna cut lene ke baad chhodta hai, isliye 20% aur 10% milkar MRP ka 28% lete hain, 30% nahi - kam cost wale product par yeh difference aapke poore profit jitna hota hai.",
+   "formula": "Retailer Buys At = MRP × (1 − Retailer Margin %). Distributor Buys At = Retailer Buys At × (1 − Distributor Margin %). Trade ka total cut = 1 − (1 − retailer %) × (1 − distributor %). ₹1,000 MRP par 20% retailer aur 10% distributor margin: retailer ₹800 deta hai aur distributor ₹720, yaani ₹280 shelf price ka aap tak nahi pahunchta. ₹600 all-in cost par ₹120 bachta hai - jo ₹720 landing price ka 16.7% hai aur MRP ka 12%; same rupees, do bilkul alag dikhne wale percentage.",
    "when": [
-    "Product kis price par bikna chahiye ye pata hai aur usme aapka margin kya bachta hai dekhna hai.",
-    "Retailer zyada discount maang raha hai aur dekhna hai factory gate par kitna padta hai.",
-    "Ek hi product ke do MRP points compare kar rahe ho."
+    "Shelf price pata hai - apna ya jise match karna hai - aur dekhna hai ki aapki cost uske neeche fit hoti hai ya nahi.",
+    "Retailer ya distributor zyada margin maang raha hai aur factory gate par aapke liye kitna bachta hai woh chahiye.",
+    "Ek hi pack ke do MRP points compare kar rahe ho aur dono ka margin dekhna hai."
    ],
    "mistakes": [
-    "Dono margins MRP se ek saath ghata dena, ek ke baad ek nahi - doosra margin chhote number par lagta hai.",
-    "GST bhool jaana, jo zyadatar cases mein MRP ke bahar hota hai aur aap actually kitna collect karte ho woh badalta hai.",
-    "Margins fix maan lena. Alag formats ke retailers ek hi product par bilkul alag cut lete hain."
+    "Dono margins jod kar ek baar ghata dena. 20% plus 10% MRP se 30% nahi hai: doosra margin chhote number par lagta hai, isliye asli cut 28% hai - aur ₹1,000 ke pack par yeh shortcut har unit par ₹20 galat hai.",
+    "MRP par margin quote karna jabki cost sheet per unit hai. ₹120 MRP ka 12% hai aur landing price ka 16.7%; chhota number bolne se negotiation mein woh room chala jaata hai jo aapko pata hi nahi tha.",
+    "Trade scheme ko margin fields se bahar chhod dena. Buy-10-get-1 ya quarterly incentive asli margin hai jo retailer kamata hai, aur yeh tool jitna landing price dikhata hai usse utna optimistic hai."
    ]
   },
   "netmargin": {

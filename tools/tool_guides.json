@@ -883,17 +883,35 @@
    ]
   },
   "discountimpact": {
-   "what": "A discount impact calculator shows what a discount actually costs you, and it is far more than the percentage suggests. A 10% discount on a product with a 40% margin does not cost you 10% of profit - it costs you a quarter of it. This is the number founders miss when they offer a 'small' discount to close a deal, because the discount comes off the price while the cost stays exactly where it was.",
-   "formula": "New Price = Selling Price × (1 − Discount %). New Profit = New Price − Cost Price. A product selling at ₹1,000 with a cost of ₹600 has ₹400 profit. A 10% discount takes the price to ₹900, so profit falls to ₹300 - a 25% drop in profit for a 10% discount. To earn back the lost profit you would need 33% more sales volume, which is why blanket discounts are so rarely worth it.",
+   "what": "A discount impact calculator answers the one question worth settling before you agree to a discount: how many extra units must this deal bring before your profit is back where it was? You give it the selling price, the cost price and the discount percentage you have been asked for, and it returns the price after the discount, the profit before, the profit after and the share of profit you just gave away. The gap between the discount and the profit drop is the whole point of the page - at a 30% margin a 10% discount takes a third of your profit, and at a 15% margin the same 10% takes two thirds.\n\nUse it on one line item, not on the whole business. It assumes the cost of a single unit does not move, so the profit it reports is the worst case: a discount that wins an order big enough to cut your buying price should be run again with the lower cost in the Cost Price field. It also ignores GST and marketplace commission, which sit outside your profit, so enter every figure on the same basis. What it will not tell you is whether the customer will actually buy more - that is your judgement, and the calculator's job is to put a number on the volume that judgement has to deliver.",
+   "formula": "New Price = Selling Price × (1 − Discount %). Profit Before = Selling Price − Cost Price. Profit After = New Price − Cost Price. Drop in Profit = (Profit Before − Profit After) ÷ Profit Before. Selling at ₹1,000 with a cost of ₹700 earns ₹300; a 10% discount takes the price to ₹900 and the profit to ₹200, a 33% drop. The volume needed to recover the old profit is Profit Before ÷ Profit After = 1.5, so 50% more units, and there is a shortcut for that multiple: margin % ÷ (margin % − discount %) = 30 ÷ (30 − 10).",
    "when": [
-    "A customer asks for a discount and you want to know what it really costs.",
-    "You are running a sale and want the volume you need just to break even on it.",
-    "You are comparing a discount against other ways to win the sale."
+    "A customer, distributor or marketplace asks for a specific percentage off and you need the rupee cost of saying yes.",
+    "You are planning a sale, coupon or festive offer and want the volume it has to hit before it is worth running.",
+    "You are weighing a discount against another concession - free shipping, longer credit, a bigger pack - and want both in the same units."
    ],
    "mistakes": [
-    "Reading the discount as a percentage of profit. It comes off the price, and profit is a much smaller number.",
-    "Giving the discount without working out the extra volume it needs to justify itself.",
-    "Discounting a low-margin product, where the same percentage wipes out most or all of the profit."
+    "Reading a 10% discount as a 10% cut in profit. On a ₹300 profit, ₹100 off the price is a third of it; read the Drop in Profit row, never the discount percentage.",
+    "Discounting a thin-margin line without running it here first. Below a 20% margin the same 10% discount needs twice the volume, and at a 10% margin the Profit After row turns negative - you are paying customers to take the product.",
+    "Agreeing the discount without agreeing a volume target. The number to write down before you say yes is 1.5x units, not 'let us see how the sale goes'."
+   ],
+   "faq": [
+    [
+     "Why does a 10% discount cut profit by 33%?",
+     "Because the discount comes off the price while the cost stays where it was. Selling at ₹1,000 with a ₹700 cost leaves ₹300 of profit, and ₹100 off the price is a third of that ₹300. The two percentages only match on a product with no cost at all."
+    ],
+    [
+     "How much extra volume does a discount need to break even?",
+     "Divide your margin by the margin left after the discount. A 30% margin with a 10% discount leaves 20%, so 30 ÷ 20 = 1.5x the units. At a 20% margin the same discount needs 2x, and at 15% it needs 3x."
+    ],
+    [
+     "Can a discount ever leave me with more profit?",
+     "Yes, if the bigger order lowers your cost per unit. Rerun it with the new cost: at ₹900 after the discount and a cost of ₹650 the unit earns ₹250, so 1.2x the volume already beats the ₹300 you made before."
+    ],
+    [
+     "Should the selling price and cost price include GST?",
+     "Enter both on the same basis, and excluding GST is the cleaner choice. GST is charged on the discounted price and passed on, so it sits outside your profit - putting it in one field and not the other is what makes the Profit After row read wrong."
+    ]
    ]
   },
   "distmargin": {
@@ -1516,17 +1534,35 @@
    "outro": "Month-on-Month / Year-on-Year Growth settles it with MoM % = (This Month - Last Month) / Last Month x 100. Edit any input above."
   },
   "mrpreverse": {
-   "what": "An MRP reverse calculator starts from the printed price on the pack and works backwards to find what you as the manufacturer actually receive. This is the direction Indian founders need most, because the market sets the MRP long before you do - your competitor's ₹499 bottle is the price your product has to sit next to. From there you subtract the retailer's cut and the distributor's cut, and what is left is your landing price. If that number is below your cost, no amount of sales volume fixes it.",
-   "formula": "Landing Price = MRP × (1 − Retailer Margin %) × (1 − Distributor Margin %). An MRP of ₹500 with a 20% retailer margin and a 10% distributor margin gives ₹500 × 0.80 × 0.90 = ₹360 as your landing price. If your cost of goods is ₹300, your gross margin is ₹60, or 16.7%. If the cost is ₹380, you lose ₹20 on every unit sold, and the MRP is the thing that has to change.",
+   "what": "An MRP reverse calculator starts from the printed price on the pack and works backwards to find what you actually receive at the factory gate. This is the direction Indian founders need most, because the shelf price is set by the market long before you get there - the ₹499 bottle a competitor already sells is the price your product has to sit next to. Enter the MRP, the retailer's margin and the distributor's margin, and the tool walks the price back down the chain, showing what the retailer pays and what the distributor pays.\n\nThe last of those two numbers is the one that meets your cost sheet, and it is where the decision gets made: if the distributor's buying price is below your all-in cost, no amount of volume turns the product profitable, and the fix has to be a higher MRP, a cheaper pack or a different channel. The order of the two subtractions matters more than it looks. The distributor's margin is taken on the price the retailer has already taken its cut from, so 20% and 10% together take 28% of the MRP, not 30% - on a low-cost product that difference is the size of your profit.",
+   "formula": "Retailer Buys At = MRP × (1 − Retailer Margin %). Distributor Buys At = Retailer Buys At × (1 − Distributor Margin %). The trade's combined take is 1 − (1 − retailer %) × (1 − distributor %). On a ₹1,000 MRP with 20% retailer and 10% distributor margins the retailer pays ₹800 and the distributor pays ₹720, so ₹280 of the shelf price never reaches you. An all-in cost of ₹600 leaves ₹120, which is 16.7% of the ₹720 landing price and 12% of the MRP - the same rupees, two very different-looking percentages.",
    "when": [
-    "You know the price your product must sell at and need to check the margin that leaves you.",
-    "A retailer asks for a deeper discount and you want to see what it costs you at the factory gate.",
-    "You are comparing two MRP points for the same product."
+    "You have a shelf price - yours, or the one you have to match - and need to know whether your cost fits under it.",
+    "A retailer or distributor asks for a higher margin and you want the factory-gate price that still leaves you whole.",
+    "You are choosing between two MRP points for the same pack and want the margin each one leaves."
    ],
    "mistakes": [
-    "Subtracting both margins from the MRP at once instead of one after the other - the second margin applies to a smaller number.",
-    "Forgetting GST, which sits outside the MRP in most cases and changes what you actually collect.",
-    "Assuming the margins are fixed. Retailers in different formats take very different cuts for the same product."
+    "Adding the two margins and subtracting once. 20% plus 10% is not 30% off the MRP: the second margin applies to the smaller number, so the real take is 28%, and on a ₹1,000 pack that shortcut is ₹20 wrong on every unit.",
+    "Quoting margin on the MRP while your cost sheet is per unit. ₹120 is 12% of the MRP and 16.7% of the landing price, and quoting the smaller number in a negotiation gives away room you did not know you had.",
+    "Leaving the trade scheme out of the margin fields. A buy-10-get-1 or a quarterly incentive is margin the retailer really earns, and the landing price this tool shows is optimistic by exactly that much."
+   ],
+   "faq": [
+    [
+     "Why is the landing price not just MRP minus 30%?",
+     "Because the two margins come off one after the other, not together. The retailer takes 20% of ₹1,000, which is ₹200, leaving ₹800, and the distributor then takes 10% of that ₹800, which is ₹80. The trade keeps ₹280, not ₹300, so the landing price is ₹720."
+    ],
+    [
+     "Which retailer margin should I enter?",
+     "The one your own terms sheet gives that account. Modern trade, general trade and a direct online sale each need their own run, because the same pack at the same MRP can leave a different landing price in each."
+    ],
+    [
+     "Is GST inside the MRP?",
+     "The printed MRP is what the consumer pays, so GST is already inside it and the margins here are taken on that tax-paid price. If your cost sheet excludes GST, strip the rate before comparing, or the margin you calculate will look better than the one you bank."
+    ],
+    [
+     "What do I do when the landing price is below my cost?",
+     "Change one of the three inputs, because volume will not fix a negative unit margin. Raise the MRP if the shelf will carry it, cut the pack cost, or move the product to a channel that takes a smaller cut."
+    ]
    ]
   },
   "netmargin": {
