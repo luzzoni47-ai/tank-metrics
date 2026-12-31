@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T01:32:13Z",
+ "generated": "2026-12-31T01:32:34Z",
  "seed_count": 149,
  "suggestion_count": 1046,
  "keywords": [
@@ -19,15 +19,6 @@
    "score": 22.08,
    "from": [
     "fd calculator"
-   ]
-  },
-  {
-   "query": "income tax calculator fy 2026-27",
-   "demand": 12,
-   "covered": false,
-   "score": 22.08,
-   "from": [
-    "income tax calculator"
    ]
   },
   {
@@ -121,7 +112,7 @@
    ]
   },
   {
-   "query": "startup valuation course",
+   "query": "startup valuation report",
    "demand": 10,
    "covered": false,
    "score": 18.4,
@@ -175,7 +166,7 @@
    ]
   },
   {
-   "query": "fd calculator axis bank",
+   "query": "fd calculator icici",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -193,12 +184,30 @@
    ]
   },
   {
+   "query": "msme loan kya hota hai",
+   "demand": 9,
+   "covered": false,
+   "score": 16.56,
+   "from": [
+    "msme loan"
+   ]
+  },
+  {
    "query": "property valuation report",
    "demand": 9,
    "covered": false,
    "score": 16.56,
    "from": [
     "property valuation"
+   ]
+  },
+  {
+   "query": "roas calculator trendtrack",
+   "demand": 9,
+   "covered": false,
+   "score": 16.56,
+   "from": [
+    "roas calculator"
    ]
   },
   {
@@ -211,7 +220,7 @@
    ]
   },
   {
-   "query": "startup valuation report",
+   "query": "startup valuation course",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -247,7 +256,7 @@
    ]
   },
   {
-   "query": "fd calculator post office",
+   "query": "fd calculator axis bank",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -280,15 +289,6 @@
    "score": 14.72,
    "from": [
     "rental yield"
-   ]
-  },
-  {
-   "query": "roas calculator trendtrack",
-   "demand": 8,
-   "covered": false,
-   "score": 14.72,
-   "from": [
-    "roas calculator"
    ]
   },
   {
@@ -346,21 +346,12 @@
    ]
   },
   {
-   "query": "fd calculator hdfc bank",
+   "query": "fd calculator post office",
    "demand": 7,
    "covered": false,
    "score": 12.88,
    "from": [
     "fd calculator"
-   ]
-  },
-  {
-   "query": "income tax calculator fy 26-27",
-   "demand": 7,
-   "covered": false,
-   "score": 12.88,
-   "from": [
-    "income tax calculator"
    ]
   },
   {
@@ -379,15 +370,6 @@
    "score": 12.88,
    "from": [
     "marketplace fees"
-   ]
-  },
-  {
-   "query": "msme loan kya hota hai",
-   "demand": 7,
-   "covered": false,
-   "score": 12.88,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -494,7 +476,7 @@
    ]
   },
   {
-   "query": "fd calculator icici",
+   "query": "fd calculator hdfc bank",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -538,6 +520,15 @@
    "from": [
     "landed cost",
     "landed cost calculator"
+   ]
+  },
+  {
+   "query": "landed cost in odoo 19",
+   "demand": 6,
+   "covered": false,
+   "score": 11.04,
+   "from": [
+    "landed cost"
    ]
   },
   {
@@ -728,24 +719,6 @@
    "score": 9.2,
    "from": [
     "freelancer hourly rate"
-   ]
-  },
-  {
-   "query": "income tax calculator fy 25-26",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "income tax calculator"
-   ]
-  },
-  {
-   "query": "landed cost in odoo 19",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "landed cost"
    ]
   },
   {
@@ -1849,21 +1822,21 @@
    ]
   },
   {
-   "query": "hra exemption calculator income tax",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "hra exemption calculator"
-   ]
-  },
-  {
    "query": "implied valuation meaning",
    "demand": 12,
    "covered": true,
    "score": 8.28,
    "from": [
     "implied valuation"
+   ]
+  },
+  {
+   "query": "income tax calculator fy 2026-27",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "income tax calculator"
    ]
   },
   {
@@ -2134,6 +2107,15 @@
    "score": 8.28,
    "from": [
     "simple interest"
+   ]
+  },
+  {
+   "query": "sip calculator sbi",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "sip calculator"
    ]
   },
   {
@@ -2508,6 +2490,15 @@
    ]
   },
   {
+   "query": "hra exemption calculator income tax",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "hra exemption calculator"
+   ]
+  },
+  {
    "query": "implied valuation formula",
    "demand": 11,
    "covered": true,
@@ -2607,7 +2598,7 @@
    ]
   },
   {
-   "query": "msme loan scheme",
+   "query": "msme loan apply",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2694,15 +2685,6 @@
    "score": 7.59,
    "from": [
     "property valuation"
-   ]
-  },
-  {
-   "query": "rent vs buy calculator bangalore",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "rent vs buy calculator"
    ]
   },
   {
@@ -2796,15 +2778,6 @@
    ]
   },
   {
-   "query": "sip calculator sbi",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "sip calculator"
-   ]
-  },
-  {
    "query": "stamp duty calculator nsdl",
    "demand": 11,
    "covered": true,
@@ -2874,15 +2847,6 @@
    "score": 7.36,
    "from": [
     "distributor margin"
-   ]
-  },
-  {
-   "query": "ebitda full form in finance",
-   "demand": 4,
-   "covered": false,
-   "score": 7.36,
-   "from": [
-    "ebitda"
    ]
   },
   {
@@ -3022,7 +2986,7 @@
    ]
   },
   {
-   "query": "age calculator app",
+   "query": "age calculator by year",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3374,7 +3338,7 @@
    ]
   },
   {
-   "query": "msme loan apply",
+   "query": "msme loan eligibility",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3410,7 +3374,7 @@
    ]
   },
   {
-   "query": "percentage calculator online",
+   "query": "percentage calculator money",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3443,6 +3407,15 @@
    "score": 6.9,
    "from": [
     "property valuation"
+   ]
+  },
+  {
+   "query": "rent vs buy calculator bangalore",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "rent vs buy calculator"
    ]
   },
   {
@@ -3625,6 +3598,33 @@
    "score": 6.48,
    "from": [
     "gross profit and margin"
+   ]
+  },
+  {
+   "query": "hra exemption calculator old tax regime",
+   "demand": 12,
+   "covered": true,
+   "score": 6.48,
+   "from": [
+    "hra exemption calculator"
+   ]
+  },
+  {
+   "query": "income tax calculator old vs new regime ay 2026 27",
+   "demand": 12,
+   "covered": true,
+   "score": 6.48,
+   "from": [
+    "income tax calculator old vs new regime"
+   ]
+  },
+  {
+   "query": "lucky number calculator by date of birth",
+   "demand": 12,
+   "covered": true,
+   "score": 6.48,
+   "from": [
+    "lucky number calculator"
    ]
   }
  ]

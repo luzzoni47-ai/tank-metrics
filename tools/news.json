@@ -2,6 +2,61 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "no-sms-for-upi-under-500-what-a-shop-does-now",
+   "title": "No SMS for UPI Under ₹500: What a Shop Does Now",
+   "dek": "Banks must text you only above ₹500 from 1 January 2027. Email alerts stay for every amount, so a small-ticket counter needs another way to check sales.",
+   "category": "Small Business",
+   "date": "2026-12-31",
+   "date_display": "December 31, 2026",
+   "source_name": "Business Standard",
+   "source_url": "https://www.business-standard.com/finance/news/banks-stop-sms-alerts-transactions-500-or-less-january-2027-rbi-notice-126120900222_1.html",
+   "cta": {
+    "text": "Most small-ticket shops live below the ₹500 line. Put your monthly sales and your number of bills into the calculator and see the average ticket that decides how many of your payments go silent.",
+    "href": "/average-order-value-aov",
+    "label": "Open the Average Order Value Calculator"
+   },
+   "related": [
+    {
+     "slug": "grocery-store-profit-margin",
+     "title": "Grocery Store Profit Margin: What You Keep"
+    },
+    {
+     "slug": "average-order-value-explained",
+     "title": "Average Order Value: How to Raise It"
+    }
+   ],
+   "body_en": [
+    "<p>From Friday, 1 January 2027, a bank no longer has to send a text message for an electronic banking transaction of ₹500 or less. The Reserve Bank's directions, issued in June, make an instant SMS compulsory only above that line. The payment itself does not change: the ₹200 a customer taps at your counter still leaves their account and still arrives in yours. What stops is the free, automatic confirmation that many small shops have been using as a till roll.</p>",
+    "<h2>What the RBI actually changed</h2>",
+    "<p>As the Reserve Bank put it in its June circular, \"a bank shall mandatorily send instant SMS alerts to its customers for all electronic banking transactions of value more than ₹500\". For ₹500 or less, each bank sets its own rule. Email is the part that stays fixed: banks must send an email alert for every electronic transaction, whatever the amount, as long as the account has a registered email address. App notifications and in-app messages are not restricted either.</p>",
+    "<p>The same directions stop banks from charging customers for SMS sent for compliance, awareness or promotional purposes. Banks had been recovering roughly ₹15 to ₹18 a quarter for those messages, which came to about ₹300 crore of fee income a year across large lenders. The quieter inbox is the bank cutting a cost, not you paying a new charge.</p>",
+    "<h2>Which banks, and from which date</h2>",
+    "<p>HDFC Bank stops SMS alerts for UPI transactions of ₹500 or less from 1 January 2027. ICICI Bank does the same for electronic banking transactions from 7 January. Canara Bank keeps a tighter line from 1 January: SMS alerts continue for debits above ₹200 and for credits above ₹500. State Bank of India, Axis Bank, Kotak Mahindra Bank and IndusInd Bank are also moving customers to email alerts for small amounts.</p>",
+    "<p>Two details matter more than the bank names. A credit is affected as much as a debit, so the message that told you a sale had landed is the one that goes missing. And the threshold is per transaction, not per day: ten ₹400 payments are ten silent transactions, while one ₹5,000 payment still rings.</p>",
+    "<h2>The arithmetic on a small-ticket counter</h2>",
+    "<p>Take a grocery shop taking 200 UPI payments a day at an average ticket of ₹250. That is ₹50,000 a day and 6,000 payments a month. Every one of them sits under ₹500, so from January not one of them draws a compulsory SMS.</p>",
+    "<p>The money still moves; what disappears is the early warning. Say a customer insists the UPI did not go through and your staff hands back ₹500 in cash, twice a week. That is ₹2,000 a month. At a net margin of 10% you have to sell ₹20,000 more, month after month, to earn that ₹2,000 back. Against that, the SMS fee being withdrawn was ₹60 a year on one account: the saving is counted in tens of rupees and the miss is counted in thousands.</p>",
+    "<h2>What to do before 1 January</h2>",
+    "<p>Put a working email address on every account you take payments into, and open the daily email the way you used to open the SMS. Switch on push notifications in the bank and UPI apps, and use a soundbox or a second phone for payment announcements if the counter is noisy. The email trail is the one channel the rules guarantee at every amount.</p>",
+    "<p>Then reconcile once a day instead of once a week: match the UPI settlement report against your bills before the shift ends, while the customers who paid are still easy to recall. Read your own bank's message rather than the headline, because ₹500 is a floor for banks and not a ceiling on what they may send, and Canara's split limit shows how far two banks can differ on the same rule.</p>"
+   ],
+   "body_hinglish": [
+    "<p>1 January 2027, Shukravar se, ₹500 ya usse kam ke kisi bhi electronic banking transaction par bank ko SMS bhejna zaroori nahi rahega. Reserve Bank ke June ke directions kehte hain ki instant SMS sirf un transactions par compulsory hai jo ₹500 se zyada hain. Payment mein koi badlav nahi hai: customer ke ₹200 aapke counter par tap karne se unke account se jaate hain aur aapke account mein aate hain. Jo band ho raha hai woh hai free, automatic confirmation, jise kai chhote dukaan apne till roll ki tarah use karte aaye hain.</p>",
+    "<h2>RBI ne asal mein kya badla</h2>",
+    "<p>RBI ke June circular ke shabdon mein, \"a bank shall mandatorily send instant SMS alerts to its customers for all electronic banking transactions of value more than ₹500\". ₹500 ya usse kam par har bank apna niyam tay karega. Email par niyam wahi rahega: registered email address ho to bank ko har electronic transaction par email alert bhejna hoga, chahe amount kuch bhi ho. App notifications aur in-app messages par bhi rok nahi hai.</p>",
+    "<p>Inhi directions se banks compliance, awareness ya promotional SMS ke paise customers se nahi le sakte. Banks in messages ke liye lagbhag ₹15 se ₹18 per quarter wasool karte the, jo bade lenders ke liye saal ka karib ₹300 crore ka fee income tha. Shaant inbox bank ka kharcha kam karna hai, aap par naya charge nahi.</p>",
+    "<h2>Kaunse bank, aur kis tareekh se</h2>",
+    "<p>HDFC Bank 1 January 2027 se ₹500 ya usse kam ke UPI transactions par SMS alerts band karega. ICICI Bank 7 January se electronic banking transactions par yahi karega. Canara Bank 1 January se sakht line rakhega: ₹200 se zyada ke debits aur ₹500 se zyada ke credits par SMS jaate rahenge. State Bank of India, Axis Bank, Kotak Mahindra Bank aur IndusInd Bank bhi chhoti rakam ke liye customers ko email alerts par shift kar rahe hain.</p>",
+    "<p>Bank ke naam se zyada do baatein maayne rakhti hain. Credit par utna hi asar hota hai jitna debit par, matlab jo message batata tha ki sale aa gayi, wahi gayab hoga. Aur limit per transaction hai, per day nahi: das ₹400 ke payments das shaant transactions hain, jabki ek ₹5,000 ka payment ab bhi SMS bhejega.</p>",
+    "<h2>Chhote ticket ke counter ka hisaab</h2>",
+    "<p>Maan lijiye ek grocery shop roz 200 UPI payments leti hai, average bill ₹250 ka. Ye ₹50,000 roz aur mahine ke 6,000 payments hain. Sab ke sab ₹500 se neeche hain, to January se inme se ek bhi compulsory SMS nahi khinchega.</p>",
+    "<p>Paise aate rahenge; jo jaata hai woh pehle milne wala signal hai. Maan lijiye ek customer kehta hai UPI nahi gaya aur aapka staff ₹500 cash wapas kar deta hai, hafte mein do baar. Ye mahine ke ₹2,000 ban jaate hain. 10% net margin par ye ₹2,000 wasool karne ke liye aapko mahine-dar-mahine ₹20,000 ki extra sale karni padegi. Samne dekhiye to jo SMS fee hat rahi hai woh ek account par saal ke ₹60 thi: bachat tens of rupees mein hai, nuksan hazaron mein.</p>",
+    "<h2>1 January se pehle kya karein</h2>",
+    "<p>Har us account par chalta hua email address lagayein jisme payment aati hai, aur roz ka email waise hi kholein jaise pehle SMS kholte the. Bank aur UPI apps mein push notifications on karein, aur counter par shor ho to soundbox ya doosra phone payment announce karne ke liye rakhein. Email trail wahi channel hai jo niyamon se har amount par guaranteed hai.</p>",
+    "<p>Uske baad roz reconcile karein, hafte mein ek baar nahi: shift khatam hone se pehle UPI settlement report ko apne bills se milayein, jab customer yaad rakhna aasan hota hai. Aur headline ki jagah apne bank ka message padhein, kyunki ₹500 banks ke liye ek floor hai, unke bhejne ki hadd nahi, aur Canara ki split limit dikhati hai ki ek hi niyam par do bank kitne alag ho sakte hain.</p>"
+   ]
+  },
+  {
    "slug": "indias-ipo-year-198-lakh-crore-half-the-debuts-fell",
    "title": "India's IPO Year: ₹1.98 Lakh Crore, 167 Debuts Fell",
    "dek": "India raised a record ₹1.98 lakh crore from 141 mainboard IPOs in 2026. Without Jio and NSE the year was smaller than 2025, and nearly half the debuts fell.",
