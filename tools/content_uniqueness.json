@@ -1,63 +1,54 @@
 {
- "pages_measured": 100,
+ "pages_measured": 303,
  "pages_with_a_near_duplicate": 0,
  "worst_pairs": [
   {
-   "overlap": 0.059,
-   "a": "/epf-calculator",
-   "b": "/gratuity-calculator"
+   "overlap": 0.26,
+   "a": "/investor-view",
+   "b": "/pitch-check"
   },
   {
-   "overlap": 0.058,
-   "a": "/dilution-calculator",
-   "b": "/hra-exemption-calculator"
+   "overlap": 0.256,
+   "a": "/running-a-small-team",
+   "b": "/pitch-check"
   },
   {
-   "overlap": 0.058,
-   "a": "/gratuity-calculator",
-   "b": "/hra-exemption-calculator"
+   "overlap": 0.256,
+   "a": "/pitch-check",
+   "b": "/daily-fun-toolkit"
   },
   {
-   "overlap": 0.058,
-   "a": "/dilution-calculator",
-   "b": "/gratuity-calculator"
+   "overlap": 0.254,
+   "a": "/everyday-money-basics",
+   "b": "/pitch-check"
   },
   {
-   "overlap": 0.058,
-   "a": "/dilution-calculator",
-   "b": "/salary-take-home-estimator"
-  },
-  {
-   "overlap": 0.058,
-   "a": "/built-up-area-vs-carpet-area",
-   "b": "/salary-take-home-estimator"
+   "overlap": 0.25,
+   "a": "/running-a-small-team",
+   "b": "/investor-view"
   }
  ],
  "worst_pages": [
   {
-   "page": "/epf-calculator",
-   "closest_overlap": 0.059
+   "page": "/investor-view",
+   "closest_overlap": 0.26
   },
   {
-   "page": "/gratuity-calculator",
-   "closest_overlap": 0.059
+   "page": "/pitch-check",
+   "closest_overlap": 0.26
   },
   {
-   "page": "/dilution-calculator",
-   "closest_overlap": 0.058
+   "page": "/running-a-small-team",
+   "closest_overlap": 0.256
   },
   {
-   "page": "/hra-exemption-calculator",
-   "closest_overlap": 0.058
+   "page": "/daily-fun-toolkit",
+   "closest_overlap": 0.256
   },
   {
-   "page": "/salary-take-home-estimator",
-   "closest_overlap": 0.058
-  },
-  {
-   "page": "/built-up-area-vs-carpet-area",
-   "closest_overlap": 0.058
+   "page": "/everyday-money-basics",
+   "closest_overlap": 0.254
   }
  ],
- "median_overlap": 0.043
+ "median_overlap": 0.019
 }
