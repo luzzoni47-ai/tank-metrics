@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Thu, 31 Dec 2026 01:35:54 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 03:35:23 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>No SMS for UPI Under ₹500: What a Shop Does Now</title>
@@ -14,6 +14,14 @@
     <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Banks must text you only above ₹500 from 1 January 2027. Email alerts stay for every amount, so a small-ticket counter needs another way to check sales.</description>
+  </item>
+  <item>
+    <title>Card Payment Fees: What Every Sale Costs You</title>
+    <link>https://tankmetrics.in/card-payment-fees-explained</link>
+    <guid isPermaLink="true">https://tankmetrics.in/card-payment-fees-explained</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>A 2% card fee is really 2.36% once 18% GST is added. See what that takes from a ₹1,000 sale, what UPI and COD cost, and how to keep more of each sale.</description>
   </item>
   <item>
     <title>India&#x27;s IPO Year: ₹1.98 Lakh Crore, 167 Debuts Fell</title>
@@ -238,14 +246,6 @@
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>MOIC tells you how many times the money came back; IRR tells you the yearly rate it earned. Learn the difference with worked examples, and when to quote each.</description>
-  </item>
-  <item>
-    <title>MSME Payment Forums Change: What a Late Bill Costs</title>
-    <link>https://tankmetrics.in/news/msme-payment-forums-new-rules-what-a-late-bill-costs</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/msme-payment-forums-new-rules-what-a-late-bill-costs</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>From 15 December, every state MSME payment forum must have three to five members, including a lawyer. Here is what a late invoice is worth at 18.75% a year.</description>
   </item>
 </channel>
 </rss>
