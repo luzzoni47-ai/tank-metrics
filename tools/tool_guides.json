@@ -855,17 +855,35 @@
    ]
   },
   "depreciation": {
-   "what": "Straight-line depreciation spreads the cost of an asset evenly across the years you expect to use it. A machine costing ₹10 lakh that will last ten years costs the business ₹1 lakh a year, whether or not you spend anything that year. It is not a cash payment - it is the accounting way of matching the cost of the asset to the years that benefit from it, and it is what makes the profit figure honest.",
-   "formula": "Yearly Depreciation = (Asset Cost − Salvage Value) ÷ Useful Life. A ₹10,00,000 machine with a ₹1,00,000 resale value over 10 years depreciates at (10,00,000 − 1,00,000) ÷ 10 = ₹90,000 a year. After four years the book value is ₹10,00,000 − ₹3,60,000 = ₹6,40,000. For tax, the Income Tax Act uses written-down value blocks instead, so the accounting figure and the tax figure differ - your accountant reconciles the two.",
+   "what": "This calculator answers what an asset actually costs the business in a year, once you stop looking at the cheque and start looking at the accounts. Enter what you paid, what it will be worth at the end, and how many years you expect to use it; it returns one figure, the annual charge. That number goes into the profit and loss account every year, and it is also what tells you the book value if the machine is sold early. It is the arithmetic behind a buy-or-lease decision and behind every 'is this asset still worth carrying' question.\n\nA ₹1,00,000 machine with ₹20,000 expected resale after eight years costs (₹1,00,000 − ₹20,000) ÷ 8 = ₹10,000 a year on the books, about ₹833 a month. Sell it after three years for ₹80,000 and the books say it was worth ₹70,000, so the sale books a ₹10,000 profit that has nothing to do with operations. Nothing leaves the bank account in year four: the cash went out on day one, and the yearly charge is how that one payment gets spread across the years that use the machine.",
+   "formula": "Annual Depreciation = (Asset Cost − Salvage Value) ÷ Useful Life, using the three fields above. Asset Cost is what you paid including freight and installation, Salvage Value is what you expect to recover at the end of the useful life (enter 0 if nothing), and Useful Life is in years, not months. Book value after n years = Asset Cost − (Annual Depreciation × n). A ₹1,00,000 machine, ₹20,000 salvage and 8 years gives ₹10,000 a year and a book value of ₹70,000 after three years.",
    "when": [
-    "You are preparing accounts and need the yearly charge for an asset.",
-    "You are comparing buying equipment against renting it, and the true yearly cost matters.",
-    "You want to know what an asset is still worth on the books."
+    "You are closing the month or the year and need the depreciation line for the profit and loss account.",
+    "You are choosing between buying equipment and renting it, and want the yearly ownership cost next to the rental.",
+    "You are selling an old machine and need the book value to work out the profit or loss on sale."
    ],
    "mistakes": [
-    "Treating depreciation as cash leaving the business. It is a non-cash charge and the money was spent when you bought the asset.",
-    "Using a useful life that is too long to make profits look better - the asset then breaks before it is written off.",
-    "Forgetting that tax depreciation follows the Income Tax Act's rates, not your own estimate."
+    "Leaving salvage value at zero out of habit. That raises the yearly charge by salvage ÷ life - ₹20,000 of resale over eight years overstates the charge by ₹2,500 every year.",
+    "Typing the useful life in months. The field reads years, so 60 for a five-year laptop produces a charge twelve times too small.",
+    "Using this figure as the tax deduction. The Income Tax Act depreciates most assets on written-down value blocks at prescribed rates, so the books charge and the tax charge differ and your accountant reconciles them."
+   ],
+   "faq": [
+    [
+     "Why is the charge the same every year instead of falling?",
+     "Because straight line spreads the depreciable amount - cost minus salvage - in equal slices. Written-down value does the opposite: it takes a fixed percentage of whatever is left, so the charge is largest in year one and shrinks every year after. This tool computes the equal-slice version."
+    ],
+    [
+     "What if I bought the asset in the middle of the year?",
+     "The tool assumes a full year of use. For a machine bought in October, the common convention is to charge only the months it was in use, so ₹10,000 a year becomes ₹2,500 for the quarter - and the same convention has to be applied to every asset, every year."
+    ],
+    [
+     "Is salvage value today's resale price?",
+     "No. It is what you expect to recover at the end of the useful life, after the years of wear the asset will take. Using today's price inflates salvage and understates the yearly charge for every year that follows."
+    ],
+    [
+     "Can the annual charge ever be zero?",
+     "Yes, when salvage equals cost. If you expect to recover everything you paid there is nothing to depreciate, which is why land is normally not depreciated at all - it is assumed to hold its value."
+    ]
    ]
   },
   "dilution": {
@@ -1375,17 +1393,35 @@
    ]
   },
   "ltvcac": {
-   "what": "The LTV:CAC ratio puts the two unit-economics numbers side by side and answers the only question that matters for scaling: for every rupee spent winning a customer, how many rupees of profit come back? Divide lifetime value by acquisition cost. A ratio of 3:1 or better is the common rule of thumb - below 1:1 you lose money on every customer, and between 1 and 3 you are spending too much to grow. An LTV of ₹4,50,000 against a CAC of ₹1,80,000 is a ratio of 2.5:1, workable but not yet comfortable.",
-   "formula": "LTV : CAC = Customer Lifetime Value ÷ Customer Acquisition Cost. Both sides must be measured over the same period and on the same basis - profit to profit. ₹4,50,000 of LTV over a ₹1,80,000 CAC gives 2.5 : 1. Below 1:1 the business loses money on every sale; 3:1 and above is the range investors look for.",
+   "what": "This page settles one question and nothing else: for every rupee you spend winning a customer, how many rupees of gross profit does that customer bring back over their whole life? You enter two figures, LTV and CAC, and the tool divides one by the other into a ratio like 2.50 : 1. That single number decides whether paid acquisition can be turned up or whether it is quietly funding growth out of the bank balance. Below 1 : 1 each new customer costs more than they will ever return; 3 : 1 and above means the machine pays for itself with room left over.\n\nTake a subscription business where a customer pays ₹1,000 a month, stays a year and keeps half of it as gross profit: LTV is ₹1,000 × 12 × 50% = ₹6,000. If ₹40,000 of ads plus ₹20,000 of sales salary in a month bring 30 new customers, CAC is ₹60,000 ÷ 30 = ₹2,000. ₹6,000 ÷ ₹2,000 is 3 : 1, the point where you can spend more and still sleep. The same customer at a ₹1,000 CAC reads 6 : 1; at ₹4,000 it reads 1.5 : 1, which is growth bought at a loss.",
+   "formula": "LTV : CAC = LTV ÷ CAC, using the two fields on this page. LTV is what one customer returns in gross profit over their life: monthly gross profit per customer × months retained. CAC is everything spent to win customers divided by the customers actually won in that same period: (ad spend + sales and marketing salaries + tools) ÷ new customers. Both sides must sit on the same basis and the same window. ₹6,000 of gross-profit LTV over a ₹2,000 fully-loaded CAC is 3 : 1; put revenue LTV over fully-loaded CAC and the same business prints 9 : 1 while losing money.",
    "when": [
-    "You are preparing a fundraise and want the unit-economics slide right.",
-    "You are about to increase ad spend and want to know whether it still pays.",
-    "You are deciding whether to fix margin or fix acquisition cost first."
+    "You are about to raise a monthly ad budget and need to know whether the extra spend still pays back.",
+    "An investor asks for the unit-economics slide and you want the ratio on gross profit, not on revenue.",
+    "One channel is scaling and another is not, and you need both on the same basis before moving money."
    ],
    "mistakes": [
-    "Comparing revenue-based LTV to a fully-loaded CAC - the ratio then looks healthy while the business loses money.",
-    "Using a blended CAC that hides a channel where you lose money on every customer.",
-    "Treating 3:1 as a law; a low-margin business needs a higher ratio, a sticky one can live with less."
+    "Feeding revenue into LTV and fully-loaded cost into CAC. Revenue LTV counts money that goes straight back out as delivery cost, so the ratio flatters a business that loses money on every order.",
+    "Measuring LTV over 24 months and CAC over one month of spend. Both sides must cover the same period, or the ratio doubles without anything in the business improving.",
+    "Using one blended CAC across every channel. A blended ₹2,000 hides a ₹5,000 paid-search CAC sitting beside a ₹800 referral CAC, and the losing channel keeps its budget because the average looks fine."
+   ],
+   "faq": [
+    [
+     "My ratio is 2.5 : 1 - should I spend more or fix the business first?",
+     "At 2.5 : 1 the customer still returns more than they cost, so the question is payback speed, not survival. If CAC is ₹2,000 and the customer returns ₹500 of gross profit a month, the money is back in four months; if they churn in three, that 2.5 : 1 never arrives. Fix retention or monthly gross profit before increasing spend."
+    ],
+    [
+     "Should LTV be revenue or gross profit?",
+     "Gross profit - what is left after delivery cost, before fixed costs. A customer paying ₹1,000 a month for a year is ₹12,000 of revenue, but at 50% gross margin the LTV that belongs in this ratio is ₹6,000. On a ₹2,000 CAC that is 3 : 1 on gross profit and a misleading 6 : 1 on revenue."
+    ],
+    [
+     "Does CAC include the salaries of the sales team?",
+     "Yes, if those people exist to win customers. Fully-loaded CAC is ad spend plus sales and marketing salaries plus the tools those teams use, divided by new customers won. Leaving ₹40,000 of monthly sales salary out of a month that won 30 customers understates CAC by ₹1,333 and overstates the ratio."
+    ],
+    [
+     "Why does the ratio rise when customers stay longer?",
+     "Because LTV grows with every month retained while CAC is paid once. A ₹2,000 CAC recovered from ₹500 of monthly gross profit pays back in four months and then keeps returning; the same customer staying 30 months instead of 12 lifts LTV from ₹6,000 to ₹15,000 and the ratio from 3 : 1 to 7.5 : 1."
+    ]
    ]
   },
   "luckynumber": {

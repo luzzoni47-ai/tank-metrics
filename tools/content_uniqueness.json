@@ -8,11 +8,6 @@
    "b": "/gratuity-calculator"
   },
   {
-   "overlap": 0.059,
-   "a": "/ltv-cac-ratio",
-   "b": "/shark-tank-pitch-check"
-  },
-  {
    "overlap": 0.058,
    "a": "/dilution-calculator",
    "b": "/hra-exemption-calculator"
@@ -29,38 +24,13 @@
   },
   {
    "overlap": 0.058,
-   "a": "/ltv-cac-ratio",
-   "b": "/straight-line-depreciation"
-  },
-  {
-   "overlap": 0.058,
    "a": "/dilution-calculator",
    "b": "/salary-take-home-estimator"
   },
   {
    "overlap": 0.058,
-   "a": "/ltv-cac-ratio",
-   "b": "/salary-take-home-estimator"
-  },
-  {
-   "overlap": 0.058,
-   "a": "/salary-take-home-estimator",
-   "b": "/straight-line-depreciation"
-  },
-  {
-   "overlap": 0.058,
    "a": "/built-up-area-vs-carpet-area",
    "b": "/salary-take-home-estimator"
-  },
-  {
-   "overlap": 0.057,
-   "a": "/break-even-point",
-   "b": "/contribution-margin"
-  },
-  {
-   "overlap": 0.057,
-   "a": "/land-area-unit-converter",
-   "b": "/ltv-cac-ratio"
   }
  ],
  "worst_pages": [
@@ -73,23 +43,11 @@
    "closest_overlap": 0.059
   },
   {
-   "page": "/ltv-cac-ratio",
-   "closest_overlap": 0.059
-  },
-  {
-   "page": "/shark-tank-pitch-check",
-   "closest_overlap": 0.059
-  },
-  {
    "page": "/dilution-calculator",
    "closest_overlap": 0.058
   },
   {
    "page": "/hra-exemption-calculator",
-   "closest_overlap": 0.058
-  },
-  {
-   "page": "/straight-line-depreciation",
    "closest_overlap": 0.058
   },
   {
@@ -99,19 +57,7 @@
   {
    "page": "/built-up-area-vs-carpet-area",
    "closest_overlap": 0.058
-  },
-  {
-   "page": "/break-even-point",
-   "closest_overlap": 0.057
-  },
-  {
-   "page": "/contribution-margin",
-   "closest_overlap": 0.057
-  },
-  {
-   "page": "/land-area-unit-converter",
-   "closest_overlap": 0.057
   }
  ],
- "median_overlap": 0.047
+ "median_overlap": 0.043
 }

@@ -638,17 +638,35 @@
    ]
   },
   "depreciation": {
-   "what": "Straight-line depreciation asset ki cost ko un saalon mein barabar baant deta hai jinme aap use karne wale ho. ₹10 lakh ki machine jo das saal chalegi, business ko har saal ₹1 lakh ki padti hai, chahe us saal kuch kharch na kiya ho. Yeh cash payment nahi hai - yeh accounting ka tareeka hai asset ki cost ko un saalon se match karne ka jo usse faayda uthate hain, aur yahi profit figure ko imaandar banata hai.",
-   "formula": "Yearly Depreciation = (Asset Cost − Salvage Value) ÷ Useful Life. ₹10,00,000 ki machine, ₹1,00,000 resale value, 10 saal: (10,00,000 − 1,00,000) ÷ 10 = ₹90,000 saalana. Chaar saal baad book value ₹10,00,000 − ₹3,60,000 = ₹6,40,000. Tax ke liye Income Tax Act written-down value blocks use karta hai, isliye accounting figure aur tax figure alag hote hain - accountant dono reconcile karta hai.",
+   "what": "Yeh calculator batata hai ki ek asset business ko saal bhar mein asal mein kitne ka padta hai - cheque dekhna band karke accounts dekhne par. Aap daalte ho: kitna diya, aakhir mein kitna bachega, aur kitne saal use karoge; tool ek hi figure deta hai, saalana charge. Wahi number har saal profit and loss account mein jaata hai, aur wahi batata hai ki machine bechne par book value kya hai. Buy-or-lease ka faisla aur 'yeh asset ab bhi rakhne layak hai kya' - dono ka ganit yahi hai.\n\n₹1,00,000 ki machine, aath saal baad ₹20,000 resale: (₹1,00,000 − ₹20,000) ÷ 8 = ₹10,000 saalana, mahine ka kareeb ₹833. Teen saal baad ₹80,000 mein bech di, to books par wo ₹70,000 ki thi, isliye sale par ₹10,000 profit dikhega jo operations se koi lena-dena nahi rakhta. Chautha saal bank account se kuch nahi jaata: cash pehle din gaya tha, aur saalana charge usi ek payment ko un saalon mein baant raha hai jo machine use karte hain.",
+   "formula": "Annual Depreciation = (Asset Cost − Salvage Value) ÷ Useful Life, upar ke teen fields se. Asset Cost matlab jo diya, freight aur installation samet. Salvage Value matlab useful life ke aakhir mein jo wapas milega (kuch nahi to 0). Useful Life saalon mein hai, mahino mein nahi. n saal baad book value = Asset Cost − (Annual Depreciation × n). ₹1,00,000 ki machine, ₹20,000 salvage, 8 saal: ₹10,000 saalana aur teen saal baad book value ₹70,000.",
    "when": [
-    "Accounts taiyaar kar rahe ho aur asset ka saalana charge chahiye.",
-    "Equipment kharidna hai ya kiraye par lena hai - asli saalana cost maayne rakhti hai.",
-    "Jaanna hai ki asset books par abhi kitne ka hai."
+    "Mahina ya saal close kar rahe ho aur profit and loss ke liye depreciation line chahiye.",
+    "Equipment kharidna hai ya kiraye par lena hai - saalana ownership cost kiraye ke saath dekhna hai.",
+    "Purani machine bech rahe ho aur sale ka profit ya loss nikaalne ke liye book value chahiye."
    ],
    "mistakes": [
-    "Depreciation ko business se jaata cash samajh lena. Yeh non-cash charge hai aur paisa asset kharidte waqt gaya tha.",
-    "Useful life bahut lambi rakhna taaki profit achha dikhe - phir asset likhne se pehle toot jaata hai.",
-    "Ye bhool jaana ki tax depreciation Income Tax Act ke rates par chalti hai, aapke anumaan par nahi."
+    "Aadat mein salvage value 0 chhod dena. Isse saalana charge salvage ÷ life se badh jaata hai - aath saal mein ₹20,000 resale charge ko har saal ₹2,500 zyada dikha deta hai.",
+    "Useful life mahino mein type karna. Field saal padhti hai, isliye paanch saal ke laptop ke liye 60 daalne se charge baarah guna chhota aa jaata hai.",
+    "Isi figure ko tax deduction samajh lena. Income Tax Act zyadatar assets ko written-down value blocks aur fix rates par depreciate karta hai, isliye books ka charge aur tax ka charge alag hote hain aur accountant dono reconcile karta hai."
+   ],
+   "faq": [
+    [
+     "Charge har saal barabar kyun rehta hai, kam kyun nahi hota?",
+     "Kyunki straight line depreciable amount - cost minus salvage - ko barabar hisson mein baant deta hai. Written-down value ulta karta hai: jo bacha hai uska fix percentage leta hai, isliye charge pehle saal sabse zyada aur phir har saal kam hota jaata hai. Yeh tool barabar hisson wala version nikaalta hai."
+    ],
+    [
+     "Asset saal ke beech mein kharida to?",
+     "Tool poora saal maanta hai. October mein kharidi machine ke liye aam tareeka hai sirf un mahino ka charge lena jab wo use hui, matlab ₹10,000 saalana ka ₹2,500 us quarter ke liye - aur yahi tareeka har asset, har saal lagana padta hai."
+    ],
+    [
+     "Salvage value aaj ka resale price hai kya?",
+     "Nahi. Wo useful life ke aakhir mein milega, itne saal ghisi pitai ke baad. Aaj ka price daalne se salvage badh jaata hai aur saalana charge har aage wale saal ke liye kam dikhta hai."
+    ],
+    [
+     "Annual charge zero ho sakta hai?",
+     "Haan, jab salvage cost ke barabar ho. Jo poora paisa wapas milega usmein depreciate karne ko kuch bacha hi nahi - isi wajah se zameen ko aam taur par depreciate nahi karte, maana jaata hai ki uski value bani rehti hai."
+    ]
    ]
   },
   "dilution": {
@@ -1014,17 +1032,35 @@
    ]
   },
   "ltvcac": {
-   "what": "LTV:CAC ratio dono unit-economics numbers ko saath rakhta hai aur scaling ka ek hi asli sawaal ka jawab deta hai: customer jeetne ke har rupee pe kitne rupee profit wapas aate hain? Lifetime value ko acquisition cost se divide karo. 3:1 ya usse upar aam rule hai - 1:1 se neeche har customer pe nuksaan, aur 1 se 3 ke beech aap growth ke liye zyada kharch kar rahe ho. ₹4,50,000 ki LTV aur ₹1,80,000 ke CAC pe ratio 2.5:1 hai - theek, par abhi aaramdayak nahi.",
-   "formula": "LTV : CAC = Customer Lifetime Value ÷ Customer Acquisition Cost. Dono taraf ek hi period aur ek hi basis pe hona chahiye - profit to profit. ₹4,50,000 LTV pe ₹1,80,000 CAC matlab 2.5 : 1. 1:1 se neeche business har sale pe paisa khota hai; 3:1 aur upar wo range hai jo investors dekhte hain.",
+   "what": "Yeh page sirf ek sawaal ka jawab deta hai: customer jeetne ke har rupee pe us customer se life bhar mein kitne rupee gross profit wapas aata hai? Aap do number daalte ho, LTV aur CAC, aur tool ek ko doosre se divide karke 2.50 : 1 jaisa ratio dikhata hai. Yahi ek number batata hai ki paid acquisition badhaya ja sakta hai ya wo chupchaap bank balance se growth kharid raha hai. 1 : 1 se neeche har naya customer apne aap se zyada kharch karta hai; 3 : 1 aur usse upar matlab machine apna kharch nikaal ke bhi bacha rahi hai.\n\nMaano ek subscription business hai jahan customer mahine ke ₹1,000 deta hai, ek saal rukta hai aur 50% gross profit rehta hai: LTV = ₹1,000 × 12 × 50% = ₹6,000. Agar ek mahine mein ₹40,000 ads aur ₹20,000 sales salary se 30 naye customer aaye, to CAC = ₹60,000 ÷ 30 = ₹2,000. ₹6,000 ÷ ₹2,000 matlab 3 : 1, wahi point jahan kharch badha bhi sakte ho aur chain ki neend bhi rahe. Wahi customer ₹1,000 CAC pe 6 : 1 padhta hai, aur ₹4,000 pe 1.5 : 1 - matlab growth nuksaan mein kharidi ja rahi hai.",
+   "formula": "LTV : CAC = LTV ÷ CAC, upar ke do fields se. LTV matlab ek customer life bhar mein kitna gross profit laata hai: per customer monthly gross profit × mahine retention. CAC matlab customers jeetne mein laga sab kuch usi period ke naye customers se divide: (ad spend + sales aur marketing salary + tools) ÷ naye customers. Dono taraf ek hi basis aur ek hi window chahiye. ₹6,000 gross-profit LTV pe ₹2,000 fully-loaded CAC matlab 3 : 1; revenue LTV ko fully-loaded CAC se mila do to wahi business 9 : 1 dikha sakta hai jabki paisa khota ho.",
    "when": [
-    "Fundraise ki taiyari kar rahe ho aur unit-economics slide sahi chahiye.",
-    "Ad spend badhane wale ho aur jaanna hai ki ab bhi faayda hai.",
-    "Pehle margin theek karein ya acquisition cost, ye chunna hai."
+    "Monthly ad budget badhane wale ho aur jaanna hai ki extra kharch ab bhi wapas aayega ya nahi.",
+    "Investor unit-economics slide maang raha hai aur ratio gross profit par chahiye, revenue par nahi.",
+    "Ek channel scale ho raha hai doosra nahi - paisa hilane se pehle dono ko ek hi basis par dekhna hai."
    ],
    "mistakes": [
-    "Revenue-based LTV ko fully-loaded CAC se compare karna - ratio theek dikhta hai jabki business paisa khota hai.",
-    "Blended CAC use karna jo wo channel chhupa deta hai jahan har customer pe nuksaan ho.",
-    "3:1 ko niyam maan lena; low-margin business ko zyada ratio chahiye, sticky business kam me chal jaata hai."
+    "LTV mein revenue daalna aur CAC mein fully-loaded cost. Revenue LTV woh paisa ginta hai jo delivery cost mein wapas chala jaata hai, isliye ratio us business ko achha dikhata hai jo har order pe paisa khota hai.",
+    "LTV 24 mahine ka naapna aur CAC ek mahine ke kharch ka. Dono taraf ek hi period hona chahiye, warna ratio double dikh jaata hai bina business mein kuch sudhre.",
+    "Sab channels ka ek blended CAC use karna. Blended ₹2,000 ek ₹5,000 paid-search CAC ko chhupa deta hai jo ₹800 referral CAC ke saath chal raha hai, aur ghaate wala channel budget lete rehta hai kyunki average theek dikhta hai."
+   ],
+   "faq": [
+    [
+     "Mera ratio 2.5 : 1 hai - kharch badhau ya pehle business theek karun?",
+     "2.5 : 1 pe customer apne kharch se zyada wapas laata hai, isliye sawaal bachne ka nahi, payback ki speed ka hai. Agar CAC ₹2,000 hai aur customer mahine ke ₹500 gross profit deta hai, paisa chaar mahine mein wapas hai; agar wo teen mahine mein churn ho gaya to woh 2.5 : 1 kabhi aayega hi nahi. Kharch badhane se pehle retention ya monthly gross profit theek karo."
+    ],
+    [
+     "LTV revenue hona chahiye ya gross profit?",
+     "Gross profit - delivery cost ke baad jo bacha, fixed cost se pehle. Customer mahine ke ₹1,000 de raha hai saal bhar, to revenue ₹12,000 hai, par 50% gross margin pe is ratio mein jaane wali LTV ₹6,000 hai. ₹2,000 CAC pe yeh gross profit par 3 : 1 hai aur revenue par galat 6 : 1."
+    ],
+    [
+     "CAC mein sales team ki salary bhi ginti hai kya?",
+     "Haan, agar wo log customers jeetne ke liye hain. Fully-loaded CAC matlab ad spend plus sales aur marketing salary plus un teams ke tools, sab naye customers se divide. Agar ek mahine mein 30 customer aaye aur ₹40,000 sales salary chhod di, to CAC ₹1,333 kam dikhta hai aur ratio zyada."
+    ],
+    [
+     "Customer zyada mahine ruke to ratio kyun badh jaata hai?",
+     "Kyunki LTV har bache mahine ke saath badhti hai aur CAC ek hi baar diya jaata hai. ₹2,000 CAC mahine ke ₹500 gross profit se chaar mahine mein wapas aa jaata hai aur phir deta rehta hai; wahi customer 12 ke bajaye 30 mahine ruke to LTV ₹6,000 se ₹15,000 ho jaati hai aur ratio 3 : 1 se 7.5 : 1."
+    ]
    ]
   },
   "luckynumber": {

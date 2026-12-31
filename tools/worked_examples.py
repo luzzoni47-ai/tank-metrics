@@ -41,6 +41,10 @@ OVERRIDES: dict[str, dict[str, str]] = {
     "nps": {"monthly": "5000", "rate": "10", "years": "20"},
     "epf": {"employee": "5000", "employer": "5000", "rate": "8", "years": "20"},
     "gratuity": {"salary": "50000", "years": "10"},
+    # ₹6,000 LTV against a ₹2,000 CAC is exactly 3 : 1, and a ₹1,00,000 machine
+    # with ₹20,000 salvage over 8 years is ₹10,000 a year - both checkable in the head.
+    "ltvcac": {"ltv": "6000", "cac": "2000"},
+    "depreciation": {"cost": "100000", "salvage": "20000", "life": "8"},
     "incometax": {"income": "1000000", "deductions": "100000"},
     "hra": {"hra": "20000", "rent": "20000", "salary": "60000", "metro": "1"},
     # `ded` is a percentage field; 100000 read as 100000% and the page shipped a
