@@ -2,6 +2,75 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "zouk-135-crore-series-c-what-one-new-store-must-earn",
+   "title": "Zouk's ₹135 Crore: What One New Store Must Earn",
+   "dek": "Zouk raised ₹135 crore to go from 30 shops to 100 in 18 months. That is about ₹2 crore of new money per shop, and each one must ring up ₹2 crore a year.",
+   "category": "Small Business",
+   "date": "2027-01-01",
+   "date_display": "January 1, 2027",
+   "source_name": "Storyboard18",
+   "source_url": "https://www.storyboard18.com/brand-marketing/zouk-raises-%e2%82%b9135-crore-in-funding-round-led-by-tata-capital-targets-100-exclusive-stores-ws-l-117530.htm",
+   "cta": {
+    "text": "A new counter is a bet on daily sales. Put your rent, deposit, interiors and expected bills into the calculator and see how many months it takes before the shop pays you back.",
+    "href": "/franchise-store-roi",
+    "label": "Open the Store ROI Calculator"
+   },
+   "related": [
+    {
+     "slug": "franchise-roi-explained",
+     "title": "Franchise ROI: What a Store Really Earns"
+    },
+    {
+     "slug": "burn-rate-runway-guide",
+     "title": "Burn Rate and Runway Explained"
+    }
+   ],
+   "body_en": [
+    "<p>Zouk, the Mumbai bag brand that began in 2016 with 20 laptop bags, has raised ₹135 crore in a Series C round. Tata Capital Growth Fund III put in ₹75 crore. Existing investors Stellaris, Aavishkaar and Sharrp, along with OZiva founders Mihir Gadani and Aarti Gill, put in the other ₹60 crore. The round was announced on 24 December.</p>",
+    "<p>The money has one big job. Zouk runs 30 exclusive brand outlets today and wants 100 within 18 months. That is 70 new shops, or about four openings every month.</p>",
+    "<h2>Where the ₹135 crore comes from</h2>",
+    "<p>Split the cheque. Tata Capital's ₹75 crore is 56% of the round. The other ₹60 crore, 44%, came from people already on the cap table. That split tells you something. A new lead investor priced the company, and the older ones agreed to that price instead of selling out.</p>",
+    "<p>Entrackr, reading the company's filings, puts the value after the round at about ₹805 crore, up from roughly ₹610 crore six months earlier, when the same existing investors put in ₹60 crore. Tata Capital's stake is 9.32%.</p>",
+    "<h2>The arithmetic per new shop</h2>",
+    "<p>₹135 crore divided by 70 new shops is about ₹1.9 crore a shop. Round it to ₹2 crore and treat that as a ceiling, not a budget. The company said the money also goes to working capital, overseas markets, new categories and buying brands. Every rupee spent on a shop is a rupee not spent on stock.</p>",
+    "<p>Now turn the sum around. If 100 shops had to carry the company's whole FY26 revenue of ₹199 crore, each shop would need ₹2 crore of sales a year. That is ₹4 lakh a week, and a little over ₹50,000 a day.</p>",
+    "<p>That is the number to hold on to. A ₹2 crore shop running at a 60% gross margin keeps ₹1.2 crore before rent, salaries and electricity. If rent and staff cost ₹40 lakh a year, the shop contributes ₹80 lakh. Open two shops a month at that level and the chain pays for the rollout in a few years, but only if the footfall shows up.</p>",
+    "<h2>Fast growth, and a wider loss</h2>",
+    "<p>Revenue rose 59.2% to ₹199 crore in FY26, from ₹125 crore the year before. That is ₹74 crore of extra sales in twelve months. The net loss widened 17.8% to ₹23.13 crore.</p>",
+    "<p>Read those two lines together. On ₹199 crore of sales the company lost ₹23 crore, which is about 12 paise of loss for every rupee rung up. Growth of this kind is bought before it is earned: every new shop is a deposit, interiors, rent and staff before it is a single sale.</p>",
+    "<p>The ₹135 crore is the fuel for that. At the current rate of loss, ₹135 crore covers roughly six years of red ink if nothing changed. Nothing will stay the same, because the whole point of the round is that sales grow faster than the loss. But the runway is what makes an 18-month promise safe to make.</p>",
+    "<p>Then there is the price. ₹805 crore of value on ₹199 crore of revenue is about four times sales. A shop owner can read that the same way: a business is valued on what it sells, not on what it owns.</p>",
+    "<h2>Run the same three sums for your shop</h2>",
+    "<p>You do not need a term sheet to copy the method.</p>",
+    "<p>First, the cost of a new counter. Take what a second outlet will cost you, deposit, interiors and first stock included, and divide it by the profit you expect in its first full year. If the money takes more than two years to come back, the location is too expensive, however good the footfall looks on a Saturday.</p>",
+    "<p>Second, the daily number. A shop that must do ₹2 crore a year needs about ₹55,000 a day. Work that back into bills. At a ₹1,500 average bill, that is 36 bills a day, every day, including the wet Tuesday in August. Most shop plans break on this line, not on the rent.</p>",
+    "<p>Third, the runway. Divide the cash you hold by the money you lose in a month. If you have ₹15 lakh and lose ₹1 lakh a month, you have 15 months to fix it. An investor buys that time with a cheque. You have to buy it with margin, by raising prices, cutting dead stock or closing the counter that does not pay.</p>",
+    "<p>Zouk's plan is a bet that 100 shops will earn more than 30 did. The three sums above are how you check the same bet on your own street, with your own rent.</p>"
+   ],
+   "body_hinglish": [
+    "<p>Zouk, Mumbai ka bag brand jo 2016 mein 20 laptop bags se shuru hua tha, ne ₹135 crore ka Series C round uthaya hai. Tata Capital Growth Fund III ne ₹75 crore lagaye. Baaki ₹60 crore purane investors Stellaris, Aavishkaar aur Sharrp, aur OZiva ke founders Mihir Gadani aur Aarti Gill ne diye. Round ki ghoshna 24 December ko hui.</p>",
+    "<p>Paisa ek bade kaam ke liye hai. Zouk aaj 30 exclusive brand outlets chalata hai aur 18 mahine mein 100 tak pahunchana chahta hai. Matlab 70 naye dukaan, ya har mahine lagbhag chaar openings.</p>",
+    "<h2>₹135 crore kahan se aaya</h2>",
+    "<p>Cheque ko todkar dekhein. Tata Capital ka ₹75 crore round ka 56% hai. Baaki ₹60 crore, yaani 44%, un logon se aaya jo pehle se cap table par hain. Isi baat ka matlab hai ki naye lead investor ne company ka daam tay kiya, aur purane investors usi daam par maan gaye, bech kar nikalne ke bajaye.</p>",
+    "<p>Entrackr ne company ki filings padhkar bataya hai ki round ke baad value lagbhag ₹805 crore hai, jo chhah mahine pehle takreeban ₹610 crore thi, jab inhi purane investors ne ₹60 crore lagaye the. Tata Capital ka hissa 9.32% hai.</p>",
+    "<h2>Har nayi dukaan ka hisaab</h2>",
+    "<p>₹135 crore ko 70 nayi dukaan se baantein to ek dukaan par lagbhag ₹1.9 crore aata hai. Ise ₹2 crore maan lijiye, lekin ceiling samajhkar, budget nahi. Company ne kaha hai ki paisa working capital, videshi market, naye category aur brand kharidne mein bhi jaayega. Dukaan par kharch hua har rupaya stock par kharch nahi hua.</p>",
+    "<p>Ab hisaab ulta karein. Agar 100 dukaan ko company ki poori FY26 revenue, ₹199 crore, uthani pade, to har dukaan ko saal mein ₹2 crore ki bikri chahiye. Matlab hafte mein ₹4 lakh, aur roz thoda sa zyada ₹50,000.</p>",
+    "<p>Yahi number yaad rakhiye. 60% gross margin par ₹2 crore ki dukaan rent, salary aur bijli se pehle ₹1.2 crore rakhti hai. Agar rent aur staff ka kharch saal mein ₹40 lakh hai, to dukaan ₹80 lakh deti hai. Is level par mahine mein do dukaan kholiye aur rollout kuch saal mein paisa wapas kar dega, par sirf tab jab customer sach mein aayein.</p>",
+    "<h2>Tez growth, aur bada ghaata</h2>",
+    "<p>FY26 mein revenue 59.2% badhkar ₹199 crore ho gayi, pichle saal ₹125 crore se. Yaani baarah mahine mein ₹74 crore ki extra bikri. Net loss 17.8% badhkar ₹23.13 crore ho gaya.</p>",
+    "<p>Dono lines ko saath padhiye. ₹199 crore ki bikri par company ne ₹23 crore khoya, yaani har kamaye rupaye par lagbhag 12 paise ka ghaata. Is tarah ki growth pehle kharidi jaati hai, kamai baad mein: har nayi dukaan deposit, interior, rent aur staff se shuru hoti hai, ek bhi bikri se nahi.</p>",
+    "<p>₹135 crore isi ka fuel hai. Aaj ke loss rate par ₹135 crore lagbhag chhah saal ka ghaata dhak leta hai, agar kuch na badle. Kuch na badlega nahi, kyunki round ka poora matlab yahi hai ki bikri ghaate se tez badhe. Lekin runway hi woh cheez hai jo 18 mahine ka wada karne layak banati hai.</p>",
+    "<p>Phir daam. ₹199 crore ki revenue par ₹805 crore ki value, yaani bikri ka lagbhag chaar guna. Dukaan malik ise usi tarah padh sakta hai: business ki keemat uski bikri se tay hoti hai, uski property se nahi.</p>",
+    "<h2>Apni dukaan par wahi teen hisaab lagaiye</h2>",
+    "<p>Is method ko copy karne ke liye term sheet ki zaroorat nahi.</p>",
+    "<p>Pehla, nayi counter ki lagat. Doosri dukaan par jo kharch hoga, deposit, interior aur pehla stock milakar, use uske pehle poore saal ke expected profit se baantein. Agar paisa do saal mein wapas nahi aata, location mehngi hai, chahe Saturday ko bheed kitni hi dikhe.</p>",
+    "<p>Doosra, roz ka number. Jis dukaan ko saal mein ₹2 crore chahiye, use roz lagbhag ₹55,000 karna hoga. Ise bill mein badal kar dekhein. ₹1,500 ke average bill par yeh roz 36 bill hain, har din, August ke bheege Mangalvar bhi. Zyadatar shop plan rent par nahi, isi line par fail hote hain.</p>",
+    "<p>Teesra, runway. Aapke paas jo cash hai use mahine ke ghaate se baantein. ₹15 lakh hai aur mahine ka ghaata ₹1 lakh hai, to sudharne ke liye 15 mahine hain. Investor yeh waqt cheque se kharidta hai. Aapko yeh margin se kharidna hoga: daam badha kar, dead stock kaat kar, ya woh counter band karke jo paisa nahi deta.</p>",
+    "<p>Zouk ka plan ek daanv hai ki 100 dukaan 30 se zyada kamayengi. Upar ke teen hisaab se aap apni gali mein wahi daanv jaanch sakte hain, apne rent ke saath.</p>"
+   ]
+  },
+  {
    "slug": "no-sms-for-upi-under-500-what-a-shop-does-now",
    "title": "No SMS for UPI Under ₹500: What a Shop Does Now",
    "dek": "Banks must text you only above ₹500 from 1 January 2027. Email alerts stay for every amount, so a small-ticket counter needs another way to check sales.",

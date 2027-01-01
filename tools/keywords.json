@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31T01:32:34Z",
+ "generated": "2027-01-01T01:31:56Z",
  "seed_count": 149,
- "suggestion_count": 1046,
+ "suggestion_count": 1045,
  "keywords": [
   {
    "query": "debt equity transaction",
@@ -13,7 +13,7 @@
    ]
   },
   {
-   "query": "fd calculator sbi",
+   "query": "fd calculator hdfc",
    "demand": 12,
    "covered": false,
    "score": 22.08,
@@ -22,7 +22,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc",
+   "query": "fd calculator sbi",
    "demand": 11,
    "covered": false,
    "score": 20.24,
@@ -166,7 +166,7 @@
    ]
   },
   {
-   "query": "fd calculator icici",
+   "query": "fd calculator axis bank",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -181,15 +181,6 @@
    "score": 16.56,
    "from": [
     "fd fixed deposit calculator"
-   ]
-  },
-  {
-   "query": "msme loan kya hota hai",
-   "demand": 9,
-   "covered": false,
-   "score": 16.56,
-   "from": [
-    "msme loan"
    ]
   },
   {
@@ -256,7 +247,7 @@
    ]
   },
   {
-   "query": "fd calculator axis bank",
+   "query": "fd calculator post office",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -280,6 +271,15 @@
    "score": 14.72,
    "from": [
     "landed cost"
+   ]
+  },
+  {
+   "query": "msme loan kya hota hai",
+   "demand": 8,
+   "covered": false,
+   "score": 14.72,
+   "from": [
+    "msme loan"
    ]
   },
   {
@@ -346,7 +346,7 @@
    ]
   },
   {
-   "query": "fd calculator post office",
+   "query": "fd calculator hdfc bank",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -476,7 +476,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc bank",
+   "query": "fd calculator icici",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -1705,21 +1705,21 @@
    ]
   },
   {
+   "query": "ebitda full form",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "ebitda"
+   ]
+  },
+  {
    "query": "ebitda margin and revenue",
    "demand": 12,
    "covered": true,
    "score": 8.28,
    "from": [
     "ebitda and margin"
-   ]
-  },
-  {
-   "query": "ebitda means",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "ebitda"
    ]
   },
   {
@@ -1804,7 +1804,7 @@
    ]
   },
   {
-   "query": "gst calculator online",
+   "query": "gst calculator india",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -1819,6 +1819,15 @@
    "score": 8.28,
    "from": [
     "home loan emi calculator"
+   ]
+  },
+  {
+   "query": "hra exemption calculator online",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "hra exemption calculator"
    ]
   },
   {
@@ -2110,15 +2119,6 @@
    ]
   },
   {
-   "query": "sip calculator sbi",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "sip calculator"
-   ]
-  },
-  {
    "query": "small business in india",
    "demand": 12,
    "covered": true,
@@ -2164,7 +2164,7 @@
    ]
   },
   {
-   "query": "wacc calculator nepse",
+   "query": "wacc calculator nepal",
    "demand": 12,
    "covered": true,
    "score": 8.28,
@@ -2201,7 +2201,7 @@
    ]
   },
   {
-   "query": "age calculator online",
+   "query": "age calculator by year",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2391,7 +2391,7 @@
    ]
   },
   {
-   "query": "ebitda full form",
+   "query": "ebitda meaning",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2472,7 +2472,7 @@
    ]
   },
   {
-   "query": "gst calculator india",
+   "query": "gst calculator cgst sgst",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2487,15 +2487,6 @@
    "score": 7.59,
    "from": [
     "home loan emi calculator"
-   ]
-  },
-  {
-   "query": "hra exemption calculator income tax",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "hra exemption calculator"
    ]
   },
   {
@@ -2598,7 +2589,7 @@
    ]
   },
   {
-   "query": "msme loan apply",
+   "query": "msme loan scheme",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2670,7 +2661,7 @@
    ]
   },
   {
-   "query": "property roi calculator south africa",
+   "query": "property roi calculator malaysia",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2775,6 +2766,15 @@
    "score": 7.59,
    "from": [
     "simple interest"
+   ]
+  },
+  {
+   "query": "sip calculator sbi",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "sip calculator"
    ]
   },
   {
@@ -2986,7 +2986,7 @@
    ]
   },
   {
-   "query": "age calculator by year",
+   "query": "age calculator app",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3248,7 +3248,7 @@
    ]
   },
   {
-   "query": "gst calculator cgst sgst",
+   "query": "gst calculator formula",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3257,7 +3257,7 @@
    ]
   },
   {
-   "query": "hra exemption calculator online",
+   "query": "hra exemption calculator income tax",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3338,7 +3338,7 @@
    ]
   },
   {
-   "query": "msme loan eligibility",
+   "query": "msme loan apply",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3392,7 +3392,7 @@
    ]
   },
   {
-   "query": "property roi calculator malaysia",
+   "query": "property roi calculator south africa",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3509,7 +3509,7 @@
    ]
   },
   {
-   "query": "wacc calculator nepal",
+   "query": "wacc calculator nepse",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3601,15 +3601,6 @@
    ]
   },
   {
-   "query": "hra exemption calculator old tax regime",
-   "demand": 12,
-   "covered": true,
-   "score": 6.48,
-   "from": [
-    "hra exemption calculator"
-   ]
-  },
-  {
    "query": "income tax calculator old vs new regime ay 2026 27",
    "demand": 12,
    "covered": true,
@@ -3625,6 +3616,15 @@
    "score": 6.48,
    "from": [
     "lucky number calculator"
+   ]
+  },
+  {
+   "query": "numerology calculator by date of birth",
+   "demand": 12,
+   "covered": true,
+   "score": 6.48,
+   "from": [
+    "numerology calculator"
    ]
   }
  ]
