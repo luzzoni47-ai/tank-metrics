@@ -772,17 +772,17 @@
    "hi_outro": "Matlab ₹16,607 mahina aur kul ₹9,96,401, jisme ₹1,96,401 byaaj hai. Wahi loan saat saal kar do to instalment ₹12,871 ho jaati hai par byaaj ₹2,81,186 tak badh jaata hai."
   },
   "epf": {
-   "what": "EPF calculator har mahine aapke PF account mein chup-chaap jo paisa jama hota hai, uska jod lagata hai aur retirement tak woh kitna banega, dikhata hai. Isme do log daalte hain - aap aur aapka employer - aur dono ka paisa interest kamata hai, asli chaunkane wali baat yahi hai. Employee share basic salary ka 12% hota hai, employer utna hi daalta hai, aur balance saal-dar-saal compound hota rehta hai. Jo 25 par join karke 58 par retire hota hai, usne 33 saal paisa daala hai - aur aakhri das saal ka interest akela pehle bees saal ki contribution se zyada hota hai.",
-   "formula": "Saalana jama = (Employee Monthly PF + Employer Monthly PF) × 12, aur balance EPF rate par saalana compound hota hai. Agar aap aur employer milaakar ₹10,000 mahina daalte ho 8.25% par, toh 30 saal baad corpus takreeban ₹1.42 crore banta hai - jisme sirf ₹36 lakh woh paisa hai jo aapne actually daala. Baaki compound interest hai, aur yahi poora reason hai jaldi shuru karne ka, baad mein zyada daalne ka nahi.",
+   "what": "EPF calculator woh sawaal kholta hai jo payslip kabhi nahi batati: aapke retirement corpus ka kitna hissa aapne khud bhara hai. Employee ka monthly PF, uske bagal mein chhapa employer ka PF, current EPF rate aur retirement tak bache saal daaliye - tool dono hisson ko mahine-dar-mahine compound karke Total Contributions ke saath Estimated EPF Balance dikhata hai. 5,000 aapse aur 5,000 employer se, 20 saal 8% par: aapne 24,00,000 daale aur balance takreeban 58,90,000 aata hai - aadhe se zyada corpus woh interest hai jiska budget aapne kabhi banaya hi nahi.\n\nYahi gap asli decision hai: ek voluntary top-up zyada deta hai ya woh equity SIP jo aap shuru karne wale the, aur job badalne par balance na chhedne se kya bachta hai. \"Mera PF kaafi hai kya\" ka imaandar jawaab bhi isi page par hai, kyunki interest ka hissa contribution se takreeban barahve saal mein aage nikalta hai - isliye jaldi shuru karna baad mein zyada daalne se behtar hai.",
+   "formula": "Monthly rate = Annual Interest Rate / 12 / 100, yani 8% mahine ka 0.6667%, aur Months = Years x 12. Balance ek barabar monthly jama ki future value hai: Estimated EPF Balance = (Employee Monthly PF + Employer Monthly PF) x (((1 + monthly rate) ^ Months - 1) / monthly rate), aur Total Contributions = (Employee Monthly PF + Employer Monthly PF) x Months. 5,000 + 5,000 par 20 saal mein 24,00,000 jama hoke 58,90,000 banta hai, yani 34,90,000 interest hai. Saal aadhe karo to balance takreeban 18,30,000 hota hai, 58,90,000 ka aadha nahi - kaam compounding kar raha hai, jama nahi.",
    "when": [
-    "Retirement tak PF kitna banega ye jaan-na ho, isse pehle ki aur kahaan bachana hai woh decide karo.",
-    "Job switch kar rahe ho aur dekhna hai ki balance chhedne se kitna nuksan hota hai.",
-    "PF ko NPS, PPF ya equity SIP se barabar ki taur par compare karna ho."
+    "Retirement se 5 se 10 saal door ho aur sochna ho ki VPF top-up SIP se zyada deta hai ya nahi.",
+    "Job switch kar rahe ho aur dekhna ho ki EPF mein pada balance withdraw na karne par kitna kamata rehta hai.",
+    "Salary structure badal rahe ho aur jaan-na ho ki 5,000 mahina special allowance se basic mein le jaane se retirement corpus par kya asar padta hai."
    ],
    "mistakes": [
-    "Sirf apni contribution jodna aur employer ka share bhool jaana - isse andar jaane wala paisa takreeban dugna hota hai.",
-    "Interest rate fix maan lena. EPF rate har saal review hota hai aur ek dashak se 8% se 8.5% ke beech ghoom raha hai.",
-    "EPS split ignore karna - employer ke share ka ek hissa pension mein jaata hai, us PF balance mein nahi jo interest kamata hai."
+    "12% ko CTC ka 12% samajh lena. Employee share basic plus dearness allowance ka 12% hota hai, isliye HRA aur special allowance se bhare payslip par gross ka 12% se kaafi kam jama hota hai.",
+    "Saal mein ek baar compound karna. EPF interest har mahine running balance par lagta hai, isliye annual rate ko ek saalana step maanne se har saal takreeban ek mahine ka interest chhoot jaata hai.",
+    "Employer ka poora share ginna. 12% ka takreeban 8.33% pension scheme mein chala jaata hai aur compound hone wale balance mein kabhi nahi aata, to badhne wala asli figure dekhne ke liye sirf EPF column daaliye."
    ]
   },
   "exitcalc": {
@@ -858,17 +858,17 @@
    ]
   },
   "gratuity": {
-   "what": "Gratuity wo lump sum hai jo employer tab deta hai jab aap paanch saal ya zyada ki continuous service ke baad job chhodte ho. Ye last drawn basic salary plus dearness allowance par banti hai, aapki poori monthly CTC par nahi - aur yahi ek baat log sabse zyada galat samajhte hain. Ye calculator Payment of Gratuity Act ke hisaab se statutory figure nikaalta hai, aapki salary aur completed years se, taki offer letter ya settlement se pehle number saamne ho.",
-   "formula": "Gratuity = last drawn basic + DA, guna 15, bhag 26, guna completed years. 15/26 statutory rate hai: har completed saal ke liye pandrah din ki salary, jahan mahina 26 working days ka maana jaata hai. To 50,000 basic plus DA aur 10 completed years par: 50,000 x 15 / 26 x 10 = 2,88,461. Act ke bahar wale employers bhi practically yahi 15/26 lagate hain, par salary base aur part-year ki rounding alag ho sakti hai.",
+   "what": "Gratuity calculator us baat par rupaye ka number lagata hai jo resignation letter kabhi saaf nahi likhta: paanch, das ya bees saal ki service ek payment mein kitni hai. Last drawn basic plus dearness allowance aur completed years daaliye, aur tool Payment of Gratuity Act ka statutory 15/26 rate lagata hai - har completed saal par pandrah din ki wages, jahan mahina 26 working days ka gina jaata hai. 50,000 basic plus DA aur 10 completed years par jawaab 2,88,461 aata hai, aur settlement ko yahi exact figure match karna hota hai, saalana salary ka gol-mol dasva hissa nahi.\n\nIs number ki keemat do maukon par sabse zyada hai. Ek, aise do offers compare karte waqt jahan fixed pay thoda hi alag hai par expected service length bahut alag hai, kyunki gratuity saalon se badhti hai, raise se nahi. Doosra, aisi settlement padhte waqt jismein chup-chaap CTC lag gaya ya koi part-year chhoot gaya. 20 lakh gratuity tax-free hoti hai, isliye ye page ye bhi jaldi batata hai ki lambi service aur oonchi basic par payout exemption ke paar ja raha hai ya nahi.",
+   "formula": "Gratuity = (Last Drawn Basic + DA) x 15 / 26 x Completed Years. 15/26 pandrah din ko 26 working days wale mahine ka hissa banata hai, yani ek completed saal basic plus DA ke takreeban 0.577 mahine ke barabar. 50,000 aur 10 saal par: 50,000 x 15 / 26 x 10 = 2,88,461. Usi salary par 9 saal 7 mahine sirf 9 saal ka pays karta hai, 2,59,615, kyunki part-year chhoot jaate hain jab tak aakhri saal mein 240 working days na hon. Bees saal usi salary par 5,76,923 aata hai, jahan 20 lakh ki exemption maayne rakhne lagti hai.",
    "when": [
-    "Resign ya retire kar rahe ho aur HR ke settlement se pehle figure chahiye.",
-    "Do offers compare kar rahe ho aur dono ke end me gratuity kitni hogi, dekhna hai.",
-    "Final settlement letter ko statutory formula se check kar rahe ho."
+    "Settlement letter aa gayi ho aur acceptance sign karne se pehle statutory figure haath mein chahiye.",
+    "Job mein teen-chaar saal ho, switch ka soch-vichaar chal raha ho, aur bache hue service ki keemat jaanni ho.",
+    "Aisi package compare kar rahe ho jo retirement par gratuity deti hai, uske saamne jo sab kuch fixed monthly pay mein jod deti hai."
    ],
    "mistakes": [
-    "Poori CTC ko salary maan lena. Gratuity sirf basic plus DA par banti hai, isliye CTC-based estimate kaafi zyada aa jaata hai.",
-    "Part-years ko poore saal ginna. Sirf completed years ginte hain, jab tak paanchve saal me 240 din ya zyada service na ho.",
-    "Paanch saal se pehle gratuity ki ummeed rakhna. Paanch saal se kam continuous service par statutory haq banta hi nahi."
+    "CTC ko basic plus DA ki jagah guna karna. 12,00,000 CTC mein basic aksar 5,00,000 ke aas-paas hoti hai, isliye CTC-based estimate payout ko aadhe se kaafi zyada bada dikhata hai.",
+    "9 saal 11 mahine ko 10 saal maan lena. Sirf completed saal pays karte hain, aur gyarahva mahina tabhi ginta hai jab us saal 240 working days ya zyada hon.",
+    "Har employer par 15/26 maan lena. Act ke daayre se bahar ki establishments appointment letter mein likha ho to kam de sakti hain, aur kuch contracts ise sirf basic par lagate hain, to figure par bharosa karne se pehle woh clause padhiye."
    ]
   },
   "gross": {

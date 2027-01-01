@@ -1061,17 +1061,35 @@
    "outro": "That is ₹16,607 a month and ₹9,96,401 in all, of which ₹1,96,401 is interest. Stretch the same loan to seven years and the instalment eases to ₹12,871 while the interest grows to ₹2,81,186."
   },
   "epf": {
-   "what": "An EPF calculator adds up the money that quietly builds in your Employees' Provident Fund account every month and shows what it becomes by the time you retire. Two people pay into it - you and your employer - and both contributions earn interest, which is where the surprise comes from. The employee share is 12% of basic salary, the employer puts in a matching amount, and the balance compounds year after year. A person who joins at 25 and retires at 58 has paid in for 33 years, and in the last ten of those the interest alone earns more than the first twenty years of contributions.",
-   "formula": "Yearly addition = (Employee Monthly PF + Employer Monthly PF) × 12, and the balance grows at the EPF rate compounded annually. If you and your employer together put in ₹10,000 a month at 8.25%, then after 30 years the corpus is roughly ₹1.42 crore, of which only about ₹36 lakh is money you actually paid in. The rest is compound interest, and that gap is the entire reason to start early rather than to contribute more later.",
+   "what": "The EPF calculator answers the one question a payslip never does: how much of your retirement corpus you actually paid for. Enter the employee PF deducted each month, the employer PF printed beside it, the current EPF rate and the years left to retirement, and it compounds both shares month by month to return Total Contributions next to Estimated EPF Balance. At 5,000 from you and 5,000 from your employer for 20 years at 8%, you put in 24,00,000 and the balance reads about 58,90,000 - more than half the corpus is interest you never budgeted for.\n\nThat gap is the decision the page settles: whether a voluntary top-up is worth more than the equity SIP you were about to start, and what an untouched balance keeps earning if you change jobs instead of withdrawing. It is also the honest answer to \"is my PF enough\", because the interest share only overtakes contributions around the twelfth year - which is why an early start beats a bigger contribution made late.",
+   "formula": "Monthly rate = Annual Interest Rate / 12 / 100, so 8% becomes 0.6667% a month, and Months = Years x 12. The balance is the future value of a level monthly deposit: Estimated EPF Balance = (Employee Monthly PF + Employer Monthly PF) x (((1 + monthly rate) ^ Months - 1) / monthly rate), while Total Contributions = (Employee Monthly PF + Employer Monthly PF) x Months. At 5,000 + 5,000 for 20 years that is 24,00,000 paid in against 58,90,000 of balance, so 34,90,000 is interest. Halve the years and the balance is about 18,30,000, not half of 58,90,000 - the compounding, not the deposit, is doing most of the work.",
    "when": [
-    "You want to know what your PF becomes by retirement, before deciding how much more to save elsewhere.",
-    "You are switching jobs and want to see what leaving the balance untouched actually earns.",
-    "You are comparing PF against NPS, PPF or an equity SIP on a like-for-like basis."
+    "You are 5 to 10 years from retirement and deciding whether a VPF top-up earns more than the SIP you would otherwise start.",
+    "You are switching jobs and want to see what the accumulated balance keeps earning if it stays in EPF rather than being withdrawn.",
+    "You are restructuring a salary package and want to know what moving 5,000 a month from special allowance into basic does to the retirement corpus."
    ],
    "mistakes": [
-    "Adding only your own contribution and forgetting the employer share, which roughly doubles the money going in.",
-    "Assuming the interest rate stays fixed. The EPF rate is reviewed every year and has moved between about 8% and 8.5% for a decade.",
-    "Ignoring the EPS split - part of the employer's share goes to pension rather than to the PF balance that earns interest."
+    "Reading the 12% as 12% of CTC. The employee share is 12% of basic plus dearness allowance, so a payslip heavy in HRA and special allowance contributes far less than 12% of gross.",
+    "Compounding once a year. EPF interest is credited monthly on the running balance, so treating the annual rate as a single yearly step leaves out about a month of interest every year.",
+    "Counting the employer's full share. Roughly 8.33% of the 12% is diverted to the pension scheme and never enters the balance that compounds, so enter the EPF column alone for the figure that actually grows."
+   ],
+   "faq": [
+    [
+     "Why is the estimated balance so much larger than my total contributions?",
+     "Because the tool compounds the monthly deposit for the whole period. 5,000 + 5,000 a month at 8% for 20 years is 24,00,000 paid in and about 58,90,000 at the end, so 34,90,000 of the balance is interest. The interest share only overtakes your contributions around the twelfth year, which is why an early start is worth more than a larger contribution made later."
+    ],
+    [
+     "Does the 8% EPF rate hold for the whole period?",
+     "No. The rate is declared each year and has sat between about 8.1% and 8.5% for the last decade. Run the calculator at 8% and again at 8.25%: on a 20-year balance the quarter point is worth roughly 1,80,000, which is more than a year of your own contributions."
+    ],
+    [
+     "Can I take the balance out before I retire?",
+     "Yes, after two months without a job, but a withdrawal inside five years of continuous service is taxable and every withdrawal restarts the compounding from a smaller base. The figure on this page assumes the money stays in until retirement; withdraw half at 40 and the balance at 58 is far less than half of what is shown."
+    ],
+    [
+     "Is my employer's whole 12% going into this balance?",
+     "Not quite. About 8.33% of the employer share goes to the pension scheme and never compounds here. If your payslip shows the full employer contribution, the balance above is a ceiling - enter only the EPF column, usually 3.67% of basic, for the amount that actually earns interest."
+    ]
    ]
   },
   "exitcalc": {
@@ -1183,17 +1201,35 @@
    ]
   },
   "gratuity": {
-   "what": "Gratuity is the lump sum an employer pays when you leave a job after five years or more of continuous service. It is built on your last drawn basic salary plus dearness allowance, not on your full monthly CTC, and that is the single fact most people get wrong when they estimate it. This calculator works out the statutory figure under the Payment of Gratuity Act from the salary and completed years you enter, so the number is in front of you before an offer letter or a settlement does it for you.",
-   "formula": "Gratuity = last drawn basic + DA, multiplied by 15, divided by 26, multiplied by completed years. The 15/26 is the statutory rate: fifteen days of salary for each completed year, where a month is treated as 26 working days. So a basic plus DA of 50,000 with 10 completed years gives 50,000 x 15 / 26 x 10 = 2,88,461. Employers outside the Act use the same 15/26 in practice, but the salary base and the rounding of part-years can differ.",
+   "what": "The gratuity calculator puts a rupee figure on something a resignation letter never spells out: what five, ten or twenty years of service are worth as one payment. You enter last drawn basic plus dearness allowance and the completed years, and it applies the statutory 15/26 rate from the Payment of Gratuity Act - fifteen days of wages for each completed year, with a month counted as 26 working days. At 50,000 of basic plus DA and 10 completed years the answer is 2,88,461, and that exact figure, not a rounded tenth of annual salary, is what a settlement has to match.\n\nThe number earns its keep at two moments people underestimate. One is comparing offers where the fixed pay differs only slightly but the expected service length differs a lot, since gratuity scales with years, not with the raise. The other is reading a settlement that quietly used CTC or dropped a part-year. Because 20 lakh of gratuity is exempt from tax, it is also the quickest way to see whether a long stint at a high basic pushes the payout past the exemption.",
+   "formula": "Gratuity = (Last Drawn Basic + DA) x 15 / 26 x Completed Years. The 15/26 turns fifteen days into a fraction of a 26-working-day month, so one completed year is worth about 0.577 of a month of basic plus DA. At 50,000 and 10 years: 50,000 x 15 / 26 x 10 = 2,88,461. The same salary with 9 years and 7 months pays for 9 years only, 2,59,615, because part-years are dropped unless that final year logged 240 working days. Twenty years at the same salary gives 5,76,923, which is where the 20 lakh exemption starts to matter.",
    "when": [
-    "You are resigning or retiring and want the figure before HR sends the settlement.",
-    "You are comparing two offers and want to see what the gratuity is worth at the end of each.",
-    "You are checking a final settlement letter against the statutory formula."
+    "A settlement letter has arrived and you want the statutory figure in hand before you sign the acceptance.",
+    "You are three or four years into a job, weighing a switch, and want to know what the remaining service is worth if you stay.",
+    "You are comparing a package that pays gratuity on retirement against one that folds everything into fixed monthly pay."
    ],
    "mistakes": [
-    "Using full CTC as the salary. Gratuity is built on basic plus DA only, so a CTC-based estimate comes out far too high.",
-    "Counting part-years as full years. Only completed years count, unless the fifth year carries 240 days or more of service.",
-    "Expecting gratuity before five years. Below five years of continuous service the statutory entitlement does not arise."
+    "Multiplying CTC instead of basic plus DA. A CTC of 12,00,000 often carries a basic near 5,00,000, so a CTC-based estimate overstates the payout by well over half.",
+    "Rounding 9 years 11 months up to 10. Only completed years pay, and the eleventh month counts only if that year logged 240 working days or more.",
+    "Assuming the 15/26 rate is what every employer owes. Establishments outside the Act's coverage can pay less if the appointment letter says so, and some contracts apply it to basic alone, so read that clause before banking on the figure."
+   ],
+   "faq": [
+    [
+     "Is gratuity calculated on gross salary or on basic?",
+     "Basic plus dearness allowance, as last drawn. HRA, special allowance, bonus and the employer's PF contribution all sit outside the base, which is why a 12,00,000 CTC can produce a gratuity built on 5,00,000 and come out far below what people expect from a year's pay."
+    ],
+    [
+     "Do part-years count towards the five-year eligibility?",
+     "The bar is five years of continuous service, and a year that logged 240 working days or more counts as complete towards it. Below five years there is no statutory entitlement at all, so 4 years 11 months pays nothing under the Act even though the arithmetic here would return a figure."
+    ],
+    [
+     "How much gratuity can I receive without paying tax?",
+     "20 lakh is exempt for employees covered by the Act; anything above is taxed as salary income. A long stint at a high basic crosses that line, which is the point where the exemption, not the formula, decides what you actually keep."
+    ],
+    [
+     "Does the formula change if my employer is not covered by the Act?",
+     "The 15/26 arithmetic is the same in most private contracts, but coverage decides the legal minimum. An establishment outside the Act can pay less if the appointment letter sets a smaller rate, so treat this figure as what the Act owes you, not automatically what the contract does."
+    ]
    ]
   },
   "gross": {

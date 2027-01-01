@@ -459,7 +459,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T11:05:20Z",
-   "overlap": 0.059,
+   "overlap": null,
    "canonical_ok": true
   },
   {
@@ -567,7 +567,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T18:26:05Z",
-   "overlap": null,
+   "overlap": 0.057,
    "canonical_ok": true
   },
   {
@@ -627,7 +627,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-23T23:22:30Z",
-   "overlap": 0.058,
+   "overlap": null,
    "canonical_ok": true
   },
   {
@@ -723,7 +723,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-23T19:24:23Z",
-   "overlap": null,
+   "overlap": 0.057,
    "canonical_ok": true
   },
   {
@@ -1035,7 +1035,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-25T13:59:52Z",
-   "overlap": 0.057,
+   "overlap": null,
    "canonical_ok": true
   },
   {
@@ -1083,7 +1083,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-25T10:52:04Z",
-   "overlap": null,
+   "overlap": 0.057,
    "canonical_ok": true
   },
   {
@@ -1107,7 +1107,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-25T05:09:47Z",
-   "overlap": null,
+   "overlap": 0.057,
    "canonical_ok": true
   },
   {
@@ -1287,7 +1287,7 @@
    "cause": "Indexed.",
    "action": null,
    "last_crawl": "2026-10-24T18:46:59Z",
-   "overlap": 0.059,
+   "overlap": null,
    "canonical_ok": true
   },
   {
