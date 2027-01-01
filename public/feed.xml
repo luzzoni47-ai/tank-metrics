@@ -5,7 +5,7 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Fri, 01 Jan 2027 01:34:36 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 03:35:19 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Zouk&#x27;s ₹135 Crore: What One New Store Must Earn</title>
@@ -14,6 +14,14 @@
     <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>Zouk raised ₹135 crore to go from 30 shops to 100 in 18 months. That is about ₹2 crore of new money per shop, and each one must ring up ₹2 crore a year.</description>
+  </item>
+  <item>
+    <title>Maharashtra Stamp Duty and Ready Reckoner</title>
+    <link>https://tankmetrics.in/maharashtra-stamp-duty-ready-reckoner</link>
+    <guid isPermaLink="true">https://tankmetrics.in/maharashtra-stamp-duty-ready-reckoner</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <category>Guide</category>
+    <description>What a shop or flat in Maharashtra costs to register: stamp duty at 6% with the metro cess, the ready reckoner base, and a 1% fee capped at ₹30 thousand.</description>
   </item>
   <item>
     <title>No SMS for UPI Under ₹500: What a Shop Does Now</title>
@@ -238,14 +246,6 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>GST composition scheme explained: the 1%, 5% and 6% rates, the turnover limits, the input credit you give up, and when the flat rate still saves money.</description>
-  </item>
-  <item>
-    <title>Skillmatics Raises ₹600 Crore on a 2.7% Margin</title>
-    <link>https://tankmetrics.in/news/skillmatics-600-crore-round-2-7-percent-margin</link>
-    <guid isPermaLink="true">https://tankmetrics.in/news/skillmatics-600-crore-round-2-7-percent-margin</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Small Business</category>
-    <description>A Mumbai toy brand raised ₹600 crore while keeping just ₹2.70 of every ₹100 it sells. Here is the arithmetic, and what a thin margin costs a small shop.</description>
   </item>
 </channel>
 </rss>
