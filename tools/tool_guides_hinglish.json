@@ -670,17 +670,18 @@
    ]
   },
   "dilution": {
-   "what": "Dilution matlab deal me founder ka kitna hissa chala jaata hai, aur kitna bachta hai. Aaj 100% aapka hai aur investor ko 10% diya toh 90% aapke paas - par asli baat ye hai ki wo 10% kya khareedta hai. Dilution compound karti hai: 10% round, phir 20% round, phir ESOP pool - aur 100% se shuru karne wala founder aadhe se neeche pahunch sakta hai. Ye calculator ek round ke baad ki ownership dikhata hai, taaki deal ki keemat sign se pehle dikhe, baad me nahi.",
-   "formula": "Founder Equity After = Founder Equity Before − Equity Offered. 100% − 10% = 90%. Kai rounds me percentages ghatane ke bajaye fractions multiply karo: pehle round ke baad 90%, phir 20% aur gaya toh 72% bachta hai, 70% nahi. Yahi multiplication founders ko chaunkata hai - har round chhoti base pe lagta hai.",
+   "what": "Dilution Calculator ek hi sawaal ka jawab deta hai jo funding baat-cheet me sabse zyada poocha jaata hai: naye investor ka hissa nikalne ke baad company me aapke paas kitna percentage bacha. Aap apna aaj ka hissa Founder Equity (Before) me daalte ho, deal me jo hissa ja raha hai wo Equity Offered in This Deal me, aur tool Founder Equity (After) deta hai. Yahi figure co-founder dinner pe poochta hai, aur agla round isi chhote base pe lagta hai - isliye term sheet final hone se pehle ye number saamne hona chahiye.\n\nOffered stake waise hi daalo jaise sheet likhti hai - round ke baad company ka hissa. Tool yahi maanta hai jab wo aapke holding ko 100 minus offer, bata 100 se multiply karta hai. Agar sheet investor ka share pre-money ka bol rahi hai, to naye shares banne ke baad wo headline se thoda kam hota hai - us headline ko is field me daalne se aapka nuksaan bada dikhega. Output sirf percentage hai, jaan-boojh kar: chhota angel round ho ya bada Series A, hisaab wahi rehta hai, aur rupaye tab milte hain jab is percentage ko post-money valuation se multiply karo.",
+   "formula": "Founder Equity (After) = Founder Equity (Before) x (100 - Equity Offered in This Deal) / 100. 80% se shuru karke 10% offer pe 80 x 90 / 100 = 72% bachta hai, 70% nahi - seedha ghatana sirf 100% wale founder ke liye sahi hai. Har holder apne position ka theek offered fraction khota hai (10% offer pe 72% wala 7.2 points), isliye fractions barabar lagte hain par points nahi. Kai rounds ke liye har round alag chalao aur Founder Equity (After) ko wapas Founder Equity (Before) me daalo: 72% pe 20% ka round 57.6% chhodta hai, aur uske baad 8% ESOP pool lagane par takreeban 53%.",
    "when": [
-    "Term sheet aaya hai aur stake ke baad apni ownership dekhni hai.",
-    "Do rounds plan kar rahe ho aur pata karna hai kahan pahunchoge.",
-    "ESOP pool set kar rahe ho aur founders pe uska asar dekhna hai."
+    "Term sheet aa gaya hai aur reply dene se pehle round ke baad ka percentage dekhna hai, board approval ke baad nahi.",
+    "Ab seed round aur saade 18 mahine me Series A plan kar rahe ho, aur do round plus ESOP pool ke baad kahan bachte ho ye dekhna hai.",
+    "22% wala co-founder ya 2% grant wala early employee poochta hai ki round ka asar unpe kya hoga - wahi do input kisi bhi holder ka jawab dete hain, sirf 100% founder ka nahi."
    ],
    "mistakes": [
-    "Rounds ke beech percentages ghatana, fractions multiply karne ke bajaye - isse nuksaan kam dikhta hai.",
-    "ESOP pool bhool jaana, jo founders ko bilkul investor ki tarah dilute karta hai.",
-    "Sirf stake dekhna valuation ke bina - high price pe 20% dena, low price pe 5% se kam pad sakta hai."
+    "Investor ka pre-money percentage Equity Offered in This Deal me daalna. Jo sheet pre-money ka 10% bolti hai wo naye shares ke baad 10% se thoda kam hota hai; post-round stake maankar daalne se tool sign karne wale nuksaan se bada aankda dikhata hai.",
+    "Sirf saamne wala round check karna. 10% ke do round aur 8% pool, 100% wale founder ko takreeban 74.5% pe le aate hain - pehla round validate karke aage badhne wale ko hi dushra round chaunkta hai.",
+    "Pre-close ESOP pool ko Equity Offered in This Deal se bahar rakhna. Closing se pehle banaya gaya pool sirf purane holders se nikalta hai, isliye founder ki line me poora pool aana chahiye; baad me banaya gaya pool naye investor ko bhi dilute karta hai.",
+    "Percentage ko hi cost maan lena. Kam valuation pe 10% aur zyada valuation pe 10% me rupaye ka bahut farq hota hai - kaunsa offer mehnga hai ye slice se nahi, value se tay hota hai."
    ]
   },
   "discountimpact": {
@@ -917,17 +918,18 @@
    "hi_outro": "Bees saal me ₹25,093 mahina aur kul ₹60,22,368, matlab borrowed amount ka lagbhag dugna. Pandrah saal kar do to EMI ₹28,670 ho jaati hai aur total ₹51,60,521 par aa jaata hai."
   },
   "hra": {
-   "what": "HRA exemption calculator nikalta hai ki house rent allowance ka kitna hissa tax se bachta hai, aur zyadatar salaried log apne haq se kam claim karte hain. Exemption teen amounts mein sabse chhoti hoti hai: jo HRA actually milta hai, jo kiraya dete ho minus basic salary ka 10%, aur basic salary ka 50% agar metro mein rehte ho warna 40%. Kyunki sabse chhoti chunti hai, sabse kamzor kadi aapki exemption tay karti hai - isliye kiraya badhane se exemption sirf ek had tak badhti hai.",
-   "formula": "Exemption = inme sabse kam: (1) HRA received, (2) Rent paid − 10% of basic salary, (3) metro mein basic ka 50% ya warna 40%. Agar basic ₹6 lakh, HRA ₹3 lakh aur kiraya ₹2.4 lakh: option 2 ₹2.4 lakh − ₹60,000 = ₹1.8 lakh, option 3 metro mein ₹3 lakh, aur exemption sabse chhoti - ₹1.8 lakh. Dhyan rahe ye sirf old regime mein chalta hai.",
+   "what": "HRA Exemption Calculator uska ek hi jawab deta hai jo kiraya dene wale aur house rent allowance lene wale har employee ke liye maayne rakhta hai: meri exemption HRA se ruk rahi hai, kiraya se, ya basic salary se? Tool HRA Received, Annual Rent, Basic Salary aur aapke chune hue Metro Exemption Rate leta hai aur Estimated HRA Exemption deta hai - teeno caps me se sabse chhoti. Yahi figure purane regime wale column me jaata hai, aur aksar yahi farq hai apna poora haq claim karne aur kuch bhi claim na karne me.\n\nDo baatein ise payroll app se alag rakhti hain. Yeh saal ke figures me chalta hai, isliye mahine ka bees hazaar kiraya Annual Rent me do lakh chalees hazaar ban ke jaata hai. Aur tool ko pata nahi aap kis sheher me ho: Metro Exemption Rate input hai kyunki Delhi, Mumbai, Kolkata aur Chennai me 50% lagta hai aur baaki har jagah 40% - aap jo rate doge, tool usi se hisaab karega. Naye regime me isme se kuch nahi milta, wahan HRA normal salary ki tarah taxable hai.",
+   "formula": "Estimated HRA Exemption = teen numbers me sabse chhoti: HRA Received; Annual Rent - Basic Salary ka 10% (zero se neeche nahi); aur Basic Salary x Metro Exemption Rate / 100. Basic Salary 6 lakh, HRA Received 3 lakh, Annual Rent 2.4 lakh, metro rate 50%: rent cap 2.4 lakh - 60,000 = 1.8 lakh, salary cap 3 lakh, aur exemption sabse chhoti, 1.8 lakh. Kiraya 3.6 lakh kar do to rent cap 3 lakh pahunch jaata hai aur salary cap se tie ho jaata hai - uske aage ka kiraya exemption me kuch nahi jodta, kyunki teesra cap chalne lagta hai. Lease renew karne se pehle yahi tie jaanna zaroori hai.",
    "when": [
-    "Kiraya dete ho aur filing se pehle jaanna hai kitni exemption claim karni hai.",
-    "Old aur new tax regime mein se chun rahe ho aur comparison ke liye HRA figure chahiye.",
-    "Salary structure negotiate kar rahe ho aur HRA ki value dekhni hai."
+    "Employer pehle quarter me declaration maangta hai aur jaanna hai ki old regime plus HRA claim, new regime se behtar padta hai ya nahi.",
+    "Dono regimes compare kar rahe ho aur old regime wale column ke liye HRA exemption chahiye, uska andaza nahi.",
+    "Lease renew ho raha hai ya doosre sheher shift kar rahe ho aur dekhna hai ki zyada kiraya exemption badhata bhi hai ya sirf salary cap tak."
    ],
    "mistakes": [
-    "New regime mein HRA claim karna, jahan ye milta hi nahi.",
-    "Poora HRA exempt maan lena. Yeh teen amounts mein sabse chhoti hai, aur rent minus basic ka 10% aksar binding hota hai.",
-    "Ye bhool jaana ki family ko kiraya dena sirf tab allowed hai jab kiraya actually diya jaaye aur landlord income declare kare."
+    "Mahine ka kiraya daal dena. Annual Rent saal ka total hai, isliye bees hazaar mahina matlab 2.4 lakh; 20,000 daalne se rent cap zero se neeche chala jaata hai aur exemption zero dikhta hai.",
+    "Non-metro me Metro Exemption Rate 50 chhod dena. Bengaluru, Pune, Hyderabad jaise shehron me salary cap Basic Salary ka 40% hai, aur default 50% se tool wo exemption dikha deta hai jo payroll process nahi karega.",
+    "New regime me iska claim karna. Section 10(13A) sirf old regime me hai, isliye new regime me sahi HRA figure zero hai, tool chahe jitna bada number dikhaye.",
+    "Number ke peeche ka proof bhool jaana. Saal me ek lakh se zyada kiraye par landlord ka PAN chahiye aur exemption tabhi bachti hai jab kiraya actually diya gaya ho - cash arrangement me claim chupchaap chala jaata hai."
    ]
   },
   "importduty": {

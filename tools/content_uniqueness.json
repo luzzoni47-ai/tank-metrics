@@ -4,16 +4,6 @@
  "worst_pairs": [
   {
    "overlap": 0.058,
-   "a": "/dilution-calculator",
-   "b": "/hra-exemption-calculator"
-  },
-  {
-   "overlap": 0.058,
-   "a": "/dilution-calculator",
-   "b": "/salary-take-home-estimator"
-  },
-  {
-   "overlap": 0.058,
    "a": "/built-up-area-vs-carpet-area",
    "b": "/salary-take-home-estimator"
   },
@@ -24,30 +14,62 @@
   },
   {
    "overlap": 0.057,
-   "a": "/dilution-calculator",
-   "b": "/import-duty-and-customs-calculator"
+   "a": "/ppf-calculator",
+   "b": "/rd-recurring-deposit-calculator"
   },
   {
    "overlap": 0.057,
-   "a": "/ppf-calculator",
-   "b": "/rd-recurring-deposit-calculator"
+   "a": "/land-area-unit-converter",
+   "b": "/salary-take-home-estimator"
+  },
+  {
+   "overlap": 0.057,
+   "a": "/client-acquisition-cost-cac",
+   "b": "/customer-acquisition-cost-cac"
+  },
+  {
+   "overlap": 0.057,
+   "a": "/cagr-compound-annual-growth-rate",
+   "b": "/salary-take-home-estimator"
+  },
+  {
+   "overlap": 0.057,
+   "a": "/freelancer-hourly-rate",
+   "b": "/salary-take-home-estimator"
+  },
+  {
+   "overlap": 0.057,
+   "a": "/client-lifetime-value-ltv",
+   "b": "/customer-lifetime-value-ltv"
+  },
+  {
+   "overlap": 0.057,
+   "a": "/break-even-ad-spend",
+   "b": "/salary-take-home-estimator"
+  },
+  {
+   "overlap": 0.056,
+   "a": "/cagr-compound-annual-growth-rate",
+   "b": "/land-area-unit-converter"
+  },
+  {
+   "overlap": 0.056,
+   "a": "/freelancer-hourly-rate",
+   "b": "/land-area-unit-converter"
+  },
+  {
+   "overlap": 0.056,
+   "a": "/break-even-ad-spend",
+   "b": "/land-area-unit-converter"
   }
  ],
  "worst_pages": [
   {
-   "page": "/dilution-calculator",
-   "closest_overlap": 0.058
-  },
-  {
-   "page": "/hra-exemption-calculator",
+   "page": "/built-up-area-vs-carpet-area",
    "closest_overlap": 0.058
   },
   {
    "page": "/salary-take-home-estimator",
-   "closest_overlap": 0.058
-  },
-  {
-   "page": "/built-up-area-vs-carpet-area",
    "closest_overlap": 0.058
   },
   {
@@ -56,6 +78,38 @@
   },
   {
    "page": "/contribution-margin",
+   "closest_overlap": 0.057
+  },
+  {
+   "page": "/ppf-calculator",
+   "closest_overlap": 0.057
+  },
+  {
+   "page": "/rd-recurring-deposit-calculator",
+   "closest_overlap": 0.057
+  },
+  {
+   "page": "/land-area-unit-converter",
+   "closest_overlap": 0.057
+  },
+  {
+   "page": "/client-acquisition-cost-cac",
+   "closest_overlap": 0.057
+  },
+  {
+   "page": "/customer-acquisition-cost-cac",
+   "closest_overlap": 0.057
+  },
+  {
+   "page": "/cagr-compound-annual-growth-rate",
+   "closest_overlap": 0.057
+  },
+  {
+   "page": "/freelancer-hourly-rate",
+   "closest_overlap": 0.057
+  },
+  {
+   "page": "/client-lifetime-value-ltv",
    "closest_overlap": 0.057
   }
  ],

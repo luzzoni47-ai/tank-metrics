@@ -887,17 +887,36 @@
    ]
   },
   "dilution": {
-   "what": "Dilution is the slice of the company a founder gives up in a deal, and the slice that is left. If you own 100% today and hand an investor 10%, you keep 90% - but the number that matters is what that 10% buys. Dilution compounds: a 10% round, then a 20% round, then an ESOP pool, and a founder who started at 100% can end up below half. This calculator shows the ownership after a single round, so the cost of a deal is visible before it is signed, not after.",
-   "formula": "Founder Equity After = Founder Equity Before − Equity Offered. 100% − 10% = 90%. Across several rounds, multiply the fractions rather than subtracting the percentages: 90% after round one, then a further 20% off leaves 72%, not 70%. The multiplication is why dilution surprises founders - each round is charged against a smaller base.",
+   "what": "Dilution Calculator settles one number in a funding conversation: the percentage of the company you still hold once the new investor's slice is carved out. It takes your stake today as Founder Equity (Before) and the share this deal hands over as Equity Offered in This Deal, and returns Founder Equity (After). That is the figure a co-founder will ask for at dinner, and the figure the next round is charged against, so it belongs in front of you while the term sheet is still a draft.\n\nEnter the offered stake the way the sheet states it - as a share of the company after the round, which is what the tool assumes when it multiplies your holding by 100 minus the offer, over 100. A sheet that instead quotes the investor's share of the pre-money hands over a little less than the headline once new shares exist, so typing that headline into Equity Offered in This Deal overstates your loss. The output is a percentage and nothing else, deliberately: it works the same for a small angel round and a large Series A, and you turn it into rupees by multiplying Founder Equity (After) by whatever the post-money valuation turns out to be.",
+   "formula": "Founder Equity (After) = Founder Equity (Before) x (100 - Equity Offered in This Deal) / 100. At 80% before and a 10% stake offered you keep 80 x 90 / 100 = 72%, not 70% - plain subtraction is only right for a holder starting at 100%. Every holder loses exactly the offered fraction of their own position (10% offered costs a 72% holder 10% of 72), so the fractions feel even while the points are not. For several rounds, run the tool once per round and feed Founder Equity (After) back into Founder Equity (Before): 72% through a further 20% round is 57.6%, and through a fresh 8% pool on top of that, about 53%.",
    "when": [
-    "You have a term sheet and want to see your ownership after the stake.",
-    "You are planning two rounds and want to know where you land.",
-    "You are setting an ESOP pool and need to see its effect on founders."
+    "A term sheet has arrived and you want your post-round percentage before you reply, not after the board approves the round.",
+    "You are modelling a seed round now and a Series A eighteen months out, and you want to see what two rounds plus an option pool leave you.",
+    "Your co-founder with 22%, or an early employee holding a 2% grant, asks what the round does to them - the same two inputs answer any holder, not just a 100% founder."
    ],
    "mistakes": [
-    "Subtracting percentages across rounds instead of multiplying fractions, which understates the loss.",
-    "Forgetting the ESOP pool, which dilutes founders exactly like an investor does.",
-    "Looking at the stake alone without the valuation - giving 20% at a high price can cost less than 5% at a low one."
+    "Typing the investor's pre-money percentage into Equity Offered in This Deal. A sheet that says 10% of the pre-money gives away slightly less than 10% once new shares exist; entered as a post-round stake, the tool reports a bigger loss than you are signing for.",
+    "Checking only the round in front of you. Two 10% rounds and an 8% pool take a 100% founder to roughly 74.5%, and the founder who validated only the first round is the one surprised by the second.",
+    "Leaving a fresh ESOP pool out of Equity Offered in This Deal when the pool is carved out before closing. A pool created pre-close comes only out of existing holders, so the founder's line has to absorb all of it; pooled afterwards, it dilutes the new investor too.",
+    "Reading the percentage as the cost. 10% of a post-money that values the company at several crores is a very different cheque from 10% at a low valuation - compare rupee value, not the slice, before deciding which offer is expensive."
+   ],
+   "faq": [
+    [
+     "Is Equity Offered in This Deal a pre-money or post-round figure?",
+     "Post-round. Enter the share the sheet says the investor will hold of the fully diluted company after closing; the calculator multiplies your holding by 100 minus that number over 100."
+    ],
+    [
+     "Why does 80% with a 10% stake give 72% and not 70%?",
+     "Because the 10% comes off the whole company after the new shares are issued, not off your 80. 80 x (100 - 10) / 100 = 72. Subtracting points is only correct for a founder entering the round at 100%."
+    ],
+    [
+     "Can I model three rounds in one go?",
+     "No, and that is on purpose - run it once per round and paste Founder Equity (After) into Founder Equity (Before). Three rounds at 10%, 10% and 8% leave 74.5% of a 100% start, and the arithmetic only stays honest when each round is charged against the smaller base."
+    ],
+    [
+     "Where is the rupee value of my stake?",
+     "Not on this page, by design. Multiply Founder Equity (After) by the post-money valuation to price your slice, then compare it with the pre-money figure - a smaller slice of a bigger company is often the better deal."
+    ]
    ]
   },
   "discountimpact": {
@@ -1296,17 +1315,36 @@
    "outro": "Twenty years gives ₹25,093 a month and ₹60,22,368 in total, nearly double the amount borrowed. Cut it to fifteen years and the EMI rises to ₹28,670 while the total falls to ₹51,60,521."
   },
   "hra": {
-   "what": "An HRA exemption calculator works out how much of your house rent allowance escapes tax, and most salaried people claim less than they are entitled to. The exemption is the smallest of three amounts: the HRA you actually receive, the rent you pay minus 10% of basic salary, and 50% of basic salary if you live in a metro or 40% otherwise. Because it is the smallest of the three, the weakest link sets your exemption - so raising the rent you pay raises your exemption only up to a point.",
-   "formula": "Exemption = the least of: (1) HRA received, (2) Rent paid − 10% of basic salary, (3) 50% of basic salary in a metro or 40% elsewhere. If basic salary is ₹6 lakh, HRA is ₹3 lakh and rent is ₹2.4 lakh: option 2 is ₹2.4 lakh − ₹60,000 = ₹1.8 lakh, option 3 is ₹3 lakh in a metro, and the exemption is the smallest - ₹1.8 lakh. Note this works only in the old regime.",
+   "what": "HRA Exemption Calculator answers the only question that matters when you pay rent and draw a house rent allowance: is my exemption capped by the HRA I receive, by my rent, or by my basic salary? The tool takes HRA Received, Annual Rent, Basic Salary and a Metro Exemption Rate you choose, and returns Estimated HRA Exemption - the smallest of the three caps. The figure is the one to carry into the old-regime column of your tax comparison, and it is usually the difference between claiming what you are owed and claiming nothing at all.\n\nTwo things make this calculator behave differently from a payroll app. It works in annual figures, so a rent of twenty thousand a month has to go in as Annual Rent of two lakh forty thousand, and it does not know which city you live in: Metro Exemption Rate is an input because 50% applies to Delhi, Mumbai, Kolkata and Chennai and 40% to everywhere else, and the tool will happily run a rate you type. Nothing here applies in the new regime, where house rent allowance is taxed like any other part of salary.",
+   "formula": "Estimated HRA Exemption = the least of three numbers: HRA Received; Annual Rent - 10% of Basic Salary, floored at zero; and Basic Salary x Metro Exemption Rate / 100. Take Basic Salary of 6 lakh, HRA Received of 3 lakh, Annual Rent of 2.4 lakh and a 50% metro rate: the rent cap is 2.4 lakh - 60,000 = 1.8 lakh, the salary cap is 3 lakh, and the exemption is the smallest, 1.8 lakh. Push rent up to 3.6 lakh and the rent cap reaches 3 lakh, where it ties with the salary cap - and rent above that buys the exemption nothing, because the third cap has taken over. That tie is the number worth knowing before you renew a lease.",
    "when": [
-    "You pay rent and want to know how much exemption to claim before filing.",
-    "You are choosing between the old and new tax regime and want the HRA figure for the comparison.",
-    "You are negotiating a salary structure and want to see what HRA is worth to you."
+    "Your employer asks for the declaration in the first quarter and you want to know whether the old regime plus an HRA claim beats the new regime with none of the paperwork.",
+    "You are comparing the two regimes and need the HRA exemption for the old-regime column, not an estimate of it.",
+    "A lease renewal or a move to another city is on the table and you want to see whether the higher rent actually raises the exemption, or only up to the salary cap."
    ],
    "mistakes": [
-    "Claiming HRA in the new regime, where it is not available at all.",
-    "Assuming the full HRA is exempt. It is the smallest of three amounts, and rent minus 10% of basic is often the binding one.",
-    "Forgetting that paying rent to a family member is allowed only if the rent is actually paid and the landlord declares the income."
+    "Feeding in a monthly rent. Annual Rent means the year's total, so twenty thousand a month is 2.4 lakh; enter 20,000 and the rent cap falls below zero, the floor turns it into nothing, and the exemption reads zero.",
+    "Leaving Metro Exemption Rate at 50 for a non-metro. The salary cap is 40% of Basic Salary in Bengaluru, Pune, Hyderabad or any other non-metro, and the default 50% lets the tool quote an exemption your payroll will not process.",
+    "Claiming any of it under the new regime. Section 10(13A) exists only in the old regime, so the honest new-regime HRA figure is zero however large this tool's output is.",
+    "Forgetting the proof behind the number. The landlord's PAN is needed above one lakh of rent a year and the exemption survives only if rent was actually paid, which is where a cash arrangement quietly costs you the claim."
+   ],
+   "faq": [
+    [
+     "Which month's basic salary does the 10% use?",
+     "Ten percent of the annual Basic Salary you enter. If basic was revised mid-year, add up what was actually paid in the year rather than multiplying the current figure by twelve, or the rent cap is measured against the wrong base."
+    ],
+    [
+     "Does the calculator know 50% versus 40% for my city?",
+     "No - Metro Exemption Rate is yours to set. Type 50 for Delhi, Mumbai, Kolkata or Chennai and 40 for every other city; leaving 50 in a non-metro overstates the salary cap."
+    ],
+    [
+     "What happens when my rent is below 10% of basic salary?",
+     "The rent cap is floored at zero and the exemption comes out at zero. Nothing is exempt until the annual rent you pay clears one tenth of your basic salary - the tool refuses to report a negative rent allowance."
+    ],
+    [
+     "Is the exemption the same as the tax I save?",
+     "No. The exemption is deducted from taxable salary in the old regime, along with the standard deduction, and the tax you save is that deduction times your slab rate. Carry the exemption into the slab calculation rather than reading it as money in hand."
+    ]
    ]
   },
   "importduty": {
