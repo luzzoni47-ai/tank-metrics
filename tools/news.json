@@ -2,6 +2,71 @@
  "_comment": "News desk source. Every story needs: slug, title, dek, category, date (ISO), date_display, source_name, source_url, body_en[], body_hinglish[] with matching heading counts, and a cta that links to a calculator. Regenerate with: python3 tools/gen_news.py",
  "items": [
   {
+   "slug": "zepto-444-crore-at-19-percent-off-down-round-maths",
+   "title": "Zepto's ₹444 Crore at 19% Off: What a Down Round Means",
+   "dek": "Zepto raised ₹444 crore at ₹30.63 a share, 19% below its 2025 price. Here is the per-order maths behind the cut, and what a down round does to your stake.",
+   "category": "Funding",
+   "date": "2027-01-02",
+   "date_display": "January 2, 2027",
+   "source_name": "The Economic Times",
+   "source_url": "https://economictimes.indiatimes.com/tech/startups/zepto-raises-rs-444-crore-from-existing-backers-valuation-down-19-from-last-round/articleshow/137215921.cms",
+   "cta": {
+    "text": "A down round is a price per share, not a headline. Put your own pre-money value and cheque into the calculator to see exactly how much of the company the money buys.",
+    "href": "/pre-money-and-post-money-valuation",
+    "label": "Open the Pre-Money & Post-Money Valuation Calculator"
+   },
+   "related": [
+    {
+     "slug": "pre-money-post-money-valuation-india",
+     "title": "Pre Money vs Post Money Valuation India Explained"
+    },
+    {
+     "slug": "average-order-value-explained",
+     "title": "Average Order Value: How to Raise It"
+    }
+   ],
+   "body_en": [
+    "<p>Zepto has raised ₹444 crore from ten investors in the first tranche of its pre-IPO placement. The Bengaluru quick-commerce company allotted 14.5 crore compulsorily convertible preference shares at ₹30.63 apiece on 31 December 2026, according to the public announcement. Glade Brook led with ₹239 crore, Goodwater Capital and Avra Fund put in ₹48 crore each, and Nexus and Lightspeed took about ₹10 crore each.</p>",
+    "<p>The money is not the headline. The price per share is. Zepto sold those shares at ₹30.63, against the ₹37.74 it charged in October 2025, when it raised $450 million at a $7 billion valuation. That is a cut of about 19% in the price of one share in the same company.</p>",
+    "<h2>What Zepto actually sold</h2>",
+    "<p>Read the arithmetic and the size becomes clear. 14.5 crore shares multiplied by ₹30.63 gives ₹444 crore. Each share carries a face value of ₹10, so almost the entire price is a premium paid for the business rather than the paper. Glade Brook alone put in ₹239 crore, more than half the round, and its stake rose from 7.6% to 8.1%.</p>",
+    "<p>This is only the first slice. Shareholders approved a pre-IPO placement of up to ₹1,602 crore in September, so more money can come in on the same terms before the company approaches public investors.</p>",
+    "<h2>A lower share price is a down round</h2>",
+    "<p>A pre-IPO placement is a sale of shares to a handful of investors before the public issue. Because no exchange sets the price, the number written on the share subscription agreement is the valuation. Zepto's new price is 19% below the old one.</p>",
+    "<p>Put that on the same share count and the $7 billion of October 2025 becomes roughly $5.7 billion. The reported gap with public-market investors was wider still: prospective institutional buyers were said to be working with $2.5-3 billion, against the $4-4.2 billion the company had been seeking. That gap is why the listing was put on hold in July.</p>",
+    "<h2>What one order earns and what it costs</h2>",
+    "<p>The per-order numbers explain the price cut better than any valuation argument. In FY26 Zepto's revenue from operations doubled to ₹22,624 crore from ₹11,110 crore, and its loss widened to ₹5,905 crore from ₹4,700 crore. Orders rose to 640 million from 332 million.</p>",
+    "<p>Divide revenue by orders and each order brings in about ₹350. Delivery cost per order was ₹45.74, and the reported loss per order was ₹78.8, down from ₹136.1 a year earlier. So an order that brings ₹350 is costing roughly ₹430 all in. The company had ₹5,681 crore of cash and no debt as of 31 March 2026.</p>",
+    "<h2>Why the fresh issue shrank</h2>",
+    "<p>Money raised before the IPO is adjusted against the fresh issue, the part of the public offer that brings cash into the company. Zepto's fresh issue falls from ₹8,010 crore to about ₹7,566 crore, a reduction of 5.5%. The offer for sale of 11.35 crore shares by existing shareholders is unchanged.</p>",
+    "<p>That is the trade a down round makes. The company still gets the cash, but public investors are now asked for less, and every share sold in this round and the next is sold at a lower price.</p>",
+    "<h2>What this means for your own raise</h2>",
+    "<p>Work in round numbers and the lesson is easy to hold. Suppose your business is valued at ₹9 crore before new money and you raise ₹1 crore. The post-money value is ₹10 crore, so the investor owns 10%. If the next round's price per share is 20% lower, that same ₹1 crore now buys 12.5% of the company. You raise the same amount and give away more.</p>",
+    "<p>So decide the cheque you actually need, not the valuation you would like to announce. If ₹1 crore funds 18 months of costs, a down round that gets you ₹1 crore is better than holding out for a price and taking ₹50 lakh. Zepto's own numbers make the same point one level down: ₹350 of revenue per order against ₹430 of cost is a machine that works only while someone else funds the gap.</p>",
+    "<p>For a shop, the discipline is identical. Know the revenue per bill and the cost per bill before you decide the price of anything. Swiggy, Zepto's listed rival, fell 8.5% to ₹185.30 on the day the placement was reported, which tells you how closely the market now watches the per-order maths.</p>"
+   ],
+   "body_hinglish": [
+    "<p>Zepto ne apne pre-IPO placement ki pehli tranche mein das investors se ₹444 crore uthaye hain. Bengaluru ki quick-commerce company ne 31 December 2026 ko 14.5 crore compulsorily convertible preference shares ₹30.63 per share par allot kiye, public announcement ke mutabik. Glade Brook ne ₹239 crore lagaye, Goodwater Capital aur Avra Fund ne ₹48 crore each, aur Nexus aur Lightspeed ne lagbhag ₹10 crore each.</p>",
+    "<p>Paisa headline nahi hai. Per share price headline hai. Zepto ne woh shares ₹30.63 par beche, jabki October 2025 mein usne ₹37.74 liye the, jab $450 million $7 billion valuation par uthaye the. Matlab usi company ke ek share ki keemat mein lagbhag 19% ki kami.</p>",
+    "<h2>Zepto ne asal mein kya becha</h2>",
+    "<p>Hisab dekho to size saaf ho jata hai. 14.5 crore shares guna ₹30.63 barabar ₹444 crore. Har share ka face value ₹10 hai, isliye lagbhag poora price business ke liye diya gaya premium hai, kagaz ke liye nahi. Akela Glade Brook ₹239 crore lagaya, round ka aadha se zyada, aur uska stake 7.6% se 8.1% ho gaya.</p>",
+    "<p>Yeh sirf pehla hissa hai. Shareholders ne September mein ₹1,602 crore tak ke pre-IPO placement ko manzoori di thi, isliye public investors ke paas jaane se pehle usi sharton par aur paisa aa sakta hai.</p>",
+    "<h2>Kam share price matlab down round</h2>",
+    "<p>Pre-IPO placement ka matlab hai public issue se pehle gine-chune investors ko shares bechna. Kyunki koi exchange price tay nahi karta, share subscription agreement par likha number hi valuation hota hai. Zepto ka naya price purane se 19% neeche hai.</p>",
+    "<p>Usi share count par lagao to October 2025 ka $7 billion lagbhag $5.7 billion ban jata hai. Public-market investors ke saath gap isse bhi bada tha: sune gaye prospective institutional buyers $2.5-3 billion par kaam kar rahe the, jabki company $4-4.2 billion maang rahi thi. Isi gap ki wajah se July mein listing roki gayi.</p>",
+    "<h2>Ek order se kitna aata hai aur kitna jata hai</h2>",
+    "<p>Per-order numbers valuation ke kisi bahas se behtar price cut samjhate hain. FY26 mein Zepto ki revenue from operations dugni hokar ₹22,624 crore hui, ₹11,110 crore se, aur loss badhkar ₹5,905 crore ho gaya, ₹4,700 crore se. Orders 332 million se badhkar 640 million ho gaye.</p>",
+    "<p>Revenue ko orders se divide karo to har order lagbhag ₹350 laata hai. Delivery cost per order ₹45.74 tha, aur report kiya gaya loss per order ₹78.8 tha, jo ek saal pehle ₹136.1 tha. Matlab ₹350 laane wale order ki poori lagat lagbhag ₹430 hai. 31 March 2026 tak company ke paas ₹5,681 crore cash tha aur koi karza nahi tha.</p>",
+    "<h2>Fresh issue chhota kyun hua</h2>",
+    "<p>IPO se pehle uthaya paisa fresh issue ke against adjust hota hai, yani public offer ka woh hissa jo company ko cash deta hai. Zepto ka fresh issue ₹8,010 crore se ghatkar lagbhag ₹7,566 crore ho jata hai, 5.5% ki kami. Purane shareholders ke 11.35 crore shares ka offer for sale waisa hi hai.</p>",
+    "<p>Down round ka sauda yahi hai. Company ko cash phir bhi milta hai, par public investors se ab kam maanga ja raha hai, aur is round aur agle round ka har share kam price par bikta hai.</p>",
+    "<h2>Aapki apni raise ke liye iska matlab</h2>",
+    "<p>Round numbers mein socho to seekh yaad rakhna aasan hai. Maan lo naye paise se pehle aapke business ki value ₹9 crore hai aur aap ₹1 crore uthate hain. Post-money value ₹10 crore hui, to investor ke paas 10% hai. Agar agle round mein per share price 20% kam ho jaye, to wahi ₹1 crore ab company ka 12.5% khareedta hai. Paisa utna hi, hissa zyada.</p>",
+    "<p>Isliye tay karo ki kitna cheque chahiye, na ki kaunsi valuation announce karni hai. Agar ₹1 crore 18 mahine ka kharch chalata hai, to down round se mila ₹1 crore us price par intezar karne se behtar hai jahan aapko ₹50 lakh mile. Zepto ke numbers bhi ek level neeche yahi kehte hain: ₹350 revenue per order aur ₹430 lagat aisi machine hai jo tab tak chalti hai jab tak koi aur gap bharta hai.</p>",
+    "<p>Dukaan ke liye discipline bilkul same hai. Kisi cheez ka price tay karne se pehle per bill revenue aur per bill cost pata honi chahiye. Zepto ki listed rival Swiggy placement ki khabar wale din 8.5% gir kar ₹185.30 par aa gayi, jo batata hai market per-order hisab kitni nazdeeki se dekhta hai.</p>"
+   ]
+  },
+  {
    "slug": "zouk-135-crore-series-c-what-one-new-store-must-earn",
    "title": "Zouk's ₹135 Crore: What One New Store Must Earn",
    "dek": "Zouk raised ₹135 crore to go from 30 shops to 100 in 18 months. That is about ₹2 crore of new money per shop, and each one must ring up ₹2 crore a year.",

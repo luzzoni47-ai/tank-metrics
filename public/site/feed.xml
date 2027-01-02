@@ -5,8 +5,16 @@
   <link>https://tankmetrics.in/</link>
   <description>Shark Tank India deals, startup valuation and the money maths behind Indian businesses, explained in plain English and Hinglish.</description>
   <language>en-in</language>
-  <lastBuildDate>Fri, 01 Jan 2027 05:33:19 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 01:33:37 +0000</lastBuildDate>
   <atom:link href="https://tankmetrics.in/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Zepto&#x27;s ₹444 Crore at 19% Off: What a Down Round Means</title>
+    <link>https://tankmetrics.in/news/zepto-444-crore-at-19-percent-off-down-round-maths</link>
+    <guid isPermaLink="true">https://tankmetrics.in/news/zepto-444-crore-at-19-percent-off-down-round-maths</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    <category>Funding</category>
+    <description>Zepto raised ₹444 crore at ₹30.63 a share, 19% below its 2025 price. Here is the per-order maths behind the cut, and what a down round does to your stake.</description>
+  </item>
   <item>
     <title>Zouk&#x27;s ₹135 Crore: What One New Store Must Earn</title>
     <link>https://tankmetrics.in/news/zouk-135-crore-series-c-what-one-new-store-must-earn</link>
@@ -238,14 +246,6 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     <category>Small Business</category>
     <description>India and the EU signed their free trade deal on December 16. Here is the duty on each product line, what a ₹10 lakh shipment saves, and when it starts.</description>
-  </item>
-  <item>
-    <title>GST Composition Scheme: 1% Tax, Explained</title>
-    <link>https://tankmetrics.in/gst-composition-scheme-explained</link>
-    <guid isPermaLink="true">https://tankmetrics.in/gst-composition-scheme-explained</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    <category>Guide</category>
-    <description>GST composition scheme explained: the 1%, 5% and 6% rates, the turnover limits, the input credit you give up, and when the flat rate still saves money.</description>
   </item>
 </channel>
 </rss>

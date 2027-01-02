@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-01T01:31:56Z",
+ "generated": "2027-01-02T01:31:43Z",
  "seed_count": 149,
- "suggestion_count": 1045,
+ "suggestion_count": 1044,
  "keywords": [
   {
    "query": "debt equity transaction",
@@ -13,7 +13,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc",
+   "query": "fd calculator sbi",
    "demand": 12,
    "covered": false,
    "score": 22.08,
@@ -22,7 +22,7 @@
    ]
   },
   {
-   "query": "fd calculator sbi",
+   "query": "fd calculator hdfc",
    "demand": 11,
    "covered": false,
    "score": 20.24,
@@ -166,7 +166,7 @@
    ]
   },
   {
-   "query": "fd calculator axis bank",
+   "query": "fd calculator icici",
    "demand": 9,
    "covered": false,
    "score": 16.56,
@@ -247,7 +247,7 @@
    ]
   },
   {
-   "query": "fd calculator post office",
+   "query": "fd calculator axis bank",
    "demand": 8,
    "covered": false,
    "score": 14.72,
@@ -346,7 +346,7 @@
    ]
   },
   {
-   "query": "fd calculator hdfc bank",
+   "query": "fd calculator post office",
    "demand": 7,
    "covered": false,
    "score": 12.88,
@@ -437,16 +437,6 @@
    ]
   },
   {
-   "query": "client lifetime value ltv",
-   "demand": 16,
-   "covered": true,
-   "score": 11.04,
-   "from": [
-    "client lifetime value ltv",
-    "customer lifetime value ltv"
-   ]
-  },
-  {
    "query": "cpm to cpc calculator",
    "demand": 16,
    "covered": true,
@@ -466,17 +456,7 @@
    ]
   },
   {
-   "query": "customer lifetime value ltv",
-   "demand": 16,
-   "covered": true,
-   "score": 11.04,
-   "from": [
-    "client lifetime value ltv",
-    "customer lifetime value ltv"
-   ]
-  },
-  {
-   "query": "fd calculator icici",
+   "query": "fd calculator hdfc bank",
    "demand": 6,
    "covered": false,
    "score": 11.04,
@@ -551,15 +531,6 @@
    ]
   },
   {
-   "query": "property valuation online maharashtra",
-   "demand": 6,
-   "covered": false,
-   "score": 11.04,
-   "from": [
-    "property valuation"
-   ]
-  },
-  {
    "query": "rental yield calculator",
    "demand": 16,
    "covered": true,
@@ -627,16 +598,6 @@
    ]
   },
   {
-   "query": "customer lifetime value ltv formula",
-   "demand": 15,
-   "covered": true,
-   "score": 10.35,
-   "from": [
-    "client lifetime value ltv",
-    "customer lifetime value ltv"
-   ]
-  },
-  {
    "query": "rental yield calculator india",
    "demand": 15,
    "covered": true,
@@ -675,16 +636,6 @@
    ]
   },
   {
-   "query": "customer lifetime value ltv calculation",
-   "demand": 14,
-   "covered": true,
-   "score": 9.66,
-   "from": [
-    "client lifetime value ltv",
-    "customer lifetime value ltv"
-   ]
-  },
-  {
    "query": "property valuation calculator",
    "demand": 14,
    "covered": true,
@@ -701,15 +652,6 @@
    "score": 9.2,
    "from": [
     "cagr calculator"
-   ]
-  },
-  {
-   "query": "customer lifetime value clv ltv",
-   "demand": 5,
-   "covered": false,
-   "score": 9.2,
-   "from": [
-    "customer lifetime value ltv"
    ]
   },
   {
@@ -866,6 +808,15 @@
    ]
   },
   {
+   "query": "client lifetime value ltv",
+   "demand": 13,
+   "covered": true,
+   "score": 8.97,
+   "from": [
+    "client lifetime value ltv"
+   ]
+  },
+  {
    "query": "co founder equity split calculator",
    "demand": 13,
    "covered": true,
@@ -917,16 +868,6 @@
    "score": 8.97,
    "from": [
     "customer acquisition cost cac"
-   ]
-  },
-  {
-   "query": "customer lifetime value ltv meaning",
-   "demand": 13,
-   "covered": true,
-   "score": 8.97,
-   "from": [
-    "client lifetime value ltv",
-    "customer lifetime value ltv"
    ]
   },
   {
@@ -1669,6 +1610,15 @@
    ]
   },
   {
+   "query": "customer lifetime value ltv formula",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "client lifetime value ltv"
+   ]
+  },
+  {
    "query": "days between two dates calculator",
    "demand": 12,
    "covered": true,
@@ -1705,21 +1655,21 @@
    ]
   },
   {
-   "query": "ebitda full form",
-   "demand": 12,
-   "covered": true,
-   "score": 8.28,
-   "from": [
-    "ebitda"
-   ]
-  },
-  {
    "query": "ebitda margin and revenue",
    "demand": 12,
    "covered": true,
    "score": 8.28,
    "from": [
     "ebitda and margin"
+   ]
+  },
+  {
+   "query": "ebitda means",
+   "demand": 12,
+   "covered": true,
+   "score": 8.28,
+   "from": [
+    "ebitda"
    ]
   },
   {
@@ -2201,7 +2151,7 @@
    ]
   },
   {
-   "query": "age calculator by year",
+   "query": "age calculator online",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2336,16 +2286,6 @@
    ]
   },
   {
-   "query": "customer lifetime value (ltv) adalah",
-   "demand": 11,
-   "covered": true,
-   "score": 7.59,
-   "from": [
-    "client lifetime value ltv",
-    "customer lifetime value ltv"
-   ]
-  },
-  {
    "query": "debt deal vs equity deal",
    "demand": 11,
    "covered": true,
@@ -2391,7 +2331,7 @@
    ]
   },
   {
-   "query": "ebitda meaning",
+   "query": "ebitda full form",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2472,7 +2412,7 @@
    ]
   },
   {
-   "query": "gst calculator cgst sgst",
+   "query": "gst calculator online",
    "demand": 11,
    "covered": true,
    "score": 7.59,
@@ -2532,6 +2472,15 @@
    "score": 7.59,
    "from": [
     "loan emi calculator"
+   ]
+  },
+  {
+   "query": "love calculator prank",
+   "demand": 11,
+   "covered": true,
+   "score": 7.59,
+   "from": [
+    "love calculator"
    ]
   },
   {
@@ -2895,15 +2844,6 @@
    ]
   },
   {
-   "query": "property valuation maharashtra",
-   "demand": 4,
-   "covered": false,
-   "score": 7.36,
-   "from": [
-    "property valuation"
-   ]
-  },
-  {
    "query": "rental yield for commercial property",
    "demand": 4,
    "covered": false,
@@ -3131,6 +3071,15 @@
    ]
   },
   {
+   "query": "customer lifetime value ltv calculation",
+   "demand": 10,
+   "covered": true,
+   "score": 6.9,
+   "from": [
+    "client lifetime value ltv"
+   ]
+  },
+  {
    "query": "dilution calculator graphpad",
    "demand": 10,
    "covered": true,
@@ -3248,7 +3197,7 @@
    ]
   },
   {
-   "query": "gst calculator formula",
+   "query": "gst calculator cgst sgst",
    "demand": 10,
    "covered": true,
    "score": 6.9,
@@ -3290,15 +3239,6 @@
    "score": 6.9,
    "from": [
     "loan emi calculator"
-   ]
-  },
-  {
-   "query": "love calculator name test",
-   "demand": 10,
-   "covered": true,
-   "score": 6.9,
-   "from": [
-    "love calculator"
    ]
   },
   {
@@ -3582,16 +3522,6 @@
    ]
   },
   {
-   "query": "customer lifetime value ltv to cac ratio",
-   "demand": 12,
-   "covered": true,
-   "score": 6.48,
-   "from": [
-    "client lifetime value ltv",
-    "customer lifetime value ltv"
-   ]
-  },
-  {
    "query": "gross profit and margin the same",
    "demand": 12,
    "covered": true,
@@ -3625,6 +3555,69 @@
    "score": 6.48,
    "from": [
     "numerology calculator"
+   ]
+  },
+  {
+   "query": "pre money and post money valuation meaning",
+   "demand": 12,
+   "covered": true,
+   "score": 6.48,
+   "from": [
+    "pre money and post money valuation"
+   ]
+  },
+  {
+   "query": "return on ad spend roas formula",
+   "demand": 12,
+   "covered": true,
+   "score": 6.48,
+   "from": [
+    "return on ad spend roas"
+   ]
+  },
+  {
+   "query": "zodiac sign calculator by date of birth",
+   "demand": 12,
+   "covered": true,
+   "score": 6.48,
+   "from": [
+    "zodiac sign calculator"
+   ]
+  },
+  {
+   "query": "age calculator by year",
+   "demand": 9,
+   "covered": true,
+   "score": 6.21,
+   "from": [
+    "age calculator"
+   ]
+  },
+  {
+   "query": "baby girl name numerology calculator",
+   "demand": 9,
+   "covered": true,
+   "score": 6.21,
+   "from": [
+    "baby name number calculator"
+   ]
+  },
+  {
+   "query": "bmi calculator male",
+   "demand": 9,
+   "covered": true,
+   "score": 6.21,
+   "from": [
+    "bmi calculator"
+   ]
+  },
+  {
+   "query": "break even point diagram",
+   "demand": 9,
+   "covered": true,
+   "score": 6.21,
+   "from": [
+    "break even point"
    ]
   }
  ]
