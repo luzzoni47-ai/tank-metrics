@@ -131,6 +131,7 @@ Every page below is a working calculator with a worked example, a formula and th
 - [Card Payment Fees: What Every Sale Costs You](https://tankmetrics.in/card-payment-fees-explained)
 - [What Is the Cash Conversion Cycle?](https://tankmetrics.in/cash-conversion-cycle-explained)
 - [Churn Rate: What Each Lost Customer Costs](https://tankmetrics.in/churn-rate-explained)
+- [Client Profitability: Which Clients Pay Off](https://tankmetrics.in/client-profitability-explained)
 - [COD and RTO: Where Your Profit Goes](https://tankmetrics.in/cod-rto-loss-explained)
 - [Coffee Shop Profit Margin: What You Keep](https://tankmetrics.in/coffee-shop-profit-margin)
 - [How to Split Equity Between Co-Founders](https://tankmetrics.in/cofounder-equity-split)

@@ -1,5 +1,5 @@
 {
- "version": "932e62a84bce",
+ "version": "d30905f0d28e",
  "paths": [
   "/",
   "/blog",
@@ -139,6 +139,7 @@
   "/card-payment-fees-explained",
   "/cash-conversion-cycle-explained",
   "/churn-rate-explained",
+  "/client-profitability-explained",
   "/cod-rto-loss-explained",
   "/coffee-shop-profit-margin",
   "/cofounder-equity-split",

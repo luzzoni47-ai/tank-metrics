@@ -32,6 +32,12 @@ MARKER = "<!-- blog-tools -->"
 
 # post slug -> [(clean url, tool name, why it is relevant)]
 MAP: dict[str, list[tuple[str, str, str]]] = {
+    "blog-client-profitability-explained": [
+        ("/client-profitability", "Client Profitability",
+         "put one client's fee, delivery cost and overhead share in and see the profit and margin that client actually leaves"),
+        ("/employee-utilization-rate", "Employee Utilization Rate",
+         "work out how much of the team's paid time a client really consumes, before billing the next retainer"),
+    ],
     "blog-maharashtra-stamp-duty-ready-reckoner": [
         ("/stamp-duty-calculator", "Stamp Duty Calculator",
          "price the duty and registration on your own property value at the rate that applies to your state and buyer category"),
